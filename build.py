@@ -4,17 +4,19 @@ import glob, hashlib, json, os, re, subprocess, sys
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 TITLES = {
- "L01": "Matter waves in potentials", "L02": "Harmonic oscillator", "L03": "Angular momentum",
- "L04": "Addition of angular momenta", "L05": "Two-level systems, hydrogen", "L06": "Approximation methods",
- "L07": "Dirac equation", "L08": "Fine structure", "L09": "Hyperfine structure",
- "L10": "Zeeman effect", "L11": "Stark effect, DC/AC", "L12": "Semiclassical atom-light, light forces",
- "L13": "Quantum atom-light, Lamb shift", "L14": "Selection rules, laser cooling 1", "L15": "Laser cooling 2, trapping",
- "L16": "Alkali atoms, central field", "L17": "Two-electron atoms", "L18": "Born-Oppenheimer, molecules 1",
- "L19": "Molecules 2: multi-electron", "L20": "Vibration & rotation", "L21": "Scattering, partial waves",
- "L22": "Low-energy scattering, tuning", "L23": "Qubits and gates", "L24": "AMO quantum platforms",
- "A1": "Series & approximation toolkit", "A2": "Units & orders of magnitude",
+ "L01": "Matter waves in potentials", "L02": "Wave packets, bound states, harmonic oscillator",
+ "L03": "Matrix QM and angular momentum", "L04": "Spin and addition of angular momenta",
+ "L05": "Two-level systems and hydrogen", "L06": "Approximation methods",
+ "L07": "Dirac equation, relativistic corrections", "L08": "Fine structure of hydrogen",
+ "L09": "Hyperfine structure", "L10": "Zeeman effect", "L11": "Stark effect, DC and AC",
+ "L12": "Semi-classical atom-light, optical Bloch eqs", "L13": "Light forces, quantum atom-light",
+ "L14": "Spontaneous emission, Lamb shift, selection rules", "L15": "Laser cooling and trapping",
+ "L16": "Many-electron atoms I: central field, alkalis", "L17": "Many-electron atoms II: two electrons",
+ "L18": "Molecules 1: Born-Oppenheimer", "L19": "Molecules 2: many electrons, H2, MO diagrams",
+ "L20": "Nuclear motion: vibration and rotation",
 }
-TYPES = ("term", "calc", "pic", "approx", "lab", "unit")
+TYPES = ("quiz", "concept", "calc", "estimate", "debug", "lab", "exam")
+LET = "ABCDE"
 HDR = re.compile(r"^###\s+(\S+)\s*\|\s*(\w+)\s*\|\s*(\d+)\s*$")
 errors, warnings = [], []
 
@@ -47,12 +49,14 @@ def parse_file(path, stem):
         if typ not in TYPES: err(path, ln, f"{qid}: type must be one of {TYPES}, got '{typ}'")
         if lvl not in ("1", "2", "3"): err(path, ln, f"{qid}: level must be 1, 2 or 3")
         if not re.fullmatch(re.escape(stem) + r"-\d{3}", qid): err(path, ln, f"id '{qid}' must be {stem}-NNN (3 digits)")
-        f = {"Q": [], "A": None, "B": None, "C": None, "D": None, "ANS": None, "WHY": [], "ZH": []}
+        f = {"Q": [], "T": [], "S": [], "SRC": [], "A": None, "B": None, "C": None, "D": None, "E": None, "ANS": None, "WHY": [], "ZH": []}
         field = None
         for i, line in b["lines"]:
-            if not line.strip(): field = None; continue
-            mm = re.match(r"^(Q|WHY|ZH|ANS):\s?(.*)$", line)
-            mc = re.match(r"^([A-D])\)\s?(.*)$", line)
+            mm = re.match(r"^(Q|T|S|SRC|WHY|ZH|ANS):\s?(.*)$", line)
+            mc = re.match(r"^([A-E])\)\s?(.*)$", line)
+            if not line.strip():
+                if field in ("S", "WHY", "Q"): f[field].append("")
+                continue
             if mm:
                 k = mm.group(1)
                 if k == "ANS":
@@ -65,39 +69,36 @@ def parse_file(path, stem):
                 k = mc.group(1)
                 if f[k] is not None: err(path, i, f"{qid}: duplicate choice {k})")
                 f[k] = (i, mc.group(2).strip()); field = None
-            elif field in ("Q", "WHY", "ZH"):
+            elif field in ("Q", "T", "S", "SRC", "WHY", "ZH"):
                 f[field].append(line)
             else:
                 err(path, i, f"{qid}: unexpected line '{line[:40]}'")
-        q = " ".join(s.strip() for s in f["Q"]).strip()
-        why = " ".join(s.strip() for s in f["WHY"]).strip()
-        zh = " ".join(s.strip() for s in f["ZH"]).strip()
+        def j(k): return " ".join(s.strip() for s in f[k]).strip()
+        q, why, zh, t, src = j("Q"), j("WHY"), j("ZH"), j("T"), j("SRC")
+        ctx = "\n".join(s.rstrip() for s in f["S"]).strip()
+        ctx = re.sub(r"\n{3,}", "\n\n", ctx)
         if not q: err(path, ln, f"{qid}: missing/empty Q:")
         if not why: err(path, ln, f"{qid}: missing/empty WHY:")
-        if not zh: err(path, ln, f"{qid}: missing/empty ZH:")
         ch = []
-        for k in "ABCD":
+        for k in LET:
             if f[k] is None or not f[k][1]: err(path, ln, f"{qid}: missing/empty choice {k})"); ch.append("")
             else: ch.append(f[k][1])
         ans = None
         if f["ANS"] is None: err(path, ln, f"{qid}: missing ANS:")
-        elif f["ANS"][1] not in list("ABCD"): err(path, f["ANS"][0], f"{qid}: ANS must be a single letter A-D, got '{f['ANS'][1]}'")
-        else: ans = "ABCD".index(f["ANS"][1])
-        for label, t in (("Q", q), ("A-D", " ".join(ch)), ("WHY", why), ("ZH", zh)):
-            if "$$" in t: err(path, ln, f"{qid}: '$$' not allowed in {label}")
-            if "\\$" in t: err(path, ln, f"{qid}: literal dollar not allowed in {label}")
-        for label, t in [("Q", q), ("WHY", why), ("ZH", zh)] + [(k, c) for k, c in zip("ABCD", ch)]:
-            if t.count("$") % 2: err(path, ln, f"{qid}: unbalanced $ in {label}")
+        elif f["ANS"][1] not in list(LET): err(path, f["ANS"][0], f"{qid}: ANS must be a single letter A-E, got '{f['ANS'][1]}'")
+        else: ans = LET.index(f["ANS"][1])
+        for label, tx in (("Q", q), ("A-E", " ".join(ch)), ("WHY", why), ("ZH", zh), ("T", t), ("S", ctx)):
+            if "$$" in tx: err(path, ln, f"{qid}: '$$' not allowed in {label}")
+            if "\\$" in tx: err(path, ln, f"{qid}: literal dollar not allowed in {label}")
+        for label, tx in [("Q", q), ("WHY", why), ("ZH", zh), ("T", t), ("S", ctx)] + [(k, c) for k, c in zip(LET, ch)]:
+            if tx.count("$") % 2: err(path, ln, f"{qid}: unbalanced $ in {label}")
         if len(q) > 300: warn(path, ln, f"{qid}: Q is {len(q)} chars (>300)")
-        for k, c in zip("ABCD", ch):
-            if len(c) > 90: warn(path, ln, f"{qid}: choice {k} is {len(c)} chars (>90)")
-        if len(why) > 350: warn(path, ln, f"{qid}: WHY is {len(why)} chars (>350)")
-        if len(zh) > 80: warn(path, ln, f"{qid}: ZH is {len(zh)} chars (>80)")
-        if len(set(ch)) < 4 and all(ch): err(path, ln, f"{qid}: duplicate choices")
+        if len(set(ch)) < 5 and all(ch): err(path, ln, f"{qid}: duplicate choices")
         for c in ch:
             if re.search(r"\b(all|none) of the above\b|\bA and B\b", c, re.I): err(path, ln, f"{qid}: forbidden 'all/none of the above' style choice")
         out.append({"id": qid, "lec": stem, "type": typ, "level": int(lvl) if lvl.isdigit() else 0,
-                    "q": q, "choices": ch, "answer": ans if ans is not None else 0, "why": why, "zh": zh, "_ln": ln, "_path": path})
+                    "q": q, "choices": ch, "answer": ans if ans is not None else 0, "why": why, "_ln": ln, "_path": path}
+                   | ({"t": t} if t else {}) | ({"s": ctx} if ctx else {}) | ({"src": src} if src else {}) | ({"zh": zh} if zh else {}))
     # numbering
     nums = [int(x["id"].rsplit("-", 1)[1]) for x in out if re.search(r"-\d{3}$", x["id"])]
     if nums and nums != list(range(1, len(nums) + 1)): warn(path, 1, "ids are not a running sequence 001..N")
@@ -115,15 +116,15 @@ def main():
             if x["id"] in seen: err(p, x["_ln"], f"duplicate id {x['id']} (also {seen[x['id']]})")
             seen[x["id"]] = os.path.relpath(p, ROOT)
         if qs:
-            cnt = {a: sum(1 for x in qs if x["answer"] == a) for a in range(4)}
+            cnt = {a: sum(1 for x in qs if x["answer"] == a) for a in range(5)}
             for a, n in cnt.items():
-                if n / len(qs) > 0.4 and len(qs) >= 5: warn(p, 1, f"answer letter {'ABCD'[a]} is {n}/{len(qs)} (>40%)")
+                if n / len(qs) > 0.35 and len(qs) >= 5: warn(p, 1, f"answer letter {'ABCDE'[a]} is {n}/{len(qs)} (>35%)")
         rows.append((stem, qs)); allq += qs
     # katex
     segs = []
     for x in allq:
-        for label, t in [("Q", x["q"]), ("WHY", x["why"]), ("ZH", x["zh"])] + list(zip("ABCD", x["choices"])):
-            if t.count("$") % 2 == 0:
+        for label, t in [("Q", x["q"]), ("WHY", x["why"]), ("ZH", x.get("zh", "")), ("T", x.get("t", "")), ("S", x.get("s", ""))] + list(zip(LET, x["choices"])):
+            if t and t.count("$") % 2 == 0:
                 for s in math_segments(t):
                     segs.append({"id": f"{x['id']}.{label}", "tex": s})
     if segs:
@@ -147,6 +148,11 @@ def main():
         print(f"{stem:<6}{len(qs):>6}" + "".join(f"{c[t]:>7}" for t in TYPES))
     print(f"{'TOTAL':<6}{len(allq):>6}" + "".join(f"{tot[t]:>7}" for t in TYPES))
     for w in warnings: print("warning:", w)
+    kinds = {}
+    for w in warnings:
+        k = "Q>300" if "Q is" in w else "letter balance" if "answer letter" in w else "other"
+        kinds[k] = kinds.get(k, 0) + 1
+    print("warnings by kind:", kinds or "none")
     if errors:
         for e in errors: print("error:", e, file=sys.stderr)
         print(f"\n{len(errors)} error(s); data not written.", file=sys.stderr)

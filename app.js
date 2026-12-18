@@ -1,14 +1,15 @@
 (function () {
 "use strict";
 var QS = window.QUESTIONS || [], LECS = window.LECTURES || [];
-var KEY = "aamop-practice-v1", DAYS = [0, 1, 3, 7, 21], DAY = 86400000;
-var TYPES = [["term", "Term ⇄ Symbol", "术语⇄符号"], ["calc", "Symbol ⇄ Computation", "符号⇄计算"], ["pic", "Symbol ⇄ Picture", "符号⇄物理图像"], ["approx", "Approximations & Series", "近似与级数展开"], ["lab", "Phenomenon ⇄ Setup", "现象⇄实验装置"], ["unit", "Units & Magnitudes", "单位与数量级"]];
-var MODES = [["smart", "Smart (spaced repetition)", "智能复习"], ["new", "New only", "只做新题"], ["mistakes", "Mistakes only", "只做错题"], ["random", "Random", "随机"]];
+var KEY = "aamop-practice-v2-bank", DAYS = [0, 1, 3, 7, 21], DAY = 86400000;
+var TYPES = [["quiz", "In-class quiz", "课堂小测"], ["concept", "Concept why", "概念辨析"], ["calc", "Calculation", "计算"], ["estimate", "Estimate", "估算"], ["debug", "Find the error", "找错"], ["lab", "Experiment", "实验"], ["exam", "Exam chain", "考试大题链"]];
+var MACROS = { "\\ket": "|#1\\rangle", "\\bra": "\\langle #1|", "\\braket": "\\langle #1|#2\\rangle", "\\mel": "\\langle #1|#2|#3\\rangle", "\\ev": "\\langle #1\\rangle", "\\abs": "\\lvert #1\\rvert", "\\norm": "\\lVert #1\\rVert", "\\comm": "[#1,#2]", "\\dd": "\\mathrm{d}", "\\ii": "\\mathrm{i}", "\\ee": "\\mathrm{e}", "\\vb": "\\mathbf{#1}", "\\op": "\\hat{#1}", "\\Ry": "\\mathrm{Ry}", "\\order": "\\mathcal{O}(#1)", "\\tr": "\\operatorname{tr}", "\\sgn": "\\operatorname{sgn}" };  // identical to tools/check_katex.js
+var MODES = [["smart", "Smart (spaced repetition)", "智能复习"], ["new", "New only", "只做新题"], ["chain", "Exam-chain order", "按题链连续做"], ["mistakes", "Mistakes only", "只做错题"], ["random", "Random", "随机"]];
 var BYID = {}; QS.forEach(function (q) { BYID[q.id] = q; });
 var LEC_IDS = LECS.map(function (l) { return l.id; });
 
 // ---------- storage ----------
-function defaults() { return { v: 1, cards: {}, flags: {}, days: {}, prefs: { types: ["term", "calc", "pic", "approx", "lab", "unit"], lecs: LEC_IDS.slice(), mode: "smart", size: "q10" } }; }
+function defaults() { return { v: 1, cards: {}, flags: {}, days: {}, prefs: { types: TYPES.map(function (t) { return t[0]; }), lecs: LEC_IDS.slice(), mode: "smart", size: "q10" } }; }
 var store = load();
 function load() {
   var d = defaults();
@@ -28,12 +29,13 @@ function fmt(s) {
   s = s.replace(/\*(?!\s)([^*]+?)(?<!\s)\*/g, "<i>$1</i>");
   return s;
 }
+function richML(t) { return rich(t).replace(/\n/g, "<br>"); }
 function rich(t) {
   var parts = String(t).split("$"), out = "";
   for (var i = 0; i < parts.length; i++) {
     if (i % 2 === 0) { out += fmt(parts[i]); continue; }
     var h;
-    try { h = window.katex.renderToString(parts[i], { throwOnError: false }); } catch (e) { h = esc(parts[i]); }
+    try { h = window.katex.renderToString(parts[i], { throwOnError: false, macros: Object.assign({}, MACROS), strict: "ignore" }); } catch (e) { h = esc(parts[i]); }
     out += '<span class="m">' + h + "</span>";
   }
   return out;
@@ -77,6 +79,16 @@ function buildQueue(limit) {
     list = due.concat(shuffle(P.filter(function (q) { return !seen(q); })));
   } else if (m === "new") list = shuffle(P.filter(function (q) { return !seen(q); }));
   else if (m === "mistakes") list = shuffle(P.filter(function (q) { var c = store.cards[q.id]; return c && c.l === 0; }));
+  else if (m === "chain") {
+    // whole items (consecutive stages of one bank item, in bank order); items in random order, unseen first
+    var keyOf = function (q) { return q.lec + "/" + (q.src ? q.src.split("#")[0] : q.id); }, groups = [], idx = {};
+    P.forEach(function (q) { var k = keyOf(q); if (idx[k] == null) { idx[k] = groups.length; groups.push([]); } groups[idx[k]].push(q); });
+    var fresh = shuffle(groups.filter(function (g) { return g.some(function (q) { return !seen(q); }); }));
+    var old = shuffle(groups.filter(function (g) { return g.every(seen); }));
+    var out = [], all = fresh.concat(old);
+    for (var gi = 0; gi < all.length && out.length < limit; gi++) out = out.concat(all[gi]);
+    return out;
+  }
   else list = shuffle(P);
   return interleave(list.slice(0, limit));
 }
@@ -92,7 +104,7 @@ function render() {
   app.innerHTML = fn();
 }
 function head(active) {
-  return '<div class="top"><div><h1>AAMOP Drill</h1><div class="sub">Advanced AMO Physics · 刷题</div></div><div class="tabs">' +
+  return '<div class="top"><div><h1>AAMOP Drill</h1><div class="sub">Advanced AMO Physics · 刷题 · exam 09.02.2027</div></div><div class="tabs">' +
     '<button class="tab' + (active === "home" ? " on" : "") + '" data-act="home">Home</button>' +
     '<button class="tab' + (active === "progress" ? " on" : "") + '" data-act="progress">Progress</button></div></div>';
 }
@@ -113,7 +125,7 @@ function vHome() {
     return '<button class="chip wide' + (p.mode === m[0] ? " on" : "") + '" data-act="mode" data-v="' + m[0] + '">' + m[1] + " <span class=\"sub\" style=\"color:inherit\">" + m[2] + "</span></button>"; }).join("") + "</div>";
   h += '<h2>Question type 题型</h2><div class="chips">' + TYPES.map(function (t) {
     return '<button class="chip wide' + (p.types.indexOf(t[0]) >= 0 ? " on" : "") + '" data-act="type" data-v="' + t[0] + '">' + t[1] + " " + t[2] + "</button>"; }).join("") + "</div>";
-  h += '<h2>Lectures 讲座</h2><div class="quick"><button data-act="lecs" data-v="all">all</button><button data-act="lecs" data-v="none">none</button><button data-act="lecs" data-v="L01-L10">L01–L11</button><button data-act="lecs" data-v="L11-L25">L12–L24</button><button data-act="lecs" data-v="A">A1–A2</button></div><div class="grid">';
+  h += '<h2>Lectures 讲座</h2><div class="quick"><button data-act="lecs" data-v="all">all</button><button data-act="lecs" data-v="none">none</button><button data-act="lecs" data-v="L01-L10">L01–L11</button><button data-act="lecs" data-v="L11-L25">L12–L20</button></div><div class="grid">';
   LEC_IDS.forEach(function (id) {
     var qs = QS.filter(function (q) { return q.lec === id; }), m = qs.filter(function (q) { return mastered(q.id); }).length;
     h += '<button class="chip' + (p.lecs.indexOf(id) >= 0 ? " on" : "") + (qs.length ? "" : " empty") + '" data-act="lec" data-v="' + id + '">' + id + "<small>" + m + "/" + qs.length + "</small></button>";
@@ -128,7 +140,7 @@ function startSession(queue, label) {
   S.sess = { queue: queue, i: 0, results: [], start: Date.now(), limit: label === "retry" ? 0 : (sz === "t5" ? 300000 : 0), answered: false, order: null, chosen: null, guess: false };
   prepare(); go("quiz");
 }
-function prepare() { var s = S.sess; s.order = shuffle([0, 1, 2, 3]); s.answered = false; s.chosen = null; s.guess = false; }
+function prepare() { var s = S.sess; s.order = [0, 1, 2, 3, 4]; /* bank order kept: WHY texts cite option letters */ s.answered = false; s.chosen = null; s.guess = false; }
 function vQuiz() {
   var s = S.sess, q = s.queue[s.i], last = s.i + 1 >= s.queue.length || (s.limit && Date.now() - s.start >= s.limit && s.answered);
   var h = '<div class="qhead"><button class="x" data-act="quit" aria-label="Quit">✕</button><div class="prog"><i style="width:' + pct(s.i + (s.answered ? 1 : 0), s.queue.length) + '%"></i></div><span class="sub">' + (s.i + 1) + "/" + s.queue.length + "</span></div>";
@@ -137,11 +149,17 @@ function vQuiz() {
 }
 function cardHTML(q, order, chosen, live) {
   var done = chosen != null, h = '<div class="badges"><span class="badge">' + q.lec + " · " + esc(lecTitle(q.lec)) + '</span><span class="badge">' + q.type + '</span><span class="badge lvl">lvl ' + q.level + "</span></div>";
+  if (q.t) h += '<div class="qt">' + rich(q.t) + "</div>";
+  if (q.s) {
+    var long = q.s.length > 400;
+    h += long ? '<details class="ctx"' + (done ? " open" : "") + '><summary>Context 题干</summary><div>' + richML(q.s) + "</div></details>"
+              : '<div class="ctx"><div>' + richML(q.s) + "</div></div>";
+  }
   h += '<div class="qtext">' + rich(q.q) + "</div>";
   order.forEach(function (ci) {
     var cls = "choice";
     if (done) { if (ci === q.answer) cls += " ok"; else if (ci === chosen) cls += " bad"; else cls += " dim"; }
-    h += '<button class="' + cls + '" data-act="pick" data-v="' + ci + '"' + (done ? " disabled" : "") + ">" + rich(q.choices[ci]) + "</button>";
+    h += '<button class="' + cls + '" data-act="pick" data-v="' + ci + '"' + (done ? " disabled" : "") + '><b class="lt">' + "ABCDE"[order.indexOf(ci)] + "</b> " + rich(q.choices[ci]) + "</button>";
   });
   if (live || done) {
     h += '<div class="tools"><button class="tog' + (store.flags[q.id] ? " on" : "") + '" data-act="flag" data-id="' + q.id + '">' + (store.flags[q.id] ? "⚑ Flagged" : "⚐ Flag") + "</button>";
@@ -150,7 +168,7 @@ function cardHTML(q, order, chosen, live) {
   }
   if (done) {
     var ok = chosen === q.answer;
-    h += '<div class="verdict ' + (ok ? "ok" : "bad") + '">' + (ok ? "Correct 正确" : "Not quite 答错") + '</div><div class="explain">' + rich(q.why) + '<div class="zh">' + rich(q.zh) + "</div></div>";
+    h += '<div class="verdict ' + (ok ? "ok" : "bad") + '">' + (ok ? "Correct 正确" : "Not quite 答错") + '</div><div class="explain">' + richML(q.why) + (q.zh ? '<div class="zh">' + rich(q.zh) + "</div>" : "") + "</div>";
   }
   return h;
 }
@@ -184,7 +202,7 @@ function vSummary() {
   return h + '<button class="btn sec" data-act="home">Home</button>';
 }
 function vReview() {
-  var q = BYID[S.review.id], order = [0, 1, 2, 3];
+  var q = BYID[S.review.id], order = [0, 1, 2, 3, 4];
   return '<div class="top"><button class="tab" data-act="back">← Back</button><span class="sub">' + q.id + "</span></div>" + cardHTML(q, order, -1, false).replace(/class="verdict bad">Not quite 答错/, 'class="verdict">Review 回顾');
 }
 

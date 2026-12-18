@@ -1,13 +1,14 @@
 # AAMOP Drill
 
-Offline phone quiz (static PWA) for an advanced AMO physics course: terms, symbols, computations, pictures, approximations, experiments, units.
+Offline phone quiz (static PWA) for an advanced AMO physics course: 1154 single-choice questions in the style of the in-class quizzes (5 options A–E, <1 min each), exam 09.02.2027.
 No frameworks, no network calls; KaTeX is vendored in `vendor/katex/`. Progress lives in `localStorage` (Leitner boxes).
 
-## Add questions
-Write `questions/<stem>.md` (stems `L01`..`L24`, `A1`, `A2`) following `FORMAT.md`, then:
+## Refresh the question bank
+Questions are **generated** from the notes project's self-test bank (`../selftest/bank/*.yaml`); do not edit `questions/*.md` by hand.
 
-    python3 build.py        # validates (needs node for KaTeX check), writes data/questions.js, bumps sw.js cache version
+    python3 tools/import_bank.py [bank_dir]   # bank -> questions/L01.md … L20.md (needs PyYAML)
+    python3 build.py                          # validates (node + KaTeX), writes data/questions.js, bumps sw.js cache version
 
 Commit everything and serve the folder (GitHub Pages sub-path works; all URLs are relative).
 Local test: `python3 -m http.server 8765` and open http://localhost:8765/.
-Icons: `python3 tools/make_icons.py`.
+Icons: `python3 tools/make_icons.py`. Format: `FORMAT.md`.
