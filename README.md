@@ -1,12 +1,12 @@
 # AAMOP Drill
 
-Offline phone quiz (static PWA) for an advanced AMO physics course: 1154 single-choice questions in the style of the in-class quizzes (5 options A–E, <1 min each), exam 09.02.2027.
-No frameworks, no network calls; KaTeX is vendored in `vendor/katex/`. Progress lives in `localStorage` (Leitner boxes).
+Offline phone quiz (static PWA) for an advanced AMO physics course: 1341 single-choice questions (267 with a figure to read) in the style of the in-class quizzes (5 options A–E, <1 min each), exam 09.02.2027.
+Questions may carry figures (tap to enlarge; mode "Figure questions / 只做读图题"). No frameworks, no network calls; KaTeX is vendored in `vendor/katex/`. Progress lives in `localStorage` (Leitner boxes).
 
 ## Refresh the question bank
 Questions are **generated** from the notes project's self-test bank (`../selftest/bank/*.yaml`); do not edit `questions/*.md` by hand.
 
-    python3 tools/import_bank.py [bank_dir]   # bank -> questions/L01.md … L20.md (needs PyYAML)
+    python3 tools/import_bank.py [bank_dir]   # bank -> questions/L01.md … L20.md + figures/ (needs PyYAML)
     python3 build.py                          # validates (node + KaTeX), writes data/questions.js, bumps sw.js cache version
 
 Commit everything and serve the folder (GitHub Pages sub-path works; all URLs are relative).

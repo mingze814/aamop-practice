@@ -1,15 +1,22 @@
 #!/usr/bin/env python3
 """Convert the notes' self-test bank (selftest/bank/*.yaml) into questions/L01.md … L20.md.
 
-Usage: python3 tools/import_bank.py [bank_dir]     (default ../selftest/bank)
+Usage: python3 tools/import_bank.py [bank_dir] [--allow-renumber]     (default ../selftest/bank)
 One block per STAGE of every bank item (see FORMAT.md). Do not edit questions/*.md by hand.
+Figures named in `figure:` are copied from <bank_dir>/../../figures/generated to figures/ (stale ones are deleted).
+
+Phones store progress by question id, so the run aborts (nothing written) if an existing id would get another
+SRC; pass --allow-renumber to do it anyway.
 """
-import glob, os, re, sys
+import glob, os, re, shutil, sys
 import yaml
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-BANK = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, "..", "selftest", "bank")
-KEYWORD = re.compile(r"^\s*(###|[TSQ]:|ANS:|WHY:|SRC:|ZH:|[A-E]\))")
+ALLOW_RENUMBER = "--allow-renumber" in sys.argv[1:]
+ARGS = [a for a in sys.argv[1:] if a != "--allow-renumber"]
+BANK = ARGS[0] if ARGS else os.path.join(ROOT, "..", "selftest", "bank")
+FIGSRC = os.path.join(BANK, "..", "..", "figures", "generated")
+KEYWORD = re.compile(r"^\s*(###|[TSQ]:|FIG:|ANS:|WHY:|SRC:|ZH:|[A-E]\))")
 KIND = {"concept": "concept", "drill": "calc", "derive": "calc", "estimate": "estimate",
         "debug": "debug", "lab": "lab", "exam": "exam"}
 LETTERS = "ABCDE"
@@ -37,6 +44,23 @@ def clean(s, multiline=False):
         out.append(l)
     return "\n".join(out)
 
+def figure_names(obj):
+    f = obj.get("figure")
+    if not f:
+        return []
+    return list(f) if isinstance(f, list) else [f]
+
+def id_map(text):
+    """question id -> SRC for the blocks of one questions/*.md file."""
+    out, qid = {}, None
+    for line in text.split("\n"):
+        if line.startswith("### "):
+            qid = line[4:].split("|")[0].strip()
+            out[qid] = None
+        elif line.startswith("SRC:") and qid:
+            out[qid] = line[4:].strip()
+    return out
+
 def main():
     items = []                           # (chapter, file, item)
     for f in sorted(glob.glob(os.path.join(BANK, "*.yaml"))):
@@ -44,9 +68,6 @@ def main():
         for it in d["items"]:
             items.append((it.get("chapter") or d.get("chapter"), os.path.basename(f), it))
     out_dir = os.path.join(ROOT, "questions")
-    os.makedirs(out_dir, exist_ok=True)
-    for p in glob.glob(os.path.join(out_dir, "*.md")):
-        os.remove(p)
     per = {}
     for ch, fn, it in items:
         m = re.fullmatch(r"ch(\d\d)", str(ch))
@@ -57,12 +78,17 @@ def main():
         for si, st in enumerate(it["stages"]):
             assert len(st["options"]) == 5, it["id"]
             per.setdefault("L" + m.group(1), []).append((typ, it, stem, si, st))
+    outputs, used, summary = {}, [], []
     for lec, rows in sorted(per.items()):
         buf = []
         for n, (typ, it, stem, si, st) in enumerate(rows, 1):
             b = ["### %s-%03d | %s | %s" % (lec, n, typ, it.get("level", 1))]
             b.append("T: " + clean("%s · %s" % (it["title"], st["label"])))
             if stem: b.append("S: " + stem)
+            figs = figure_names(it) + figure_names(st)
+            if figs:
+                b.append("FIG: " + ", ".join(figs))
+                used += figs
             b.append("Q: " + clean(st["prompt"], True))
             for i, o in enumerate(st["options"]):
                 b.append("%s) %s" % (LETTERS[i], clean(o)))
@@ -70,8 +96,46 @@ def main():
             b.append("WHY: " + clean(st["why"], True))
             b.append("SRC: %s#%d" % (it["id"], si))
             buf.append("\n".join(b))
-        open(os.path.join(out_dir, lec + ".md"), "w", encoding="utf-8").write("\n\n".join(buf) + "\n")
-        print(lec, len(rows))
+        outputs[lec + ".md"] = "\n\n".join(buf) + "\n"
+        summary.append("%s %d" % (lec, len(rows)))
+
+    # all checks before anything is written or deleted
+    used = sorted(set(used))
+    missing = [n for n in used if os.path.basename(n) != n or not os.path.isfile(os.path.join(FIGSRC, n))]
+    if missing:
+        sys.exit("abort: figure(s) not found in %s: %s" % (os.path.normpath(FIGSRC), ", ".join(missing)))
+    old, new = {}, {}
+    for p in glob.glob(os.path.join(out_dir, "*.md")):
+        old.update(id_map(open(p, encoding="utf-8").read()))
+    for text in outputs.values():
+        new.update(id_map(text))
+    moved = [(q, s, new[q]) for q, s in sorted(old.items()) if s and q in new and new[q] != s]
+    if moved and not ALLOW_RENUMBER:
+        msg = ["abort: %d existing question id(s) would get another source; progress stored on phones" % len(moved),
+               "(by id) would be attached to the wrong question. Nothing was written."]
+        msg += ["  %s: %s -> %s" % m for m in moved[:10]]
+        if len(moved) > 10:
+            msg.append("  … and %d more" % (len(moved) - 10))
+        msg.append("Add new items in the last bank files (97-figures-*.yaml) and do not insert or remove stages")
+        msg.append("in older files, or rerun with --allow-renumber if this is intended.")
+        sys.exit("\n".join(msg))
+
+    os.makedirs(out_dir, exist_ok=True)
+    for p in glob.glob(os.path.join(out_dir, "*.md")):
+        os.remove(p)
+    for name, text in outputs.items():
+        open(os.path.join(out_dir, name), "w", encoding="utf-8").write(text)
+    fig_dir = os.path.join(ROOT, "figures")
+    if used:
+        os.makedirs(fig_dir, exist_ok=True)
+    for p in glob.glob(os.path.join(fig_dir, "*")):
+        if os.path.basename(p) not in used:
+            os.remove(p)
+    for n in used:
+        shutil.copyfile(os.path.join(FIGSRC, n), os.path.join(fig_dir, n))
+    for line in summary:
+        print(line)
+    print("figures copied:", len(used))
     print("total", sum(len(r) for r in per.values()), "transforms:", transforms)
 
 if __name__ == "__main__":

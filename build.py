@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Parse questions/*.md, validate (see FORMAT.md), write data/questions.js, bump sw.js cache version."""
-import glob, hashlib, json, os, re, subprocess, sys
+import glob, hashlib, json, os, re, struct, subprocess, sys
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 TITLES = {
@@ -19,12 +19,59 @@ TYPES = ("quiz", "concept", "calc", "estimate", "debug", "lab", "exam")
 LET = "ABCDE"
 HDR = re.compile(r"^###\s+(\S+)\s*\|\s*(\w+)\s*\|\s*(\d+)\s*$")
 errors, warnings = [], []
+FIG_DIR = os.path.join(ROOT, "figures")
+FIG_EXT = (".svg", ".png", ".webp")
+FIG_WARN, FIG_MAX = 120 * 1024, 250 * 1024
+UNIT_PX = {"": 1, "px": 1, "pt": 4 / 3, "pc": 16, "in": 96, "cm": 96 / 2.54, "mm": 96 / 25.4}
+_figs = {}   # name -> {"f", "w", "h"} or an error string
 
 def err(f, ln, msg): errors.append(f"{os.path.relpath(f, ROOT)}:{ln}: {msg}")
 def warn(f, ln, msg): warnings.append(f"{os.path.relpath(f, ROOT)}:{ln}: {msg}")
 
 def sort_key(stem):
     return (0 if stem[0] == "L" else 1, int(re.sub(r"\D", "", stem) or 0))
+
+def fig_size(path):
+    """(width, height) in CSS px from the svg root tag or the png / webp header."""
+    with open(path, "rb") as fh:
+        data = fh.read()
+    if path.endswith(".svg"):
+        m = re.search(r"<svg\b[^>]*>", data.decode("utf-8", "replace"))
+        if not m: return None
+        tag, size = m.group(0), []
+        for a in ("width", "height"):
+            v = re.search(r'\s%s\s*=\s*["\']\s*([\d.]+)\s*([a-z]*)\s*["\']' % a, tag)
+            if v and v.group(2) in UNIT_PX: size.append(float(v.group(1)) * UNIT_PX[v.group(2)])
+        if len(size) != 2:
+            vb = re.search(r'\sviewBox\s*=\s*["\']([^"\']+)["\']', tag)
+            if not vb: return None
+            size = [float(x) for x in re.split(r"[\s,]+", vb.group(1).strip())[2:4]]
+    elif data[:8] == b"\x89PNG\r\n\x1a\n":
+        size = struct.unpack(">II", data[16:24])
+    elif data[:4] == b"RIFF" and data[8:12] == b"WEBP" and data[12:16] == b"VP8X":
+        size = [int.from_bytes(data[24:27], "little") + 1, int.from_bytes(data[27:30], "little") + 1]
+    elif data[:4] == b"RIFF" and data[8:12] == b"WEBP" and data[12:16] == b"VP8 ":
+        size = [x & 0x3fff for x in struct.unpack("<HH", data[26:30])]
+    elif data[:4] == b"RIFF" and data[8:12] == b"WEBP" and data[12:16] == b"VP8L":
+        bits = int.from_bytes(data[21:25], "little")
+        size = [(bits & 0x3fff) + 1, ((bits >> 14) & 0x3fff) + 1]
+    else:
+        return None
+    w, h = round(size[0]), round(size[1])
+    return (w, h) if w > 0 and h > 0 else None
+
+def figure(name):
+    if name not in _figs:
+        p = os.path.join(FIG_DIR, name)
+        if os.path.basename(name) != name or not re.fullmatch(r"[\w][\w.-]*", name): _figs[name] = "not a bare file name"
+        elif not name.endswith(FIG_EXT): _figs[name] = f"extension must be one of {FIG_EXT}"
+        elif not os.path.isfile(p): _figs[name] = "file not found in figures/"
+        elif os.path.getsize(p) > FIG_MAX: _figs[name] = f"larger than {FIG_MAX // 1024} KB"
+        else:
+            size = fig_size(p)
+            _figs[name] = {"f": name, "w": size[0], "h": size[1]} if size else "cannot read the picture size"
+            if os.path.getsize(p) > FIG_WARN: warn(p, 1, f"figure is {os.path.getsize(p) // 1024} KB (>{FIG_WARN // 1024})")
+    return _figs[name]
 
 def math_segments(text):
     parts = text.split("$")
@@ -49,10 +96,10 @@ def parse_file(path, stem):
         if typ not in TYPES: err(path, ln, f"{qid}: type must be one of {TYPES}, got '{typ}'")
         if lvl not in ("1", "2", "3"): err(path, ln, f"{qid}: level must be 1, 2 or 3")
         if not re.fullmatch(re.escape(stem) + r"-\d{3}", qid): err(path, ln, f"id '{qid}' must be {stem}-NNN (3 digits)")
-        f = {"Q": [], "T": [], "S": [], "SRC": [], "A": None, "B": None, "C": None, "D": None, "E": None, "ANS": None, "WHY": [], "ZH": []}
+        f = {"Q": [], "T": [], "S": [], "SRC": [], "FIG": [], "A": None, "B": None, "C": None, "D": None, "E": None, "ANS": None, "WHY": [], "ZH": []}
         field = None
         for i, line in b["lines"]:
-            mm = re.match(r"^(Q|T|S|SRC|WHY|ZH|ANS):\s?(.*)$", line)
+            mm = re.match(r"^(Q|T|S|SRC|FIG|WHY|ZH|ANS):\s?(.*)$", line)
             mc = re.match(r"^([A-E])\)\s?(.*)$", line)
             if not line.strip():
                 if field in ("S", "WHY", "Q"): f[field].append("")
@@ -83,6 +130,12 @@ def parse_file(path, stem):
         for k in LET:
             if f[k] is None or not f[k][1]: err(path, ln, f"{qid}: missing/empty choice {k})"); ch.append("")
             else: ch.append(f[k][1])
+        figs = []
+        for name in (n.strip() for n in j("FIG").split(",")):
+            if not name: continue
+            info = figure(name)
+            if isinstance(info, str): err(path, ln, f"{qid}: figure '{name}': {info}")
+            else: figs.append(info)
         ans = None
         if f["ANS"] is None: err(path, ln, f"{qid}: missing ANS:")
         elif f["ANS"][1] not in list(LET): err(path, f["ANS"][0], f"{qid}: ANS must be a single letter A-E, got '{f['ANS'][1]}'")
@@ -98,7 +151,7 @@ def parse_file(path, stem):
             if re.search(r"\b(all|none) of the above\b|\bA and B\b", c, re.I): err(path, ln, f"{qid}: forbidden 'all/none of the above' style choice")
         out.append({"id": qid, "lec": stem, "type": typ, "level": int(lvl) if lvl.isdigit() else 0,
                     "q": q, "choices": ch, "answer": ans if ans is not None else 0, "why": why, "_ln": ln, "_path": path}
-                   | ({"t": t} if t else {}) | ({"s": ctx} if ctx else {}) | ({"src": src} if src else {}) | ({"zh": zh} if zh else {}))
+                   | ({"t": t} if t else {}) | ({"s": ctx} if ctx else {}) | ({"src": src} if src else {}) | ({"fig": figs} if figs else {}) | ({"zh": zh} if zh else {}))
     # numbering
     nums = [int(x["id"].rsplit("-", 1)[1]) for x in out if re.search(r"-\d{3}$", x["id"])]
     if nums and nums != list(range(1, len(nums) + 1)): warn(path, 1, "ids are not a running sequence 001..N")
@@ -169,17 +222,23 @@ def main():
     for fn in ("index.html", "style.css", "app.js", "manifest.webmanifest"):
         with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), fn), "rb") as fh:
             h.update(fh.read())
+    used = sorted({g["f"] for x in allq for g in x.get("fig", [])})
+    for n in used:
+        with open(os.path.join(FIG_DIR, n), "rb") as fh:
+            h.update(n.encode() + fh.read())
     ver = h.hexdigest()[:12]
     # sw.js: version + precache list
     fonts = sorted(os.path.relpath(p, ROOT) for p in glob.glob(os.path.join(ROOT, "vendor/katex/fonts/*.woff2")))
     pre = ["./", "index.html", "style.css", "app.js", "manifest.webmanifest", "apple-touch-icon.png", "icon-512.png",
-           "data/questions.js", "vendor/katex/katex.min.js", "vendor/katex/katex.min.css"] + fonts
+           "data/questions.js", "vendor/katex/katex.min.js", "vendor/katex/katex.min.css"] + fonts + ["figures/" + n for n in used]
     swp = os.path.join(ROOT, "sw.js")
     sw = open(swp, encoding="utf-8").read()
     sw = re.sub(r'const CACHE_VERSION = "[^"]*";', f'const CACHE_VERSION = "{ver}";', sw)
     sw = re.sub(r"const PRECACHE = \[.*?\];", "const PRECACHE = " + json.dumps(pre) + ";", sw, flags=re.S)
     open(swp, "w", encoding="utf-8").write(sw)
-    print(f"\nwrote data/questions.js ({len(allq)} questions, {len(warnings)} warnings), CACHE_VERSION={ver}")
+    size = sum(os.path.getsize(os.path.join(FIG_DIR, n)) for n in used)
+    print(f"\nfigures: {sum(1 for x in allq if x.get('fig'))} questions with figures, {len(used)} files, {size / 1024:.0f} KB")
+    print(f"wrote data/questions.js ({len(allq)} questions, {len(warnings)} warnings), CACHE_VERSION={ver}")
 
 if __name__ == "__main__":
     main()

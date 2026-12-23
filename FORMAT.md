@@ -8,7 +8,8 @@ item stay consecutive and share the same `S:` context.
 ```
 ### L05-001 | concept | 2
 T: <item title> · <stage label>      small grey heading
-S: <item stem>                       shared context (optional, may be multi-line; collapsible when long)
+S: <item stem>                       shared context (optional, may be multi-line; always shown in full)
+FIG: quiz_a.svg, quiz_b.svg          (optional) files in figures/, shown between S and Q; item figures first
 Q: <stage prompt>
 A) … B) … C) … D) … E) …             exactly five choices, one per line
 ANS: C
@@ -24,9 +25,14 @@ Rules (`build.py` validates):
   `estimate`, `debug`, `lab`, `exam`; level ∈ 1, 2, 3.
 * Five choices A–E, `ANS:` one letter A–E; options are shown in this fixed order (WHY texts cite option letters).
 * Fields `Q`, `WHY` continue over following lines (joined by spaces); `S` keeps its line breaks. Continuation lines must not
-  start with a block keyword (`T: S: Q: A) … ANS: WHY: SRC: ZH:`); the importer escapes such lines.
+  start with a block keyword (`T: S: FIG: Q: A) … ANS: WHY: SRC: ZH:`); the importer escapes such lines.
 * Math: KaTeX in single `$...$` (no `$$`; the importer converts `$$x$$` to `$x$`). The notes' macros (`\ket \bra \braket \mel
   \ev \abs \norm \comm \dd \ii \ee \vb \op \Ry \order \tr \sgn`) are defined in `app.js` (MACROS) and `tools/check_katex.js`
   with identical definitions.
+* Figures: the bank's `figure:` (item and/or stage) becomes `FIG:`; the importer copies the files from
+  `../figures/generated/` to `figures/` and deletes unused ones. `build.py` requires svg / png / webp, at most 250 KB
+  (warns above 120 KB), stores the pixel size in the data and precaches the files for offline use.
+* The importer aborts if an existing ID would get another `SRC` (phones store progress by ID); override with
+  `--allow-renumber`. New items belong in the last bank files.
 * Warnings only: `Q` > 300 characters, letter balance (> 35 % of one letter per file). `S` has no length limit.
 * Progress is stored in `localStorage` under a versioned key (`KEY` in `app.js`); bump it when ids change meaning.

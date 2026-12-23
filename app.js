@@ -4,7 +4,7 @@ var QS = window.QUESTIONS || [], LECS = window.LECTURES || [];
 var KEY = "aamop-practice-v2-bank", DAYS = [0, 1, 3, 7, 21], DAY = 86400000;
 var TYPES = [["quiz", "In-class quiz", "课堂小测"], ["concept", "Concept why", "概念辨析"], ["calc", "Calculation", "计算"], ["estimate", "Estimate", "估算"], ["debug", "Find the error", "找错"], ["lab", "Experiment", "实验"], ["exam", "Exam chain", "考试大题链"]];
 var MACROS = { "\\ket": "|#1\\rangle", "\\bra": "\\langle #1|", "\\braket": "\\langle #1|#2\\rangle", "\\mel": "\\langle #1|#2|#3\\rangle", "\\ev": "\\langle #1\\rangle", "\\abs": "\\lvert #1\\rvert", "\\norm": "\\lVert #1\\rVert", "\\comm": "[#1,#2]", "\\dd": "\\mathrm{d}", "\\ii": "\\mathrm{i}", "\\ee": "\\mathrm{e}", "\\vb": "\\mathbf{#1}", "\\op": "\\hat{#1}", "\\Ry": "\\mathrm{Ry}", "\\order": "\\mathcal{O}(#1)", "\\tr": "\\operatorname{tr}", "\\sgn": "\\operatorname{sgn}" };  // identical to tools/check_katex.js
-var MODES = [["smart", "Smart (spaced repetition)", "智能复习"], ["new", "New only", "只做新题"], ["chain", "Exam-chain order", "按题链连续做"], ["mistakes", "Mistakes only", "只做错题"], ["random", "Random", "随机"]];
+var MODES = [["smart", "Smart (spaced repetition)", "智能复习"], ["new", "New only", "只做新题"], ["fig", "Figure questions", "只做读图题"], ["chain", "Exam-chain order", "按题链连续做"], ["mistakes", "Mistakes only", "只做错题"], ["random", "Random", "随机"]];
 var BYID = {}; QS.forEach(function (q) { BYID[q.id] = q; });
 var LEC_IDS = LECS.map(function (l) { return l.id; });
 
@@ -73,7 +73,8 @@ function interleave(list) {
 function buildQueue(limit) {
   var m = store.prefs.mode, now = Date.now(), P = pool(), list;
   function seen(q) { return !!store.cards[q.id]; }
-  if (m === "smart") {
+  if (m === "fig") P = P.filter(function (q) { return q.fig; });
+  if (m === "smart" || m === "fig") {
     var due = shuffle(P.filter(function (q) { var c = store.cards[q.id]; return c && c.d <= now; }));
     due.sort(function (a, b) { return store.cards[a.id].b - store.cards[b.id].b; });
     list = due.concat(shuffle(P.filter(function (q) { return !seen(q); })));
@@ -112,6 +113,7 @@ function head(active) {
 // ---------- home ----------
 function vHome() {
   var p = store.prefs, td = store.days[dkey()] || { n: 0, c: 0 }, P = pool();
+  if (p.mode === "fig") P = P.filter(function (q) { return q.fig; });
   var nm = P.filter(function (q) { return mastered(q.id); }).length;
   var h = head("home");
   h += '<div class="card stats"><div class="stat"><b>' + td.n + '</b><span class="sub">answered today<br>今日已答</span></div>' +
@@ -135,7 +137,7 @@ function vHome() {
 
 // ---------- quiz ----------
 function startSession(queue, label) {
-  if (!queue.length) { toast(store.prefs.mode === "smart" ? "Nothing due or new here. Try Random." : "No matching questions."); return; }
+  if (!queue.length) { toast(store.prefs.mode === "smart" || store.prefs.mode === "fig" ? "Nothing due or new here. Try Random." : "No matching questions."); return; }
   var sz = store.prefs.size;
   S.sess = { queue: queue, i: 0, results: [], start: Date.now(), limit: label === "retry" ? 0 : (sz === "t5" ? 300000 : 0), answered: false, order: null, chosen: null, guess: false };
   prepare(); go("quiz");
@@ -147,14 +149,40 @@ function vQuiz() {
   h += cardHTML(q, s.order, s.answered ? s.chosen : null, true);
   return h + '<div class="footer">' + (s.answered ? '<button class="btn" data-act="next">' + (last ? "Finish" : "Next") + "</button>" : '<button class="btn sec" data-act="skip">Skip · don\'t know</button>') + "</div>";
 }
+// width/height reserve the space before the picture is decoded, so re-rendering on answer does not jump
+function figHTML(g) {
+  return '<button class="fig" data-act="zoom" data-v="' + esc(g.f) + '" data-w="' + g.w + '" data-h="' + g.h + '">' +
+    '<img src="figures/' + esc(g.f) + '" width="' + g.w + '" height="' + g.h + '" loading="eager" alt="Figure (tap to enlarge)"></button>';
+}
+// full-screen viewer; lives outside #app so that render() does not close it
+function openZoom(name, w, h) {
+  closeZoom();
+  var z = document.createElement("div");
+  z.id = "zoom"; z.setAttribute("role", "dialog"); z.setAttribute("aria-modal", "true"); z.setAttribute("aria-label", "Figure");
+  z.innerHTML = '<div class="zs" data-act="ztoggle"><img src="figures/' + esc(name) + '" data-w="' + w + '" data-h="' + h + '" alt="Figure (enlarged)"></div>' +
+    '<button class="zx" data-act="zclose" aria-label="Close">✕</button>';
+  document.body.appendChild(z);
+  document.documentElement.classList.add("zooming");
+  $(".zx", z).focus();
+}
+function closeZoom() {
+  var z = $("#zoom"); if (z) z.parentNode.removeChild(z);
+  document.documentElement.classList.remove("zooming");
+}
+function toggleZoom() {
+  var s = $("#zoom .zs"), img = $("img", s);
+  if (s.classList.toggle("big")) {
+    var fit = Math.min(img.clientWidth, img.clientHeight * img.dataset.w / img.dataset.h);
+    img.style.width = Math.round(2.5 * fit) + "px";
+    s.scrollLeft = (s.scrollWidth - s.clientWidth) / 2; s.scrollTop = (s.scrollHeight - s.clientHeight) / 2;
+  } else { img.style.width = ""; s.scrollLeft = 0; s.scrollTop = 0; }
+}
+document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeZoom(); });
 function cardHTML(q, order, chosen, live) {
-  var done = chosen != null, h = '<div class="badges"><span class="badge">' + q.lec + " · " + esc(lecTitle(q.lec)) + '</span><span class="badge">' + q.type + '</span><span class="badge lvl">lvl ' + q.level + "</span></div>";
+  var done = chosen != null, h = '<div class="badges"><span class="badge">' + q.lec + " · " + esc(lecTitle(q.lec)) + '</span><span class="badge">' + q.type + '</span>' + (q.fig ? '<span class="badge">figure 读图</span>' : "") + '<span class="badge lvl">lvl ' + q.level + "</span></div>";
   if (q.t) h += '<div class="qt">' + rich(q.t) + "</div>";
-  if (q.s) {
-    var long = q.s.length > 400;
-    h += long ? '<details class="ctx"' + (done ? " open" : "") + '><summary>Context 题干</summary><div>' + richML(q.s) + "</div></details>"
-              : '<div class="ctx"><div>' + richML(q.s) + "</div></div>";
-  }
+  if (q.s) h += '<div class="ctx"><div>' + richML(q.s) + "</div></div>";
+  if (q.fig) h += q.fig.map(figHTML).join("");
   h += '<div class="qtext">' + rich(q.q) + "</div>";
   order.forEach(function (ci) {
     var cls = "choice";
@@ -229,6 +257,9 @@ document.addEventListener("click", function (e) {
   var el = e.target.closest("[data-act]"); if (!el) return;
   var a = el.dataset.act, v = el.dataset.v, p = store.prefs, s = S.sess;
   switch (a) {
+    case "zoom": openZoom(v, el.dataset.w, el.dataset.h); break;
+    case "ztoggle": toggleZoom(); break;
+    case "zclose": closeZoom(); break;
     case "home": S.sess = null; go("home"); break;
     case "progress": go("progress"); break;
     case "size": p.size = v; save(); render(); break;

@@ -175,7 +175,7 @@ window.QUESTIONS = [
 "lec": "L01",
 "type": "concept",
 "level": 1,
-"q": "A slowly varying potential $V(x)$ rises from left to right but stays below $E$. Compared with the left side, on the right side an eigenfunction has …",
+"q": "For the potential and energy shown, how does an eigenfunction on the right side compare with the left side?",
 "choices": [
 "shorter wavelength and smaller amplitude",
 "the same wavelength and amplitude",
@@ -186,8 +186,15 @@ window.QUESTIONS = [
 "answer": 4,
 "why": "$k(x)=\\sqrt{2m(E-V)}/\\hbar$ decreases, so $\\lambda$ grows. WKB: $\\abs\\psi^2\\propto1/k\\propto1/v$, so the particle is found more often where it is slow, which means a larger amplitude. (C) forgets the WKB amplitude; (A)/(D) have the wrong wavelength trend.",
 "t": "Which wavefunction sketch can be an eigenstate? · Read local wavelength and amplitude",
-"s": "Quiz Q1–Q3 type. You are shown sketches of $\\psi(x)$ drawn on top of a potential $V(x)$ and an energy line $E$.\nDecide from the rules alone (no calculation).",
-"src": "mw-sketch-rules#0"
+"s": "Quiz Q1–Q3 type: judge a wavefunction $\\psi(x)$ for a given potential $V(x)$ and energy $E$. Decide from the rules alone (no calculation).",
+"src": "mw-sketch-rules#0",
+"fig": [
+{
+"f": "quiz_ramp_potential.svg",
+"w": 287,
+"h": 162
+}
+]
 },
 {
 "id": "L01-011",
@@ -205,7 +212,7 @@ window.QUESTIONS = [
 "answer": 0,
 "why": "$\\psi''=\\kappa^2\\psi$ with $\\kappa^2>0$, so $\\psi''$ has the sign of $\\psi$ and the curve bends away from the axis. (D) is the allowed region, (B) is only true at an infinite wall, (C) needs $\\psi''=0$, (E) is the same as oscillation.",
 "t": "Which wavefunction sketch can be an eigenstate? · Classify the forbidden region",
-"s": "Quiz Q1–Q3 type. You are shown sketches of $\\psi(x)$ drawn on top of a potential $V(x)$ and an energy line $E$.\nDecide from the rules alone (no calculation).",
+"s": "Quiz Q1–Q3 type: judge a wavefunction $\\psi(x)$ for a given potential $V(x)$ and energy $E$. Decide from the rules alone (no calculation).",
 "src": "mw-sketch-rules#1"
 },
 {
@@ -224,7 +231,7 @@ window.QUESTIONS = [
 "answer": 0,
 "why": "A bound state must be normalisable. (D) is tunnelling, (B) is expected since $k$ depends on $V$, (C) is the node theorem, (E) is the WKB amplitude.",
 "t": "Which wavefunction sketch can be an eigenstate? · Reject the impossible feature",
-"s": "Quiz Q1–Q3 type. You are shown sketches of $\\psi(x)$ drawn on top of a potential $V(x)$ and an energy line $E$.\nDecide from the rules alone (no calculation).",
+"s": "Quiz Q1–Q3 type: judge a wavefunction $\\psi(x)$ for a given potential $V(x)$ and energy $E$. Decide from the rules alone (no calculation).",
 "src": "mw-sketch-rules#2"
 },
 {
@@ -243,7 +250,7 @@ window.QUESTIONS = [
 "answer": 0,
 "why": "The Schrödinger equation is second order with a finite $V$, so $\\psi$ and $\\psi'$ are both continuous (no kink). A kink is only allowed for a delta potential, and $\\psi=0$ only at an infinitely high wall.",
 "t": "Which wavefunction sketch can be an eigenstate? · Matching at a step",
-"s": "Quiz Q1–Q3 type. You are shown sketches of $\\psi(x)$ drawn on top of a potential $V(x)$ and an energy line $E$.\nDecide from the rules alone (no calculation).",
+"s": "Quiz Q1–Q3 type: judge a wavefunction $\\psi(x)$ for a given potential $V(x)$ and energy $E$. Decide from the rules alone (no calculation).",
 "src": "mw-sketch-rules#3"
 },
 {
@@ -262,7 +269,7 @@ window.QUESTIONS = [
 "answer": 2,
 "why": "The $n$-th state ($n=0,1,\\dots$) has $n$ nodes and parity $(-1)^n$, and the third excited state is $n=3$. (E) and (A) count the states from 1 instead of 0; (B) and (D) get the parity wrong.",
 "t": "Which wavefunction sketch can be an eigenstate? · Count nodes and parity",
-"s": "Quiz Q1–Q3 type. You are shown sketches of $\\psi(x)$ drawn on top of a potential $V(x)$ and an energy line $E$.\nDecide from the rules alone (no calculation).",
+"s": "Quiz Q1–Q3 type: judge a wavefunction $\\psi(x)$ for a given potential $V(x)$ and energy $E$. Decide from the rules alone (no calculation).",
 "src": "mw-sketch-rules#4"
 },
 {
@@ -281,7 +288,7 @@ window.QUESTIONS = [
 "answer": 0,
 "why": "The node theorem holds for any 1D potential; parity is lost, so (C) fails. In the double well the two lowest states are nearly degenerate, which is why (E) is also wrong (the ground state has no node).",
 "t": "Which wavefunction sketch can be an eigenstate? · Asymmetric well",
-"s": "Quiz Q1–Q3 type. You are shown sketches of $\\psi(x)$ drawn on top of a potential $V(x)$ and an energy line $E$.\nDecide from the rules alone (no calculation).",
+"s": "Quiz Q1–Q3 type: judge a wavefunction $\\psi(x)$ for a given potential $V(x)$ and energy $E$. Decide from the rules alone (no calculation).",
 "src": "mw-sketch-rules#5"
 },
 {
@@ -897,19 +904,31 @@ window.QUESTIONS = [
 "lec": "L01",
 "type": "quiz",
 "level": 1,
-"q": "Which wavefunction can be an eigenstate of energy $E_{(a)}$ in this stepped well?",
+"q": "Which sketch can be the eigenstate of energy $E_{(a)}$?",
 "choices": [
-"A function oscillating in IV and decaying in II and III",
-"One hump without a node in III, decaying exponentially into II and IV",
-"A hump confined to III that jumps to zero at $a_2$ and $a_3$",
-"A function oscillating in II and III with a node at $a_4$",
-"A function with the same short wavelength in III and IV and decay in II"
+"Sketch iv",
+"Sketch viii",
+"Sketch v",
+"Sketch iii",
+"Sketch ii"
 ],
-"answer": 1,
-"why": "At $E_{(a)}$ only III is classically allowed ($E>V$); II and IV are forbidden, so the function is exponential there (no oscillation). The lowest state of the allowed region has no node. A jump to zero at $a_2,a_3$ (second option) would need infinite walls there; oscillation in IV would need $E>V_{IV}$.",
-"t": "Quiz 1 · Q1 — eigenstate of the lowest energy $E_{(a)}$ · Which eigenfunction at $E_{(a)}$?",
-"s": "Infinite walls at $x=a_1$ and $x=a_4$. Between them the potential is $V_{II}$ for $a_1<x<a_2$ (region II), $0$ for $a_2<x<a_3$ (III) and $V_{IV}$ for $a_3<x<a_4$ (IV), with $0<E_{(a)}<V_{IV}<E_{(b)}<V_{II}<E_{(c)}$.",
-"src": "qz1-q1-matterwave-a#0"
+"answer": 2,
+"why": "The line $E_{(a)}$ lies above $V$ only in III, so there must be one nodeless hump there with exponential tails in II and IV: sketch v. Sketch viii cuts off to zero at $a_2,a_3$ as if those steps were infinite walls; iii, iv and ii oscillate in regions where $E<V$.",
+"t": "Quiz 1 · Q1 — eigenstate of the lowest energy $E_{(a)}$ · Which sketch for $E_{(a)}$?",
+"s": "The figure shows a stepped potential $V(x)$ (thick line; the vertical arrows are infinitely high walls), five regions I–V and three energies.",
+"src": "qz1-q1-matterwave-a#0",
+"fig": [
+{
+"f": "quiz_well_potential.svg",
+"w": 365,
+"h": 261
+},
+{
+"f": "quiz_well_candidates.svg",
+"w": 365,
+"h": 388
+}
+]
 },
 {
 "id": "L01-049",
@@ -927,8 +946,15 @@ window.QUESTIONS = [
 "answer": 1,
 "why": "Schrödinger: $\\psi''=\\frac{2m}{\\hbar^2}(V-E)\\psi$. A finite jump in $V$ is a finite jump in $\\psi''$, so $\\psi$ and $\\psi'$ stay continuous. A jump in $\\psi'$ or $\\psi$ would require an infinite $\\psi''$ (a delta potential or an infinite wall).",
 "t": "Quiz 1 · Q1 — eigenstate of the lowest energy $E_{(a)}$ · Continuity at a finite step",
-"s": "Infinite walls at $x=a_1$ and $x=a_4$. Between them the potential is $V_{II}$ for $a_1<x<a_2$ (region II), $0$ for $a_2<x<a_3$ (III) and $V_{IV}$ for $a_3<x<a_4$ (IV), with $0<E_{(a)}<V_{IV}<E_{(b)}<V_{II}<E_{(c)}$.",
-"src": "qz1-q1-matterwave-a#1"
+"s": "The figure shows a stepped potential $V(x)$ (thick line; the vertical arrows are infinitely high walls), five regions I–V and three energies.",
+"src": "qz1-q1-matterwave-a#1",
+"fig": [
+{
+"f": "quiz_well_potential.svg",
+"w": 365,
+"h": 261
+}
+]
 },
 {
 "id": "L01-050",
@@ -946,8 +972,15 @@ window.QUESTIONS = [
 "answer": 4,
 "why": "The depth below the barrier is $V_{II}-E$: the lower the energy, the steeper the exponential, $\\psi\\propto\\ee^{-\\kappa|x|}$. $\\kappa$ is real for both because both are below $V_{II}$ (an imaginary $\\kappa$ means oscillation, i.e. $E>V$).",
 "t": "Quiz 1 · Q1 — eigenstate of the lowest energy $E_{(a)}$ · Decay constant in II",
-"s": "Infinite walls at $x=a_1$ and $x=a_4$. Between them the potential is $V_{II}$ for $a_1<x<a_2$ (region II), $0$ for $a_2<x<a_3$ (III) and $V_{IV}$ for $a_3<x<a_4$ (IV), with $0<E_{(a)}<V_{IV}<E_{(b)}<V_{II}<E_{(c)}$.",
-"src": "qz1-q1-matterwave-a#2"
+"s": "The figure shows a stepped potential $V(x)$ (thick line; the vertical arrows are infinitely high walls), five regions I–V and three energies.",
+"src": "qz1-q1-matterwave-a#2",
+"fig": [
+{
+"f": "quiz_well_potential.svg",
+"w": 365,
+"h": 261
+}
+]
 },
 {
 "id": "L01-051",
@@ -965,27 +998,46 @@ window.QUESTIONS = [
 "answer": 2,
 "why": "For a 1D bound problem the $k$-th eigenstate (ordered by energy) has $k$ nodes, so the lowest state has none. The tails are only the continuation into forbidden regions; the stepped potential is not symmetric, so parity is not even defined here.",
 "t": "Quiz 1 · Q1 — eigenstate of the lowest energy $E_{(a)}$ · Why is it nodeless?",
-"s": "Infinite walls at $x=a_1$ and $x=a_4$. Between them the potential is $V_{II}$ for $a_1<x<a_2$ (region II), $0$ for $a_2<x<a_3$ (III) and $V_{IV}$ for $a_3<x<a_4$ (IV), with $0<E_{(a)}<V_{IV}<E_{(b)}<V_{II}<E_{(c)}$.",
-"src": "qz1-q1-matterwave-a#3"
+"s": "The figure shows a stepped potential $V(x)$ (thick line; the vertical arrows are infinitely high walls), five regions I–V and three energies.",
+"src": "qz1-q1-matterwave-a#3",
+"fig": [
+{
+"f": "quiz_well_potential.svg",
+"w": 365,
+"h": 261
+}
+]
 },
 {
 "id": "L01-052",
 "lec": "L01",
 "type": "quiz",
 "level": 1,
-"q": "Which wavefunction can be an eigenstate of energy $E_{(b)}$ in this stepped well?",
+"q": "Which sketch can be the eigenstate of energy $E_{(b)}$?",
 "choices": [
-"Oscillation in II and III, decay in IV",
-"The same wavelength in III and IV and a non-zero value at the wall $a_4$",
-"Oscillation in II only, decay through III and IV",
-"Decay in II, oscillation in III and IV with the longer wavelength in IV, zero at $a_4$",
-"Decay in II and IV and oscillation only in III"
+"Sketch iv",
+"Sketch iii",
+"Sketch vi",
+"Sketch vii",
+"Sketch v"
 ],
-"answer": 3,
-"why": "$E_{(b)}>V_{IV}$ so IV is allowed; $E_{(b)}<V_{II}$ so II is forbidden. Kinetic energy is smaller in IV ($E-V_{IV}$) than in III ($E$), hence the longer wavelength in IV. The infinite wall at $a_4$ forces $\\psi(a_4)=0$.",
-"t": "Quiz 1 · Q2 — eigenstate of the intermediate energy $E_{(b)}$ · Which eigenfunction at $E_{(b)}$?",
-"s": "Infinite walls at $x=a_1$ and $x=a_4$. Between them the potential is $V_{II}$ for $a_1<x<a_2$ (region II), $0$ for $a_2<x<a_3$ (III) and $V_{IV}$ for $a_3<x<a_4$ (IV), with $0<E_{(a)}<V_{IV}<E_{(b)}<V_{II}<E_{(c)}$.",
-"src": "qz1-q2-matterwave-b#0"
+"answer": 0,
+"why": "$E_{(b)}$ is below the step in II but above those in III and IV: exponential in II, oscillation in III and IV with the longer wavelength (and larger amplitude) in IV, zero at both walls: sketch iv. iii has II and IV interchanged, vi oscillates in II, vii leaks through the infinite walls, v decays in IV although $E>V$ there.",
+"t": "Quiz 1 · Q2 — eigenstate of the intermediate energy $E_{(b)}$ · Which sketch for $E_{(b)}$?",
+"s": "The figure shows a stepped potential $V(x)$ (thick line; the vertical arrows are infinitely high walls), five regions I–V and three energies.",
+"src": "qz1-q2-matterwave-b#0",
+"fig": [
+{
+"f": "quiz_well_potential.svg",
+"w": 365,
+"h": 261
+},
+{
+"f": "quiz_well_candidates.svg",
+"w": 365,
+"h": 388
+}
+]
 },
 {
 "id": "L01-053",
@@ -1003,8 +1055,15 @@ window.QUESTIONS = [
 "answer": 0,
 "why": "Region II is allowed only if $E>V_{II}$: true for $E_{(c)}$, false for $E_{(b)}$. Both obey $\\psi(a_1)=0$ at the infinite wall, so that is not the difference.",
 "t": "Quiz 1 · Q2 — eigenstate of the intermediate energy $E_{(b)}$ · $E_{(b)}$ versus $E_{(c)}$ in II",
-"s": "Infinite walls at $x=a_1$ and $x=a_4$. Between them the potential is $V_{II}$ for $a_1<x<a_2$ (region II), $0$ for $a_2<x<a_3$ (III) and $V_{IV}$ for $a_3<x<a_4$ (IV), with $0<E_{(a)}<V_{IV}<E_{(b)}<V_{II}<E_{(c)}$.",
-"src": "qz1-q2-matterwave-b#1"
+"s": "The figure shows a stepped potential $V(x)$ (thick line; the vertical arrows are infinitely high walls), five regions I–V and three energies.",
+"src": "qz1-q2-matterwave-b#1",
+"fig": [
+{
+"f": "quiz_well_potential.svg",
+"w": 365,
+"h": 261
+}
+]
 },
 {
 "id": "L01-054",
@@ -1022,8 +1081,15 @@ window.QUESTIONS = [
 "answer": 2,
 "why": "$\\psi=0$ is the boundary condition of an infinite wall only. At a finite step, $\\psi$ and $\\psi'$ are continuous and the wave leaks into the barrier as $\\ee^{-\\kappa x}$. It never jumps and does not diverge.",
 "t": "Quiz 1 · Q2 — eigenstate of the intermediate energy $E_{(b)}$ · Wall at $a_4$ removed",
-"s": "Infinite walls at $x=a_1$ and $x=a_4$. Between them the potential is $V_{II}$ for $a_1<x<a_2$ (region II), $0$ for $a_2<x<a_3$ (III) and $V_{IV}$ for $a_3<x<a_4$ (IV), with $0<E_{(a)}<V_{IV}<E_{(b)}<V_{II}<E_{(c)}$.",
-"src": "qz1-q2-matterwave-b#2"
+"s": "The figure shows a stepped potential $V(x)$ (thick line; the vertical arrows are infinitely high walls), five regions I–V and three energies.",
+"src": "qz1-q2-matterwave-b#2",
+"fig": [
+{
+"f": "quiz_well_potential.svg",
+"w": 365,
+"h": 261
+}
+]
 },
 {
 "id": "L01-055",
@@ -1041,27 +1107,46 @@ window.QUESTIONS = [
 "answer": 0,
 "why": "WKB: $|\\psi|^2\\propto1/k(x)$, the particle spends more time where it is slow. IV is allowed (not forbidden), and the wall only fixes the node at $a_4$, not the amplitude. Equal probability per region is not required by normalisation.",
 "t": "Quiz 1 · Q2 — eigenstate of the intermediate energy $E_{(b)}$ · Amplitude IV versus III",
-"s": "Infinite walls at $x=a_1$ and $x=a_4$. Between them the potential is $V_{II}$ for $a_1<x<a_2$ (region II), $0$ for $a_2<x<a_3$ (III) and $V_{IV}$ for $a_3<x<a_4$ (IV), with $0<E_{(a)}<V_{IV}<E_{(b)}<V_{II}<E_{(c)}$.",
-"src": "qz1-q2-matterwave-b#3"
+"s": "The figure shows a stepped potential $V(x)$ (thick line; the vertical arrows are infinitely high walls), five regions I–V and three energies.",
+"src": "qz1-q2-matterwave-b#3",
+"fig": [
+{
+"f": "quiz_well_potential.svg",
+"w": 365,
+"h": 261
+}
+]
 },
 {
 "id": "L01-056",
 "lec": "L01",
 "type": "quiz",
 "level": 1,
-"q": "Which wavefunction can be an eigenstate of energy $E_{(c)}$ in this stepped well?",
+"q": "Which sketch can be the eigenstate of energy $E_{(c)}$?",
 "choices": [
-"Oscillating everywhere, shortest wavelength in II, longest in III",
-"Oscillating everywhere, longest wavelength in II, shortest in III, zero at $a_1$ and $a_4$",
-"Oscillating in III and IV, decaying in II",
-"Oscillating everywhere with the same wavelength in all three regions",
-"Oscillating in III only, vanishing identically outside III"
+"Sketch i",
+"Sketch vii",
+"Sketch ix",
+"Sketch vi",
+"Sketch ii"
 ],
-"answer": 1,
-"why": "$E_{(c)}$ is above both steps, so all regions are allowed. The kinetic energy is $E-V$: smallest in II, largest in III, intermediate in IV, so $\\lambda\\propto(E-V)^{-1/2}$ is longest in II and shortest in III. Infinite walls fix $\\psi(a_1)=\\psi(a_4)=0$.",
-"t": "Quiz 1 · Q3 — eigenstate of the highest energy $E_{(c)}$ · Which eigenfunction at $E_{(c)}$?",
-"s": "Infinite walls at $x=a_1$ and $x=a_4$. Between them the potential is $V_{II}$ for $a_1<x<a_2$ (region II), $0$ for $a_2<x<a_3$ (III) and $V_{IV}$ for $a_3<x<a_4$ (IV), with $0<E_{(a)}<V_{IV}<E_{(b)}<V_{II}<E_{(c)}$.",
-"src": "qz1-q3-matterwave-c#0"
+"answer": 4,
+"why": "$E_{(c)}$ is above every step, so $\\psi$ oscillates everywhere, with wavelength II > IV > III (kinetic energy $E-V$) and zeros at the walls: sketch ii. i has a kink at $a_2$ ($\\psi^\\prime$ jumps), vii penetrates the infinite walls, vi and ix have the same wavelength in III and IV although $V$ differs there.",
+"t": "Quiz 1 · Q3 — eigenstate of the highest energy $E_{(c)}$ · Which sketch for $E_{(c)}$?",
+"s": "The figure shows a stepped potential $V(x)$ (thick line; the vertical arrows are infinitely high walls), five regions I–V and three energies.",
+"src": "qz1-q3-matterwave-c#0",
+"fig": [
+{
+"f": "quiz_well_potential.svg",
+"w": 365,
+"h": 261
+},
+{
+"f": "quiz_well_candidates.svg",
+"w": 365,
+"h": 388
+}
+]
 },
 {
 "id": "L01-057",
@@ -1079,8 +1164,15 @@ window.QUESTIONS = [
 "answer": 3,
 "why": "$\\lambda=h/\\sqrt{2m(E-V)}$ and $V_{III}=0<V_{IV}<V_{II}$, so the kinetic energy decreases III → IV → II and the wavelength increases in the same order. Equal wavelengths would mean a constant potential.",
 "t": "Quiz 1 · Q3 — eigenstate of the highest energy $E_{(c)}$ · Wavelength ordering",
-"s": "Infinite walls at $x=a_1$ and $x=a_4$. Between them the potential is $V_{II}$ for $a_1<x<a_2$ (region II), $0$ for $a_2<x<a_3$ (III) and $V_{IV}$ for $a_3<x<a_4$ (IV), with $0<E_{(a)}<V_{IV}<E_{(b)}<V_{II}<E_{(c)}$.",
-"src": "qz1-q3-matterwave-c#1"
+"s": "The figure shows a stepped potential $V(x)$ (thick line; the vertical arrows are infinitely high walls), five regions I–V and three energies.",
+"src": "qz1-q3-matterwave-c#1",
+"fig": [
+{
+"f": "quiz_well_potential.svg",
+"w": 365,
+"h": 261
+}
+]
 },
 {
 "id": "L01-058",
@@ -1098,15 +1190,22 @@ window.QUESTIONS = [
 "answer": 4,
 "why": "WKB amplitude $\\propto k^{-1/2}$: larger where the particle is slow, i.e. where $E-V$ is small. That is region II. The amplitude is not constant because $k$ changes; nothing forces zero in the steps.",
 "t": "Quiz 1 · Q3 — eigenstate of the highest energy $E_{(c)}$ · Largest amplitude",
-"s": "Infinite walls at $x=a_1$ and $x=a_4$. Between them the potential is $V_{II}$ for $a_1<x<a_2$ (region II), $0$ for $a_2<x<a_3$ (III) and $V_{IV}$ for $a_3<x<a_4$ (IV), with $0<E_{(a)}<V_{IV}<E_{(b)}<V_{II}<E_{(c)}$.",
-"src": "qz1-q3-matterwave-c#2"
+"s": "The figure shows a stepped potential $V(x)$ (thick line; the vertical arrows are infinitely high walls), five regions I–V and three energies.",
+"src": "qz1-q3-matterwave-c#2",
+"fig": [
+{
+"f": "quiz_well_potential.svg",
+"w": 365,
+"h": 261
+}
+]
 },
 {
 "id": "L01-059",
 "lec": "L01",
 "type": "quiz",
 "level": 1,
-"q": "How do the node numbers of the three eigenstates at $E_{(a)}<E_{(b)}<E_{(c)}$ compare, assuming each one is the lowest state in its energy region?",
+"q": "How do the node numbers of eigenstates of this well at $E_{(a)}<E_{(b)}<E_{(c)}$ compare?",
 "choices": [
 "All three have the same number of nodes",
 "$n_{(b)}$ is the largest because of the evanescent region",
@@ -1117,8 +1216,15 @@ window.QUESTIONS = [
 "answer": 3,
 "why": "The node count grows with energy in any 1D potential (oscillation theorem): more kinetic energy, shorter wavelength, more zeros. $E_{(b)}$ has nodes in III and IV, so it is not nodeless.",
 "t": "Quiz 1 · Q3 — eigenstate of the highest energy $E_{(c)}$ · Node ordering",
-"s": "Infinite walls at $x=a_1$ and $x=a_4$. Between them the potential is $V_{II}$ for $a_1<x<a_2$ (region II), $0$ for $a_2<x<a_3$ (III) and $V_{IV}$ for $a_3<x<a_4$ (IV), with $0<E_{(a)}<V_{IV}<E_{(b)}<V_{II}<E_{(c)}$.",
-"src": "qz1-q3-matterwave-c#3"
+"s": "The figure shows a stepped potential $V(x)$ (thick line; the vertical arrows are infinitely high walls), five regions I–V and three energies.",
+"src": "qz1-q3-matterwave-c#3",
+"fig": [
+{
+"f": "quiz_well_potential.svg",
+"w": 365,
+"h": 261
+}
+]
 },
 {
 "id": "L01-060",
@@ -1220,19 +1326,26 @@ window.QUESTIONS = [
 "lec": "L01",
 "type": "exam",
 "level": 3,
-"q": "Which feature does the detected intensity versus angle have for $A\\approx1.8$?",
+"q": "Which pattern of detected intensity versus angle do you expect if the light imprints the phase factor $\\ee^{\\ii A\\cos2k_Lx}$ with $A\\approx1.8$?",
 "choices": [
-"A single peak at $\\theta=0$ with width $\\lambda_L/d$",
-"Only the $+1$ order, since the atoms are attracted to the antinodes",
-"Peaks at $\\theta=n\\theta_1/2$ with equal heights",
-"Peaks at $n\\theta_1$ with heights $J_n(A)$, the zeroth order being the largest",
-"Peaks at $\\theta=n\\theta_1$ with heights $J_n(A)^2$; the first orders ($\\approx0.34$) are stronger than the zeroth ($\\approx0.12$), symmetric about zero"
+"Pattern 1",
+"Pattern 2",
+"Pattern 3",
+"Pattern 4",
+"Pattern 5"
 ],
-"answer": 4,
-"why": "Matter-wave analogue of a thin phase grating: $J_0^2\\approx0.12$, $J_{\\pm1}^2\\approx0.34$, $J_{\\pm2}^2\\approx0.08$, $J_{\\pm3}^2\\approx0.01$. (A) is the pattern for $A\\to0$; (D) forgets the square; (B) the pattern is symmetric.",
+"answer": 2,
+"why": "Pattern 3: peaks at $\\theta=n\\theta_1$ with weights $J_n(A)^2$, symmetric, the first orders ($\\approx0.34$) stronger than the zeroth ($\\approx0.12$). 1 is the limit $A\\to0$, 2 puts peaks at $n\\theta_1/2$ with equal heights, 4 is a weak grating ($A\\approx1$), 5 keeps only one order although the phase grating is symmetric.",
 "t": "Diffraction of a slow lithium beam from a red-detuned standing wave · Far-field sketch",
 "s": "A collimated, Zeeman-slowed beam of $^7$Li atoms with velocity $v=300$ m/s crosses, at normal incidence, a standing wave\nformed by two counter-propagating beams of intensity $I_0=1$ W/cm² each (same linear polarisation), **red**-detuned by\n$\\abs\\Delta/2\\pi=2$ GHz from the D2 line ($\\lambda_0=671$ nm, $\\Gamma/2\\pi=5.9$ MHz). The light field has a\nflat-top profile of length $d=0.05$ mm along the beam. Use $V=\\frac{3\\pi c^2}{2\\omega_0^3}\\frac\\Gamma\\Delta I$ with\n$\\frac{3\\pi c^2}{2\\omega_0^3}\\approx1.9\\times10^{-29}$ J m²/W, and take $\\lambda_L\\approx\\lambda_0$.\nUseful numbers: $k_B\\approx1.4\\times10^{-23}$ J/K, $\\hbar\\approx1.05\\times10^{-34}$ J s, $\\lambda_{\\rm dB}=h/mv\\approx190$ pm.",
-"src": "ex-standing-wave-lithium#5"
+"src": "ex-standing-wave-lithium#5",
+"fig": [
+{
+"f": "quiz_farfield_orders.svg",
+"w": 339,
+"h": 473
+}
+]
 },
 {
 "id": "L01-066",
@@ -1252,6 +1365,323 @@ window.QUESTIONS = [
 "t": "Diffraction of a slow lithium beam from a red-detuned standing wave · Slower atoms",
 "s": "A collimated, Zeeman-slowed beam of $^7$Li atoms with velocity $v=300$ m/s crosses, at normal incidence, a standing wave\nformed by two counter-propagating beams of intensity $I_0=1$ W/cm² each (same linear polarisation), **red**-detuned by\n$\\abs\\Delta/2\\pi=2$ GHz from the D2 line ($\\lambda_0=671$ nm, $\\Gamma/2\\pi=5.9$ MHz). The light field has a\nflat-top profile of length $d=0.05$ mm along the beam. Use $V=\\frac{3\\pi c^2}{2\\omega_0^3}\\frac\\Gamma\\Delta I$ with\n$\\frac{3\\pi c^2}{2\\omega_0^3}\\approx1.9\\times10^{-29}$ J m²/W, and take $\\lambda_L\\approx\\lambda_0$.\nUseful numbers: $k_B\\approx1.4\\times10^{-23}$ J/K, $\\hbar\\approx1.05\\times10^{-34}$ J s, $\\lambda_{\\rm dB}=h/mv\\approx190$ pm.",
 "src": "ex-standing-wave-lithium#6"
+},
+{
+"id": "L01-067",
+"lec": "L01",
+"type": "concept",
+"level": 2,
+"q": "From which side are the particles sent in?",
+"choices": [
+"From region R",
+"From both sides with equal amplitude",
+"It cannot be decided from $|\\psi|^2$",
+"From neither side: it is a bound state",
+"From region L"
+],
+"answer": 4,
+"why": "Interference (ripples) needs an incident plus a reflected wave: that is region L. Region R has constant $|\\psi|^2$, a single outgoing wave. With equal beams from both sides there would be ripples on both.",
+"t": "Read a scattering state at a step · Side of incidence",
+"s": "Particles of energy $E$ meet a potential step at $x=0$: $V=0$ in region L, $V=V_0$ in region R. The figure shows $|\\psi|^2$ of the stationary scattering state.",
+"src": "fig-scatter-density#0",
+"fig": [
+{
+"f": "quiz_scatter_density.svg",
+"w": 338,
+"h": 204
+}
+]
+},
+{
+"id": "L01-068",
+"lec": "L01",
+"type": "concept",
+"level": 2,
+"q": "What is the reflection probability $R$?",
+"choices": [
+"$0.11$",
+"$0.25$",
+"$0.5$",
+"$0.8$",
+"$0.89$"
+],
+"answer": 1,
+"why": "$|\\psi|_{\\max}/|\\psi|_{\\min}=\\sqrt{2.25/0.25}=3=(1+r)/(1-r)$, so $r=1/2$ and $R=r^2=1/4$. $0.5$ is the amplitude $r$, $0.8$ the fringe contrast of the density.",
+"t": "Read a scattering state at a step · Reflection probability",
+"s": "Particles of energy $E$ meet a potential step at $x=0$: $V=0$ in region L, $V=V_0$ in region R. The figure shows $|\\psi|^2$ of the stationary scattering state.",
+"src": "fig-scatter-density#1",
+"fig": [
+{
+"f": "quiz_scatter_density.svg",
+"w": 338,
+"h": 204
+}
+]
+},
+{
+"id": "L01-069",
+"lec": "L01",
+"type": "concept",
+"level": 2,
+"q": "What is $V_0/E$?",
+"choices": [
+"$-8$",
+"$1/9$",
+"$1/2$",
+"$8/9$",
+"$4/3$"
+],
+"answer": 3,
+"why": "The density is maximal at the step, so $r=(k-k')/(k+k')=+1/2$ and $k'/k=1/3$; hence $1-V_0/E=1/9$. $-8$ (a step down, $k'=3k$) would put a minimum at $x=0$; $4/3$ would give a decaying, not constant, density in R.",
+"t": "Read a scattering state at a step · Height of the step",
+"s": "Particles of energy $E$ meet a potential step at $x=0$: $V=0$ in region L, $V=V_0$ in region R. The figure shows $|\\psi|^2$ of the stationary scattering state.",
+"src": "fig-scatter-density#2",
+"fig": [
+{
+"f": "quiz_scatter_density.svg",
+"w": 338,
+"h": 204
+}
+]
+},
+{
+"id": "L01-070",
+"lec": "L01",
+"type": "concept",
+"level": 2,
+"q": "The incident wave has $|\\psi|^2=1$. What is the transmission probability $T$?",
+"choices": [
+"$2.25$",
+"$1$",
+"$0.75$",
+"$0.25$",
+"$0.44$"
+],
+"answer": 2,
+"why": "$T=1-R=0.75=(k'/k)|t|^2=\\tfrac13\\cdot2.25$. The density $2.25$ is larger than 1 because the transmitted particles are slower; it is not a probability.",
+"t": "Read a scattering state at a step · Transmission probability",
+"s": "Particles of energy $E$ meet a potential step at $x=0$: $V=0$ in region L, $V=V_0$ in region R. The figure shows $|\\psi|^2$ of the stationary scattering state.",
+"src": "fig-scatter-density#3",
+"fig": [
+{
+"f": "quiz_scatter_density.svg",
+"w": 338,
+"h": 204
+}
+]
+},
+{
+"id": "L01-071",
+"lec": "L01",
+"type": "concept",
+"level": 2,
+"q": "What is special about the width at the first maximum $T=1$?",
+"choices": [
+"$a$ is half a wavelength inside the barrier",
+"$a$ is half of the incident wavelength",
+"$a$ is a quarter of the wavelength inside the barrier",
+"$a$ equals the tunnelling length $1/\\kappa$",
+"$a$ is two wavelengths inside the barrier"
+],
+"answer": 0,
+"why": "$T=1$ when $k'a=n\\pi$, $k'=\\sqrt{2m(E-V_0)}/\\hbar$: the reflections from both edges cancel, first at $a=\\lambda'/2$. The incident wavelength is shorter and irrelevant; there is no $\\kappa$ above the barrier.",
+"t": "Transmission resonances of a barrier · Condition for full transmission",
+"s": "Particles of mass $m$ and energy $E$ cross a rectangular barrier of height $V_0$ and width $a$. The figure shows the transmission probability $T(E)$.",
+"src": "fig-transmission-resonances#0",
+"fig": [
+{
+"f": "quiz_transmission.svg",
+"w": 338,
+"h": 213
+}
+]
+},
+{
+"id": "L01-072",
+"lec": "L01",
+"type": "concept",
+"level": 2,
+"q": "At which $E/V_0$ is the third maximum with $T=1$?",
+"choices": [
+"$5.5$",
+"$6.25$",
+"$7.75$",
+"$9$",
+"$12.25$"
+],
+"answer": 2,
+"why": "The figure gives $E_1-V_0=0.75V_0$ and $E_2-V_0=3V_0$: the box law $n^2$. So $E_3=V_0(1+9\\cdot0.75)=7.75V_0$; $9$ would scale $E$ itself.",
+"t": "Transmission resonances of a barrier · Next resonance",
+"s": "Particles of mass $m$ and energy $E$ cross a rectangular barrier of height $V_0$ and width $a$. The figure shows the transmission probability $T(E)$.",
+"src": "fig-transmission-resonances#1",
+"fig": [
+{
+"f": "quiz_transmission.svg",
+"w": 338,
+"h": 213
+}
+]
+},
+{
+"id": "L01-073",
+"lec": "L01",
+"type": "concept",
+"level": 2,
+"q": "Three barriers of equal height have different widths. Which curve belongs to the widest one?",
+"choices": [
+"Curve 1",
+"Curve 2",
+"It cannot be told from $T(E)$",
+"Curves 1 and 2 (they have the same width)",
+"Curve 3"
+],
+"answer": 4,
+"why": "The widest barrier suppresses tunnelling ($E<V_0$) most strongly and has the most closely spaced resonances: curve 3. Curve 2, large $T$ below $V_0$, is the thinnest.",
+"t": "Transmission resonances of a barrier · Compare widths",
+"s": "Particles of mass $m$ and energy $E$ cross a rectangular barrier of height $V_0$ and width $a$. The figure shows the transmission probability $T(E)$.",
+"src": "fig-transmission-resonances#2",
+"fig": [
+{
+"f": "quiz_transmission.svg",
+"w": 338,
+"h": 213
+},
+{
+"f": "quiz_transmission_widths.svg",
+"w": 338,
+"h": 233
+}
+]
+},
+{
+"id": "L01-074",
+"lec": "L01",
+"type": "concept",
+"level": 2,
+"q": "For the barrier in the first figure the width is doubled. Where is the first $T=1$ maximum now ($E/V_0$)?",
+"choices": [
+"$1.19$",
+"$0.88$",
+"$1.38$",
+"$2.5$",
+"$4$"
+],
+"answer": 0,
+"why": "$E_1-V_0=\\pi^2\\hbar^2/2ma^2$ scales as $a^{-2}$: $0.75V_0/4\\approx0.19V_0$. $1.38$ scales as $1/a$; $4$ is the second maximum of the old barrier.",
+"t": "Transmission resonances of a barrier · Double the width",
+"s": "Particles of mass $m$ and energy $E$ cross a rectangular barrier of height $V_0$ and width $a$. The figure shows the transmission probability $T(E)$.",
+"src": "fig-transmission-resonances#3",
+"fig": [
+{
+"f": "quiz_transmission.svg",
+"w": 338,
+"h": 213
+}
+]
+},
+{
+"id": "L01-075",
+"lec": "L01",
+"type": "concept",
+"level": 2,
+"q": "Which pattern comes from a thermal beam without velocity selection?",
+"choices": [
+"Pattern 1",
+"Pattern 3",
+"Patterns 1 and 3",
+"Pattern 4",
+"Pattern 2"
+],
+"answer": 4,
+"why": "The peak position is $\\propto n/v$: a spread of velocities smears the side orders into broad wings, while the zeroth order stays sharp (pattern 2).",
+"t": "Matter-wave diffraction patterns · Thermal beam",
+"s": "An atomic beam crosses a thin standing-wave light grating that imprints the phase $\\beta\\cos(2k_Lx)$. The figure shows the signal on a distant detector for four experimental settings (same atomic species and laser wavelength).",
+"src": "fig-diffraction-beams#0",
+"fig": [
+{
+"f": "quiz_diffraction_panels.svg",
+"w": 339,
+"h": 281
+}
+]
+},
+{
+"id": "L01-076",
+"lec": "L01",
+"type": "concept",
+"level": 2,
+"q": "In which pattern is $\\beta\\approx2.4$?",
+"choices": [
+"Pattern 1",
+"Pattern 2",
+"Pattern 3",
+"Pattern 4",
+"Patterns 1 and 4"
+],
+"answer": 2,
+"why": "The order $n$ has weight $J_n(\\beta)^2$, and $J_0$ first vanishes at $\\beta\\approx2.4$: pattern 3 has no central peak. Pattern 4 still has a small one.",
+"t": "Matter-wave diffraction patterns · Phase amplitude",
+"s": "An atomic beam crosses a thin standing-wave light grating that imprints the phase $\\beta\\cos(2k_Lx)$. The figure shows the signal on a distant detector for four experimental settings (same atomic species and laser wavelength).",
+"src": "fig-diffraction-beams#1",
+"fig": [
+{
+"f": "quiz_diffraction_panels.svg",
+"w": 339,
+"h": 281
+}
+]
+},
+{
+"id": "L01-077",
+"lec": "L01",
+"type": "concept",
+"level": 2,
+"q": "Pattern 1 is taken with velocity $v$. Which pattern results at $v/2$ with the same light?",
+"choices": [
+"Pattern 2",
+"Pattern 3",
+"Pattern 1, the velocity drops out",
+"Pattern 4",
+"A pattern with half the peak spacing of pattern 1"
+],
+"answer": 3,
+"why": "Half the velocity doubles both the interaction time ($\\beta\\propto d/v$) and the deflection per order ($\\propto1/v$): more orders and twice the spacing, pattern 4. Pattern 3 has a larger $\\beta$ but the old spacing.",
+"t": "Matter-wave diffraction patterns · Slower atoms",
+"s": "An atomic beam crosses a thin standing-wave light grating that imprints the phase $\\beta\\cos(2k_Lx)$. The figure shows the signal on a distant detector for four experimental settings (same atomic species and laser wavelength).",
+"src": "fig-diffraction-beams#2",
+"fig": [
+{
+"f": "quiz_diffraction_panels.svg",
+"w": 339,
+"h": 281
+}
+]
+},
+{
+"id": "L01-078",
+"lec": "L01",
+"type": "concept",
+"level": 2,
+"q": "Which change turns pattern 1 into pattern 3?",
+"choices": [
+"Laser intensity raised by about 1.7",
+"Laser intensity halved",
+"Atom velocity halved",
+"Laser wavelength doubled",
+"Sign of the detuning reversed"
+],
+"answer": 0,
+"why": "The spacing is unchanged, only $\\beta\\propto I/\\Delta$ grows from $1.4$ to $2.4$. Velocity or wavelength would change the spacing; the sign of $\\Delta$ gives the same $J_n^2$.",
+"t": "Matter-wave diffraction patterns · Change one knob",
+"s": "An atomic beam crosses a thin standing-wave light grating that imprints the phase $\\beta\\cos(2k_Lx)$. The figure shows the signal on a distant detector for four experimental settings (same atomic species and laser wavelength).",
+"src": "fig-diffraction-beams#3",
+"fig": [
+{
+"f": "quiz_diffraction_panels.svg",
+"w": 339,
+"h": 281
+}
+]
 },
 {
 "id": "L02-001",
@@ -1999,19 +2429,26 @@ window.QUESTIONS = [
 "lec": "L02",
 "type": "exam",
 "level": 3,
-"q": "Which statement describes the density $n(x)$ at $t=0$, $t=1/\\omega$ and $t=10$ ms for $B'>B'_{\\min}$?",
+"q": "Which sketch shows the density $n(x)$ at $t=0$, $t=1/\\omega$ and $t=10$ ms for $B'>B'_{\\min}$?",
 "choices": [
-"One Gaussian at all times, because the two states have the same density",
-"Two Gaussians already at $t=0$, separated by $\\Delta v/\\omega$",
-"A single Gaussian that shifts by $\\Delta v\\,t$ without splitting",
-"Two Gaussians whose width shrinks as $1/t$",
-"A single Gaussian at $t=0$, two overlapping ones of width $\\sqrt2\\sigma_0$ at $1/\\omega$, two well-separated ones of width $\\approx\\sigma_vt$ at 10 ms"
+"Sketch 1",
+"Sketch 2",
+"Sketch 3",
+"Sketch 4",
+"Sketch 5"
 ],
 "answer": 4,
-"why": "Each spin component holds 50 % of the probability; the separation-to-width ratio grows from $\\Delta v/(\\sqrt2\\sigma_v)$ at $t=1/\\omega$ to $\\Delta v/\\sigma_v$ at long times. At $t=0$ both overlap.",
+"why": "Sketch 5: the two spin states (50 % each) start on top of each other, overlap partly at $t=1/\\omega$ and are well separated at 10 ms. 1 never splits, 2 is split already at $t=0$, 3 shifts as one cloud (only one force direction), 4 has widths shrinking in time.",
 "t": "Stern–Gerlach separation of a single trapped rubidium atom · Sketch the density",
 "s": "A ${}^{87}$Rb atom in $F=1$ ($g_F=-\\frac12$), in an equal mixture of $m_F=+1$ and $m_F=-1$, is cooled to the ground\nstate of a 1D harmonic trap with $\\omega/2\\pi=200$ Hz ($\\omega\\approx1.3\\times10^{3}\\ \\mathrm{s^{-1}}$). At $t=0$ the trap is switched off suddenly and a gradient\n$B'=40$ G/cm is pulsed for $t_1=100$ µs. Treat the pulse as an instantaneous kick at $t=0$. The atom is\nimaged at $t=10$ ms. Constants: $m\\approx1.4\\times10^{-25}$ kg, $\\hbar\\approx10^{-34}$ J s, $\\mu_B\\approx9.3\\times10^{-24}$ J/T, $1\\ \\mathrm{G/cm}=10^{-2}$ T/m.",
-"src": "ho-exam-rb-sg#7"
+"src": "ho-exam-rb-sg#7",
+"fig": [
+{
+"f": "quiz_sg_times.svg",
+"w": 335,
+"h": 473
+}
+]
 },
 {
 "id": "L02-041",
@@ -2360,19 +2797,317 @@ window.QUESTIONS = [
 "lec": "L02",
 "type": "exam",
 "level": 3,
-"q": "Which feature does the column density along $x$ have for $B^\\prime=0$, $B^\\prime_{\\min}$ and $3B^\\prime_{\\min}$?",
+"q": "Which sketch shows the column density along $x$ for $B'=0$, $B'_{\\min}$ (written $B'_m$) and $3B'_{\\min}$?",
 "choices": [
-"One Gaussian whose width grows with $B^\\prime$",
-"$B^\\prime=0$: one Gaussian of width $\\approx\\sigma_vt$; $B^\\prime_{\\min}$: two equal Gaussians $2\\times$FWHM apart, $m_F=-2$ on the $+x$ side; $3B^\\prime_{\\min}$: well separated, widths unchanged",
-"Two peaks for every $B^\\prime$ with separation independent of $B^\\prime$",
-"$B^\\prime_{\\min}$: two peaks with the $m_F=+2$ cloud on the $+x$ side",
-"Two Gaussians whose widths shrink with $B^\\prime$"
+"Sketch 1",
+"Sketch 2",
+"Sketch 3",
+"Sketch 4",
+"Sketch 5"
 ],
 "answer": 1,
-"why": "A uniform force only shifts the momenta, so the widths do not change with $B^\\prime$ and the separation grows linearly. (A), (E) wrongly change the widths; (D) has the directions reversed (see the Directions stage).",
+"why": "Sketch 2: a uniform force only shifts the momenta, so the widths stay $\\approx\\sigma_vt$ while the separation grows linearly in $B'$ ($2\\times$FWHM at $B'_{\\min}$, $m_F=-2$ towards $+x$). 1 only broadens, 3 is independent of $B'$, 4 has the directions reversed, 5 changes the widths.",
 "t": "Stern–Gerlach separation of released $^{23}$Na atoms · Sketch for different gradients",
 "s": "$^{23}$Na atoms in $\\ket{F=2,m_F=\\pm2}$ ($g_F=+\\frac12$; equal populations) are in the ground state of a harmonic trap with\n$\\omega/2\\pi=200$ Hz. At $t=0$ the trap is switched off in $\\ll1/\\omega$. A gradient $B^\\prime>0$ along $x$ (on top of a bias\nfield along $x$) acts from $t=0$ to $t_1=1$ ms; absorption images are taken after a total time of flight\n$t=15$ ms. Criterion for \"resolved\": separation of the two peaks $\\ge2\\times$ their FWHM ($=2.355\\,\\sigma_v t$). Ignore gravity.\nUseful numbers: $m\\approx3.8\\times10^{-26}$ kg, $\\hbar\\approx1.05\\times10^{-34}$ J s, $\\mu_B\\approx9.3\\times10^{-24}$ J/T, $1$ T/m $=100$ G/cm, $2\\pi\\approx6.3$.",
-"src": "ex-stern-gerlach-na#6"
+"src": "ex-stern-gerlach-na#6",
+"fig": [
+{
+"f": "quiz_sg_gradient.svg",
+"w": 335,
+"h": 473
+}
+]
+},
+{
+"id": "L02-060",
+"lec": "L02",
+"type": "concept",
+"level": 2,
+"q": "What is the quantum number $n$?",
+"choices": [
+"$3$",
+"$4$",
+"$5$",
+"$8$",
+"$9$"
+],
+"answer": 1,
+"why": "The density has four zeros, and the $n$-th eigenstate has $n$ nodes. $5$ counts the maxima.",
+"t": "Read an oscillator eigenstate · Quantum number",
+"s": "The figure shows $|\\psi(x)|^2$ of an energy eigenstate of a harmonic oscillator.",
+"src": "fig-ho-density#0",
+"fig": [
+{
+"f": "quiz_density_bound.svg",
+"w": 338,
+"h": 204
+}
+]
+},
+{
+"id": "L02-061",
+"lec": "L02",
+"type": "concept",
+"level": 2,
+"q": "What are the energy and the parity of $\\psi$?",
+"choices": [
+"$\\tfrac92\\hbar\\omega$, even",
+"$4\\hbar\\omega$, even",
+"$\\tfrac92\\hbar\\omega$, odd",
+"$\\tfrac{11}2\\hbar\\omega$, odd",
+"$5\\hbar\\omega$, even"
+],
+"answer": 0,
+"why": "$n=4$: $E=(n+\\frac12)\\hbar\\omega$ and parity $(-1)^n$ (also seen from $\\psi(0)\\ne0$). $4\\hbar\\omega$ forgets the zero-point energy.",
+"t": "Read an oscillator eigenstate · Energy and parity",
+"s": "The figure shows $|\\psi(x)|^2$ of an energy eigenstate of a harmonic oscillator.",
+"src": "fig-ho-density#1",
+"fig": [
+{
+"f": "quiz_density_bound.svg",
+"w": 338,
+"h": 204
+}
+]
+},
+{
+"id": "L02-062",
+"lec": "L02",
+"type": "concept",
+"level": 2,
+"q": "Where are the classical turning points at this energy, in units of $x_0$?",
+"choices": [
+"$\\pm1$",
+"$\\pm2$",
+"$\\pm9$",
+"$\\pm4.5$",
+"$\\pm3$"
+],
+"answer": 4,
+"why": "$\\frac12m\\omega^2x^2=E$ gives $x/x_0=\\pm\\sqrt{2n+1}=\\pm3$, just outside the outermost maxima; the tails beyond are tunnelling.",
+"t": "Read an oscillator eigenstate · Classical turning points",
+"s": "The figure shows $|\\psi(x)|^2$ of an energy eigenstate of a harmonic oscillator.",
+"src": "fig-ho-density#2",
+"fig": [
+{
+"f": "quiz_density_bound.svg",
+"w": 338,
+"h": 204
+}
+]
+},
+{
+"id": "L02-063",
+"lec": "L02",
+"type": "concept",
+"level": 2,
+"q": "What is $\\ev{x^2}/x_0^2$ for this state?",
+"choices": [
+"$0.5$",
+"$2.25$",
+"$3$",
+"$4.5$",
+"$9$"
+],
+"answer": 3,
+"why": "Virial theorem: $\\ev V=E/2$, so $\\ev{x^2}=(n+\\frac12)x_0^2=4.5x_0^2$. $9$ is the turning point squared.",
+"t": "Read an oscillator eigenstate · Width of the state",
+"s": "The figure shows $|\\psi(x)|^2$ of an energy eigenstate of a harmonic oscillator.",
+"src": "fig-ho-density#3",
+"fig": [
+{
+"f": "quiz_density_bound.svg",
+"w": 338,
+"h": 204
+}
+]
+},
+{
+"id": "L02-064",
+"lec": "L02",
+"type": "concept",
+"level": 2,
+"q": "What is $t_1/\\tau$?",
+"choices": [
+"$1$",
+"$\\sqrt3$",
+"$2$",
+"$3$",
+"$4$"
+],
+"answer": 1,
+"why": "The peak of a normalised Gaussian is $\\propto1/\\sigma$: it has halved, so $\\sigma=2\\sigma_0$ and $1+t_1^2/\\tau^2=4$. $2$ forgets the 1 under the root, $3$ the square root.",
+"t": "A spreading wave packet · Read the time",
+"s": "A free Gaussian wave packet has $\\sigma(t)=\\sigma_0\\sqrt{1+t^2/\\tau^2}$. The figure shows $|\\psi|^2$ at $t=0$ and at $t=t_1$.",
+"src": "fig-wavepacket#0",
+"fig": [
+{
+"f": "quiz_packet.svg",
+"w": 338,
+"h": 204
+}
+]
+},
+{
+"id": "L02-065",
+"lec": "L02",
+"type": "concept",
+"level": 2,
+"q": "What is the mean momentum of the particle?",
+"choices": [
+"$0$",
+"$\\hbar/2\\sigma_0$",
+"$mx_1/2t_1$",
+"$2mx_1/t_1$",
+"$mx_1/t_1$"
+],
+"answer": 4,
+"why": "The centre moves from $0$ to $x_1$ in $t_1$ with the group velocity $\\ev p/m$. $\\hbar/2\\sigma_0$ is the momentum spread, which makes the packet wider.",
+"t": "A spreading wave packet · Mean momentum",
+"s": "A free Gaussian wave packet has $\\sigma(t)=\\sigma_0\\sqrt{1+t^2/\\tau^2}$. The figure shows $|\\psi|^2$ at $t=0$ and at $t=t_1$.",
+"src": "fig-wavepacket#1",
+"fig": [
+{
+"f": "quiz_packet.svg",
+"w": 338,
+"h": 204
+}
+]
+},
+{
+"id": "L02-066",
+"lec": "L02",
+"type": "concept",
+"level": 2,
+"q": "Which curve is $|\\psi|^2$ at $t=2t_1$?",
+"choices": [
+"Curve 1",
+"Curve 2",
+"None: the packet has split into two",
+"Curve 4",
+"Curve 3"
+],
+"answer": 4,
+"why": "$\\sigma=\\sigma_0\\sqrt{1+4\\cdot3}=\\sqrt{13}\\,\\sigma_0$ (peak $\\approx0.28$) at the centre $2x_1$: curve 3. Curve 1 did not spread further, 2 spreads far too fast, 4 has not moved.",
+"t": "A spreading wave packet · Predict a later curve",
+"s": "A free Gaussian wave packet has $\\sigma(t)=\\sigma_0\\sqrt{1+t^2/\\tau^2}$. The figure shows $|\\psi|^2$ at $t=0$ and at $t=t_1$.",
+"src": "fig-wavepacket#2",
+"fig": [
+{
+"f": "quiz_packet.svg",
+"w": 338,
+"h": 204
+},
+{
+"f": "quiz_packet_later.svg",
+"w": 338,
+"h": 224
+}
+]
+},
+{
+"id": "L02-067",
+"lec": "L02",
+"type": "concept",
+"level": 2,
+"q": "Which ladder belongs to the infinitely deep box?",
+"choices": [
+"Ladder 1",
+"Ladder 2",
+"Ladder 3",
+"Ladder 4",
+"Ladders 1 and 3"
+],
+"answer": 1,
+"why": "$E_n\\propto n^2$: the spacing grows upwards and there is no continuum, ladder 2.",
+"t": "Recognise a potential from its levels · Find the box",
+"s": "The figure shows the lowest bound levels of four systems, each on its own energy scale: an infinitely deep box, a harmonic oscillator, a Morse potential and the hydrogen atom.",
+"src": "fig-level-ladders#0",
+"fig": [
+{
+"f": "quiz_level_ladders.svg",
+"w": 362,
+"h": 275
+}
+]
+},
+{
+"id": "L02-068",
+"lec": "L02",
+"type": "concept",
+"level": 2,
+"q": "Which ladder belongs to the hydrogen atom?",
+"choices": [
+"Ladder 4",
+"Ladder 3",
+"Ladder 2",
+"Ladder 1",
+"Ladders 2 and 4"
+],
+"answer": 3,
+"why": "$E_n\\propto-1/n^2$: a large first gap, then infinitely many levels crowding below the continuum (ladder 1). Ladder 3 also converges upwards but has few, gently compressing levels.",
+"t": "Recognise a potential from its levels · Find hydrogen",
+"s": "The figure shows the lowest bound levels of four systems, each on its own energy scale: an infinitely deep box, a harmonic oscillator, a Morse potential and the hydrogen atom.",
+"src": "fig-level-ladders#1",
+"fig": [
+{
+"f": "quiz_level_ladders.svg",
+"w": 362,
+"h": 275
+}
+]
+},
+{
+"id": "L02-069",
+"lec": "L02",
+"type": "concept",
+"level": 2,
+"q": "Which ladder belongs to the Morse potential?",
+"choices": [
+"Ladder 1",
+"Ladder 2",
+"Ladder 4",
+"Ladders 1 and 2",
+"Ladder 3"
+],
+"answer": 4,
+"why": "The anharmonic molecular potential has spacings that shrink linearly and only a finite number of levels below dissociation: ladder 3.",
+"t": "Recognise a potential from its levels · Find the Morse potential",
+"s": "The figure shows the lowest bound levels of four systems, each on its own energy scale: an infinitely deep box, a harmonic oscillator, a Morse potential and the hydrogen atom.",
+"src": "fig-level-ladders#2",
+"fig": [
+{
+"f": "quiz_level_ladders.svg",
+"w": 362,
+"h": 275
+}
+]
+},
+{
+"id": "L02-070",
+"lec": "L02",
+"type": "concept",
+"level": 2,
+"q": "In which ladder would a resonant drive fail to isolate a two-level system?",
+"choices": [
+"Ladder 4",
+"Ladder 1",
+"Ladder 2",
+"Ladder 3",
+"Ladders 1 and 3"
+],
+"answer": 0,
+"why": "The oscillator (ladder 4) is equidistant, so the drive that resonates with $0\\to1$ also drives $1\\to2$ and higher. All other ladders are anharmonic.",
+"t": "Recognise a potential from its levels · No anharmonicity",
+"s": "The figure shows the lowest bound levels of four systems, each on its own energy scale: an infinitely deep box, a harmonic oscillator, a Morse potential and the hydrogen atom.",
+"src": "fig-level-ladders#3",
+"fig": [
+{
+"f": "quiz_level_ladders.svg",
+"w": 362,
+"h": 275
+}
+]
 },
 {
 "id": "L03-001",
@@ -2588,7 +3323,7 @@ window.QUESTIONS = [
 "lec": "L03",
 "type": "lab",
 "level": 1,
-"q": "Another surface is axially symmetric about $z$, the colour cycles **once** around $z$, and there are **two** nodal cones in $\\theta$. Which $(\\ell,m)$ is it?",
+"q": "The figure shows $\\abs{Y_{\\ell m}}$ for another state (colour $=$ phase). Which $(\\ell,m)$ is it?",
 "choices": [
 "$(2,\\pm1)$",
 "$(3,\\pm2)$",
@@ -2597,10 +3332,17 @@ window.QUESTIONS = [
 "$(3,\\pm1)$"
 ],
 "answer": 4,
-"why": "$\\abs m=1$ from the winding, $\\ell-\\abs m=2$ from the cones, so $\\ell=3$. (A) would have one cone, (B) one cone and two windings, (D) three cones.",
+"why": "The colour wheel is traversed once around $z$, so $\\abs m=1$; the surface pinches to zero on two cones between the poles (three parts), so $\\ell-\\abs m=2$ and $\\ell=3$. $(2,\\pm1)$ would have one cone, $(3,\\pm2)$ one cone and two windings, $(4,\\pm1)$ three cones.",
 "t": "Reading $Y_{\\ell m}$ phase pictures · Identify from a picture",
 "s": "Open the spherical-harmonics app with $\\ell=3$, $m=2$ (complex $Y$, radius $\\abs Y$). The surface colour is\nthe phase of $Y_{\\ell m}$. First predict, then check in the app.",
-"src": "am-ylm-lab#2"
+"src": "am-ylm-lab#2",
+"fig": [
+{
+"f": "quiz_ylm_single.webp",
+"w": 726,
+"h": 507
+}
+]
 },
 {
 "id": "L03-013",
@@ -3120,19 +3862,26 @@ window.QUESTIONS = [
 "lec": "L03",
 "type": "quiz",
 "level": 1,
-"q": "A thin doughnut around the $z$ axis, whose colour wheel is traversed twice when going once around $z$: which $(\\ell,m)$?",
+"q": "Which $(\\ell,m)$ belongs to picture iv?",
 "choices": [
-"$(\\ell,m)=(0,0)$",
+"$(0,0)$",
 "$(1,\\pm1)$",
-"$(\\ell,m)=(2,\\pm2)$",
+"$(2,\\pm2)$",
 "$(1,0)$",
 "$(2,0)$"
 ],
 "answer": 2,
-"why": "The phase is $\\ee^{\\ii m\\varphi}$, so the colour wheel winds $|m|$ times round $z$: $|m|=2$, which needs $\\ell\\ge2$. $|Y_{22}|^2\\propto\\sin^4\\theta$ is the thin torus ($|Y_{11}|^2\\propto\\sin^2\\theta$ is fatter, one winding). $m=0$ states have no winding.",
-"t": "Quiz 1 · Q5 — $Y_{\\ell m}$ picture (iv): thin doughnut · Assign $(\\ell,m)$",
-"s": "The figures show $Y_{\\ell m}(\\theta,\\varphi)$ for $\\ell\\le2$ as surfaces of $|Y_{\\ell m}|$, coloured by the complex phase.",
-"src": "qz1-q5-ylm-torus#0"
+"why": "In picture iv the colour wheel runs twice around $z$; the phase is $\\ee^{\\ii m\\varphi}$, so $\\abs m=2$, which needs $\\ell\\ge2$: $(2,\\pm2)$, $\\abs{Y_{22}}\\propto\\sin^2\\theta$. $(1,\\pm1)$ would show one winding; $m=0$ states have none.",
+"t": "Quiz 1 · Q5 — $Y_{\\ell m}$ picture (iv) · Assign $(\\ell,m)$",
+"s": "The figure shows $Y_{\\ell m}(\\theta,\\varphi)$ with $\\ell\\le2$ as surfaces: distance from the origin $=\\abs{Y_{\\ell m}}$, colour $=$ complex phase.",
+"src": "qz1-q5-ylm-torus#0",
+"fig": [
+{
+"f": "quiz_ylm_four.webp",
+"w": 752,
+"h": 684
+}
+]
 },
 {
 "id": "L03-041",
@@ -3149,9 +3898,16 @@ window.QUESTIONS = [
 ],
 "answer": 0,
 "why": "$Y_{\\ell m}\\propto\\ee^{\\ii m\\varphi}$: $|m|=3$ windings; the sign of $m$ is the sense of rotation. $|Y_{3,\\pm3}|^2$ are identical, so only the colours distinguish them.",
-"t": "Quiz 1 · Q5 — $Y_{\\ell m}$ picture (iv): thin doughnut · Windings of $Y_{3,-3}$",
-"s": "The figures show $Y_{\\ell m}(\\theta,\\varphi)$ for $\\ell\\le2$ as surfaces of $|Y_{\\ell m}|$, coloured by the complex phase.",
-"src": "qz1-q5-ylm-torus#1"
+"t": "Quiz 1 · Q5 — $Y_{\\ell m}$ picture (iv) · Windings of $Y_{3,-3}$",
+"s": "The figure shows $Y_{\\ell m}(\\theta,\\varphi)$ with $\\ell\\le2$ as surfaces: distance from the origin $=\\abs{Y_{\\ell m}}$, colour $=$ complex phase.",
+"src": "qz1-q5-ylm-torus#1",
+"fig": [
+{
+"f": "quiz_ylm_four.webp",
+"w": 752,
+"h": 684
+}
+]
 },
 {
 "id": "L03-042",
@@ -3168,9 +3924,16 @@ window.QUESTIONS = [
 ],
 "answer": 3,
 "why": "The $\\theta$-dependence $P_\\ell^m(\\cos\\theta)$ has $\\ell-|m|$ zeros in $0<\\theta<\\pi$. $\\ell=3$ is the total number of angular nodal surfaces, but $|m|=1$ of them is the $\\varphi$ dependence (nodal planes of the real part), not a cone.",
-"t": "Quiz 1 · Q5 — $Y_{\\ell m}$ picture (iv): thin doughnut · Nodal cones",
-"s": "The figures show $Y_{\\ell m}(\\theta,\\varphi)$ for $\\ell\\le2$ as surfaces of $|Y_{\\ell m}|$, coloured by the complex phase.",
-"src": "qz1-q5-ylm-torus#2"
+"t": "Quiz 1 · Q5 — $Y_{\\ell m}$ picture (iv) · Nodal cones",
+"s": "The figure shows $Y_{\\ell m}(\\theta,\\varphi)$ with $\\ell\\le2$ as surfaces: distance from the origin $=\\abs{Y_{\\ell m}}$, colour $=$ complex phase.",
+"src": "qz1-q5-ylm-torus#2",
+"fig": [
+{
+"f": "quiz_ylm_four.webp",
+"w": 752,
+"h": 684
+}
+]
 },
 {
 "id": "L03-043",
@@ -3187,28 +3950,42 @@ window.QUESTIONS = [
 ],
 "answer": 0,
 "why": "$|Y_{1,\\pm1}|^2=\\frac{3}{8\\pi}\\sin^2\\theta$ are identical (a fat doughnut); the phases $\\ee^{\\pm\\ii\\varphi}$ wind in opposite directions. Neither is real.",
-"t": "Quiz 1 · Q5 — $Y_{\\ell m}$ picture (iv): thin doughnut · $Y_{1,1}$ versus $Y_{1,-1}$",
-"s": "The figures show $Y_{\\ell m}(\\theta,\\varphi)$ for $\\ell\\le2$ as surfaces of $|Y_{\\ell m}|$, coloured by the complex phase.",
-"src": "qz1-q5-ylm-torus#3"
+"t": "Quiz 1 · Q5 — $Y_{\\ell m}$ picture (iv) · $Y_{1,1}$ versus $Y_{1,-1}$",
+"s": "The figure shows $Y_{\\ell m}(\\theta,\\varphi)$ with $\\ell\\le2$ as surfaces: distance from the origin $=\\abs{Y_{\\ell m}}$, colour $=$ complex phase.",
+"src": "qz1-q5-ylm-torus#3",
+"fig": [
+{
+"f": "quiz_ylm_four.webp",
+"w": 752,
+"h": 684
+}
+]
 },
 {
 "id": "L03-044",
 "lec": "L03",
 "type": "quiz",
 "level": 1,
-"q": "Two lobes of equal colour on the $z$ axis and a ring of opposite colour in the $xy$ plane: which $(\\ell,m)$?",
+"q": "Which $(\\ell,m)$ belongs to picture i?",
 "choices": [
-"$(\\ell,m)=(2,0)$",
-"$(\\ell,m)=(0,0)$",
+"$(2,0)$",
+"$(0,0)$",
 "$(1,1)$",
 "$(1,0)$",
 "$(2,2)$"
 ],
 "answer": 0,
-"why": "Only two colours (no $\\varphi$ dependence) means $m=0$. The ring is the sign change of $3\\cos^2\\theta-1$ at two nodal cones, so $\\ell=2$. $(1,0)$ has two lobes of opposite sign and no ring; $(2,2)$ would be a winding doughnut.",
-"t": "Quiz 1 · Q6 — $Y_{\\ell m}$ picture (i): lobes plus ring · Assign $(\\ell,m)$",
-"s": "The figures show $Y_{\\ell m}(\\theta,\\varphi)$ for $\\ell\\le2$ as surfaces of $|Y_{\\ell m}|$, coloured by the complex phase.",
-"src": "qz1-q6-ylm-two-lobes-ring#0"
+"why": "Picture i has only two colours, i.e. a real function with signs $\\pm$, so $m=0$; the lobes on $z$ and the ring of opposite sign are separated by two nodal cones ($3\\cos^2\\theta=1$), so $\\ell=2$. $(1,0)$ has no ring; $(2,2)$ would show a colour wheel.",
+"t": "Quiz 1 · Q6 — $Y_{\\ell m}$ picture (i) · Assign $(\\ell,m)$",
+"s": "The figure shows $Y_{\\ell m}(\\theta,\\varphi)$ with $\\ell\\le2$ as surfaces: distance from the origin $=\\abs{Y_{\\ell m}}$, colour $=$ complex phase.",
+"src": "qz1-q6-ylm-two-lobes-ring#0",
+"fig": [
+{
+"f": "quiz_ylm_four.webp",
+"w": 752,
+"h": 684
+}
+]
 },
 {
 "id": "L03-045",
@@ -3225,9 +4002,16 @@ window.QUESTIONS = [
 ],
 "answer": 1,
 "why": "For $m=0$ all $\\ell$ angular nodes are cones in $\\theta$: the zeros of $P_3(\\cos\\theta)=\\frac12(5\\cos^3\\theta-3\\cos\\theta)$ are $\\cos\\theta=0,\\pm\\sqrt{3/5}$. In general: $\\ell$ nodal surfaces in total.",
-"t": "Quiz 1 · Q6 — $Y_{\\ell m}$ picture (i): lobes plus ring · Nodes of $Y_{3,0}$",
-"s": "The figures show $Y_{\\ell m}(\\theta,\\varphi)$ for $\\ell\\le2$ as surfaces of $|Y_{\\ell m}|$, coloured by the complex phase.",
-"src": "qz1-q6-ylm-two-lobes-ring#1"
+"t": "Quiz 1 · Q6 — $Y_{\\ell m}$ picture (i) · Nodes of $Y_{3,0}$",
+"s": "The figure shows $Y_{\\ell m}(\\theta,\\varphi)$ with $\\ell\\le2$ as surfaces: distance from the origin $=\\abs{Y_{\\ell m}}$, colour $=$ complex phase.",
+"src": "qz1-q6-ylm-two-lobes-ring#1",
+"fig": [
+{
+"f": "quiz_ylm_four.webp",
+"w": 752,
+"h": 684
+}
+]
 },
 {
 "id": "L03-046",
@@ -3244,16 +4028,23 @@ window.QUESTIONS = [
 ],
 "answer": 3,
 "why": "The phase is $\\ee^{\\ii m\\varphi}$: for $m=0$ it is constant and $Y_{\\ell0}\\propto P_\\ell(\\cos\\theta)$ is real, taking only signs $\\pm$. States with $|m|=\\ell$ are the fully wound doughnuts.",
-"t": "Quiz 1 · Q6 — $Y_{\\ell m}$ picture (i): lobes plus ring · Only two colours",
-"s": "The figures show $Y_{\\ell m}(\\theta,\\varphi)$ for $\\ell\\le2$ as surfaces of $|Y_{\\ell m}|$, coloured by the complex phase.",
-"src": "qz1-q6-ylm-two-lobes-ring#2"
+"t": "Quiz 1 · Q6 — $Y_{\\ell m}$ picture (i) · Only two colours",
+"s": "The figure shows $Y_{\\ell m}(\\theta,\\varphi)$ with $\\ell\\le2$ as surfaces: distance from the origin $=\\abs{Y_{\\ell m}}$, colour $=$ complex phase.",
+"src": "qz1-q6-ylm-two-lobes-ring#2",
+"fig": [
+{
+"f": "quiz_ylm_four.webp",
+"w": 752,
+"h": 684
+}
+]
 },
 {
 "id": "L03-047",
 "lec": "L03",
 "type": "quiz",
 "level": 1,
-"q": "Both lobes on the $z$ axis of this picture have the same colour. What is the parity of $Y_{2,0}$?",
+"q": "What is the parity of the state in picture i?",
 "choices": [
 "Odd, $(-1)^{\\ell+1}$",
 "Even, $Y(\\pi-\\theta,\\varphi+\\pi)=+Y$",
@@ -3263,28 +4054,42 @@ window.QUESTIONS = [
 ],
 "answer": 1,
 "why": "Inversion $\\vb r\\to-\\vb r$ gives $Y_{\\ell m}\\to(-1)^\\ell Y_{\\ell m}$: $\\ell=2$ is even, so the top and bottom lobes have the same sign. An odd state ($\\ell=1$) has lobes of opposite colour.",
-"t": "Quiz 1 · Q6 — $Y_{\\ell m}$ picture (i): lobes plus ring · Parity of the picture",
-"s": "The figures show $Y_{\\ell m}(\\theta,\\varphi)$ for $\\ell\\le2$ as surfaces of $|Y_{\\ell m}|$, coloured by the complex phase.",
-"src": "qz1-q6-ylm-two-lobes-ring#3"
+"t": "Quiz 1 · Q6 — $Y_{\\ell m}$ picture (i) · Parity of the picture",
+"s": "The figure shows $Y_{\\ell m}(\\theta,\\varphi)$ with $\\ell\\le2$ as surfaces: distance from the origin $=\\abs{Y_{\\ell m}}$, colour $=$ complex phase.",
+"src": "qz1-q6-ylm-two-lobes-ring#3",
+"fig": [
+{
+"f": "quiz_ylm_four.webp",
+"w": 752,
+"h": 684
+}
+]
 },
 {
 "id": "L03-048",
 "lec": "L03",
 "type": "quiz",
 "level": 1,
-"q": "A single-coloured sphere: which $(\\ell,m)$?",
+"q": "Which $(\\ell,m)$ belongs to picture ii?",
 "choices": [
 "$(1,1)$",
 "$(1,0)$",
-"$(\\ell,m)=(0,0)$",
+"$(0,0)$",
 "$(2,2)$",
 "$(2,0)$"
 ],
 "answer": 2,
-"why": "A constant function: no angular nodes ($\\ell=0$) and no phase winding ($m=0$).",
-"t": "Quiz 1 · Q6′ — $Y_{\\ell m}$ picture (ii): sphere · Assign $(\\ell,m)$",
-"s": "The figures show $Y_{\\ell m}(\\theta,\\varphi)$ for $\\ell\\le2$ as surfaces of $|Y_{\\ell m}|$, coloured by the complex phase.",
-"src": "qz1-q6b-ylm-sphere#0"
+"why": "Picture ii is a sphere of one colour: no angular node ($\\ell=0$) and no phase winding ($m=0$).",
+"t": "Quiz 1 · Q6′ — $Y_{\\ell m}$ picture (ii) · Assign $(\\ell,m)$",
+"s": "The figure shows $Y_{\\ell m}(\\theta,\\varphi)$ with $\\ell\\le2$ as surfaces: distance from the origin $=\\abs{Y_{\\ell m}}$, colour $=$ complex phase.",
+"src": "qz1-q6b-ylm-sphere#0",
+"fig": [
+{
+"f": "quiz_ylm_four.webp",
+"w": 752,
+"h": 684
+}
+]
 },
 {
 "id": "L03-049",
@@ -3301,9 +4106,16 @@ window.QUESTIONS = [
 ],
 "answer": 1,
 "why": "$\\int\\dd\\Omega=4\\pi$ so $|Y_{00}|^2\\cdot4\\pi=1$, i.e. $|Y_{00}|=1/\\sqrt{4\\pi}$ (not $1/4\\pi$, which would be $|Y|^2$).",
-"t": "Quiz 1 · Q6′ — $Y_{\\ell m}$ picture (ii): sphere · Normalisation",
-"s": "The figures show $Y_{\\ell m}(\\theta,\\varphi)$ for $\\ell\\le2$ as surfaces of $|Y_{\\ell m}|$, coloured by the complex phase.",
-"src": "qz1-q6b-ylm-sphere#1"
+"t": "Quiz 1 · Q6′ — $Y_{\\ell m}$ picture (ii) · Normalisation",
+"s": "The figure shows $Y_{\\ell m}(\\theta,\\varphi)$ with $\\ell\\le2$ as surfaces: distance from the origin $=\\abs{Y_{\\ell m}}$, colour $=$ complex phase.",
+"src": "qz1-q6b-ylm-sphere#1",
+"fig": [
+{
+"f": "quiz_ylm_four.webp",
+"w": 752,
+"h": 684
+}
+]
 },
 {
 "id": "L03-050",
@@ -3320,9 +4132,16 @@ window.QUESTIONS = [
 ],
 "answer": 4,
 "why": "$L_x^2+L_y^2=L^2-L_z^2=\\hbar^2[\\ell(\\ell+1)-m^2]=0$ for $\\ell=m=0$: no angular momentum at all.",
-"t": "Quiz 1 · Q6′ — $Y_{\\ell m}$ picture (ii): sphere · Angular momentum",
-"s": "The figures show $Y_{\\ell m}(\\theta,\\varphi)$ for $\\ell\\le2$ as surfaces of $|Y_{\\ell m}|$, coloured by the complex phase.",
-"src": "qz1-q6b-ylm-sphere#2"
+"t": "Quiz 1 · Q6′ — $Y_{\\ell m}$ picture (ii) · Angular momentum",
+"s": "The figure shows $Y_{\\ell m}(\\theta,\\varphi)$ with $\\ell\\le2$ as surfaces: distance from the origin $=\\abs{Y_{\\ell m}}$, colour $=$ complex phase.",
+"src": "qz1-q6b-ylm-sphere#2",
+"fig": [
+{
+"f": "quiz_ylm_four.webp",
+"w": 752,
+"h": 684
+}
+]
 },
 {
 "id": "L03-051",
@@ -3339,28 +4158,42 @@ window.QUESTIONS = [
 ],
 "answer": 4,
 "why": "The angular part is $Y_{00}$ for every $ns$ state, only the radial part ($n-1$ nodes) changes. $m=0$ alone gives the $\\varphi$-independent but not $\\theta$-independent lobes.",
-"t": "Quiz 1 · Q6′ — $Y_{\\ell m}$ picture (ii): sphere · Spherical hydrogen states",
-"s": "The figures show $Y_{\\ell m}(\\theta,\\varphi)$ for $\\ell\\le2$ as surfaces of $|Y_{\\ell m}|$, coloured by the complex phase.",
-"src": "qz1-q6b-ylm-sphere#3"
+"t": "Quiz 1 · Q6′ — $Y_{\\ell m}$ picture (ii) · Spherical hydrogen states",
+"s": "The figure shows $Y_{\\ell m}(\\theta,\\varphi)$ with $\\ell\\le2$ as surfaces: distance from the origin $=\\abs{Y_{\\ell m}}$, colour $=$ complex phase.",
+"src": "qz1-q6b-ylm-sphere#3",
+"fig": [
+{
+"f": "quiz_ylm_four.webp",
+"w": 752,
+"h": 684
+}
+]
 },
 {
 "id": "L03-052",
 "lec": "L03",
 "type": "quiz",
 "level": 1,
-"q": "Two lobes on the $z$ axis, upper one blue and lower one yellow (opposite phase): which $(\\ell,m)$?",
+"q": "Which $(\\ell,m)$ belongs to picture iii?",
 "choices": [
-"$(\\ell,m)=(1,0)$",
-"$(\\ell,m)=(0,0)$",
+"$(1,0)$",
+"$(0,0)$",
 "$(1,1)$",
 "$(2,2)$",
 "$(2,0)$"
 ],
 "answer": 0,
-"why": "Two colours: $m=0$. One angular node (the $xy$ plane) with opposite signs: $\\ell=1$, $Y_{10}\\propto\\cos\\theta$. $(2,0)$ would have same-coloured lobes and a ring.",
-"t": "Quiz 1 · Q6″ — $Y_{\\ell m}$ picture (iii): two lobes · Assign $(\\ell,m)$",
-"s": "The figures show $Y_{\\ell m}(\\theta,\\varphi)$ for $\\ell\\le2$ as surfaces of $|Y_{\\ell m}|$, coloured by the complex phase.",
-"src": "qz1-q6c-ylm-two-lobes#0"
+"why": "Picture iii has two colours (opposite signs, $m=0$) and one nodal plane at $z=0$: $Y_{10}\\propto\\cos\\theta$. $(2,0)$ would have two lobes of the same colour and a ring.",
+"t": "Quiz 1 · Q6″ — $Y_{\\ell m}$ picture (iii) · Assign $(\\ell,m)$",
+"s": "The figure shows $Y_{\\ell m}(\\theta,\\varphi)$ with $\\ell\\le2$ as surfaces: distance from the origin $=\\abs{Y_{\\ell m}}$, colour $=$ complex phase.",
+"src": "qz1-q6c-ylm-two-lobes#0",
+"fig": [
+{
+"f": "quiz_ylm_four.webp",
+"w": 752,
+"h": 684
+}
+]
 },
 {
 "id": "L03-053",
@@ -3377,9 +4210,16 @@ window.QUESTIONS = [
 ],
 "answer": 2,
 "why": "$\\ell=1$: $L^2=\\ell(\\ell+1)\\hbar^2=2\\hbar^2$ (not $\\hbar^2$); $m=0$: $L_z=0$. Zero $L_z$ does not mean zero angular momentum.",
-"t": "Quiz 1 · Q6″ — $Y_{\\ell m}$ picture (iii): two lobes · $L_z$ and $L^2$",
-"s": "The figures show $Y_{\\ell m}(\\theta,\\varphi)$ for $\\ell\\le2$ as surfaces of $|Y_{\\ell m}|$, coloured by the complex phase.",
-"src": "qz1-q6c-ylm-two-lobes#1"
+"t": "Quiz 1 · Q6″ — $Y_{\\ell m}$ picture (iii) · $L_z$ and $L^2$",
+"s": "The figure shows $Y_{\\ell m}(\\theta,\\varphi)$ with $\\ell\\le2$ as surfaces: distance from the origin $=\\abs{Y_{\\ell m}}$, colour $=$ complex phase.",
+"src": "qz1-q6c-ylm-two-lobes#1",
+"fig": [
+{
+"f": "quiz_ylm_four.webp",
+"w": 752,
+"h": 684
+}
+]
 },
 {
 "id": "L03-054",
@@ -3396,9 +4236,16 @@ window.QUESTIONS = [
 ],
 "answer": 3,
 "why": "Parity is $(-1)^\\ell$, independent of $m$. $|Y|^2$ is always symmetric, but the sign of $Y$ is flipped by inversion for odd $\\ell$.",
-"t": "Quiz 1 · Q6″ — $Y_{\\ell m}$ picture (iii): two lobes · Parity",
-"s": "The figures show $Y_{\\ell m}(\\theta,\\varphi)$ for $\\ell\\le2$ as surfaces of $|Y_{\\ell m}|$, coloured by the complex phase.",
-"src": "qz1-q6c-ylm-two-lobes#2"
+"t": "Quiz 1 · Q6″ — $Y_{\\ell m}$ picture (iii) · Parity",
+"s": "The figure shows $Y_{\\ell m}(\\theta,\\varphi)$ with $\\ell\\le2$ as surfaces: distance from the origin $=\\abs{Y_{\\ell m}}$, colour $=$ complex phase.",
+"src": "qz1-q6c-ylm-two-lobes#2",
+"fig": [
+{
+"f": "quiz_ylm_four.webp",
+"w": 752,
+"h": 684
+}
+]
 },
 {
 "id": "L03-055",
@@ -3415,9 +4262,16 @@ window.QUESTIONS = [
 ],
 "answer": 2,
 "why": "$Y_{1,\\pm1}\\propto\\mp(x\\pm\\ii y)/r$: the sum/difference gives $x/r$ or $y/r$, a real $p_x$ or $p_y$ orbital. It is still $\\ell=1$, has $\\ev{L_z}=\\frac{\\hbar}{2}(1-1)=0$, but is not an $L_z$ eigenstate.",
-"t": "Quiz 1 · Q6″ — $Y_{\\ell m}$ picture (iii): two lobes · Superposing $m=\\pm1$",
-"s": "The figures show $Y_{\\ell m}(\\theta,\\varphi)$ for $\\ell\\le2$ as surfaces of $|Y_{\\ell m}|$, coloured by the complex phase.",
-"src": "qz1-q6c-ylm-two-lobes#3"
+"t": "Quiz 1 · Q6″ — $Y_{\\ell m}$ picture (iii) · Superposing $m=\\pm1$",
+"s": "The figure shows $Y_{\\ell m}(\\theta,\\varphi)$ with $\\ell\\le2$ as surfaces: distance from the origin $=\\abs{Y_{\\ell m}}$, colour $=$ complex phase.",
+"src": "qz1-q6c-ylm-two-lobes#3",
+"fig": [
+{
+"f": "quiz_ylm_four.webp",
+"w": 752,
+"h": 684
+}
+]
 },
 {
 "id": "L03-056",
@@ -3665,6 +4519,110 @@ window.QUESTIONS = [
 "t": "Silver atoms — Stern–Gerlach interferometer and sequential SG · Sequential SG: value at $60^\\circ$",
 "s": "A beam of Ag atoms ($5s\\,{}^2S_{1/2}$, $g=2$, nuclear spin ignored) is prepared in $\\ket{+x}=(\\ket\\uparrow+\\ket\\downarrow)/\\sqrt2$.\nAn SG magnet along $z$ spatially separates $\\ket\\uparrow$, $\\ket\\downarrow$; the beams are then recombined. In between, the atoms spend $t=0.9\\,\\mu$s in a homogeneous field\n$B=10\\,\\mu$T along $z$ (Larmor frequency $\\omega_L=g\\mu_BB/\\hbar$ with $\\omega_L/2\\pi\\approx28$ GHz/T $\\times B\\approx0.28$ MHz). A final SG along $x$ analyses the output.",
 "src": "pe-exam-sg-interferometer#8"
+},
+{
+"id": "L03-069",
+"lec": "L03",
+"type": "concept",
+"level": 2,
+"q": "Which cut has $m=0$?",
+"choices": [
+"Cut 1",
+"Cut 2",
+"Cut 3",
+"Cut 4",
+"Cuts 1 and 4"
+],
+"answer": 1,
+"why": "Only $m=0$ is non-zero on the $z$ axis, since $Y_{\\ell m}\\propto\\sin^{|m|}\\theta$: cut 2.",
+"t": "Polar cuts of $|Y_{3m}|^2$ · Find $m=0$",
+"s": "The figure shows polar plots of $|Y_{3m}|^2$ in a plane containing the $z$ axis (distance from the origin $=$ value), for $|m|=0,1,2,3$ in some order.",
+"src": "fig-ylm-polar#0",
+"fig": [
+{
+"f": "quiz_polar_cuts.svg",
+"w": 359,
+"h": 374
+}
+]
+},
+{
+"id": "L03-070",
+"lec": "L03",
+"type": "concept",
+"level": 2,
+"q": "Which cut has $|m|=\\ell=3$?",
+"choices": [
+"Cut 1",
+"Cut 2",
+"Cut 4",
+"Cut 3",
+"Cuts 2 and 3"
+],
+"answer": 3,
+"why": "$|Y_{33}|^2\\propto\\sin^6\\theta$: no nodal cone, concentrated at the equator (cut 3).",
+"t": "Polar cuts of $|Y_{3m}|^2$ · Find $|m|=3$",
+"s": "The figure shows polar plots of $|Y_{3m}|^2$ in a plane containing the $z$ axis (distance from the origin $=$ value), for $|m|=0,1,2,3$ in some order.",
+"src": "fig-ylm-polar#1",
+"fig": [
+{
+"f": "quiz_polar_cuts.svg",
+"w": 359,
+"h": 374
+}
+]
+},
+{
+"id": "L03-071",
+"lec": "L03",
+"type": "concept",
+"level": 2,
+"q": "What is $|m|$ in cut 1?",
+"choices": [
+"$2$",
+"$1$",
+"$0$",
+"$3$",
+"$4$"
+],
+"answer": 0,
+"why": "Cut 1 vanishes on the axis ($m\\ne0$) and in the equatorial plane only: one nodal cone, $\\ell-|m|=1$, so $|m|=2$.",
+"t": "Polar cuts of $|Y_{3m}|^2$ · Count the cones",
+"s": "The figure shows polar plots of $|Y_{3m}|^2$ in a plane containing the $z$ axis (distance from the origin $=$ value), for $|m|=0,1,2,3$ in some order.",
+"src": "fig-ylm-polar#2",
+"fig": [
+{
+"f": "quiz_polar_cuts.svg",
+"w": 359,
+"h": 374
+}
+]
+},
+{
+"id": "L03-072",
+"lec": "L03",
+"type": "concept",
+"level": 2,
+"q": "What is $\\ev{L_z^2}$ in the state of cut 4, in units of $\\hbar^2$?",
+"choices": [
+"$0$",
+"$1$",
+"$4$",
+"$9$",
+"$12$"
+],
+"answer": 1,
+"why": "Cut 4 vanishes on the axis and on two cones (it has a lobe at the equator): $\\ell-|m|=2$, so $|m|=1$ and $\\ev{L_z^2}=\\hbar^2$. $12$ is $L^2$.",
+"t": "Polar cuts of $|Y_{3m}|^2$ · Angular momentum component",
+"s": "The figure shows polar plots of $|Y_{3m}|^2$ in a plane containing the $z$ axis (distance from the origin $=$ value), for $|m|=0,1,2,3$ in some order.",
+"src": "fig-ylm-polar#3",
+"fig": [
+{
+"f": "quiz_polar_cuts.svg",
+"w": 359,
+"h": 374
+}
+]
 },
 {
 "id": "L04-001",
@@ -4788,6 +5746,214 @@ window.QUESTIONS = [
 "src": "pe-cg-j1-half#5"
 },
 {
+"id": "L04-060",
+"lec": "L04",
+"type": "concept",
+"level": 2,
+"q": "Which fraction of all incoming atoms reaches detector D1?",
+"choices": [
+"$1/2$",
+"$1/4$",
+"$1/8$",
+"$1/16$",
+"$0$"
+],
+"answer": 2,
+"why": "Each of the three magnets passes one half: $1/8$. The last one also splits 50:50, because the $x$ measurement erased the $z$ information.",
+"t": "Sequential Stern–Gerlach magnets · Fraction at D1",
+"s": "Unpolarised spin-$\\frac12$ atoms pass a chain of Stern–Gerlach magnets. $\\mathrm{SG}_u$ separates the spin components $\\pm\\hbar/2$ along $u$; black bars block a beam.",
+"src": "fig-stern-gerlach#0",
+"fig": [
+{
+"f": "quiz_sg_chain_block.svg",
+"w": 365,
+"h": 202
+}
+]
+},
+{
+"id": "L04-061",
+"lec": "L04",
+"type": "concept",
+"level": 2,
+"q": "Of the atoms entering the last magnet, which fraction reaches D2?",
+"choices": [
+"$0$",
+"$1/4$",
+"$1/3$",
+"$1/2$",
+"$1$"
+],
+"answer": 3,
+"why": "$|{+}x\\rangle=(\\ket\\uparrow+\\ket\\downarrow)/\\sqrt2$, so half are found spin-down although the first magnet had removed all of them. $0$ is the classical expectation.",
+"t": "Sequential Stern–Gerlach magnets · The blocked output returns",
+"s": "Unpolarised spin-$\\frac12$ atoms pass a chain of Stern–Gerlach magnets. $\\mathrm{SG}_u$ separates the spin components $\\pm\\hbar/2$ along $u$; black bars block a beam.",
+"src": "fig-stern-gerlach#1",
+"fig": [
+{
+"f": "quiz_sg_chain_block.svg",
+"w": 365,
+"h": 202
+}
+]
+},
+{
+"id": "L04-062",
+"lec": "L04",
+"type": "concept",
+"level": 2,
+"q": "Now which fraction of the atoms entering the middle magnet reaches D1?",
+"choices": [
+"$1$",
+"$1/2$",
+"$1/4$",
+"$0$",
+"$3/4$"
+],
+"answer": 0,
+"why": "Without a measurement the two paths add coherently back to $\\ket\\uparrow$: all reach D1. $1/2$ would apply if the path had been recorded.",
+"t": "Sequential Stern–Gerlach magnets · Recombined paths",
+"s": "Unpolarised spin-$\\frac12$ atoms pass a chain of Stern–Gerlach magnets. $\\mathrm{SG}_u$ separates the spin components $\\pm\\hbar/2$ along $u$; black bars block a beam.",
+"src": "fig-stern-gerlach#2",
+"fig": [
+{
+"f": "quiz_sg_chain_open.svg",
+"w": 365,
+"h": 202
+}
+]
+},
+{
+"id": "L04-063",
+"lec": "L04",
+"type": "concept",
+"level": 2,
+"q": "The axis $n$ makes $60°$ with $z$. Of the atoms entering $\\mathrm{SG}_n$, which fraction reaches D1?",
+"choices": [
+"$1/4$",
+"$1/2$",
+"$3/4$",
+"$9/16$",
+"$3/16$"
+],
+"answer": 3,
+"why": "Each projection between $\\ket\\uparrow$ and $\\ket{+n}$ has probability $\\cos^2 30°=3/4$, and there are two: $9/16$. $3/4$ counts only the first one.",
+"t": "Sequential Stern–Gerlach magnets · Tilted magnet",
+"s": "Unpolarised spin-$\\frac12$ atoms pass a chain of Stern–Gerlach magnets. $\\mathrm{SG}_u$ separates the spin components $\\pm\\hbar/2$ along $u$; black bars block a beam.",
+"src": "fig-stern-gerlach#3",
+"fig": [
+{
+"f": "quiz_sg_chain_angle.svg",
+"w": 365,
+"h": 202
+}
+]
+},
+{
+"id": "L04-064",
+"lec": "L04",
+"type": "concept",
+"level": 2,
+"q": "Which pair $(j_1,j_2)$ produces this diagram?",
+"choices": [
+"$(2,\\frac12)$",
+"$(\\frac32,1)$",
+"$(\\frac52,0)$",
+"$(1,1)$",
+"$(2,1)$"
+],
+"answer": 1,
+"why": "The multiplets are $J=\\frac52,\\frac32,\\frac12$, i.e. $j_1+j_2=\\frac52$ and $|j_1-j_2|=\\frac12$. $(2,\\frac12)$ gives only two multiplets.",
+"t": "Read a multiplet diagram · Which momenta",
+"s": "Two angular momenta $j_1$ and $j_2$ are coupled. The figure shows all resulting states $\\ket{J,M}$, one bar each, grouped by $J$.",
+"src": "fig-coupling-multiplets#0",
+"fig": [
+{
+"f": "quiz_multiplets.svg",
+"w": 338,
+"h": 252
+}
+]
+},
+{
+"id": "L04-065",
+"lec": "L04",
+"type": "concept",
+"level": 2,
+"q": "How many states does the coupled system have?",
+"choices": [
+"$6$",
+"$9$",
+"$18$",
+"$15$",
+"$12$"
+],
+"answer": 4,
+"why": "$6+4+2=12=(2j_1+1)(2j_2+1)=4\\cdot3$.",
+"t": "Read a multiplet diagram · Dimension",
+"s": "Two angular momenta $j_1$ and $j_2$ are coupled. The figure shows all resulting states $\\ket{J,M}$, one bar each, grouped by $J$.",
+"src": "fig-coupling-multiplets#1",
+"fig": [
+{
+"f": "quiz_multiplets.svg",
+"w": 338,
+"h": 252
+}
+]
+},
+{
+"id": "L04-066",
+"lec": "L04",
+"type": "concept",
+"level": 2,
+"q": "How many product states $\\ket{m_1,m_2}$ have $m_1+m_2=+\\frac32$?",
+"choices": [
+"$1$",
+"$2$",
+"$3$",
+"$4$",
+"$6$"
+],
+"answer": 1,
+"why": "Count the bars in the row $M=\\frac32$: two ($J_1$ and $J_2$). The basis change keeps the number of states at each $M$.",
+"t": "Read a multiplet diagram · Product states at fixed M",
+"s": "Two angular momenta $j_1$ and $j_2$ are coupled. The figure shows all resulting states $\\ket{J,M}$, one bar each, grouped by $J$.",
+"src": "fig-coupling-multiplets#2",
+"fig": [
+{
+"f": "quiz_multiplets.svg",
+"w": 338,
+"h": 252
+}
+]
+},
+{
+"id": "L04-067",
+"lec": "L04",
+"type": "concept",
+"level": 2,
+"q": "Which of the states shown is a single product state?",
+"choices": [
+"Every state of multiplet $J_1$",
+"The two states of $J_3$",
+"Only $M=\\pm\\frac52$ of $J_1$",
+"All states with $M=\\pm\\frac32$",
+"No state at all"
+],
+"answer": 2,
+"why": "Only for $M=\\pm\\frac52$ does a single product state exist (one bar in the row), the stretched states. All other rows mix several products.",
+"t": "Read a multiplet diagram · Pure product states",
+"s": "Two angular momenta $j_1$ and $j_2$ are coupled. The figure shows all resulting states $\\ket{J,M}$, one bar each, grouped by $J$.",
+"src": "fig-coupling-multiplets#3",
+"fig": [
+{
+"f": "quiz_multiplets.svg",
+"w": 338,
+"h": 252
+}
+]
+},
+{
 "id": "L05-001",
 "lec": "L05",
 "type": "calc",
@@ -5286,19 +6452,26 @@ window.QUESTIONS = [
 "lec": "L05",
 "type": "calc",
 "level": 1,
-"q": "The rotation axis $\\hat n$ is the unit vector along …",
+"q": "Which arrow is the rotation axis $\\hat n$?",
 "choices": [
-"$(\\Delta,0,\\Omega)$",
-"$(0,\\Omega,\\Delta)$",
-"$(\\Omega,\\Delta,0)$",
-"$(\\Omega,0,\\Delta)$",
-"$(\\Omega,0,-\\Delta)$"
+"Arrow 1",
+"Arrow 2",
+"Arrow 3",
+"Arrow 4",
+"Arrow 5"
 ],
-"answer": 3,
-"why": "$H=\\frac\\hbar2\\vb\\Omega_{\\rm vec}\\cdot\\vb\\sigma$ with $\\vb\\Omega_{\\rm vec}=(\\Omega,0,\\Delta)$; the $\\sigma_z$ coefficient is the $z$ component. (A) swaps the roles; (B) and (C) put a component on $y$; (E) has the wrong sign.",
+"answer": 1,
+"why": "$H=\\frac\\hbar2\\vb\\Omega_{\\rm vec}\\cdot\\vb\\sigma$ with $\\vb\\Omega_{\\rm vec}=(\\Omega,0,\\Delta)$ and $\\Delta=\\sqrt3\\,\\Omega$: arrow 2, $30°$ from $z$ towards $x$. Arrow 1 swaps $\\Omega$ and $\\Delta$, arrow 3 has the wrong sign of $\\Omega$, arrow 4 is $\\Delta=\\Omega$, arrow 5 has the wrong sign of $\\Delta$.",
 "t": "Read the rotation axis off the Hamiltonian · Name the axis",
 "s": "$H=\\frac\\hbar2(\\Omega\\sigma_x+\\Delta\\sigma_z)$ with real $\\Omega$ and $\\Delta=\\sqrt3\\,\\Omega$. The qubit starts in $\\ket0$\n(north pole). Sketch questions are answered by the axis and the cone, so find those numbers first.",
-"src": "tl-axis-from-h#0"
+"src": "tl-axis-from-h#0",
+"fig": [
+{
+"f": "quiz_axis_arrows.svg",
+"w": 234,
+"h": 239
+}
+]
 },
 {
 "id": "L05-028",
@@ -5381,19 +6554,26 @@ window.QUESTIONS = [
 "lec": "L05",
 "type": "concept",
 "level": 1,
-"q": "Which state is reached after half a period?",
+"q": "Which marked point is reached after half a period?",
 "choices": [
-"$\\ket0$",
-"$\\ket-$",
-"$\\ket{+\\ii}$",
-"$\\ket1$ (it does not move)",
-"$\\ket+$"
+"Point 1",
+"Point 2",
+"Point 3",
+"Point 4 (the state does not move)",
+"Point 5"
 ],
 "answer": 4,
-"why": "A $\\pi$ rotation about the bisector of $\\hat x$ and $-\\hat z$ maps $-\\hat z$ to $+\\hat x$, i.e. $\\ket1\\to\\ket+$ (up to a phase). (A) is the answer for a resonant $\\pi$ pulse about $x$; (B) is the opposite point on the equator; (C) lies off the plane.",
+"why": "A $\\pi$ rotation about the bisector of $\\hat x$ and $-\\hat z$ maps $-\\hat z$ to $+\\hat x$: point 5, $\\ket1\\to\\ket+$ (up to a phase). Point 1 is the result of a resonant $\\pi$ pulse; point 2 is the opposite equator point; point 3 lies off the plane.",
 "t": "Sketch a detuned pulse step by step · Locate the far point",
 "s": "Sketch the Bloch-sphere trajectory of $\\ket1$ (south pole) under $H=\\frac\\hbar2(\\Omega\\sigma_x-\\Omega\\sigma_z)$, i.e. $\\Delta=-\\Omega$.",
-"src": "tl-trajectory-order#1"
+"src": "tl-trajectory-order#1",
+"fig": [
+{
+"f": "quiz_bloch_points.svg",
+"w": 232,
+"h": 221
+}
+]
 },
 {
 "id": "L05-033",
@@ -5628,19 +6808,26 @@ window.QUESTIONS = [
 "lec": "L05",
 "type": "exam",
 "level": 3,
-"q": "Which description of $E_\\pm(B_z)$ and of the two sweep paths is correct?",
+"q": "Which sketch shows $E_\\pm(B_z)$ and the two sweep paths correctly?",
 "choices": [
-"Two crossing straight lines $\\pm\\mu_BB_z$; a slow sweep jumps to the other line",
-"Hyperbolas $E_\\pm=\\pm\\mu_B\\sqrt{B_x^2+B_z^2}$ with gap $\\mu_BB_x$; a slow sweep follows the straight line",
-"Parabolas around $B_z=0$; the gap grows with $\\abs{B_z}$",
-"Hyperbolas $E_\\pm=\\pm\\mu_B\\sqrt{B_x^2+B_z^2}$ with gap $2\\mu_BB_x$; slow follows the hyperbola, fast follows the straight diabatic line",
-"Hyperbolas with gap $2\\mu_BB_x$; slow follows the straight line, fast follows the hyperbola"
+"Sketch 1",
+"Sketch 2",
+"Sketch 3",
+"Sketch 4",
+"Sketch 5"
 ],
-"answer": 3,
-"why": "Asymptotes $\\pm\\mu_BB_z$, gap $2\\mu_BB_x$ at $B_z=0$. Slow (adiabatic) sweep stays on the lower hyperbola; fast sweep passes straight through along the diabatic line. (A) is the uncoupled picture; (B) has the wrong gap; (E) swaps slow and fast.",
+"answer": 4,
+"why": "Sketch 5: hyperbolas $E_\\pm=\\pm\\mu_B\\sqrt{B_x^2+B_z^2}$ with gap $2\\mu_BB_x$; the slow sweep stays on the lower branch, the fast one passes straight along the diabatic line. 1 ignores the coupling, 2 has half the gap, 3 has parabolas instead of hyperbolas with linear asymptotes, 4 swaps slow and fast.",
 "t": "Adiabatic rapid passage of an electron spin · Which sketch is correct?",
 "s": "An electron spin ($g=2$) sits in a field $\\vb B=B_x\\hat x+B_z(t)\\hat z$ with constant $B_x=10$ mG;\n$B_z$ is swept linearly from $-1$ G to $+1$ G at the rate $\\dot B_z=1$ G/ms. Initially the spin is in the ground state of the field\n$B_z=-1$ G. Hamiltonian: $H=\\mu_B\\,\\vb B\\cdot\\vb\\sigma$. Use $2\\mu_B/h\\approx2.8$ MHz/G and $\\pi^2\\approx10$.",
-"src": "tl-exam-spin-arp#4"
+"src": "tl-exam-spin-arp#4",
+"fig": [
+{
+"f": "quiz_spin_sweep.svg",
+"w": 339,
+"h": 435
+}
+]
 },
 {
 "id": "L05-046",
@@ -6475,8 +7662,15 @@ window.QUESTIONS = [
 "answer": 4,
 "why": "$H=\\frac\\hbar2\\Omega\\sigma_x$ generates a rotation about $x$ with angular frequency $\\Omega$: the vector goes pole → equator → other pole. Rotation about $z$ is the pure detuning term; $\\arcsin(\\Omega_{\\rm eff}/\\Omega)$ is $>1$ and meaningless.",
 "t": "Quiz 1 · Q9 — Bloch-sphere motion · Motion at $\\Delta=0$",
-"s": "A two-level atom ($\\ket g,\\ket e$) with $H=\\frac\\hbar2\\begin{pmatrix}\\Delta&\\Omega\\\\\\Omega&-\\Delta\\end{pmatrix}$, $\\Omega\\in\\mathbb R$, $\\Omega_{\\rm eff}=\\sqrt{\\Omega^2+\\Delta^2}$, starting in $\\ket g$ at $t=0$. Bloch convention: $\\ket g$ at the north pole.",
-"src": "qz1-q9-bloch-resonance#0"
+"s": "A two-level atom ($\\ket g,\\ket e$) with $H=\\frac\\hbar2\\begin{pmatrix}\\Delta&\\Omega\\\\\\Omega^*&-\\Delta\\end{pmatrix}$, $\\Omega\\in\\mathbb R$, $\\Omega_{\\rm eff}=\\sqrt{\\Omega^2+\\Delta^2}$, starting in $\\ket g$ at $t=0$. The figure defines the Bloch sphere.",
+"src": "qz1-q9-bloch-resonance#0",
+"fig": [
+{
+"f": "quiz_bloch_axes.svg",
+"w": 232,
+"h": 221
+}
+]
 },
 {
 "id": "L05-090",
@@ -6494,8 +7688,15 @@ window.QUESTIONS = [
 "answer": 0,
 "why": "The rotation vector is $(\\Omega,0,\\Delta)$, magnitude $\\Omega_{\\rm eff}$. For $\\Delta\\gg\\Omega$ it nearly points along $z$, so the vector from the north pole only wobbles slightly: small $P_e$.",
 "t": "Quiz 1 · Q9 — Bloch-sphere motion · Large detuning",
-"s": "A two-level atom ($\\ket g,\\ket e$) with $H=\\frac\\hbar2\\begin{pmatrix}\\Delta&\\Omega\\\\\\Omega&-\\Delta\\end{pmatrix}$, $\\Omega\\in\\mathbb R$, $\\Omega_{\\rm eff}=\\sqrt{\\Omega^2+\\Delta^2}$, starting in $\\ket g$ at $t=0$. Bloch convention: $\\ket g$ at the north pole.",
-"src": "qz1-q9-bloch-resonance#1"
+"s": "A two-level atom ($\\ket g,\\ket e$) with $H=\\frac\\hbar2\\begin{pmatrix}\\Delta&\\Omega\\\\\\Omega^*&-\\Delta\\end{pmatrix}$, $\\Omega\\in\\mathbb R$, $\\Omega_{\\rm eff}=\\sqrt{\\Omega^2+\\Delta^2}$, starting in $\\ket g$ at $t=0$. The figure defines the Bloch sphere.",
+"src": "qz1-q9-bloch-resonance#1",
+"fig": [
+{
+"f": "quiz_bloch_axes.svg",
+"w": 232,
+"h": 221
+}
+]
 },
 {
 "id": "L05-091",
@@ -6513,8 +7714,15 @@ window.QUESTIONS = [
 "answer": 2,
 "why": "$H=\\frac\\hbar2(\\mathrm{Re}\\,\\Omega\\,\\sigma_x-\\mathrm{Im}\\,\\Omega\\,\\sigma_y)$: the phase of the coupling sets the azimuth of the rotation axis in the $xy$ plane; the Rabi frequency is unchanged. A phase $\\pi/2$ rotates the axis from $x$ to $\\mp y$.",
 "t": "Quiz 1 · Q9 — Bloch-sphere motion · Imaginary coupling",
-"s": "A two-level atom ($\\ket g,\\ket e$) with $H=\\frac\\hbar2\\begin{pmatrix}\\Delta&\\Omega\\\\\\Omega&-\\Delta\\end{pmatrix}$, $\\Omega\\in\\mathbb R$, $\\Omega_{\\rm eff}=\\sqrt{\\Omega^2+\\Delta^2}$, starting in $\\ket g$ at $t=0$. Bloch convention: $\\ket g$ at the north pole.",
-"src": "qz1-q9-bloch-resonance#2"
+"s": "A two-level atom ($\\ket g,\\ket e$) with $H=\\frac\\hbar2\\begin{pmatrix}\\Delta&\\Omega\\\\\\Omega^*&-\\Delta\\end{pmatrix}$, $\\Omega\\in\\mathbb R$, $\\Omega_{\\rm eff}=\\sqrt{\\Omega^2+\\Delta^2}$, starting in $\\ket g$ at $t=0$. The figure defines the Bloch sphere.",
+"src": "qz1-q9-bloch-resonance#2",
+"fig": [
+{
+"f": "quiz_bloch_axes.svg",
+"w": 232,
+"h": 221
+}
+]
 },
 {
 "id": "L05-092",
@@ -6532,8 +7740,15 @@ window.QUESTIONS = [
 "answer": 0,
 "why": "A rotation by $\\pi/2$ about $x$ takes the north pole to the equator ($P_e=\\sin^2(\\pi/4)=1/2$). The rotation axis itself stays fixed; the vector moves perpendicular to it.",
 "t": "Quiz 1 · Q9 — Bloch-sphere motion · After a $\\pi/2$ pulse",
-"s": "A two-level atom ($\\ket g,\\ket e$) with $H=\\frac\\hbar2\\begin{pmatrix}\\Delta&\\Omega\\\\\\Omega&-\\Delta\\end{pmatrix}$, $\\Omega\\in\\mathbb R$, $\\Omega_{\\rm eff}=\\sqrt{\\Omega^2+\\Delta^2}$, starting in $\\ket g$ at $t=0$. Bloch convention: $\\ket g$ at the north pole.",
-"src": "qz1-q9-bloch-resonance#3"
+"s": "A two-level atom ($\\ket g,\\ket e$) with $H=\\frac\\hbar2\\begin{pmatrix}\\Delta&\\Omega\\\\\\Omega^*&-\\Delta\\end{pmatrix}$, $\\Omega\\in\\mathbb R$, $\\Omega_{\\rm eff}=\\sqrt{\\Omega^2+\\Delta^2}$, starting in $\\ket g$ at $t=0$. The figure defines the Bloch sphere.",
+"src": "qz1-q9-bloch-resonance#3",
+"fig": [
+{
+"f": "quiz_bloch_axes.svg",
+"w": 232,
+"h": 221
+}
+]
 },
 {
 "id": "L05-093",
@@ -6857,6 +8072,422 @@ window.QUESTIONS = [
 "t": "Exotic and highly charged hydrogen-like atoms — scaling of energies and radii · Inverse scaling",
 "s": "Hydrogen-like systems follow from the Bohr model by replacing $m_e\\to$ reduced mass and $e^2\\to Ze^2$.\nUse $\\mathrm{Ry}\\approx13.6$ eV, $hc\\approx1240$ eV nm, $a_0\\approx5.3\\times10^4$ fm, $m_\\mu\\approx207\\,m_e$, $m_p\\approx1836\\,m_e$\n(so the $\\mu^-p$ reduced mass is $\\approx186\\,m_e$). Neglect relativistic and QED corrections.",
 "src": "pe-exam-exotic-atoms#8"
+},
+{
+"id": "L05-110",
+"lec": "L05",
+"type": "concept",
+"level": 2,
+"q": "What is $\\Omega/2\\pi$?",
+"choices": [
+"$0.5$ MHz",
+"$1$ MHz",
+"$2$ MHz",
+"$3.14$ MHz",
+"$4$ MHz"
+],
+"answer": 1,
+"why": "The curve reaching $P_e=1$ is resonant; its period $2\\pi/\\Omega$ is $1$ µs, so $\\Omega/2\\pi=1$ MHz. $2$ MHz takes the time of the first maximum as the period.",
+"t": "Read Rabi oscillations · Rabi frequency",
+"s": "A two-level atom starts in $\\ket g$ and is driven with the same Rabi frequency $\\Omega$ at three different detunings $\\Delta$. The figure shows $P_e(t)$.",
+"src": "fig-rabi-traces#0",
+"fig": [
+{
+"f": "quiz_rabi_traces.svg",
+"w": 338,
+"h": 233
+}
+]
+},
+{
+"id": "L05-111",
+"lec": "L05",
+"type": "concept",
+"level": 2,
+"q": "What is $|\\Delta|/\\Omega$ for curve 1?",
+"choices": [
+"$1/4$",
+"$1$",
+"$\\sqrt3$",
+"$2$",
+"$3$"
+],
+"answer": 2,
+"why": "Amplitude $\\Omega^2/(\\Omega^2+\\Delta^2)=1/4$ gives $\\Delta^2=3\\Omega^2$; check: the period is halved. $3$ forgets the square root.",
+"t": "Read Rabi oscillations · Detuning from amplitude",
+"s": "A two-level atom starts in $\\ket g$ and is driven with the same Rabi frequency $\\Omega$ at three different detunings $\\Delta$. The figure shows $P_e(t)$.",
+"src": "fig-rabi-traces#1",
+"fig": [
+{
+"f": "quiz_rabi_traces.svg",
+"w": 338,
+"h": 233
+}
+]
+},
+{
+"id": "L05-112",
+"lec": "L05",
+"type": "concept",
+"level": 2,
+"q": "What is $|\\Delta|/2\\pi$ for curve 3?",
+"choices": [
+"$0.5$ MHz",
+"$0.25$ MHz",
+"$1.41$ MHz",
+"$2$ MHz",
+"$1$ MHz"
+],
+"answer": 4,
+"why": "Amplitude $1/2$ means $|\\Delta|=\\Omega$, hence $1$ MHz. $1.41$ MHz is the oscillation frequency $\\Omega_{\\rm eff}/2\\pi$.",
+"t": "Read Rabi oscillations · Second detuning",
+"s": "A two-level atom starts in $\\ket g$ and is driven with the same Rabi frequency $\\Omega$ at three different detunings $\\Delta$. The figure shows $P_e(t)$.",
+"src": "fig-rabi-traces#2",
+"fig": [
+{
+"f": "quiz_rabi_traces.svg",
+"w": 338,
+"h": 233
+}
+]
+},
+{
+"id": "L05-113",
+"lec": "L05",
+"type": "concept",
+"level": 2,
+"q": "For curve 3 the Rabi frequency is doubled at the same $\\Delta$. What is the new maximum of $P_e$?",
+"choices": [
+"$0.8$",
+"$0.5$",
+"$0.67$",
+"$0.9$",
+"$1$"
+],
+"answer": 0,
+"why": "$\\Omega^2/(\\Omega^2+\\Delta^2)=4/(4+1)=0.8$: power broadening. Full transfer needs $\\Delta=0$.",
+"t": "Read Rabi oscillations · Change the power",
+"s": "A two-level atom starts in $\\ket g$ and is driven with the same Rabi frequency $\\Omega$ at three different detunings $\\Delta$. The figure shows $P_e(t)$.",
+"src": "fig-rabi-traces#3",
+"fig": [
+{
+"f": "quiz_rabi_traces.svg",
+"w": 338,
+"h": 233
+}
+]
+},
+{
+"id": "L05-114",
+"lec": "L05",
+"type": "concept",
+"level": 2,
+"q": "What is $\\Omega/2\\pi$?",
+"choices": [
+"$0.5$ MHz",
+"$1$ MHz",
+"$4$ MHz",
+"$2$ MHz",
+"$8$ MHz"
+],
+"answer": 3,
+"why": "The minimal gap, at $\\Delta=0$, equals $\\hbar\\Omega$: from $-1$ to $+1$ MHz, i.e. $2$ MHz. $1$ MHz is the shift of one level only.",
+"t": "Read an avoided crossing · Coupling strength",
+"s": "Two coupled states $\\ket a,\\ket b$: $H=\\frac\\hbar2(\\Delta\\sigma_z+\\Omega\\sigma_x)$. The figure shows the eigenenergies (solid) and the uncoupled energies (dashed).",
+"src": "fig-avoided-crossing#0",
+"fig": [
+{
+"f": "quiz_avoided_crossing.svg",
+"w": 338,
+"h": 271
+}
+]
+},
+{
+"id": "L05-115",
+"lec": "L05",
+"type": "concept",
+"level": 2,
+"q": "Far to the left ($\\Delta\\ll-\\Omega$), which state is the upper branch $E_+$ close to?",
+"choices": [
+"$\\ket b$",
+"$(\\ket a+\\ket b)/\\sqrt2$",
+"$\\ket a$",
+"$(\\ket a-\\ket b)/\\sqrt2$",
+"It depends on the sign of $\\Omega$"
+],
+"answer": 0,
+"why": "Follow the dashed lines: the one labelled $\\ket a$ rises to the right, so on the left it is below and $E_+$ is $\\ket b$. Equal superpositions occur only near $\\Delta=0$.",
+"t": "Read an avoided crossing · Character of a branch",
+"s": "Two coupled states $\\ket a,\\ket b$: $H=\\frac\\hbar2(\\Delta\\sigma_z+\\Omega\\sigma_x)$. The figure shows the eigenenergies (solid) and the uncoupled energies (dashed).",
+"src": "fig-avoided-crossing#1",
+"fig": [
+{
+"f": "quiz_avoided_crossing.svg",
+"w": 338,
+"h": 271
+}
+]
+},
+{
+"id": "L05-116",
+"lec": "L05",
+"type": "concept",
+"level": 2,
+"q": "The system starts in $\\ket b$ at $\\Delta/2\\pi=-8$ MHz and $\\Delta$ is swept slowly to $+8$ MHz. Where does it end?",
+"choices": [
+"Close to $\\ket a$",
+"Close to $\\ket b$",
+"In an equal superposition",
+"On the lower branch",
+"Oscillating between $\\ket a$ and $\\ket b$"
+],
+"answer": 0,
+"why": "Adiabatic following keeps it on $E_+$, which turns from $\\ket b$ into $\\ket a$. A fast (diabatic) sweep would follow the dashed line and stay $\\ket b$.",
+"t": "Read an avoided crossing · Slow sweep",
+"s": "Two coupled states $\\ket a,\\ket b$: $H=\\frac\\hbar2(\\Delta\\sigma_z+\\Omega\\sigma_x)$. The figure shows the eigenenergies (solid) and the uncoupled energies (dashed).",
+"src": "fig-avoided-crossing#2",
+"fig": [
+{
+"f": "quiz_avoided_crossing.svg",
+"w": 338,
+"h": 271
+}
+]
+},
+{
+"id": "L05-117",
+"lec": "L05",
+"type": "concept",
+"level": 2,
+"q": "With $\\Delta=0$ and the system in $\\ket b$, after what time is it first completely in $\\ket a$?",
+"choices": [
+"$0.125$ µs",
+"$0.5$ µs",
+"$1$ µs",
+"$0.25$ µs",
+"$2$ µs"
+],
+"answer": 3,
+"why": "The population oscillates at the gap frequency $2$ MHz, period $0.5$ µs; full transfer after half a period.",
+"t": "Read an avoided crossing · Sudden switch",
+"s": "Two coupled states $\\ket a,\\ket b$: $H=\\frac\\hbar2(\\Delta\\sigma_z+\\Omega\\sigma_x)$. The figure shows the eigenenergies (solid) and the uncoupled energies (dashed).",
+"src": "fig-avoided-crossing#3",
+"fig": [
+{
+"f": "quiz_avoided_crossing.svg",
+"w": 338,
+"h": 271
+}
+]
+},
+{
+"id": "L05-118",
+"lec": "L05",
+"type": "concept",
+"level": 2,
+"q": "Which path is a resonant pulse with real positive $\\Omega$?",
+"choices": [
+"Path 1",
+"Path 2",
+"Path 3",
+"Path 4",
+"Paths 2 and 4"
+],
+"answer": 3,
+"why": "Real $\\Omega$, $\\Delta=0$: rotation about $x$, a meridian in the $y$–$z$ plane heading to $-y$, path 4. Path 2 is also a meridian but in the $x$–$z$ plane.",
+"t": "Identify pulses on the Bloch sphere · Resonant real coupling",
+"s": "Four pulses start in $\\ket g$, with $H=\\frac\\hbar2\\begin{pmatrix}\\Delta&\\Omega\\\\\\Omega^*&-\\Delta\\end{pmatrix}$. The figure shows the paths of the Bloch vector; arrows give the direction.",
+"src": "fig-bloch-paths#0",
+"fig": [
+{
+"f": "quiz_bloch_paths.svg",
+"w": 280,
+"h": 267
+}
+]
+},
+{
+"id": "L05-119",
+"lec": "L05",
+"type": "concept",
+"level": 2,
+"q": "Which path belongs to $\\Delta=\\Omega>0$?",
+"choices": [
+"Path 1",
+"Path 2",
+"Path 3",
+"Path 4",
+"Paths 1 and 3"
+],
+"answer": 2,
+"why": "The axis $(\\hat x+\\hat z)/\\sqrt2$ is at $45°$: the cone from the north pole reaches exactly the equator at $+x$, path 3.",
+"t": "Identify pulses on the Bloch sphere · Detuning equals coupling",
+"s": "Four pulses start in $\\ket g$, with $H=\\frac\\hbar2\\begin{pmatrix}\\Delta&\\Omega\\\\\\Omega^*&-\\Delta\\end{pmatrix}$. The figure shows the paths of the Bloch vector; arrows give the direction.",
+"src": "fig-bloch-paths#1",
+"fig": [
+{
+"f": "quiz_bloch_paths.svg",
+"w": 280,
+"h": 267
+}
+]
+},
+{
+"id": "L05-120",
+"lec": "L05",
+"type": "concept",
+"level": 2,
+"q": "Which coupling produces path 2 ($\\Delta=0$, $\\Omega_0>0$)?",
+"choices": [
+"$\\Omega=\\Omega_0$",
+"$\\Omega=+\\ii\\Omega_0$",
+"$\\Omega=\\Omega_0$ with a negative pulse time",
+"$\\Omega=-\\ii\\Omega_0$",
+"$\\Omega=-\\Omega_0$"
+],
+"answer": 3,
+"why": "Path 2 starts towards $+x$: rotation about $+y$. $H=\\frac\\hbar2({\\rm Re}\\,\\Omega\\,\\sigma_x-{\\rm Im}\\,\\Omega\\,\\sigma_y)$, so $\\Omega=-\\ii\\Omega_0$. Real couplings rotate about $\\pm x$.",
+"t": "Identify pulses on the Bloch sphere · Phase of the coupling",
+"s": "Four pulses start in $\\ket g$, with $H=\\frac\\hbar2\\begin{pmatrix}\\Delta&\\Omega\\\\\\Omega^*&-\\Delta\\end{pmatrix}$. The figure shows the paths of the Bloch vector; arrows give the direction.",
+"src": "fig-bloch-paths#2",
+"fig": [
+{
+"f": "quiz_bloch_paths.svg",
+"w": 280,
+"h": 267
+}
+]
+},
+{
+"id": "L05-121",
+"lec": "L05",
+"type": "concept",
+"level": 2,
+"q": "Which path has the largest $|\\Delta|/\\Omega$?",
+"choices": [
+"Path 1",
+"Path 2",
+"Path 3",
+"Path 4",
+"All four have the same"
+],
+"answer": 0,
+"why": "A large detuning tilts the axis towards $z$, so the circle stays small around the north pole and never reaches the equator: path 1.",
+"t": "Identify pulses on the Bloch sphere · Largest detuning",
+"s": "Four pulses start in $\\ket g$, with $H=\\frac\\hbar2\\begin{pmatrix}\\Delta&\\Omega\\\\\\Omega^*&-\\Delta\\end{pmatrix}$. The figure shows the paths of the Bloch vector; arrows give the direction.",
+"src": "fig-bloch-paths#3",
+"fig": [
+{
+"f": "quiz_bloch_paths.svg",
+"w": 280,
+"h": 267
+}
+]
+},
+{
+"id": "L05-122",
+"lec": "L05",
+"type": "concept",
+"level": 2,
+"q": "Which panel is the $3d$ state?",
+"choices": [
+"Panel 1",
+"Panel 2",
+"Panel 3",
+"Panel 4",
+"Panels 3 and 4"
+],
+"answer": 1,
+"why": "Radial nodes $=n-\\ell-1=0$ for $3d$: a single hump, panel 2.",
+"t": "Read hydrogen radial densities · Find 3d",
+"s": "The figure shows the radial probability densities $r^2R_{n\\ell}^2$ of four hydrogen states.",
+"src": "fig-radial-densities#0",
+"fig": [
+{
+"f": "quiz_radial_densities.svg",
+"w": 338,
+"h": 396
+}
+]
+},
+{
+"id": "L05-123",
+"lec": "L05",
+"type": "concept",
+"level": 2,
+"q": "Which state is shown in panel 3?",
+"choices": [
+"$3p$",
+"$3s$",
+"$2s$",
+"$2p$",
+"$1s$"
+],
+"answer": 2,
+"why": "One node, so $n-\\ell=2$: $2s$ or $3p$. The small extent (outer maximum near $5a_0$) and the steeper inner peak give $2s$; $3p$ reaches out to about $12a_0$.",
+"t": "Read hydrogen radial densities · Identify by nodes and size",
+"s": "The figure shows the radial probability densities $r^2R_{n\\ell}^2$ of four hydrogen states.",
+"src": "fig-radial-densities#1",
+"fig": [
+{
+"f": "quiz_radial_densities.svg",
+"w": 338,
+"h": 396
+}
+]
+},
+{
+"id": "L05-124",
+"lec": "L05",
+"type": "concept",
+"level": 2,
+"q": "Which state is shown in panel 1?",
+"choices": [
+"$3s$",
+"$3d$",
+"$4p$",
+"$2s$",
+"$3p$"
+],
+"answer": 4,
+"why": "One radial node and the size of an $n=3$ orbital: $3p$. $3s$ has two nodes, $3d$ none, $4p$ two.",
+"t": "Read hydrogen radial densities · Identify panel 1",
+"s": "The figure shows the radial probability densities $r^2R_{n\\ell}^2$ of four hydrogen states.",
+"src": "fig-radial-densities#2",
+"fig": [
+{
+"f": "quiz_radial_densities.svg",
+"w": 338,
+"h": 396
+}
+]
+},
+{
+"id": "L05-125",
+"lec": "L05",
+"type": "concept",
+"level": 2,
+"q": "Which panel has the largest $|\\psi(0)|^2$?",
+"choices": [
+"Panel 1",
+"Panel 2",
+"Panels 3 and 4 equally",
+"Panel 4",
+"Panel 3"
+],
+"answer": 4,
+"why": "Only $s$ states are non-zero at the origin (panels 3 and 4), with $|\\psi(0)|^2\\propto1/n^3$: the $2s$ state of panel 3 wins.",
+"t": "Read hydrogen radial densities · Density at the nucleus",
+"s": "The figure shows the radial probability densities $r^2R_{n\\ell}^2$ of four hydrogen states.",
+"src": "fig-radial-densities#3",
+"fig": [
+{
+"f": "quiz_radial_densities.svg",
+"w": 338,
+"h": 396
+}
+]
 },
 {
 "id": "L06-001",
@@ -7433,19 +9064,26 @@ window.QUESTIONS = [
 "lec": "L06",
 "type": "exam",
 "level": 3,
-"q": "Which description of $V(x)$ with and without the field, and of the induced dipole, is correct?",
+"q": "Which sketch shows $V(x)$ and its levels with and without the field, together with the correct induced dipole?",
 "choices": [
-"The same parabola is shifted by $x_0=e\\mathcal E/m\\omega^2$ and down by $\\frac12m\\omega^2x_0^2$; all levels shift equally, spacing $\\hbar\\omega$ unchanged, dipole $d=ex_0=\\alpha\\mathcal E$ with $\\alpha=e^2/m\\omega^2$",
-"The parabola gets steeper, so the spacing grows",
-"The parabola is only shifted sideways; the levels are unchanged",
-"The parabola is shifted by $x_0$ and the levels shift up by $\\frac12m\\omega^2x_0^2$",
-"The parabola is shifted by $x_0/2$ and the induced dipole is zero"
+"Sketch i, with $d=ex_0$",
+"Sketch ii, with $d=0$",
+"Sketch iii, with $d=ex_0$",
+"Sketch iv, with $d=-ex_0$",
+"Sketch v, with $d=0$"
 ],
 "answer": 0,
-"why": "$\\Delta E=-\\frac12\\alpha\\mathcal E^2$ is the prototype of the quadratic Stark effect (Chapter 11). (C) forgets the downward shift; (B) changes the curvature, which a linear term does not; (D) has the wrong sign of the shift; (E) halves the displacement and kills the dipole.",
+"why": "In sketch i the parabola keeps its width, moves by $x_0$ and drops by $\\frac12m\\omega^2x_0^2$, so all levels drop equally: the prototype of the quadratic Stark effect, $d=ex_0=\\alpha\\mathcal E$ with $\\alpha=e^2/m\\omega^2$. A linear term cannot change the curvature (ii), and iii, iv, v miss the downward shift or the full displacement.",
 "t": "Trapped ion in a static field — perturbation theory meets the exact answer · Which sketch is correct?",
 "s": "A $^{40}$Ca$^+$ ion (charge $+e$, $m\\approx6.6\\times10^{-26}$ kg) is held in a harmonic trap with $\\omega/2\\pi=1$ MHz along $x$\n($\\omega\\approx6\\times10^6$ s$^{-1}$, $\\omega^2\\approx4\\times10^{13}$ s$^{-2}$). A stray static field $\\mathcal E=1$ V/m points along $x$: $W=-e\\mathcal Ex$.\nUse $e\\approx1.6\\times10^{-19}$ C and $h\\approx6.6\\times10^{-34}$ J s.",
-"src": "pt-exam-charged-oscillator#5"
+"src": "pt-exam-charged-oscillator#5",
+"fig": [
+{
+"f": "quiz_pt_shifted_parabola.svg",
+"w": 343,
+"h": 439
+}
+]
 },
 {
 "id": "L06-032",
@@ -7921,6 +9559,385 @@ window.QUESTIONS = [
 "t": "Spot the error in a first-order state correction · Level repulsion",
 "s": "Two levels $E_1=0$, $E_2=\\Delta=5$ with $V=w(\\ket1\\bra2+\\ket2\\bra1)$, $w=1$. A worked perturbation-theory solution for the lower level reads:\n\n1. $E_1^{(1)}=\\bra1V\\ket1=0$, since $V$ has no diagonal elements.\n2. $E_1^{(2)}=\\dfrac{|V_{21}|^2}{E_1-E_2}=-\\dfrac{w^2}{\\Delta}=-0.20$.\n3. $\\ket{\\psi_1^{(1)}}=\\dfrac{V_{21}}{E_2-E_1}\\ket2=+\\dfrac w\\Delta\\ket2=+0.2\\ket2$.\n4. The exact lower eigenvalue $\\frac\\Delta2-\\sqrt{\\frac{\\Delta^2}4+w^2}=-0.193$ agrees with $E_1^{(2)}$ to about 4 %.\n5. The upper level is pushed up by about $+w^2/\\Delta=+0.20$ (level repulsion).",
 "src": "pe-spot-state-correction#4"
+},
+{
+"id": "L06-057",
+"lec": "L06",
+"type": "concept",
+"level": 2,
+"q": "Which panel shows the $3p$ state?",
+"choices": [
+"Panel i",
+"Panel ii",
+"Panel iii",
+"Panel iv",
+"Both i and iv"
+],
+"answer": 0,
+"why": "$R_{n\\ell}$ has $n-\\ell-1$ radial nodes, so $3p$ has one node, and it reaches far out. Panel i: one node at $6a_0$. Panel ii also has one node but ends near $12a_0$ ($2s$); iii has none ($3d$), iv has two ($3s$).",
+"t": "Hydrogen radial densities · Find $3p$",
+"s": "Radial probability densities $r^2R_{n\\ell}^2$ of four hydrogen states (each panel on its own vertical scale).",
+"src": "fig-h-radial-states#0",
+"fig": [
+{
+"f": "quiz_h_radial_four.svg",
+"w": 343,
+"h": 439
+}
+]
+},
+{
+"id": "L06-058",
+"lec": "L06",
+"type": "concept",
+"level": 2,
+"q": "Which panel belongs to an energy level different from that of the other three?",
+"choices": [
+"Panel i",
+"Panel ii",
+"Panel iii",
+"Panel iv",
+"Panels i and iii"
+],
+"answer": 1,
+"why": "Panel ii is confined to about half the radius and has one node: $2s$, $E_2$. The others reach to about $20a_0$ and are $3p$, $3d$, $3s$, all degenerate at $E_3$. The node number alone does not fix $n$.",
+"t": "Hydrogen radial densities · Odd energy out",
+"s": "Radial probability densities $r^2R_{n\\ell}^2$ of four hydrogen states (each panel on its own vertical scale).",
+"src": "fig-h-radial-states#1",
+"fig": [
+{
+"f": "quiz_h_radial_four.svg",
+"w": 343,
+"h": 439
+}
+]
+},
+{
+"id": "L06-059",
+"lec": "L06",
+"type": "concept",
+"level": 2,
+"q": "For which of these states is the probability per volume $|\\psi(0)|^2$ non-zero?",
+"choices": [
+"None: every curve vanishes at $r=0$",
+"Only the state of panel iii",
+"The states of panels ii and iv",
+"All four states",
+"The states of panels i and ii"
+],
+"answer": 2,
+"why": "All curves vanish at $r=0$ because of the factor $r^2$ (probability per length). Only $\\ell=0$ has $R(0)\\ne0$: these are $2s$ and $3s$, seen as panels with $n-1$ nodes, rising as $r^2$. For $\\ell>0$, $R\\propto r^\\ell$.",
+"t": "Hydrogen radial densities · Density at nucleus",
+"s": "Radial probability densities $r^2R_{n\\ell}^2$ of four hydrogen states (each panel on its own vertical scale).",
+"src": "fig-h-radial-states#2",
+"fig": [
+{
+"f": "quiz_h_radial_four.svg",
+"w": 343,
+"h": 439
+}
+]
+},
+{
+"id": "L06-060",
+"lec": "L06",
+"type": "concept",
+"level": 2,
+"q": "Where is the maximum of the state in panel iii if the atom is $\\mathrm{He}^+$ instead of H?",
+"choices": [
+"$2.25a_0$",
+"$3a_0$",
+"$9a_0$",
+"$4.5a_0$",
+"$18a_0$"
+],
+"answer": 3,
+"why": "The picture shows the maximum at $9a_0=n^2a_0$ ($3d$). All lengths scale as $1/Z$, so $4.5a_0$; $1/Z^2$ would be the wrong power and $18a_0$ the wrong direction.",
+"t": "Hydrogen radial densities · Scale to $\\mathrm{He}^+$",
+"s": "Radial probability densities $r^2R_{n\\ell}^2$ of four hydrogen states (each panel on its own vertical scale).",
+"src": "fig-h-radial-states#3",
+"fig": [
+{
+"f": "quiz_h_radial_four.svg",
+"w": 343,
+"h": 439
+}
+]
+},
+{
+"id": "L06-061",
+"lec": "L06",
+"type": "concept",
+"level": 2,
+"q": "Which curve is the effective potential for $\\ell=0$?",
+"choices": [
+"Curve 1",
+"Curve 2",
+"Curve 3",
+"Curves 1 and 2",
+"Curves 2 and 3"
+],
+"answer": 2,
+"why": "Without the centrifugal term the potential is the pure Coulomb $-1/r$, which falls without any repulsive wall: curve 3. Curves 1 and 2 turn upwards at small $r$; the stronger barrier (curve 2) is $\\ell=2$.",
+"t": "Centrifugal barrier and radial functions · Identify $\\ell=0$",
+"s": "$V_{\\rm eff}(r)=-1/r+\\ell(\\ell+1)/2r^2$ (atomic units) for $\\ell=0,1,2$ in unknown order. Dotted line: $E_3$.",
+"src": "fig-h-centrifugal#0",
+"fig": [
+{
+"f": "quiz_h_veff.svg",
+"w": 343,
+"h": 276
+}
+]
+},
+{
+"id": "L06-062",
+"lec": "L06",
+"type": "concept",
+"level": 2,
+"q": "Which radial function $u=rR$ with energy $E_3$ is a solution in the potential of curve 2?",
+"choices": [
+"Sketch i",
+"Sketch ii",
+"Sketch iii",
+"Sketches i and iii",
+"Sketches ii and iii"
+],
+"answer": 0,
+"why": "Curve 2 is $\\ell=2$: $3d$, with $n-\\ell-1=0$ nodes and suppressed near the origin ($u\\propto r^3$). Sketch ii has two nodes ($3s$), sketch iii one ($3p$).",
+"t": "Centrifugal barrier and radial functions · Match $u(r)$ to curve 2",
+"s": "$V_{\\rm eff}(r)=-1/r+\\ell(\\ell+1)/2r^2$ (atomic units) for $\\ell=0,1,2$ in unknown order. Dotted line: $E_3$.",
+"src": "fig-h-centrifugal#1",
+"fig": [
+{
+"f": "quiz_h_veff.svg",
+"w": 343,
+"h": 276
+},
+{
+"f": "quiz_h_u3.svg",
+"w": 343,
+"h": 343
+}
+]
+},
+{
+"id": "L06-063",
+"lec": "L06",
+"type": "concept",
+"level": 2,
+"q": "In which effective potential does the function of sketch iii live?",
+"choices": [
+"Curve 2",
+"Curve 3",
+"Curve 1",
+"Curves 1 and 3 equally",
+"Curves 2 and 3 equally"
+],
+"answer": 2,
+"why": "Sketch iii has one node, so $n-\\ell-1=1$ and $\\ell=1$: the weaker barrier, curve 1. Each $\\ell$ has its own radial equation, so two curves cannot share one function.",
+"t": "Centrifugal barrier and radial functions · Curve for sketch iii",
+"s": "$V_{\\rm eff}(r)=-1/r+\\ell(\\ell+1)/2r^2$ (atomic units) for $\\ell=0,1,2$ in unknown order. Dotted line: $E_3$.",
+"src": "fig-h-centrifugal#2",
+"fig": [
+{
+"f": "quiz_h_veff.svg",
+"w": 343,
+"h": 276
+},
+{
+"f": "quiz_h_u3.svg",
+"w": 343,
+"h": 343
+}
+]
+},
+{
+"id": "L06-064",
+"lec": "L06",
+"type": "concept",
+"level": 2,
+"q": "For which levels does the first-order energy correction vanish?",
+"choices": [
+"$b$ only",
+"$c$ only",
+"$b$ and $c$",
+"$a$ only",
+"All three levels"
+],
+"answer": 3,
+"why": "$E^{(1)}$ is the slope at $\\lambda=0$: only level $a$ starts flat. Level $b$ rises and $c$ falls linearly.",
+"t": "Levels versus perturbation strength · No first-order shift",
+"s": "Exact eigenvalues of $H=H_0+\\lambda W$ (three states, levels $a,b,c$).",
+"src": "fig-pt-level-curves#0",
+"fig": [
+{
+"f": "quiz_pt_levels_lambda.svg",
+"w": 343,
+"h": 334
+}
+]
+},
+{
+"id": "L06-065",
+"lec": "L06",
+"type": "concept",
+"level": 2,
+"q": "What is the sign of the second-order correction of level $a$, and how is it seen?",
+"choices": [
+"Zero, since the curve starts flat",
+"Positive, since it is the lowest level",
+"Positive, since $b$ lies above it",
+"Negative, since its slope is $-1$",
+"Negative, since the curve bends downwards"
+],
+"answer": 4,
+"why": "$E^{(2)}$ is the curvature at $\\lambda=0$, and curve $a$ is concave. It is repelled by the levels above, so the ground state is always pushed down; the slope at $\\lambda=0$ is zero, not $-1$.",
+"t": "Levels versus perturbation strength · Sign of second order",
+"s": "Exact eigenvalues of $H=H_0+\\lambda W$ (three states, levels $a,b,c$).",
+"src": "fig-pt-level-curves#1",
+"fig": [
+{
+"f": "quiz_pt_levels_lambda.svg",
+"w": 343,
+"h": 334
+}
+]
+},
+{
+"id": "L06-066",
+"lec": "L06",
+"type": "concept",
+"level": 2,
+"q": "Levels $b$ and $c$ cross without repelling. What do this crossing and the shape of line $c$ tell you about $W$?",
+"choices": [
+"$\\mel{a}{W}{b}=0$ in the unperturbed basis",
+"$W$ couples state $c$ neither to $a$ nor to $b$",
+"$\\mel{b}{W}{b}=-\\mel{c}{W}{c}$ is enough",
+"$H_0$ is degenerate in $b$ and $c$",
+"$W$ is diagonal in all three states"
+],
+"answer": 1,
+"why": "Coupled levels avoid each other; $c$ stays a straight line, so it is an exact eigenstate of $H$. Level $a$ bends, so $a$ and $b$ are coupled (not diagonal), and at $\\lambda=0$ $b$ and $c$ are split.",
+"t": "Levels versus perturbation strength · Why they cross",
+"s": "Exact eigenvalues of $H=H_0+\\lambda W$ (three states, levels $a,b,c$).",
+"src": "fig-pt-level-curves#2",
+"fig": [
+{
+"f": "quiz_pt_levels_lambda.svg",
+"w": 343,
+"h": 334
+}
+]
+},
+{
+"id": "L06-067",
+"lec": "L06",
+"type": "concept",
+"level": 2,
+"q": "What is the diagonal matrix element $\\mel{c}{W}{c}$, read from the graph (same energy units)?",
+"choices": [
+"$+1$",
+"$-0.5$",
+"$-1$",
+"$-3.5$",
+"$+2.5$"
+],
+"answer": 2,
+"why": "Level $c$ goes from $3.5$ at $\\lambda=0$ to $2.5$ at $\\lambda=1$: slope $E^{(1)}=-1$. $3.5$ is the unperturbed energy and $2.5$ the energy at $\\lambda=1$.",
+"t": "Levels versus perturbation strength · Read a matrix element",
+"s": "Exact eigenvalues of $H=H_0+\\lambda W$ (three states, levels $a,b,c$).",
+"src": "fig-pt-level-curves#3",
+"fig": [
+{
+"f": "quiz_pt_levels_lambda.svg",
+"w": 343,
+"h": 334
+}
+]
+},
+{
+"id": "L06-068",
+"lec": "L06",
+"type": "concept",
+"level": 2,
+"q": "What is the best ground-state energy (in Hartree) this trial family can give?",
+"choices": [
+"$-0.50$",
+"$-0.42$",
+"$-0.28$",
+"$+0.28$",
+"$-0.20$"
+],
+"answer": 1,
+"why": "The variational estimate is the minimum of the curve, about $-0.42$. $0.28$ is the position $\\alpha_{\\min}$, not an energy, and $-0.50$ is the exact value, which a Gaussian cannot reach.",
+"t": "Variational energy curve · Best estimate",
+"s": "Hydrogen with the trial function $\\psi_\\alpha\\propto\\ee^{-\\alpha r^2}$: the curve is $E(\\alpha)=\\ev{H}_\\alpha$.",
+"src": "fig-var-gaussian#0",
+"fig": [
+{
+"f": "quiz_var_gauss_h.svg",
+"w": 343,
+"h": 267
+}
+]
+},
+{
+"id": "L06-069",
+"lec": "L06",
+"type": "concept",
+"level": 2,
+"q": "Where does the exact ground-state energy lie relative to this curve, and why?",
+"choices": [
+"At the minimum of the curve",
+"Above the minimum, between $-0.4$ and $0$",
+"Anywhere, the method gives no bound",
+"Below the whole curve, as a Gaussian lacks the cusp",
+"Below the curve only for large $\\alpha$"
+],
+"answer": 3,
+"why": "$\\ev{H}\\ge E_0$ for every $\\alpha$, so the exact $-0.5$ lies below all points. The gap remains because the true $\\ee^{-r}$ has a cusp at the nucleus, which no single Gaussian reproduces.",
+"t": "Variational energy curve · Where is the exact energy",
+"s": "Hydrogen with the trial function $\\psi_\\alpha\\propto\\ee^{-\\alpha r^2}$: the curve is $E(\\alpha)=\\ev{H}_\\alpha$.",
+"src": "fig-var-gaussian#1",
+"fig": [
+{
+"f": "quiz_var_gauss_h.svg",
+"w": 343,
+"h": 267
+}
+]
+},
+{
+"id": "L06-070",
+"lec": "L06",
+"type": "concept",
+"level": 2,
+"q": "The nuclear charge is doubled, $V=-2/r$. Which curve in the lower figure is the new $E(\\alpha)$?",
+"choices": [
+"Curve 1",
+"Curve 2",
+"Curve 3",
+"Curve 4",
+"The $Z=1$ curve"
+],
+"answer": 1,
+"why": "Energies scale as $Z^2$ (minimum near $-1.7$) and $\\alpha$ as $1/\\text{length}^2\\propto Z^2$ (minimum near $1.13$): curve 2. The others scale only one of the two, or with the wrong power.",
+"t": "Variational energy curve · Predict $Z=2$",
+"s": "Hydrogen with the trial function $\\psi_\\alpha\\propto\\ee^{-\\alpha r^2}$: the curve is $E(\\alpha)=\\ev{H}_\\alpha$.",
+"src": "fig-var-gaussian#2",
+"fig": [
+{
+"f": "quiz_var_gauss_h.svg",
+"w": 343,
+"h": 267
+},
+{
+"f": "quiz_var_gauss_z2.svg",
+"w": 343,
+"h": 305
+}
+]
 },
 {
 "id": "L07-001",
@@ -8436,6 +10453,110 @@ window.QUESTIONS = [
 "src": "kl-exam-klein-numbers#5"
 },
 {
+"id": "L07-028",
+"lec": "L07",
+"type": "concept",
+"level": 2,
+"q": "Which panel is the spectrum of a free Dirac particle with mass?",
+"choices": [
+"Sketch i",
+"Sketch ii",
+"Sketch iii",
+"Sketch iv",
+"Sketches ii and iv"
+],
+"answer": 2,
+"why": "$E=\\pm\\sqrt{p^2c^2+m^2c^4}$ has two hyperbolic branches separated by a gap: sketch iii. iv lacks the negative branch, ii has no gap, i is the non-relativistic parabola.",
+"t": "Free-particle dispersion curves · Dirac electron",
+"s": "Energy versus momentum $p$ for four model free particles; all panels have the same scales.",
+"src": "fig-dirac-dispersion#0",
+"fig": [
+{
+"f": "quiz_dirac_bands.svg",
+"w": 343,
+"h": 343
+}
+]
+},
+{
+"id": "L07-029",
+"lec": "L07",
+"type": "concept",
+"level": 2,
+"q": "Which panel describes a massless Dirac particle?",
+"choices": [
+"Sketch iv",
+"Sketch iii",
+"Sketch i",
+"Sketch ii",
+"Sketches i and iv"
+],
+"answer": 3,
+"why": "With $m=0$, $E=\\pm c|p|$: the gap closes and the branches are straight lines, sketch ii.",
+"t": "Free-particle dispersion curves · Massless particle",
+"s": "Energy versus momentum $p$ for four model free particles; all panels have the same scales.",
+"src": "fig-dirac-dispersion#1",
+"fig": [
+{
+"f": "quiz_dirac_bands.svg",
+"w": 343,
+"h": 343
+}
+]
+},
+{
+"id": "L07-030",
+"lec": "L07",
+"type": "concept",
+"level": 2,
+"q": "For an electron in sketch iii, $E_1$ is the rest energy. What is the smallest energy that lifts a particle from the lower to the upper branch?",
+"choices": [
+"13.6 eV",
+"0.26 MeV",
+"0.51 MeV",
+"2.04 MeV",
+"1.02 MeV"
+],
+"answer": 4,
+"why": "The picture shows the gap from $-E_1$ to $+E_1$, so $2mc^2=1.02$ MeV (pair creation; a nearby nucleus takes up momentum). $0.51$ MeV is only $E_1$.",
+"t": "Free-particle dispersion curves · Gap in numbers",
+"s": "Energy versus momentum $p$ for four model free particles; all panels have the same scales.",
+"src": "fig-dirac-dispersion#2",
+"fig": [
+{
+"f": "quiz_dirac_bands.svg",
+"w": 343,
+"h": 343
+}
+]
+},
+{
+"id": "L07-031",
+"lec": "L07",
+"type": "concept",
+"level": 2,
+"q": "In sketch iii, what is the slope $\\dd E/\\dd p$ of the upper branch at very large momentum?",
+"choices": [
+"$p/m$, growing without limit",
+"$c$, the speed of light",
+"Zero, the branch saturates",
+"$2c$, because of the two branches",
+"$mc^2/p$"
+],
+"answer": 1,
+"why": "The branch straightens into the line $E=c|p|$, so the group velocity tends to $c$. $p/m$ is the parabola of sketch i.",
+"t": "Free-particle dispersion curves · Large-$p$ slope",
+"s": "Energy versus momentum $p$ for four model free particles; all panels have the same scales.",
+"src": "fig-dirac-dispersion#3",
+"fig": [
+{
+"f": "quiz_dirac_bands.svg",
+"w": 343,
+"h": 343
+}
+]
+},
+{
 "id": "L08-001",
 "lec": "L08",
 "type": "calc",
@@ -8915,19 +11036,26 @@ window.QUESTIONS = [
 "lec": "L08",
 "type": "calc",
 "level": 2,
-"q": "Which description of the $n=3$ fine-structure scheme (totals in units $\\alpha^2E_h$) is correct?",
+"q": "Which sketch shows the $n=3$ fine-structure scheme of hydrogen (without Lamb shift)?",
 "choices": [
-"$3s_{1/2}$ lies above $3p_{1/2}$ by the Darwin shift $+\\frac1{54}$",
-"Five distinct levels, one for each of $3s_{1/2},3p_{1/2},3p_{3/2},3d_{3/2},3d_{5/2}$",
-"All levels move down; $3s_{1/2}=3p_{1/2}=-\\frac1{72}$ is lowest, $3p_{3/2}=3d_{3/2}=-\\frac1{216}$, and $3d_{5/2}=-\\frac1{648}$ is highest",
-"$3d_{5/2}$ is lowest because it has the largest $j$",
-"All levels move up, since $W_{\\rm D}>0$"
+"Sketch i",
+"Sketch ii",
+"Sketch iii",
+"Sketch iv",
+"Sketch v"
 ],
 "answer": 2,
-"why": "The negative mass–velocity term dominates, so everything moves down, and the formula only depends on $j$. (A),(B) forget that Dirac theory has no $\\ell$ dependence; (C) reverses the $j$ ordering; (D) forgets mass–velocity.",
+"why": "In sketch iii all levels lie below the Bohr energy (mass–velocity dominates), equal $j$ are degenerate and larger $j$ lies higher: $-\\frac1{72},-\\frac1{216},-\\frac1{648}$. i and ii keep an $\\ell$ dependence, iv reverses the $j$ order and v has the sign wrong.",
 "t": "The $n=3$ term scheme and the $E_{nj}$ formula · Which scheme?",
 "s": "Sheet 4 built the $n=2$ scheme. Now do $n=3$ of hydrogen ($Z=1$; states $3s,3p,3d$). Energies in units of $\\alpha^2E_h$ unless stated; $\\alpha^2E_h/h\\approx350$ GHz.",
-"src": "fs-term-scheme-n3#4"
+"src": "fs-term-scheme-n3#4",
+"fig": [
+{
+"f": "quiz_fs_n3_sketches.svg",
+"w": 343,
+"h": 459
+}
+]
 },
 {
 "id": "L08-027",
@@ -9200,19 +11328,26 @@ window.QUESTIONS = [
 "lec": "L08",
 "type": "exam",
 "level": 3,
-"q": "Which feature does the plot of the $n=2$ levels versus $B$ (from $B=0$ to $B\\gg B^*$) have?",
+"q": "Which sketch shows the $n=2$ sublevels versus $B$, from $B=0$ to beyond $B^*$ where $\\mu_BB^*$ equals the fine-structure splitting?",
 "choices": [
-"All sublevels have the same slope $\\pm\\mu_B$",
-"Six sublevels at weak field which all cross at $B^*$",
-"Only $2p_{3/2}$ splits; $2s_{1/2}$ and $2p_{1/2}$ do not",
-"Eight sublevels at weak field; at strong field the $2p$ levels regroup into lines with slopes $(m_\\ell+2m_s)\\mu_B\\in\\{2,1,0,0,-1,-2\\}\\mu_B$, and levels of equal $m_j$ avoid crossing",
-"Levels with the same $m_j$ cross freely"
+"Sketch i",
+"Sketch ii",
+"Sketch iii",
+"Sketch iv",
+"Sketch v"
 ],
 "answer": 3,
-"why": "Weak field: $2s_{1/2}$ ($2$ sublevels, slope $\\pm\\mu_B$), $2p_{1/2}$ (2, slope $\\pm\\frac13\\mu_B$), $2p_{3/2}$ (4, slopes $\\pm2\\mu_B$, $\\pm\\frac23\\mu_B$): in total 8. Same-$m_j$ levels are coupled by spin–orbit and avoid crossing. (B)–(E) contradict this.",
+"why": "Sketch iv has eight sublevels with weak-field slopes $\\pm\\mu_B$ ($2s_{1/2}$), $\\pm\\frac13\\mu_B$ ($2p_{1/2}$), $\\pm2\\mu_B,\\pm\\frac23\\mu_B$ ($2p_{3/2}$), and the $2p$ levels of equal $m_j$ bend away from each other. v lets them cross, i uses one slope, ii has six lines and iii leaves $j=1/2$ unsplit.",
 "t": "Fine structure and Zeeman effect of $n=2$ in a hydrogen-like ion · Levels versus field",
 "s": "Hydrogen-like ion with $Z=2$ (He$^+$), level $n=2$. Use the fine-structure formula\n$\\Delta E_{nj}=-\\frac{Z^4\\alpha^2}{2n^4}\\big(\\frac{n}{j+\\frac12}-\\frac34\\big)E_h$ and $g_s=2$. A field $B=1$ T is applied.\nUseful numbers: for hydrogen $E(2p_{3/2})-E(2p_{1/2})=10.9$ GHz $\\times h$, and $\\mu_B/h\\approx14$ GHz/T.",
-"src": "ex-fs-zeeman-ion#6"
+"src": "ex-fs-zeeman-ion#6",
+"fig": [
+{
+"f": "quiz_fs_zeeman_ion.svg",
+"w": 343,
+"h": 497
+}
+]
 },
 {
 "id": "L08-042",
@@ -9384,6 +11519,188 @@ window.QUESTIONS = [
 "t": "Is the fine structure of a hydrogen-like ion resolved? $(Z\\alpha)^4$ scaling · Smallest resolvable $Z$",
 "s": "A hydrogen-like ion of charge $Z=40$ is observed on its $2p_{1/2,3/2}\\to1s$ Lyman-$\\alpha_{1,2}$ doublet by a crystal detector with energy\nresolution $E/\\Delta E_{\\rm det}=300$. Use $\\mathrm{Ry}\\approx13.6$ eV, $\\alpha\\approx1/137$ ($\\alpha^2\\approx5.3\\times10^{-5}$) and the leading-order result\n$E_{nj}=-\\frac{Z^2\\mathrm{Ry}}{n^2}\\Big[1+\\frac{(Z\\alpha)^2}{n^2}\\Big(\\frac{n}{j+1/2}-\\frac34\\Big)\\Big]$.",
 "src": "pe-exam-fs-scaling#8"
+},
+{
+"id": "L08-051",
+"lec": "L08",
+"type": "concept",
+"level": 2,
+"q": "Which correction is added as term 1?",
+"choices": [
+"Darwin term",
+"Mass–velocity term",
+"Spin–orbit term",
+"Lamb shift",
+"Fermi contact hyperfine term"
+],
+"answer": 0,
+"why": "Term 1 shifts only $\\ell=0$, upwards: the contact term $\\propto|\\psi(0)|^2$, Darwin. Mass–velocity moves both $\\ell$ downwards and spin–orbit splits only $\\ell=1$.",
+"t": "Building the $n=2$ fine structure · Name term 1",
+"s": "Hydrogen $n=2$: the three relativistic corrections (mass–velocity, Darwin, spin–orbit) are added one after another, in an order you have to find.",
+"src": "fig-fs-three-steps#0",
+"fig": [
+{
+"f": "quiz_fs_n2_steps.svg",
+"w": 343,
+"h": 343
+}
+]
+},
+{
+"id": "L08-052",
+"lec": "L08",
+"type": "concept",
+"level": 2,
+"q": "Which levels are X and Y in the final column?",
+"choices": [
+"X: $2s_{1/2}$; Y: $2p_{1/2}$, $2p_{3/2}$",
+"X: $2p_{1/2}$; Y: $2s_{1/2}$, $2p_{3/2}$",
+"X: $2s_{1/2}$, $2p_{3/2}$; Y: $2p_{1/2}$",
+"X: $2p_{3/2}$, $2s_{1/2}$; Y: $2p_{1/2}$, $2s_{1/2}$",
+"X: $2p_{3/2}$; Y: $2s_{1/2}$, $2p_{1/2}$"
+],
+"answer": 4,
+"why": "The last step splits $\\ell=1$ into $j=3/2$ (up) and $j=1/2$ (down). $2p_{1/2}$ lands on $2s_{1/2}$ since $E$ depends only on $j$; $s$ states have no spin–orbit splitting.",
+"t": "Building the $n=2$ fine structure · Name X and Y",
+"s": "Hydrogen $n=2$: the three relativistic corrections (mass–velocity, Darwin, spin–orbit) are added one after another, in an order you have to find.",
+"src": "fig-fs-three-steps#1",
+"fig": [
+{
+"f": "quiz_fs_n2_steps.svg",
+"w": 343,
+"h": 343
+}
+]
+},
+{
+"id": "L08-053",
+"lec": "L08",
+"type": "concept",
+"level": 2,
+"q": "What does the QED Lamb shift do to this final column?",
+"choices": [
+"It splits X into two levels",
+"It separates Y, with $2s_{1/2}$ about 1 GHz above $2p_{1/2}$",
+"It separates Y, with $2p_{1/2}$ above $2s_{1/2}$",
+"It moves X down onto Y",
+"It only shifts all levels equally"
+],
+"answer": 1,
+"why": "The Lamb shift acts mainly on $s$ states and raises $2s_{1/2}$ by about 1.06 GHz above $2p_{1/2}$, lifting the Dirac degeneracy.",
+"t": "Building the $n=2$ fine structure · Add the Lamb shift",
+"s": "Hydrogen $n=2$: the three relativistic corrections (mass–velocity, Darwin, spin–orbit) are added one after another, in an order you have to find.",
+"src": "fig-fs-three-steps#2",
+"fig": [
+{
+"f": "quiz_fs_n2_steps.svg",
+"w": 343,
+"h": 343
+}
+]
+},
+{
+"id": "L08-054",
+"lec": "L08",
+"type": "concept",
+"level": 2,
+"q": "What is the frequency of the X–Y splitting, with $\\alpha^2E_h/h\\approx350$ GHz?",
+"choices": [
+"0.11 GHz",
+"1.06 GHz",
+"110 GHz",
+"11 GHz",
+"350 GHz"
+],
+"answer": 3,
+"why": "From the axis, X $\\approx-0.008$ and Y $\\approx-0.039$: difference $\\approx0.031$, times 350 GHz $\\approx11$ GHz. $1.06$ GHz is the Lamb shift.",
+"t": "Building the $n=2$ fine structure · Read the X–Y gap",
+"s": "Hydrogen $n=2$: the three relativistic corrections (mass–velocity, Darwin, spin–orbit) are added one after another, in an order you have to find.",
+"src": "fig-fs-three-steps#3",
+"fig": [
+{
+"f": "quiz_fs_n2_steps.svg",
+"w": 343,
+"h": 343
+}
+]
+},
+{
+"id": "L08-055",
+"lec": "L08",
+"type": "concept",
+"level": 2,
+"q": "Which arrow is not an allowed electric dipole transition?",
+"choices": [
+"Arrow 1",
+"Arrow 2",
+"Arrow 4",
+"Arrow 5",
+"Arrow 3"
+],
+"answer": 4,
+"why": "E1 needs $\\Delta j=0,\\pm1$. Arrow 3 goes from $j=5/2$ to $j=1/2$, $\\Delta j=2$. The others have $\\Delta j\\le1$.",
+"t": "Fine-structure components of $n=3\\to2$ · Forbidden arrow",
+"s": "Hydrogen $n=3\\to2$, electric dipole radiation; levels labelled by $j$ (spacings not to scale). Each $j$ level contains the degenerate $\\ell=j\\pm\\frac12$ states that exist.",
+"src": "fig-fs-halpha-lines#0",
+"fig": [
+{
+"f": "quiz_fs_halpha.svg",
+"w": 343,
+"h": 401
+}
+]
+},
+{
+"id": "L08-056",
+"lec": "L08",
+"type": "concept",
+"level": 2,
+"q": "Which two allowed arrows differ in frequency by exactly the $n=2$ fine-structure splitting?",
+"choices": [
+"Arrows 1 and 2",
+"Arrows 2 and 5",
+"Arrows 1 and 4",
+"Arrows 4 and 5",
+"Arrows 1 and 3"
+],
+"answer": 3,
+"why": "Arrows 4 and 5 start on the same upper level and end on the two $n=2$ levels. 1 and 3 share a start too, but 3 is forbidden; the other pairs have different upper levels.",
+"t": "Fine-structure components of $n=3\\to2$ · Splitting of $n=2$",
+"s": "Hydrogen $n=3\\to2$, electric dipole radiation; levels labelled by $j$ (spacings not to scale). Each $j$ level contains the degenerate $\\ell=j\\pm\\frac12$ states that exist.",
+"src": "fig-fs-halpha-lines#1",
+"fig": [
+{
+"f": "quiz_fs_halpha.svg",
+"w": 343,
+"h": 401
+}
+]
+},
+{
+"id": "L08-057",
+"lec": "L08",
+"type": "concept",
+"level": 2,
+"q": "Which allowed arrow has the highest frequency?",
+"choices": [
+"Arrow 1",
+"Arrow 2",
+"Arrow 3",
+"Arrow 4",
+"Arrow 5"
+],
+"answer": 1,
+"why": "Arrow 2 runs from $j=3/2$ of $n=3$ to the lowest level $2,j=1/2$. Arrow 3 is longer but forbidden; arrow 1 ends on the higher $n=2$ level.",
+"t": "Fine-structure components of $n=3\\to2$ · Highest frequency",
+"s": "Hydrogen $n=3\\to2$, electric dipole radiation; levels labelled by $j$ (spacings not to scale). Each $j$ level contains the degenerate $\\ell=j\\pm\\frac12$ states that exist.",
+"src": "fig-fs-halpha-lines#2",
+"fig": [
+{
+"f": "quiz_fs_halpha.svg",
+"w": 343,
+"h": 401
+}
+]
 },
 {
 "id": "L09-001",
@@ -9935,6 +12252,84 @@ window.QUESTIONS = [
 "t": "Quiz 2 (mid-November) · hyperfine interval rule · A numerical case",
 "s": "Magnetic dipole hyperfine energy $E_F=\\frac A2[F(F+1)-I(I+1)-J(J+1)]$.",
 "src": "qz2-hfs-interval#1"
+},
+{
+"id": "L09-030",
+"lec": "L09",
+"type": "concept",
+"level": 2,
+"q": "What is the total angular momentum $F$ of level $a$?",
+"choices": [
+"$F=0$",
+"$F=1$",
+"$F=2$",
+"$F=3$",
+"$F=4$"
+],
+"answer": 4,
+"why": "Interval rule: each gap is $|A|F_{\\rm larger}$. The gaps $240:180:120=4:3:2$ put $F=4,3,2,1$ from $a$ to $d$; the largest gap touches the largest $F$, here at the bottom.",
+"t": "Read a hyperfine ladder · $F$ of level $a$",
+"s": "Hyperfine levels $a$–$d$ of a fine-structure level with $j=3/2$ and unknown nuclear spin $I$ (quadrupole term negligible).",
+"src": "fig-hfs-ladder#0",
+"fig": [
+{
+"f": "quiz_hfs_ladder.svg",
+"w": 343,
+"h": 324
+}
+]
+},
+{
+"id": "L09-031",
+"lec": "L09",
+"type": "concept",
+"level": 2,
+"q": "What is the nuclear spin $I$?",
+"choices": [
+"$3/2$",
+"$5/2$",
+"$3$",
+"$7/2$",
+"$4$"
+],
+"answer": 1,
+"why": "The largest value is $F_{\\max}=I+j=4$, so $I=5/2$; then $F_{\\min}=I-j=1$, four levels as drawn.",
+"t": "Read a hyperfine ladder · Nuclear spin",
+"s": "Hyperfine levels $a$–$d$ of a fine-structure level with $j=3/2$ and unknown nuclear spin $I$ (quadrupole term negligible).",
+"src": "fig-hfs-ladder#1",
+"fig": [
+{
+"f": "quiz_hfs_ladder.svg",
+"w": 343,
+"h": 324
+}
+]
+},
+{
+"id": "L09-032",
+"lec": "L09",
+"type": "concept",
+"level": 2,
+"q": "What is the hyperfine constant $A/h$?",
+"choices": [
+"$+60$ MHz",
+"$+120$ MHz",
+"$-60$ MHz",
+"$-120$ MHz",
+"$-240$ MHz"
+],
+"answer": 2,
+"why": "$|A|=240/4=60$ MHz. The level with the largest $F$ lies lowest, so the order is inverted and $A<0$.",
+"t": "Read a hyperfine ladder · Constant $A$",
+"s": "Hyperfine levels $a$–$d$ of a fine-structure level with $j=3/2$ and unknown nuclear spin $I$ (quadrupole term negligible).",
+"src": "fig-hfs-ladder#2",
+"fig": [
+{
+"f": "quiz_hfs_ladder.svg",
+"w": 343,
+"h": 324
+}
+]
 },
 {
 "id": "L10-001",
@@ -10606,19 +13001,26 @@ window.QUESTIONS = [
 "lec": "L10",
 "type": "exam",
 "level": 3,
-"q": "Which description of the six $3p$ levels from $B=0$ to $B\\gg0.23$ T is correct?",
+"q": "Which sketch shows the six $3p$ levels from $B=0$ to $B\\gg0.23$ T?",
 "choices": [
-"$B=0$: six degenerate levels; strong field: six distinct lines",
-"$B=0$: $3p_{3/2}$ at $-\\xi\\hbar^2$, $3p_{1/2}$ at $+\\frac12\\xi\\hbar^2$; strong field: three lines",
-"Levels of equal $m_j$ cross freely at $\\mu_BB\\sim3.2$ GHz",
-"Weak-field slopes $\\pm\\frac23\\mu_B$ and $\\pm\\frac43\\mu_B$ for $3p_{3/2}$, crossover at $2$ T",
-"$B=0$: $3p_{3/2}$ at $+\\frac12\\xi\\hbar^2$ (4 states), $3p_{1/2}$ at $-\\xi\\hbar^2$ (2 states); strong field: five distinct lines with slopes $m_\\ell+2m_s\\in\\{2,1,0,0,-1,-2\\}$ in $\\mu_B$; levels of equal $m_j$ never cross"
+"Sketch i",
+"Sketch ii",
+"Sketch iii",
+"Sketch iv",
+"Sketch v"
 ],
 "answer": 4,
-"why": "Crossover when $\\mu_BB\\sim3.2$ GHz, i.e. $B\\sim0.23$ T; the $m_j=\\pm\\frac32$ lines are straight. (A) ignores spin–orbit; (B) reverses the doublet; (E) misassigns slopes ($3p_{3/2}$ has $\\pm2\\mu_B,\\pm\\frac23\\mu_B$); (D) violates the non-crossing rule for same $m_j$.",
+"why": "Sketch v starts with $3p_{3/2}$ (4 states) above $3p_{1/2}$ (2), leaves with slopes $g_Jm_j$ and bends towards $m_\\ell+2m_s\\in\\{2,1,0,0,-1,-2\\}$ in $\\mu_B$ without equal $m_j$ crossing. i ignores spin–orbit, ii inverts the doublet, iii crosses freely, iv has wrong $3p_{3/2}$ slopes.",
 "t": "Zeeman effect of hydrogen $n=3$ — from ESR to Paschen–Back · (h) Sketch of $3p$ versus $B$",
 "s": "Hydrogen, $n=3$, hyperfine structure neglected, $H=H_0+H_{\\rm FS}+H_Z$ with $H_Z=\\omega_L(l_z+g_es_z)$, $g_e=2$,\n$\\omega_L=eB/2m_e$. Measured $E(3p_{3/2})-E(3p_{1/2})\\approx3.2$ GHz$\\times h$. Weak field $B_w=0.02$ T,\nstrong field $B_s=5$ T. Use $\\mu_B/h\\approx14$ GHz/T.",
-"src": "zm-exam-hydrogen-3p#7"
+"src": "zm-exam-hydrogen-3p#7",
+"fig": [
+{
+"f": "quiz_zm_3p_sketches.svg",
+"w": 343,
+"h": 535
+}
+]
 },
 {
 "id": "L10-037",
@@ -11208,6 +13610,323 @@ window.QUESTIONS = [
 "t": "He$^+$ $n=3$ in a strong magnetic field — Paschen–Back shifts, SG components, lines · Critical field",
 "s": "He$^+$ ($Z=2$, no nuclear spin) is placed in a strong field $\\vb B=B\\hat z$ with $B=30$ T so that $\\mu_BB\\gg$ fine structure.\nIn this regime $H_Z=\\frac{\\mu_B}{\\hbar}(L_z+2S_z)B$ and the states $\\ket{n\\,l\\,m_l\\,m_s}$ are eigenstates, shifted by $\\mu_BB(m_l+2m_s)$.\nUse $\\mu_B\\approx58\\,\\mu$eV/T $\\approx14$ GHz/T, $\\mathrm{Ry}\\approx13.6$ eV, $\\alpha^2\\approx5.3\\times10^{-5}$.",
 "src": "pe-exam-zeeman-pb#8"
+},
+{
+"id": "L10-068",
+"lec": "L10",
+"type": "concept",
+"level": 2,
+"q": "Which two levels depend exactly linearly on $B$ at all fields?",
+"choices": [
+"Levels 1 and 8",
+"Levels 1 and 5",
+"Levels 4 and 6",
+"Levels 3 and 7",
+"Levels 5 and 8"
+],
+"answer": 1,
+"why": "The stretched states $F=2$, $m_F=\\pm2$ have no partner with the same $m_F$, so they never mix: the straight lines 1 and 5. Line 8 starts flatter than it ends, so it is curved.",
+"t": "Breit–Rabi diagram of $^{87}$Rb · Exactly linear lines",
+"s": "Ground state $5s_{1/2}$ of $^{87}$Rb ($I=3/2$) in a magnetic field: eight levels, numbered.",
+"src": "fig-br-rb87-full#0",
+"fig": [
+{
+"f": "quiz_br_rb87.svg",
+"w": 343,
+"h": 401
+}
+]
+},
+{
+"id": "L10-069",
+"lec": "L10",
+"type": "concept",
+"level": 2,
+"q": "Which levels have $m_J=-1/2$ in the strong-field limit?",
+"choices": [
+"Levels 6, 7, 8",
+"Levels 2, 4, 6, 8",
+"Levels 4, 5, 6, 7",
+"Levels 5, 6, 7, 8",
+"Levels 1 and 5"
+],
+"answer": 3,
+"why": "At high field $E\\approx g_J\\mu_BBm_J$, so $m_J=-1/2$ means negative slope: lines 5–8. These are not the $F=1$ lines alone; line 5 starts in $F=2$.",
+"t": "Breit–Rabi diagram of $^{87}$Rb · Strong-field grouping",
+"s": "Ground state $5s_{1/2}$ of $^{87}$Rb ($I=3/2$) in a magnetic field: eight levels, numbered.",
+"src": "fig-br-rb87-full#1",
+"fig": [
+{
+"f": "quiz_br_rb87.svg",
+"w": 343,
+"h": 401
+}
+]
+},
+{
+"id": "L10-070",
+"lec": "L10",
+"type": "concept",
+"level": 2,
+"q": "Which pair of levels forms the field-insensitive clock transition at $B\\approx0$?",
+"choices": [
+"Levels 1 and 8",
+"Levels 2 and 6",
+"Levels 3 and 7",
+"Levels 4 and 6",
+"Levels 1 and 5"
+],
+"answer": 2,
+"why": "Levels 3 and 7 leave $B=0$ horizontally: $m_F=0$ in $F=2$ and $F=1$, no linear Zeeman shift. All other levels start with a slope.",
+"t": "Breit–Rabi diagram of $^{87}$Rb · Clock states",
+"s": "Ground state $5s_{1/2}$ of $^{87}$Rb ($I=3/2$) in a magnetic field: eight levels, numbered.",
+"src": "fig-br-rb87-full#2",
+"fig": [
+{
+"f": "quiz_br_rb87.svg",
+"w": 343,
+"h": 401
+}
+]
+},
+{
+"id": "L10-071",
+"lec": "L10",
+"type": "concept",
+"level": 2,
+"q": "What is the hyperfine constant $A/h$, read from the zero-field splitting?",
+"choices": [
+"3.4 GHz",
+"6.8 GHz",
+"1.4 GHz",
+"2.3 GHz",
+"13.6 GHz"
+],
+"answer": 0,
+"why": "At $B=0$ the two groups sit near $+2.6$ and $-4.3$ GHz, $6.8$ GHz apart. For $j=1/2$ the gap is $A(I+\\frac12)=2A$, so $A\\approx3.4$ GHz.",
+"t": "Breit–Rabi diagram of $^{87}$Rb · Read $A$",
+"s": "Ground state $5s_{1/2}$ of $^{87}$Rb ($I=3/2$) in a magnetic field: eight levels, numbered.",
+"src": "fig-br-rb87-full#3",
+"fig": [
+{
+"f": "quiz_br_rb87.svg",
+"w": 343,
+"h": 401
+}
+]
+},
+{
+"id": "L10-072",
+"lec": "L10",
+"type": "concept",
+"level": 3,
+"q": "What is $|g_F|$ of the upper manifold?",
+"choices": [
+"$1/4$",
+"$2$",
+"$1$",
+"$1/2$",
+"$2/3$"
+],
+"answer": 3,
+"why": "Line $p$ ($m_F=2$) rises by 140 MHz over 100 G, $1.4$ MHz/G $=g_Fm_F\\mu_B/h$, so $g_F=1/2$. $1$ forgets $m_F=2$.",
+"t": "$^{87}$Rb at low field · $g_F$ from slope",
+"s": "$^{87}$Rb ground state at low field: Zeeman shifts of the $F=2$ (upper) and $F=1$ (lower) manifolds, each measured from its zero-field energy. $\\mu_B/h\\approx1.4$ MHz/G.",
+"src": "fig-br-rb87-low#0",
+"fig": [
+{
+"f": "quiz_br_rb87_low.svg",
+"w": 343,
+"h": 343
+}
+]
+},
+{
+"id": "L10-073",
+"lec": "L10",
+"type": "concept",
+"level": 3,
+"q": "Which $m_F$ does level $u$ of the lower manifold have?",
+"choices": [
+"$m_F=-2$",
+"$m_F=-1$",
+"$m_F=0$",
+"$m_F=+1$",
+"$m_F=+2$"
+],
+"answer": 1,
+"why": "For $F=1$, $g_F=-1/2$: the level that rises has negative $m_F$, so $u$ is $m_F=-1$. $m_F=\\pm2$ do not exist for $F=1$.",
+"t": "$^{87}$Rb at low field · $m_F$ of line $u$",
+"s": "$^{87}$Rb ground state at low field: Zeeman shifts of the $F=2$ (upper) and $F=1$ (lower) manifolds, each measured from its zero-field energy. $\\mu_B/h\\approx1.4$ MHz/G.",
+"src": "fig-br-rb87-low#1",
+"fig": [
+{
+"f": "quiz_br_rb87_low.svg",
+"w": 343,
+"h": 343
+}
+]
+},
+{
+"id": "L10-074",
+"lec": "L10",
+"type": "concept",
+"level": 3,
+"q": "A magnetic trap has a field minimum at its centre. Which states are held with a linear restoring potential?",
+"choices": [
+"$p$ and $q$ only",
+"$s$, $t$ and $w$",
+"$p$, $q$, $r$, $s$ and $t$",
+"$u$ only",
+"$p$, $q$ and $u$"
+],
+"answer": 4,
+"why": "Atoms move to low energy, so only states whose energy rises with $B$ (low-field seekers) are trapped: $p$, $q$ and $u$. $s,t,w$ are expelled, $r$ and $v$ have no linear shift.",
+"t": "$^{87}$Rb at low field · Magnetic trapping",
+"s": "$^{87}$Rb ground state at low field: Zeeman shifts of the $F=2$ (upper) and $F=1$ (lower) manifolds, each measured from its zero-field energy. $\\mu_B/h\\approx1.4$ MHz/G.",
+"src": "fig-br-rb87-low#2",
+"fig": [
+{
+"f": "quiz_br_rb87_low.svg",
+"w": 343,
+"h": 343
+}
+]
+},
+{
+"id": "L10-075",
+"lec": "L10",
+"type": "concept",
+"level": 3,
+"q": "The lower figure shows shifts of three hyperfine transition frequencies. Which is first-order insensitive to field noise near 3.2 G?",
+"choices": [
+"Curve 1",
+"Curve 3",
+"Curve 2",
+"Curves 1 and 2",
+"Curves 1 and 3"
+],
+"answer": 2,
+"why": "First-order insensitivity means zero slope there: curve 2 has its minimum at 3.2 G (the $\\ket{1,-1}\\leftrightarrow\\ket{2,1}$ pair). Curve 3 is flat only at $B=0$; curve 1 keeps rising.",
+"t": "$^{87}$Rb at low field · Magic field",
+"s": "$^{87}$Rb ground state at low field: Zeeman shifts of the $F=2$ (upper) and $F=1$ (lower) manifolds, each measured from its zero-field energy. $\\mu_B/h\\approx1.4$ MHz/G.",
+"src": "fig-br-rb87-low#3",
+"fig": [
+{
+"f": "quiz_br_rb87_low.svg",
+"w": 343,
+"h": 343
+},
+{
+"f": "quiz_br_clock.svg",
+"w": 343,
+"h": 276
+}
+]
+},
+{
+"id": "L10-076",
+"lec": "L10",
+"type": "concept",
+"level": 2,
+"q": "Which spectrum is a singlet–singlet (normal Zeeman) line observed along the field direction?",
+"choices": [
+"Sketch i",
+"Sketch ii",
+"Sketch iii",
+"Sketch iv",
+"Sketches i and iii"
+],
+"answer": 2,
+"why": "Normal Zeeman shifts are $0,\\pm1$. Looking along $\\vb B$ the $\\pi$ line ($\\Delta m=0$) is not emitted, leaving only $\\pm1$: sketch iii. Sketch i is the same line seen from the side.",
+"t": "Zeeman line patterns · Singlet along $\\vb B$",
+"s": "Four emission spectra of different lines in a weak magnetic field (line shift from the zero-field frequency; heights: relative intensity).",
+"src": "fig-zeeman-line-patterns#0",
+"fig": [
+{
+"f": "quiz_zeeman_patterns.svg",
+"w": 343,
+"h": 439
+}
+]
+},
+{
+"id": "L10-077",
+"lec": "L10",
+"type": "concept",
+"level": 2,
+"q": "Which spectrum is the sodium $D_2$ line, $^2S_{1/2}$–$^2P_{3/2}$, seen perpendicular to the field?",
+"choices": [
+"Sketch i",
+"Sketch iv",
+"Sketch iii",
+"Sketch ii",
+"Sketches ii and iv"
+],
+"answer": 3,
+"why": "$D_2$ has six components ($g_J=2$ and $4/3$): shifts $\\pm\\frac13,\\pm1,\\pm\\frac53$, sketch ii. iv has four.",
+"t": "Zeeman line patterns · Find Na $D_2$",
+"s": "Four emission spectra of different lines in a weak magnetic field (line shift from the zero-field frequency; heights: relative intensity).",
+"src": "fig-zeeman-line-patterns#1",
+"fig": [
+{
+"f": "quiz_zeeman_patterns.svg",
+"w": 343,
+"h": 439
+}
+]
+},
+{
+"id": "L10-078",
+"lec": "L10",
+"type": "concept",
+"level": 2,
+"q": "Which spectrum is the sodium $D_1$ line, $^2S_{1/2}$–$^2P_{1/2}$, seen perpendicular to the field?",
+"choices": [
+"Sketch iv",
+"Sketch i",
+"Sketch ii",
+"Sketch iii",
+"Sketches i and iv"
+],
+"answer": 0,
+"why": "$g_J=2$ and $2/3$ give four lines at $\\pm\\frac23$ ($\\pi$) and $\\pm\\frac43$ ($\\sigma$): sketch iv.",
+"t": "Zeeman line patterns · Find Na $D_1$",
+"s": "Four emission spectra of different lines in a weak magnetic field (line shift from the zero-field frequency; heights: relative intensity).",
+"src": "fig-zeeman-line-patterns#2",
+"fig": [
+{
+"f": "quiz_zeeman_patterns.svg",
+"w": 343,
+"h": 439
+}
+]
+},
+{
+"id": "L10-079",
+"lec": "L10",
+"type": "concept",
+"level": 2,
+"q": "In sketch i, seen perpendicular to the field, how is the unshifted central line polarised?",
+"choices": [
+"Circularly",
+"Linearly, parallel to $\\vb B$",
+"Linearly, perpendicular to $\\vb B$",
+"Unpolarised",
+"Elliptically, with handedness set by $B$"
+],
+"answer": 1,
+"why": "The unshifted line has $\\Delta m=0$: a dipole oscillating along $\\vb B$, hence linear polarisation parallel to $\\vb B$. The outer $\\sigma$ lines are perpendicular.",
+"t": "Zeeman line patterns · Polarisation of centre",
+"s": "Four emission spectra of different lines in a weak magnetic field (line shift from the zero-field frequency; heights: relative intensity).",
+"src": "fig-zeeman-line-patterns#3",
+"fig": [
+{
+"f": "quiz_zeeman_patterns.svg",
+"w": 343,
+"h": 439
+}
+]
 },
 {
 "id": "L11-001",
@@ -11841,19 +14560,26 @@ window.QUESTIONS = [
 "lec": "L11",
 "type": "exam",
 "level": 3,
-"q": "Which description of the energies of $n=1,2,3$ versus $\\mathcal E$ is correct?",
+"q": "Which sketch shows the energies of $n=1,2,3$ versus the field $\\mathcal E$?",
 "choices": [
-"$1s$: parabola downwards; $n=2$: $\\pm3$ fan plus a flat $2p_{\\pm1}$; $n=3$: lines with slopes $\\pm9,\\pm4.5$ (units $ea_0$) and a flat triple at the field-free energy",
-"$1s$: linear fan; $n=2$ and $n=3$: parabolas downwards",
-"$1s$: parabola downwards; $n=2$: $\\pm3$ fan and no flat line; $n=3$: slopes $\\pm9$ only",
-"All levels: parabolas downwards with curvature $\\propto n^2$",
-"$1s$: parabola upwards; $n=2$: $\\pm3$ fan; $n=3$: $\\pm9,\\pm4.5$ and no flat line"
+"Sketch i",
+"Sketch ii",
+"Sketch iii",
+"Sketch iv",
+"Sketch v"
 ],
 "answer": 0,
-"why": "Ground state is quadratic (non-degenerate, pushed down); degenerate shells show linear fans. (B) swaps them; (C), (E) miss the flat lines or the sign; (D) ignores degeneracy.",
+"why": "Sketch i: the non-degenerate $1s$ bends down quadratically, the degenerate shells fan out linearly, with slopes $\\pm3$ plus a flat line for $n=2$ and $\\pm9,\\pm4.5$ plus a flat line for $n=3$ (units $ea_0$). The others swap the orders, drop flat lines or bend $1s$ upwards.",
 "t": "Stark effect of hydrogen n = 3 — blocks, shifts, map · (g) Sketch the map",
 "s": "Hydrogen, fine structure neglected, $H_1=e\\mathcal Ez=2e\\mathcal E r\\sqrt{\\pi/3}\\,Y_1^0$, $\\mathcal E=100$ V/cm ($ea_0\\mathcal E/h\\approx128$ MHz).\nRadial integrals ($a_0$): $\\mel{3s}{r}{3p}=-9\\sqrt2$, $\\mel{3p}{r}{3d}=-\\frac92\\sqrt5$.\nAngular: $\\int Y_{\\ell+1}^{m*}\\cos\\vartheta\\,Y_\\ell^m=\\sqrt{\\frac{(\\ell+1)^2-m^2}{(2\\ell+1)(2\\ell+3)}}$.\nFor $1s$: $\\Delta E/h\\approx0.56\\ \\mathrm{kHz}\\times(\\mathcal E/\\mathrm{kV\\,cm^{-1}})^2$.",
-"src": "st-exam-hydrogen-n3#7"
+"src": "st-exam-hydrogen-n3#7",
+"fig": [
+{
+"f": "quiz_st_n123_sketches.svg",
+"w": 343,
+"h": 574
+}
+]
 },
 {
 "id": "L11-035",
@@ -12354,19 +15080,26 @@ window.QUESTIONS = [
 "lec": "L11",
 "type": "exam",
 "level": 3,
-"q": "Which description of $p(t)$ relative to $E(t)=\\cos\\omega t$ for $\\omega\\ll\\omega_0$, $\\omega=\\omega_0$, $\\omega\\gg\\omega_0$ is correct?",
+"q": "Which sketch shows $p(t)$ relative to $E(t)$ for $\\omega\\ll\\omega_0$, $\\omega=\\omega_0$ and $\\omega\\gg\\omega_0$?",
 "choices": [
-"In phase, small; $\\pi/2$ lag with the largest amplitude; antiphase (lag $\\pi$) and small",
-"Antiphase; $\\pi/2$ lag; in phase",
-"In phase; in phase with the largest amplitude; antiphase",
-"In phase, small; $\\pi/2$ lead; antiphase",
-"$\\pi/2$ lag for all three, with different amplitudes"
+"Sketch i",
+"Sketch ii",
+"Sketch iii",
+"Sketch iv",
+"Sketch v"
 ],
 "answer": 0,
-"why": "$p=\\abs\\alpha E_0\\cos(\\omega t-\\varphi)$ with $\\varphi=0,\\pi/2,\\pi$: $\\omega\\ll\\omega_0$ in phase ($\\frac{e^2E_0}{m\\omega_0^2}$); at $\\omega_0$ peaks a quarter period after $E$ with amplitude $\\frac{e^2E_0}{m\\gamma\\omega_0}$; $\\omega\\gg\\omega_0$ opposite to $E$ with amplitude $\\frac{e^2E_0}{m\\omega^2}$. (D) has a lead, which causality forbids.",
+"why": "$p=|\\alpha|E_0\\cos(\\omega t-\\varphi)$ with $\\varphi=0,\\pi/2,\\pi$. In sketch i $p$ is in phase below resonance, peaks a quarter period after $E$ on resonance (largest), and is opposite above. iv shows a lead, which causality forbids.",
 "t": "Lorentz oscillator for the sodium D line — table, amplitude and absorbed power · (g) Sketch $p(t)$",
 "s": "The classical electron oscillator of the sodium D line ($\\lambda_0=589$ nm) has the damping rate $\\gamma/2\\pi=10$ MHz.\nIt is driven by $E(t)=E_0\\cos\\omega t$ with $E_0=10$ V/m. $\\ddot p+\\gamma\\dot p+\\omega_0^2p=\\frac{e^2}{m}E$,\n$p=E_0[\\mathrm{Re}\\,\\alpha\\cos\\omega t+\\mathrm{Im}\\,\\alpha\\sin\\omega t]$.\nUseful: $\\gamma\\approx6\\times10^{7}\\ \\mathrm{s^{-1}}$, $\\omega_0\\approx3\\times10^{15}\\ \\mathrm{s^{-1}}$, $\\gamma/\\omega_0\\approx2\\times10^{-8}$,\n$e/m\\approx1.8\\times10^{11}$ C/kg, $e\\approx1.6\\times10^{-19}$ C.",
-"src": "lm-exam-sodium-oscillator#7"
+"src": "lm-exam-sodium-oscillator#7",
+"fig": [
+{
+"f": "quiz_lm_phase_sketches.svg",
+"w": 343,
+"h": 593
+}
+]
 },
 {
 "id": "L11-062",
@@ -12519,6 +15252,344 @@ window.QUESTIONS = [
 "t": "Stark effect YES/NO block with numbers · Field comparable to the Lamb shift",
 "s": "Hydrogen in a static electric field $\\vb E=E\\hat z$ with $E=5$ kV/cm. Use $ea_0/h\\approx1.3$ GHz per kV/cm.",
 "src": "pe-stark-yesno#7"
+},
+{
+"id": "L11-070",
+"lec": "L11",
+"type": "concept",
+"level": 2,
+"q": "How many of the $n=2$ states lie on line $b$?",
+"choices": [
+"One",
+"Two",
+"Three",
+"Four",
+"None"
+],
+"answer": 1,
+"why": "Only $m=0$ states ($2s$, $2p_0$) couple and split into $a$ and $c$. The two states $2p_{\\pm1}$ stay unshifted on line $b$.",
+"t": "Linear Stark fan of $n=2$ · States on line b",
+"s": "Hydrogen $n=2$ (no spin or fine structure), field along $z$, $H_1=e\\mathcal Ez$, $\\mel{200}{z}{210}=-3a_0$, $a_0\\approx0.53$ Å.",
+"src": "fig-stark-n2-fan#0",
+"fig": [
+{
+"f": "quiz_stark_n2_lines.svg",
+"w": 343,
+"h": 286
+}
+]
+},
+{
+"id": "L11-071",
+"lec": "L11",
+"type": "concept",
+"level": 2,
+"q": "Which state follows line $c$?",
+"choices": [
+"$(\\ket{200}-\\ket{210})/\\sqrt2$",
+"$\\ket{200}$",
+"$\\ket{210}$",
+"$(\\ket{200}+\\ket{210})/\\sqrt2$",
+"$\\ket{21{\\pm}1}$"
+],
+"answer": 3,
+"why": "The coupling $\\mel{200}{H_1}{210}=-3ea_0\\mathcal E$ is negative, so the symmetric combination is lowered. Pure $\\ket{200}$ or $\\ket{210}$ are not eigenstates; $m=\\pm1$ are on line $b$.",
+"t": "Linear Stark fan of $n=2$ · State on line c",
+"s": "Hydrogen $n=2$ (no spin or fine structure), field along $z$, $H_1=e\\mathcal Ez$, $\\mel{200}{z}{210}=-3a_0$, $a_0\\approx0.53$ Å.",
+"src": "fig-stark-n2-fan#1",
+"fig": [
+{
+"f": "quiz_stark_n2_lines.svg",
+"w": 343,
+"h": 286
+}
+]
+},
+{
+"id": "L11-072",
+"lec": "L11",
+"type": "concept",
+"level": 2,
+"q": "What is the size of the permanent dipole moment of the state on line $a$, read from the slope?",
+"choices": [
+"$0.3\\,ea_0$",
+"$1\\,ea_0$",
+"$3\\,ea_0$",
+"$30\\,ea_0$",
+"$300\\,ea_0$"
+],
+"answer": 2,
+"why": "$1.6$ meV at $10^7$ V/m gives $d=\\Delta E/\\mathcal E=1.6\\times10^{-10}\\,e\\,$m $=3ea_0$.",
+"t": "Linear Stark fan of $n=2$ · Dipole from slope",
+"s": "Hydrogen $n=2$ (no spin or fine structure), field along $z$, $H_1=e\\mathcal Ez$, $\\mel{200}{z}{210}=-3a_0$, $a_0\\approx0.53$ Å.",
+"src": "fig-stark-n2-fan#2",
+"fig": [
+{
+"f": "quiz_stark_n2_lines.svg",
+"w": 343,
+"h": 286
+}
+]
+},
+{
+"id": "L11-073",
+"lec": "L11",
+"type": "concept",
+"level": 2,
+"q": "What causes the splitting of the two levels at $\\mathcal E=0$?",
+"choices": [
+"The Lamb shift",
+"The fine structure",
+"The hyperfine structure",
+"The Darwin term alone",
+"Doppler broadening"
+],
+"answer": 0,
+"why": "$2s_{1/2}$ and $2p_{1/2}$ are degenerate in Dirac theory; the 1058 MHz gap ($\\pm529$) is the Lamb shift. Fine structure separates $j=1/2$ from $3/2$ (about 11 GHz).",
+"t": "Stark effect of $2s_{1/2}$ and $2p_{1/2}$ · Zero-field gap",
+"s": "Hydrogen $2s_{1/2}$ and $2p_{1/2}$ in a static field (two-level model; energies measured from their mean).",
+"src": "fig-stark-lamb-crossover#0",
+"fig": [
+{
+"f": "quiz_stark_lamb.svg",
+"w": 343,
+"h": 305
+}
+]
+},
+{
+"id": "L11-074",
+"lec": "L11",
+"type": "concept",
+"level": 2,
+"q": "How does the shift of the upper level depend on the field?",
+"choices": [
+"Linear at all fields",
+"Quadratic at all fields",
+"Linear at low, quadratic at high field",
+"Independent of field at high field",
+"Quadratic at low, linear at high field"
+],
+"answer": 4,
+"why": "The curve leaves $\\mathcal E=0$ horizontally (second order, $V^2/\\Delta$) and becomes a straight line once the coupling $V$ exceeds half the gap (degenerate case).",
+"t": "Stark effect of $2s_{1/2}$ and $2p_{1/2}$ · Shape of the shift",
+"s": "Hydrogen $2s_{1/2}$ and $2p_{1/2}$ in a static field (two-level model; energies measured from their mean).",
+"src": "fig-stark-lamb-crossover#1",
+"fig": [
+{
+"f": "quiz_stark_lamb.svg",
+"w": 343,
+"h": 305
+}
+]
+},
+{
+"id": "L11-075",
+"lec": "L11",
+"type": "concept",
+"level": 2,
+"q": "Near which field does the behaviour change, if the coupling is $|V|/h\\approx2.2$ MHz per V/cm?",
+"choices": [
+"24 V/cm",
+"110 V/cm",
+"240 V/cm",
+"1100 V/cm",
+"2400 V/cm"
+],
+"answer": 2,
+"why": "Crossover where $|V|$ equals half the zero-field gap, $529$ MHz: $529/2.2\\approx240$ V/cm. Using the full gap or dropping a factor of 10 gives the others.",
+"t": "Stark effect of $2s_{1/2}$ and $2p_{1/2}$ · Crossover field",
+"s": "Hydrogen $2s_{1/2}$ and $2p_{1/2}$ in a static field (two-level model; energies measured from their mean).",
+"src": "fig-stark-lamb-crossover#2",
+"fig": [
+{
+"f": "quiz_stark_lamb.svg",
+"w": 343,
+"h": 305
+}
+]
+},
+{
+"id": "L11-076",
+"lec": "L11",
+"type": "concept",
+"level": 2,
+"q": "Which curve is the ground-state shift for red detuning $-\\Delta_0$?",
+"choices": [
+"Curve 1",
+"Curve 2",
+"Curve 3",
+"Curve 4",
+"Curves 2 and 3"
+],
+"answer": 2,
+"why": "$\\delta E_g=\\hbar\\Omega^2/4\\Delta$ is negative for red detuning and has size 1 by definition: curve 3, a trap at the beam centre.",
+"t": "Light shift across a Gaussian beam · Red-detuned ground state",
+"s": "A two-level atom in a far-detuned Gaussian beam. For detuning $-\\Delta_0$ the peak size of the ground-state shift is 1 unit; all cases use the same beam.",
+"src": "fig-acstark-beam#0",
+"fig": [
+{
+"f": "quiz_beam_shift.svg",
+"w": 343,
+"h": 315
+}
+]
+},
+{
+"id": "L11-077",
+"lec": "L11",
+"type": "concept",
+"level": 2,
+"q": "Which curve is the ground-state shift for blue detuning $+2\\Delta_0$?",
+"choices": [
+"Curve 1",
+"Curve 2",
+"Curve 3",
+"None: it stays as for $-\\Delta_0$",
+"Curve 4"
+],
+"answer": 4,
+"why": "Blue flips the sign to repulsive and doubling $|\\Delta|$ halves the size: $+\\frac12$, curve 4. Curve 2 has the wrong sign.",
+"t": "Light shift across a Gaussian beam · Blue, double detuning",
+"s": "A two-level atom in a far-detuned Gaussian beam. For detuning $-\\Delta_0$ the peak size of the ground-state shift is 1 unit; all cases use the same beam.",
+"src": "fig-acstark-beam#1",
+"fig": [
+{
+"f": "quiz_beam_shift.svg",
+"w": 343,
+"h": 315
+}
+]
+},
+{
+"id": "L11-078",
+"lec": "L11",
+"type": "concept",
+"level": 2,
+"q": "Which curve is the excited-state shift for red detuning $-\\Delta_0$?",
+"choices": [
+"Curve 1",
+"Curve 2",
+"Curve 3",
+"Curve 4",
+"The same as for the ground state"
+],
+"answer": 0,
+"why": "$\\delta E_e=-\\delta E_g$: the excited state shifts by $+1$ unit, curve 1, and is anti-trapped.",
+"t": "Light shift across a Gaussian beam · Excited state",
+"s": "A two-level atom in a far-detuned Gaussian beam. For detuning $-\\Delta_0$ the peak size of the ground-state shift is 1 unit; all cases use the same beam.",
+"src": "fig-acstark-beam#2",
+"fig": [
+{
+"f": "quiz_beam_shift.svg",
+"w": 343,
+"h": 315
+}
+]
+},
+{
+"id": "L11-079",
+"lec": "L11",
+"type": "concept",
+"level": 2,
+"q": "What is the waist $w_0$ of the beam (radius where the intensity has dropped to $\\ee^{-2}\\approx0.14$)?",
+"choices": [
+"10 µm",
+"20 µm",
+"40 µm",
+"80 µm",
+"160 µm"
+],
+"answer": 2,
+"why": "The shift follows the intensity; it has fallen to about $0.14$ of its peak at $|x|=40$ µm.",
+"t": "Light shift across a Gaussian beam · Beam waist",
+"s": "A two-level atom in a far-detuned Gaussian beam. For detuning $-\\Delta_0$ the peak size of the ground-state shift is 1 unit; all cases use the same beam.",
+"src": "fig-acstark-beam#3",
+"fig": [
+{
+"f": "quiz_beam_shift.svg",
+"w": 343,
+"h": 315
+}
+]
+},
+{
+"id": "L11-080",
+"lec": "L11",
+"type": "concept",
+"level": 2,
+"q": "Which curve is the light shift of the ground state?",
+"choices": [
+"Curve 1",
+"Curve 2",
+"Curve 3",
+"Curves 1 and 2",
+"Curves 1 and 3"
+],
+"answer": 1,
+"why": "$\\delta E_g\\approx\\hbar\\Omega^2/4\\Delta$ is negative for red and positive for blue detuning and vanishes on resonance: curve 2. Curve 3 has the opposite sign (excited state).",
+"t": "Light shift and scattering versus detuning · Ground-state shift",
+"s": "Three curves against detuning at fixed intensity (weak drive, two-level atom; vertical scales arbitrary).",
+"src": "fig-lightshift-vs-detuning#0",
+"fig": [
+{
+"f": "quiz_lightshift_detuning.svg",
+"w": 343,
+"h": 286
+}
+]
+},
+{
+"id": "L11-081",
+"lec": "L11",
+"type": "concept",
+"level": 2,
+"q": "Which curve gives the photon scattering rate?",
+"choices": [
+"Curve 3",
+"Curve 2",
+"Curves 2 and 3",
+"Curve 1",
+"Curves 1 and 3"
+],
+"answer": 3,
+"why": "The scattering rate is positive for both signs of $\\Delta$ and peaks on resonance (Lorentzian): curve 1.",
+"t": "Light shift and scattering versus detuning · Scattering rate",
+"s": "Three curves against detuning at fixed intensity (weak drive, two-level atom; vertical scales arbitrary).",
+"src": "fig-lightshift-vs-detuning#1",
+"fig": [
+{
+"f": "quiz_lightshift_detuning.svg",
+"w": 343,
+"h": 286
+}
+]
+},
+{
+"id": "L11-082",
+"lec": "L11",
+"type": "concept",
+"level": 2,
+"q": "Far off resonance, detuning and intensity are both doubled. What happens to the trap depth and the scattering rate?",
+"choices": [
+"Depth doubles, rate unchanged",
+"Depth unchanged, rate unchanged",
+"Depth unchanged, rate doubles",
+"Depth halves, rate quarters",
+"Depth unchanged, rate halves"
+],
+"answer": 4,
+"why": "The tails show the shift $\\propto I/\\Delta$ and the rate $\\propto I/\\Delta^2$: doubling both keeps the depth and halves the rate, the reason for far-detuned traps.",
+"t": "Light shift and scattering versus detuning · Far-detuned trade-off",
+"s": "Three curves against detuning at fixed intensity (weak drive, two-level atom; vertical scales arbitrary).",
+"src": "fig-lightshift-vs-detuning#2",
+"fig": [
+{
+"f": "quiz_lightshift_detuning.svg",
+"w": 343,
+"h": 286
+}
+]
 },
 {
 "id": "L12-001",
@@ -12785,6 +15856,292 @@ window.QUESTIONS = [
 "t": "Photon flux, cross section and saturated population of a caesium atom · Doubling the intensity",
 "s": "A flat-top beam (power $0.44$ mW, radius $2.5$ mm) is resonant with the closed transition of Cs at $\\lambda=852$ nm (lifetime $30.5$ ns, so $\\Gamma\\approx3.3\\times10^7\\,\\mathrm{s^{-1}}$).\nTreat it as a two-level system with equal absorption and stimulated-emission cross sections $\\sigma_0=3\\lambda^2/2\\pi$.\nUse $\\hbar\\omega\\approx2.3\\times10^{-19}$ J, $\\lambda^2\\approx7.3\\times10^{-13}\\,\\mathrm{m^2}$, $\\pi\\approx3$.",
 "src": "pe-exam-rate-eq#7"
+},
+{
+"id": "L12-015",
+"lec": "L12",
+"type": "concept",
+"level": 2,
+"q": "What is the Rabi frequency $\\Omega/2\\pi$?",
+"choices": [
+"0.5 MHz",
+"1 MHz",
+"2 MHz",
+"3.1 MHz",
+"6.3 MHz"
+],
+"answer": 1,
+"why": "Curve 1 (undamped) has a period of 1 µs, and $P_e=\\sin^2(\\Omega t/2)$ repeats after $2\\pi/\\Omega$, so $\\Omega/2\\pi=1$ MHz. 2 MHz confuses $\\Omega$ with $\\Omega/2$ in the argument; 6.3 is $\\Omega$ in rad/µs, not $\\Omega/2\\pi$.",
+"t": "Driven two-level atom with decay · Read the Rabi frequency",
+"s": "Excited-state population of an atom in $\\ket g$ at $t=0$, driven **on resonance** with the same Rabi frequency $\\Omega$ for all three curves; only the decay rate $\\Gamma$ differs.",
+"src": "fig-rabi-damping#0",
+"fig": [
+{
+"f": "quiz_c_rabi_damping.svg",
+"w": 343,
+"h": 267
+}
+]
+},
+{
+"id": "L12-016",
+"lec": "L12",
+"type": "concept",
+"level": 2,
+"q": "How are the decay rates $\\Gamma_1,\\Gamma_2,\\Gamma_3$ of curves 1–3 ordered?",
+"choices": [
+"$\\Gamma_1>\\Gamma_2>\\Gamma_3$",
+"$\\Gamma_1=0<\\Gamma_3<\\Gamma_2<\\Omega$",
+"$\\Gamma_1=0<\\Gamma_2<\\Omega<\\Gamma_3$",
+"$\\Gamma_1=\\Gamma_2=\\Gamma_3$, only the detuning differs",
+"$\\Gamma_3=0<\\Gamma_2<\\Gamma_1$"
+],
+"answer": 2,
+"why": "Curve 1 keeps full contrast (no decay), curve 2 shows damped oscillations ($\\Gamma<\\Omega$), curve 3 does not oscillate at all and saturates at a low value, so decay dominates ($\\Gamma>\\Omega$). A small final value of curve 3 does not mean a small $\\Gamma$; a detuning would change the frequency.",
+"t": "Driven two-level atom with decay · Order the decay rates",
+"s": "Excited-state population of an atom in $\\ket g$ at $t=0$, driven **on resonance** with the same Rabi frequency $\\Omega$ for all three curves; only the decay rate $\\Gamma$ differs.",
+"src": "fig-rabi-damping#1",
+"fig": [
+{
+"f": "quiz_c_rabi_damping.svg",
+"w": 343,
+"h": 267
+}
+]
+},
+{
+"id": "L12-017",
+"lec": "L12",
+"type": "concept",
+"level": 2,
+"q": "Curve 3 settles near $\\rho_{ee}=0.09$. With $\\rho_{ee}=\\tfrac12 s/(1+s)$, what is the saturation parameter $s$?",
+"choices": [
+"About $0.2$",
+"About $0.09$",
+"About $0.9$",
+"About $2$",
+"About $10$"
+],
+"answer": 0,
+"why": "$s/(1+s)=0.18$ gives $s\\approx0.22$. $0.09$ takes $\\rho_{ee}$ itself for $s$; the low-$s$ limit is $\\rho_{ee}\\approx s/2$, not $s$.",
+"t": "Driven two-level atom with decay · Saturation parameter",
+"s": "Excited-state population of an atom in $\\ket g$ at $t=0$, driven **on resonance** with the same Rabi frequency $\\Omega$ for all three curves; only the decay rate $\\Gamma$ differs.",
+"src": "fig-rabi-damping#2",
+"fig": [
+{
+"f": "quiz_c_rabi_damping.svg",
+"w": 343,
+"h": 267
+}
+]
+},
+{
+"id": "L12-018",
+"lec": "L12",
+"type": "concept",
+"level": 2,
+"q": "For the decay rate of curve 3, $\\Omega$ is made 100 times larger. Where does $\\rho_{ee}$ settle?",
+"choices": [
+"Close to $1$, after many damped oscillations",
+"At $0.09$ as before, only reached faster",
+"Close to $9$ times its value, without oscillations",
+"It never settles and oscillates between 0 and 1",
+"Close to $1/2$, after many damped oscillations"
+],
+"answer": 4,
+"why": "Now $\\Omega\\gg\\Gamma$, so the curve looks like curve 2 at early times and then saturates at $1/2$: stimulated emission forbids inversion in steady state. Full Rabi flopping to 1 exists only for $t\\ll1/\\Gamma$.",
+"t": "Driven two-level atom with decay · Drive curve 3 harder",
+"s": "Excited-state population of an atom in $\\ket g$ at $t=0$, driven **on resonance** with the same Rabi frequency $\\Omega$ for all three curves; only the decay rate $\\Gamma$ differs.",
+"src": "fig-rabi-damping#3",
+"fig": [
+{
+"f": "quiz_c_rabi_damping.svg",
+"w": 343,
+"h": 267
+}
+]
+},
+{
+"id": "L12-019",
+"lec": "L12",
+"type": "concept",
+"level": 1,
+"q": "What is $s_0$ for curve 2?",
+"choices": [
+"0.25",
+"0.5",
+"1",
+"4",
+"8"
+],
+"answer": 2,
+"why": "The peak is $s_0/2(1+s_0)=0.25$, so $s_0=1$. Reading $s_0=0.25$ takes the peak height for $s_0$; $0.5$ forgets the $1+s_0$.",
+"t": "Saturation and power broadening · Intensity of curve 2",
+"s": "Steady-state excited population of a two-level atom versus detuning, for three intensities. $s_0$ = on-resonance saturation parameter, $\\rho_{ee}=\\dfrac{s_0/2}{1+s_0+4\\Delta^2/\\Gamma^2}$.",
+"src": "fig-power-broadening#0",
+"fig": [
+{
+"f": "quiz_c_power_broadening.svg",
+"w": 343,
+"h": 267
+}
+]
+},
+{
+"id": "L12-020",
+"lec": "L12",
+"type": "concept",
+"level": 1,
+"q": "Curve 1 has $s_0=8$. What is its full width at half maximum?",
+"choices": [
+"$\\Gamma$",
+"$3\\Gamma$",
+"$9\\Gamma$",
+"$8\\Gamma$",
+"$1.5\\Gamma$"
+],
+"answer": 1,
+"why": "The half maximum (0.22) is crossed at $\\Delta=\\pm1.5\\Gamma$, matching $\\Gamma\\sqrt{1+s_0}=3\\Gamma$. $9\\Gamma$ forgets the root, $1.5\\Gamma$ is the half width, $\\Gamma$ is the unsaturated width.",
+"t": "Saturation and power broadening · Width of curve 1",
+"s": "Steady-state excited population of a two-level atom versus detuning, for three intensities. $s_0$ = on-resonance saturation parameter, $\\rho_{ee}=\\dfrac{s_0/2}{1+s_0+4\\Delta^2/\\Gamma^2}$.",
+"src": "fig-power-broadening#1",
+"fig": [
+{
+"f": "quiz_c_power_broadening.svg",
+"w": 343,
+"h": 267
+}
+]
+},
+{
+"id": "L12-021",
+"lec": "L12",
+"type": "concept",
+"level": 1,
+"q": "The intensity of curve 1 is increased 100 times. How do peak height and width change?",
+"choices": [
+"Peak rises 100 times, width unchanged",
+"Peak rises 10 times, width grows 10 times",
+"Peak barely rises, width grows about 100 times",
+"Peak barely rises (towards 0.5), width grows about 10 times",
+"Peak falls, width unchanged"
+],
+"answer": 3,
+"why": "The peak is already 0.44 and saturates at $1/2$, while the width goes as $\\sqrt{1+s_0}$, i.e. about $\\sqrt{100}=10$. Linear growth of the peak holds only for $s_0\\ll1$.",
+"t": "Saturation and power broadening · Raise intensity further",
+"s": "Steady-state excited population of a two-level atom versus detuning, for three intensities. $s_0$ = on-resonance saturation parameter, $\\rho_{ee}=\\dfrac{s_0/2}{1+s_0+4\\Delta^2/\\Gamma^2}$.",
+"src": "fig-power-broadening#2",
+"fig": [
+{
+"f": "quiz_c_power_broadening.svg",
+"w": 343,
+"h": 267
+}
+]
+},
+{
+"id": "L12-022",
+"lec": "L12",
+"type": "concept",
+"level": 2,
+"q": "Which curve determines the power absorbed from the laser, and why?",
+"choices": [
+"Curve 1: it is $\\mathrm{Re}\\,\\alpha$, the dipole component in phase with the field",
+"Curve 1: it changes sign, so it takes energy on one side and returns it on the other",
+"Curve 2: it is $\\mathrm{Re}\\,\\alpha$, the component in phase with the field",
+"Curve 2: it is $\\mathrm{Im}\\,\\alpha$, the dipole component $90^\\circ$ out of phase with the field",
+"Both equally: absorption is $\\abs{\\alpha}^2$ only"
+],
+"answer": 3,
+"why": "Time-averaged work is $\\langle \\mathbf E\\cdot\\dot{\\mathbf d}\\rangle\\propto\\omega\\,\\mathrm{Im}\\,\\alpha$: only the quadrature component absorbs. The in-phase part (curve 1) stores and returns energy each cycle and gives refraction and the dipole potential.",
+"t": "Real and imaginary part of the response · Which part absorbs?",
+"s": "Real and imaginary part of the polarisability $\\alpha(\\omega)$ of a weakly driven atomic transition, near resonance. P marks a laser frequency.",
+"src": "fig-polarisability#0",
+"fig": [
+{
+"f": "quiz_c_polarisability.svg",
+"w": 343,
+"h": 257
+}
+]
+},
+{
+"id": "L12-023",
+"lec": "L12",
+"type": "concept",
+"level": 2,
+"q": "The full width at half maximum of curve 2 is the natural linewidth $\\Gamma/2\\pi$. What is the lifetime $1/\\Gamma$?",
+"choices": [
+"1.6 ns",
+"16 ns",
+"50 ns",
+"100 ns",
+"160 ns"
+],
+"answer": 1,
+"why": "The FWHM is 10 MHz, so $\\tau=1/(2\\pi\\cdot10^7\\,\\mathrm{s^{-1}})\\approx16$ ns. 100 ns forgets the $2\\pi$; 160 ns and 1.6 ns are decimal slips.",
+"t": "Real and imaginary part of the response · Read the lifetime",
+"s": "Real and imaginary part of the polarisability $\\alpha(\\omega)$ of a weakly driven atomic transition, near resonance. P marks a laser frequency.",
+"src": "fig-polarisability#1",
+"fig": [
+{
+"f": "quiz_c_polarisability.svg",
+"w": 343,
+"h": 257
+}
+]
+},
+{
+"id": "L12-024",
+"lec": "L12",
+"type": "concept",
+"level": 2,
+"q": "A focused laser at frequency P illuminates the atom. Where is the atom pulled, and why?",
+"choices": [
+"To low intensity, because $\\mathrm{Re}\\,\\alpha>0$ raises the potential",
+"To high intensity, because $\\mathrm{Re}\\,\\alpha>0$ lowers $U=-\\tfrac14\\mathrm{Re}\\,\\alpha\\,E_0^2$",
+"To low intensity, because it is below resonance",
+"Nowhere, because $\\mathrm{Im}\\,\\alpha$ is small but not zero",
+"Against the beam, because only absorption gives a force"
+],
+"answer": 1,
+"why": "At P (red of resonance) curve 1 is positive: the dipole oscillates in phase with the field and gains negative potential energy where $E_0^2$ is large. Red detuning is a trap at the maximum; the radiation pressure points along the beam, not against it.",
+"t": "Real and imaginary part of the response · Force at P",
+"s": "Real and imaginary part of the polarisability $\\alpha(\\omega)$ of a weakly driven atomic transition, near resonance. P marks a laser frequency.",
+"src": "fig-polarisability#2",
+"fig": [
+{
+"f": "quiz_c_polarisability.svg",
+"w": 343,
+"h": 257
+}
+]
+},
+{
+"id": "L12-025",
+"lec": "L12",
+"type": "concept",
+"level": 2,
+"q": "Far from resonance, how do curves 1 and 2 fall off with detuning $\\Delta$?",
+"choices": [
+"Curve 1 as $1/\\Delta^2$, curve 2 as $1/\\Delta$",
+"Both as $1/\\Delta$",
+"Both as $1/\\Delta^2$",
+"Curve 1 as $1/\\Delta$, curve 2 as $1/\\Delta^4$",
+"Curve 1 as $1/\\Delta$, curve 2 as $1/\\Delta^2$"
+],
+"answer": 4,
+"why": "$\\alpha\\propto 1/(-\\Delta-\\ii\\Gamma/2)$: the real part is $\\sim1/\\Delta$, the imaginary part $\\sim\\Gamma/\\Delta^2$. This is why a far-detuned dipole trap keeps its depth while scattering becomes negligible.",
+"t": "Real and imaginary part of the response · Far off resonance",
+"s": "Real and imaginary part of the polarisability $\\alpha(\\omega)$ of a weakly driven atomic transition, near resonance. P marks a laser frequency.",
+"src": "fig-polarisability#3",
+"fig": [
+{
+"f": "quiz_c_polarisability.svg",
+"w": 343,
+"h": 257
+}
+]
 },
 {
 "id": "L13-001",
@@ -13564,6 +16921,188 @@ window.QUESTIONS = [
 "t": "State-dependent dipole potentials · Sum of potentials",
 "s": "In the lin⊥lin field the state $g_-$ couples to $\\sigma^+$ (intensity $\\propto\\cos^2kz$) and $g_+$ to $\\sigma^-$ ($\\propto\\sin^2kz$).\nThe light shift is $U\\propto\\hbar\\Omega^2/4\\Delta$ ($\\Delta=\\omega-\\omega_0$).",
 "src": "t8-dipole-potentials#4"
+},
+{
+"id": "L13-042",
+"lec": "L13",
+"type": "concept",
+"level": 2,
+"q": "Which panel belongs to the coherent state, and why?",
+"choices": [
+"Panel i: many $\\sqrt{n+1}$ frequencies dephase (collapse) and later rephase (revival)",
+"Panel ii: a coherent state is classical, so it gives a clean sinusoid",
+"Panel iii: a large mean photon number gives a single fast frequency",
+"Panel i: cavity losses damp the oscillation",
+"Panel i: a Fock state has an uncertain phase, so its oscillation decays"
+],
+"answer": 0,
+"why": "$P_e=\\sum_n p_n\\cos^2(\\sqrt{n+1}\\,gt)$: a Poisson spread of $n$ gives many incommensurate frequencies. A revival is impossible for irreversible damping; a single Fock state gives one frequency.",
+"t": "One atom, three cavity fields · Which panel is coherent?",
+"s": "Probability $P_e$ that an atom entering a resonant cavity in $\\ket e$ is still excited after the time $t$ (Jaynes–Cummings, coupling $g$, no losses). The panels belong to three different initial field states: a vacuum, a Fock state $\\ket n$, and a coherent state with $\\bar n\\gg1$.",
+"src": "fig-jc-fields#0",
+"fig": [
+{
+"f": "quiz_c_jc_fields.svg",
+"w": 343,
+"h": 372
+}
+]
+},
+{
+"id": "L13-043",
+"lec": "L13",
+"type": "concept",
+"level": 2,
+"q": "Panel iii oscillates twice as fast as the vacuum panel ii. What is $n$ for the Fock state?",
+"choices": [
+"1",
+"2",
+"3",
+"4",
+"9"
+],
+"answer": 2,
+"why": "The frequency is $2g\\sqrt{n+1}$, so doubling it needs $n+1=4$. $n=4$ forgets the $+1$, $n=1$ gives only $\\sqrt2$, and $n=2$ assumes linear scaling.",
+"t": "One atom, three cavity fields · Photon number of iii",
+"s": "Probability $P_e$ that an atom entering a resonant cavity in $\\ket e$ is still excited after the time $t$ (Jaynes–Cummings, coupling $g$, no losses). The panels belong to three different initial field states: a vacuum, a Fock state $\\ket n$, and a coherent state with $\\bar n\\gg1$.",
+"src": "fig-jc-fields#1",
+"fig": [
+{
+"f": "quiz_c_jc_fields.svg",
+"w": 343,
+"h": 372
+}
+]
+},
+{
+"id": "L13-044",
+"lec": "L13",
+"type": "concept",
+"level": 2,
+"q": "Why does $P_e$ oscillate in panel ii although the cavity holds no photon?",
+"choices": [
+"The classical vacuum field drives the atom like a weak laser",
+"The atom is excited by thermal photons from the walls",
+"$\\ket{e,0}$ and $\\ket{g,1}$ are coupled and degenerate, so the excitation is exchanged reversibly",
+"Spontaneous emission into free space is reversible",
+"$\\ket{e,0}$ is a stationary dressed state with a beating phase"
+],
+"answer": 2,
+"why": "Vacuum Rabi oscillation: the single mode makes emission coherent and reversible at frequency $2g$. In free space the continuum gives exponential decay; a stationary state would have constant $P_e$.",
+"t": "One atom, three cavity fields · Vacuum oscillation",
+"s": "Probability $P_e$ that an atom entering a resonant cavity in $\\ket e$ is still excited after the time $t$ (Jaynes–Cummings, coupling $g$, no losses). The panels belong to three different initial field states: a vacuum, a Fock state $\\ket n$, and a coherent state with $\\bar n\\gg1$.",
+"src": "fig-jc-fields#2",
+"fig": [
+{
+"f": "quiz_c_jc_fields.svg",
+"w": 343,
+"h": 372
+}
+]
+},
+{
+"id": "L13-045",
+"lec": "L13",
+"type": "concept",
+"level": 2,
+"q": "If $\\bar n$ of the coherent state is made four times larger, how does the revival time $t_r\\approx2\\pi\\sqrt{\\bar n}/g$ read from panel i change?",
+"choices": [
+"It quadruples",
+"It halves",
+"It stays the same",
+"It becomes four times shorter",
+"It doubles"
+],
+"answer": 4,
+"why": "$t_r\\propto\\sqrt{\\bar n}$, because neighbouring frequencies differ by $\\approx g/\\sqrt{\\bar n}$. Panel i with $\\bar n=16$ revives near $gt\\approx8\\pi$; $\\bar n=64$ would revive near $16\\pi$. The collapse time is what stays constant.",
+"t": "One atom, three cavity fields · Longer revival time",
+"s": "Probability $P_e$ that an atom entering a resonant cavity in $\\ket e$ is still excited after the time $t$ (Jaynes–Cummings, coupling $g$, no losses). The panels belong to three different initial field states: a vacuum, a Fock state $\\ket n$, and a coherent state with $\\bar n\\gg1$.",
+"src": "fig-jc-fields#3",
+"fig": [
+{
+"f": "quiz_c_jc_fields.svg",
+"w": 343,
+"h": 372
+}
+]
+},
+{
+"id": "L13-046",
+"lec": "L13",
+"type": "concept",
+"level": 1,
+"q": "The lowest doublet is split by $2\\hbar g$. How large is the splitting X?",
+"choices": [
+"$2\\hbar g$",
+"$2\\sqrt2\\,\\hbar g$",
+"$2\\sqrt3\\,\\hbar g$",
+"$4\\hbar g$",
+"$6\\hbar g$"
+],
+"answer": 2,
+"why": "The doublet $n$ is split by $2\\hbar g\\sqrt n$, and X is at $n=3$. $2\\sqrt2$ is the second doublet; $6\\hbar g$ assumes a linear increase.",
+"t": "The Jaynes–Cummings ladder · Size of splitting X",
+"s": "Lowest levels of one two-level atom coupled with strength $g$ to one cavity mode (Jaynes–Cummings Hamiltonian).",
+"src": "fig-jc-ladder#0",
+"fig": [
+{
+"f": "quiz_c_jc_ladder.svg",
+"w": 343,
+"h": 343
+}
+]
+},
+{
+"id": "L13-047",
+"lec": "L13",
+"type": "concept",
+"level": 1,
+"q": "A very weak probe is transmitted through the cavity that starts in $\\ket{g,0}$. At which frequencies (measured from $\\omega_c$) does the transmission peak?",
+"choices": [
+"One peak at $0$",
+"Two peaks at $\\pm2g$",
+"Two peaks at $\\pm g$",
+"Peaks at $\\pm g\\sqrt n$ for all $n$",
+"Three peaks at $0$ and $\\pm g$"
+],
+"answer": 2,
+"why": "From $\\ket{g,0}$ a single photon (arrow a) reaches only the $n=1$ doublet at $\\omega_c\\pm g$: vacuum Rabi splitting. The bare-cavity peak at $0$ is gone; higher doublets need more photons.",
+"t": "The Jaynes–Cummings ladder · Weak probe from ground",
+"s": "Lowest levels of one two-level atom coupled with strength $g$ to one cavity mode (Jaynes–Cummings Hamiltonian).",
+"src": "fig-jc-ladder#1",
+"fig": [
+{
+"f": "quiz_c_jc_ladder.svg",
+"w": 343,
+"h": 343
+}
+]
+},
+{
+"id": "L13-048",
+"lec": "L13",
+"type": "concept",
+"level": 1,
+"q": "After a photon at $\\omega_c+g$ has populated $\\ket{1,+}$, a second photon of the same frequency arrives. Is it resonant with $\\ket{2,+}$?",
+"choices": [
+"Yes: the ladder is equally spaced",
+"No: that step needs $\\omega_c+(\\sqrt2-1)g$, so the second photon is blocked",
+"No: that step needs $\\omega_c+\\sqrt2\\,g$",
+"No: that step needs $\\omega_c-g$",
+"Yes, because $\\Delta n=1$ transitions all have the frequency $\\omega_c+g$"
+],
+"answer": 1,
+"why": "$E_{2,+}-E_{1,+}=\\hbar[\\omega_c+(\\sqrt2-1)g]\\ne\\hbar(\\omega_c+g)$. This anharmonicity (photon blockade) is what a classical pair of coupled oscillators does not have.",
+"t": "The Jaynes–Cummings ladder · Second photon",
+"s": "Lowest levels of one two-level atom coupled with strength $g$ to one cavity mode (Jaynes–Cummings Hamiltonian).",
+"src": "fig-jc-ladder#2",
+"fig": [
+{
+"f": "quiz_c_jc_ladder.svg",
+"w": 343,
+"h": 343
+}
+]
 },
 {
 "id": "L14-001",
@@ -14837,6 +18376,162 @@ window.QUESTIONS = [
 "t": "Decay between mirrors — $\\omega^3$ and mode suppression for different $\\Delta m$ · Consequence for a pumped atom",
 "s": "The sodium $3p\\to3s$ line ($\\lambda_1=589$ nm, lifetime $\\tau_1=16.3$ ns) is compared with a second transition of wavelength $\\lambda_2\\approx1180$ nm ($\\approx2\\lambda_1$) and the **same** dipole matrix element.\nSodium atoms are then placed between two plane parallel mirrors separated by $d=250$ nm, with the quantisation axis along the mirror normal.",
 "src": "pe-exam-cavity-decay#7"
+},
+{
+"id": "L14-068",
+"lec": "L14",
+"type": "concept",
+"level": 1,
+"q": "Which arrows are **not** possible as one-photon electric-dipole decays?",
+"choices": [
+"2 and 3",
+"1 and 4",
+"Only 3",
+"3 and 5",
+"2, 3 and 5"
+],
+"answer": 3,
+"why": "E1 needs $\\Delta\\ell=\\pm1$: arrow 3 is $s\\to s$ ($\\Delta\\ell=0$) and arrow 5 is $d\\to s$ ($\\Delta\\ell=2$). Arrow 2 ($3s\\to2p$) and arrows 1, 4 are allowed; $\\Delta n$ is unrestricted.",
+"t": "Which arrows are allowed E1 decays? · Forbidden arrows",
+"s": "Numbered arrows between levels of the hydrogen atom.",
+"src": "fig-e1-arrows#0",
+"fig": [
+{
+"f": "quiz_c_e1_arrows.svg",
+"w": 340,
+"h": 324
+}
+]
+},
+{
+"id": "L14-069",
+"lec": "L14",
+"type": "concept",
+"level": 1,
+"q": "An atom is prepared in $3d$. How does it reach $1s$ by E1 decays?",
+"choices": [
+"Arrow 1, then a $2p\\to1s$ photon: two photons",
+"Arrow 5 directly: one photon",
+"Arrow 1, then arrow 3",
+"Arrow 4 after mixing with $3p$",
+"It cannot: $3d$ is metastable"
+],
+"answer": 0,
+"why": "$3d$ can only go to $p$ states below it, here $2p$, which then emits Lyman-$\\alpha$. Arrow 5 violates $\\Delta\\ell=\\pm1$, so a cascade is required.",
+"t": "Which arrows are allowed E1 decays? · Way out of 3d",
+"s": "Numbered arrows between levels of the hydrogen atom.",
+"src": "fig-e1-arrows#1",
+"fig": [
+{
+"f": "quiz_c_e1_arrows.svg",
+"w": 340,
+"h": 324
+}
+]
+},
+{
+"id": "L14-070",
+"lec": "L14",
+"type": "concept",
+"level": 1,
+"q": "Which upper level of the arrows is metastable?",
+"choices": [
+"$3s$, the start of arrow 2",
+"$3d$, the start of arrows 1 and 5",
+"$2s$, the start of arrow 3",
+"$3p$, the start of arrow 4",
+"None: every excited level has an E1 decay path"
+],
+"answer": 2,
+"why": "Below $2s$ there is only $1s$ (and the degenerate $2p$), so no E1 channel with a sizeable frequency exists: it lives about 0.12 s. $3s$ and $3d$ decay via $2p$.",
+"t": "Which arrows are allowed E1 decays? · Longest lifetime",
+"s": "Numbered arrows between levels of the hydrogen atom.",
+"src": "fig-e1-arrows#2",
+"fig": [
+{
+"f": "quiz_c_e1_arrows.svg",
+"w": 340,
+"h": 324
+}
+]
+},
+{
+"id": "L14-071",
+"lec": "L14",
+"type": "concept",
+"level": 1,
+"q": "Which pattern belongs to a $\\Delta m=0$ ($\\pi$) transition?",
+"choices": [
+"Pattern iii, $I\\propto\\sin^2\\theta$",
+"Pattern i, $I\\propto1+\\cos^2\\theta$",
+"Pattern ii, $I\\propto\\cos^2\\theta$",
+"Patterns i and iii, depending on the sign of $m$",
+"None: a single $m\\to m$ transition is isotropic"
+],
+"answer": 0,
+"why": "$\\Delta m=0$ is a dipole oscillating along $z$, which does not radiate along its own axis: $\\sin^2\\theta$. Pattern ii would radiate mostly along the dipole, impossible for transverse waves.",
+"t": "Dipole radiation patterns · The pi transition",
+"s": "Polar plots of the emitted intensity of single atoms versus the direction, with the quantisation axis $z$ (the patterns are rotationally symmetric about $z$).",
+"src": "fig-emission-patterns#0",
+"fig": [
+{
+"f": "quiz_c_emission.svg",
+"w": 343,
+"h": 182
+}
+]
+},
+{
+"id": "L14-072",
+"lec": "L14",
+"type": "concept",
+"level": 1,
+"q": "Which pattern belongs to $\\Delta m=\\pm1$, and what is seen along $+z$?",
+"choices": [
+"Pattern i; linearly polarised light",
+"Pattern iii; circularly polarised light",
+"Pattern ii; linearly polarised light",
+"Pattern i; unpolarised light from each single photon emitted",
+"Pattern i; circularly polarised light"
+],
+"answer": 4,
+"why": "A rotating dipole in the $xy$ plane gives $(1+\\cos^2\\theta)$ and along the axis the field rotates with it: circular polarisation. Seen at $90^\\circ$ it is linear.",
+"t": "Dipole radiation patterns · The sigma transition",
+"s": "Polar plots of the emitted intensity of single atoms versus the direction, with the quantisation axis $z$ (the patterns are rotationally symmetric about $z$).",
+"src": "fig-emission-patterns#1",
+"fig": [
+{
+"f": "quiz_c_emission.svg",
+"w": 343,
+"h": 182
+}
+]
+},
+{
+"id": "L14-073",
+"lec": "L14",
+"type": "concept",
+"level": 1,
+"q": "A magnetic field along $z$ splits a $J=1\\to0$ line into three. How many components does a detector on the $z$ axis record?",
+"choices": [
+"Three",
+"Two, the $\\sigma^+$ and $\\sigma^-$ lines",
+"One, the unshifted $\\pi$ line",
+"None",
+"Two, one $\\pi$ and one $\\sigma$"
+],
+"answer": 1,
+"why": "The $\\pi$ pattern (iii) has zero intensity at $\\theta=0$, while pattern i is maximal there. So only the two shifted circular components appear (longitudinal Zeeman effect).",
+"t": "Dipole radiation patterns · Detector on the axis",
+"s": "Polar plots of the emitted intensity of single atoms versus the direction, with the quantisation axis $z$ (the patterns are rotationally symmetric about $z$).",
+"src": "fig-emission-patterns#2",
+"fig": [
+{
+"f": "quiz_c_emission.svg",
+"w": 343,
+"h": 182
+}
+]
 },
 {
 "id": "L15-001",
@@ -16222,8 +19917,15 @@ window.QUESTIONS = [
 "answer": 3,
 "why": "$U_+$ rises from 0 to $U_0$. (A) would hold for $g_-$; (C) neglects the force; (B) pumping rate is smallest at $z=0$; (E) there is no expulsion.",
 "t": "The Sisyphus cycle in gray molasses · Motion in the potential",
-"s": "Blue detuning ($\\Delta>0$): $U_+=U_0\\sin^2kz$, $U_-=U_0\\cos^2kz$ with $U_0>0$. An atom starts in $g_+$ near $z=0$ with some kinetic energy.",
-"src": "t8-sisyphus-cycle#0"
+"s": "Blue detuning ($\\Delta>0$): light shifts of the two ground states along the lattice, amplitude $U_0>0$. An atom starts in $g_+$ near $z=0$ with some kinetic energy.",
+"src": "t8-sisyphus-cycle#0",
+"fig": [
+{
+"f": "quiz_c_sisyphus.svg",
+"w": 343,
+"h": 228
+}
+]
 },
 {
 "id": "L15-074",
@@ -16241,8 +19943,15 @@ window.QUESTIONS = [
 "answer": 3,
 "why": "$g_+$ is excited by $\\sigma^-$, which is strongest at $\\lambda/4$. (A) is where $g_+$ is dark; (B) is false; (C) is a middle value; (E) is true only at $z=0$.",
 "t": "The Sisyphus cycle in gray molasses · Where is it pumped?",
-"s": "Blue detuning ($\\Delta>0$): $U_+=U_0\\sin^2kz$, $U_-=U_0\\cos^2kz$ with $U_0>0$. An atom starts in $g_+$ near $z=0$ with some kinetic energy.",
-"src": "t8-sisyphus-cycle#1"
+"s": "Blue detuning ($\\Delta>0$): light shifts of the two ground states along the lattice, amplitude $U_0>0$. An atom starts in $g_+$ near $z=0$ with some kinetic energy.",
+"src": "t8-sisyphus-cycle#1",
+"fig": [
+{
+"f": "quiz_c_sisyphus.svg",
+"w": 343,
+"h": 228
+}
+]
 },
 {
 "id": "L15-075",
@@ -16260,8 +19969,15 @@ window.QUESTIONS = [
 "answer": 2,
 "why": "$U_-(\\lambda/4)=U_0\\cos^2(\\pi/2)=0$. The kinetic energy lost on the hill is not returned. (A) and (E) ignore the change of state; (D) sign; (B) wrong.",
 "t": "The Sisyphus cycle in gray molasses · Where does the atom land?",
-"s": "Blue detuning ($\\Delta>0$): $U_+=U_0\\sin^2kz$, $U_-=U_0\\cos^2kz$ with $U_0>0$. An atom starts in $g_+$ near $z=0$ with some kinetic energy.",
-"src": "t8-sisyphus-cycle#2"
+"s": "Blue detuning ($\\Delta>0$): light shifts of the two ground states along the lattice, amplitude $U_0>0$. An atom starts in $g_+$ near $z=0$ with some kinetic energy.",
+"src": "t8-sisyphus-cycle#2",
+"fig": [
+{
+"f": "quiz_c_sisyphus.svg",
+"w": 343,
+"h": 228
+}
+]
 },
 {
 "id": "L15-076",
@@ -16279,8 +19995,15 @@ window.QUESTIONS = [
 "answer": 0,
 "why": "The emitted photon has higher energy than the absorbed laser photon by $\\approx U_0$. (B) would be heating; (C) and (D) have no energy reservoir; (E) there is none.",
 "t": "The Sisyphus cycle in gray molasses · Where does the energy go?",
-"s": "Blue detuning ($\\Delta>0$): $U_+=U_0\\sin^2kz$, $U_-=U_0\\cos^2kz$ with $U_0>0$. An atom starts in $g_+$ near $z=0$ with some kinetic energy.",
-"src": "t8-sisyphus-cycle#3"
+"s": "Blue detuning ($\\Delta>0$): light shifts of the two ground states along the lattice, amplitude $U_0>0$. An atom starts in $g_+$ near $z=0$ with some kinetic energy.",
+"src": "t8-sisyphus-cycle#3",
+"fig": [
+{
+"f": "quiz_c_sisyphus.svg",
+"w": 343,
+"h": 228
+}
+]
 },
 {
 "id": "L15-077",
@@ -16298,8 +20021,15 @@ window.QUESTIONS = [
 "answer": 4,
 "why": "The mean number is $1/p=3$. (A) assumes certainty; (C) is the probability itself; (B) and (D) are miscounts.",
 "t": "The Sisyphus cycle in gray molasses · Pumping probability",
-"s": "Blue detuning ($\\Delta>0$): $U_+=U_0\\sin^2kz$, $U_-=U_0\\cos^2kz$ with $U_0>0$. An atom starts in $g_+$ near $z=0$ with some kinetic energy.",
-"src": "t8-sisyphus-cycle#4"
+"s": "Blue detuning ($\\Delta>0$): light shifts of the two ground states along the lattice, amplitude $U_0>0$. An atom starts in $g_+$ near $z=0$ with some kinetic energy.",
+"src": "t8-sisyphus-cycle#4",
+"fig": [
+{
+"f": "quiz_c_sisyphus.svg",
+"w": 343,
+"h": 228
+}
+]
 },
 {
 "id": "L15-078",
@@ -16458,7 +20188,7 @@ window.QUESTIONS = [
 "lec": "L15",
 "type": "exam",
 "level": 3,
-"q": "What happens next?",
+"q": "An atom in $g_+$ starts at $z=0$ (see figure) and moves towards $+z$. What happens next?",
 "choices": [
 "The atom accelerates to $\\lambda/4$ and is pumped to $g_+$ again",
 "The atom gains energy $U_0$ from the pumping",
@@ -16470,7 +20200,14 @@ window.QUESTIONS = [
 "why": "This is the Sisyphus cycle. (A) misses the climbing; (E) and (D) neglect the motion; (B) is the red case.",
 "t": "Gray molasses — the full cycle · Climbing and pumping",
 "s": "Atoms with $J_g=\\frac12\\to J_e=\\frac12$ in two counter-propagating, orthogonally linearly polarised beams, detuned by $\\Delta>0$ (blue).\nThe $\\sigma^+$ intensity is $\\propto\\cos^2kz$, the $\\sigma^-$ intensity $\\propto\\sin^2kz$.",
-"src": "t8-exam-gray-molasses#4"
+"src": "t8-exam-gray-molasses#4",
+"fig": [
+{
+"f": "quiz_c_sisyphus.svg",
+"w": 343,
+"h": 228
+}
+]
 },
 {
 "id": "L15-087",
@@ -16489,7 +20226,14 @@ window.QUESTIONS = [
 "why": "The atom drops by the potential difference $U_0$. (C) is two half-cycles; (D) confuses the probability with the energy; (A) is wrong; (B) is the full photon energy.",
 "t": "Gray molasses — the full cycle · Energy balance",
 "s": "Atoms with $J_g=\\frac12\\to J_e=\\frac12$ in two counter-propagating, orthogonally linearly polarised beams, detuned by $\\Delta>0$ (blue).\nThe $\\sigma^+$ intensity is $\\propto\\cos^2kz$, the $\\sigma^-$ intensity $\\propto\\sin^2kz$.",
-"src": "t8-exam-gray-molasses#5"
+"src": "t8-exam-gray-molasses#5",
+"fig": [
+{
+"f": "quiz_c_sisyphus.svg",
+"w": 343,
+"h": 228
+}
+]
 },
 {
 "id": "L15-088",
@@ -16509,6 +20253,422 @@ window.QUESTIONS = [
 "t": "Gray molasses — the full cycle · Red detuning",
 "s": "Atoms with $J_g=\\frac12\\to J_e=\\frac12$ in two counter-propagating, orthogonally linearly polarised beams, detuned by $\\Delta>0$ (blue).\nThe $\\sigma^+$ intensity is $\\propto\\cos^2kz$, the $\\sigma^-$ intensity $\\propto\\sin^2kz$.",
 "src": "t8-exam-gray-molasses#6"
+},
+{
+"id": "L15-089",
+"lec": "L15",
+"type": "concept",
+"level": 2,
+"q": "Which curves belong to red detuning $\\Delta<0$?",
+"choices": [
+"Curve 2 only",
+"Curves 1 and 2",
+"Curves 2 and 3",
+"Curves 1 and 3",
+"All three"
+],
+"answer": 3,
+"why": "Cooling means $F$ opposes $v$: negative for $v>0$ (curves 1 and 3). Curve 2 pushes along the velocity, which is heating by blue detuning.",
+"t": "Force curves in a 1D optical molasses · Identify the cooling curves",
+"s": "Total force on a two-level atom in two counter-propagating beams of equal intensity and frequency, for three detunings (same $s=1$ per beam).",
+"src": "fig-doppler-force#0",
+"fig": [
+{
+"f": "quiz_c_doppler_force.svg",
+"w": 343,
+"h": 267
+}
+]
+},
+{
+"id": "L15-090",
+"lec": "L15",
+"type": "concept",
+"level": 2,
+"q": "Curve 3 has its extrema at $kv\\approx\\pm3\\Gamma$. What is its detuning, and why there?",
+"choices": [
+"$\\Delta\\approx-\\Gamma/2$: the extrema are set by the linewidth only",
+"$\\Delta\\approx-1.5\\Gamma$: both beams shift by $kv$, so only the difference $2kv=3\\Gamma$ counts",
+"$\\Delta\\approx-6\\Gamma$: the Doppler shift counts twice",
+"$\\Delta\\approx-3\\Gamma$: at $\\abs{kv}=\\abs\\Delta$ the opposing beam is Doppler-shifted into resonance",
+"$\\Delta\\approx+3\\Gamma$: the atom runs away from the resonant beam"
+],
+"answer": 3,
+"why": "The atom sees the counter-propagating beam at $\\Delta+kv$, resonant when $kv=-\\Delta$. Each beam shifts by $kv$ only once, and the sign of the force fixes $\\Delta<0$.",
+"t": "Force curves in a 1D optical molasses · Detuning of curve 3",
+"s": "Total force on a two-level atom in two counter-propagating beams of equal intensity and frequency, for three detunings (same $s=1$ per beam).",
+"src": "fig-doppler-force#1",
+"fig": [
+{
+"f": "quiz_c_doppler_force.svg",
+"w": 343,
+"h": 267
+}
+]
+},
+{
+"id": "L15-091",
+"lec": "L15",
+"type": "concept",
+"level": 2,
+"q": "Which curve cools an already slow atom ($\\abs{kv}\\ll\\Gamma$) fastest?",
+"choices": [
+"Curve 3: it has the largest maximum force",
+"Curve 1: it has the steepest negative slope at $v=0$",
+"Curve 2: it has the steepest slope at $v=0$",
+"Curves 1 and 3 equally: same intensity",
+"Curve 3: it covers the widest velocity range"
+],
+"answer": 1,
+"why": "The damping rate is $-F^\\prime(0)/m$. Curve 3 has a larger capture range and peak force but is almost flat at the origin; curve 2 has the same steepness with the wrong sign.",
+"t": "Force curves in a 1D optical molasses · Slow atoms",
+"s": "Total force on a two-level atom in two counter-propagating beams of equal intensity and frequency, for three detunings (same $s=1$ per beam).",
+"src": "fig-doppler-force#2",
+"fig": [
+{
+"f": "quiz_c_doppler_force.svg",
+"w": 343,
+"h": 267
+}
+]
+},
+{
+"id": "L15-092",
+"lec": "L15",
+"type": "concept",
+"level": 2,
+"q": "Rb: $\\Gamma/k\\approx5$ m/s. Up to roughly which speed is curve 3 effective?",
+"choices": [
+"0.15 m/s",
+"1.5 m/s",
+"5 m/s",
+"15 m/s",
+"150 m/s"
+],
+"answer": 3,
+"why": "The force peaks near $kv\\approx3\\Gamma$, i.e. $v\\approx3\\times5=15$ m/s. 5 m/s uses only one linewidth (curve 1 range).",
+"t": "Force curves in a 1D optical molasses · Capture velocity",
+"s": "Total force on a two-level atom in two counter-propagating beams of equal intensity and frequency, for three detunings (same $s=1$ per beam).",
+"src": "fig-doppler-force#3",
+"fig": [
+{
+"f": "quiz_c_doppler_force.svg",
+"w": 343,
+"h": 267
+}
+]
+},
+{
+"id": "L15-093",
+"lec": "L15",
+"type": "concept",
+"level": 1,
+"q": "An atom at rest sits at A. Which transition is (nearly) resonant with the laser?",
+"choices": [
+"$m=0\\to m^\\prime=+1$",
+"$m=0\\to m^\\prime=0$",
+"All three equally",
+"None, since the laser is red-detuned from the field-free line",
+"$m=0\\to m^\\prime=-1$"
+],
+"answer": 4,
+"why": "At A the $m^\\prime=-1$ level is pulled down to the laser photon energy (the levels cross the dotted line there). $m^\\prime=+1$ moves away, and $m^\\prime=0$ stays red-detuned.",
+"t": "Which beam pushes back in a MOT? · Resonant transition at A",
+"s": "Level energies of an atom ($J=0\\to J^\\prime=1$) along the axis of a magneto-optical trap, with two counter-propagating red-detuned beams of opposite circular polarisation. $m^\\prime$ refers to the $+z$ axis.",
+"src": "fig-mot-levels#0",
+"fig": [
+{
+"f": "quiz_c_mot.svg",
+"w": 343,
+"h": 305
+}
+]
+},
+{
+"id": "L15-094",
+"lec": "L15",
+"type": "concept",
+"level": 1,
+"q": "What must be true for the atom at A to be pushed back towards $z=0$?",
+"choices": [
+"Beam R drives $\\Delta m=-1$ (w.r.t. $+z$)",
+"Beam L drives $\\Delta m=-1$ (w.r.t. $+z$)",
+"Beam R drives $\\Delta m=+1$ (w.r.t. $+z$)",
+"Beam L drives $\\Delta m=+1$, beam R drives $\\Delta m=0$",
+"Both beams drive $\\Delta m=-1$"
+],
+"answer": 0,
+"why": "Restoring means absorbing mostly from beam R (momentum towards $-z$), and the only near-resonant transition at A is $\\Delta m=-1$. If L drove it the atom would be expelled; equal couplings give no net force.",
+"t": "Which beam pushes back in a MOT? · Required beam",
+"s": "Level energies of an atom ($J=0\\to J^\\prime=1$) along the axis of a magneto-optical trap, with two counter-propagating red-detuned beams of opposite circular polarisation. $m^\\prime$ refers to the $+z$ axis.",
+"src": "fig-mot-levels#1",
+"fig": [
+{
+"f": "quiz_c_mot.svg",
+"w": 343,
+"h": 305
+}
+]
+},
+{
+"id": "L15-095",
+"lec": "L15",
+"type": "concept",
+"level": 1,
+"q": "The sign of $b$ is reversed and the beams are not changed. What happens to an atom at A?",
+"choices": [
+"It is pushed back more strongly",
+"Nothing changes, since only $\\abs{B}$ matters",
+"It is pushed further outwards",
+"No force: all transitions are resonant",
+"It is cooled but feels no position-dependent force"
+],
+"answer": 2,
+"why": "Now $m^\\prime=+1$ comes down at A, and that transition is driven by beam L, which pushes towards $+z$. Coil current and polarisations must be matched.",
+"t": "Which beam pushes back in a MOT? · Reversed gradient",
+"s": "Level energies of an atom ($J=0\\to J^\\prime=1$) along the axis of a magneto-optical trap, with two counter-propagating red-detuned beams of opposite circular polarisation. $m^\\prime$ refers to the $+z$ axis.",
+"src": "fig-mot-levels#2",
+"fig": [
+{
+"f": "quiz_c_mot.svg",
+"w": 343,
+"h": 305
+}
+]
+},
+{
+"id": "L15-096",
+"lec": "L15",
+"type": "estimate",
+"level": 1,
+"q": "Which two clouds have the same temperature?",
+"choices": [
+"1 and 2",
+"1 and 3",
+"All three",
+"No two of them",
+"2 and 3"
+],
+"answer": 4,
+"why": "At long times $\\sigma\\approx v_{\\rm rms}t$, so temperature is the asymptotic slope: curves 2 and 3 become parallel. Curves 1 and 2 share only the initial size, which reflects the trap.",
+"t": "Temperature from time of flight · Same temperature",
+"s": "Rms radius of three $^{87}$Rb clouds ($m\\approx1.4\\times10^{-25}$ kg, $k_B\\approx1.4\\times10^{-23}$ J/K) after release from the trap.",
+"src": "fig-tof-expansion#0",
+"fig": [
+{
+"f": "quiz_c_tof.svg",
+"w": 343,
+"h": 267
+}
+]
+},
+{
+"id": "L15-097",
+"lec": "L15",
+"type": "estimate",
+"level": 1,
+"q": "What is the temperature of cloud 2?",
+"choices": [
+"1 µK",
+"10 µK",
+"100 µK",
+"400 µK",
+"1 mK"
+],
+"answer": 2,
+"why": "The late slope is about $1$ mm per 10 ms $=0.1$ m/s, so $T=mv^2/k_B\\approx1.4\\times10^{-25}\\times10^{-2}/1.4\\times10^{-23}=10^{-4}$ K. 400 µK is cloud 1.",
+"t": "Temperature from time of flight · Read the temperature",
+"s": "Rms radius of three $^{87}$Rb clouds ($m\\approx1.4\\times10^{-25}$ kg, $k_B\\approx1.4\\times10^{-23}$ J/K) after release from the trap.",
+"src": "fig-tof-expansion#1",
+"fig": [
+{
+"f": "quiz_c_tof.svg",
+"w": 343,
+"h": 267
+}
+]
+},
+{
+"id": "L15-098",
+"lec": "L15",
+"type": "estimate",
+"level": 1,
+"q": "Cloud 1 has about twice the late slope of cloud 2. What is $T_1/T_2$?",
+"choices": [
+"$2$",
+"$\\sqrt2$",
+"$4$",
+"$8$",
+"$16$"
+],
+"answer": 2,
+"why": "$v_{\\rm rms}=\\sqrt{k_BT/m}$, so $T\\propto v^2$: a factor 4. $2$ forgets the square.",
+"t": "Temperature from time of flight · Ratio of temperatures",
+"s": "Rms radius of three $^{87}$Rb clouds ($m\\approx1.4\\times10^{-25}$ kg, $k_B\\approx1.4\\times10^{-23}$ J/K) after release from the trap.",
+"src": "fig-tof-expansion#2",
+"fig": [
+{
+"f": "quiz_c_tof.svg",
+"w": 343,
+"h": 267
+}
+]
+},
+{
+"id": "L15-099",
+"lec": "L15",
+"type": "concept",
+"level": 1,
+"q": "Which potential belongs to red detuning?",
+"choices": [
+"Curve 2: minima at the intensity maxima",
+"Curve 1: minima at the intensity maxima",
+"Curve 2: its energy is higher, like red light has less energy",
+"Curve 1: it is negative because red photons are absorbed",
+"Both: the sign depends only on the intensity"
+],
+"answer": 1,
+"why": "$U=\\hbar\\Omega^2/4\\Delta$ is negative for $\\Delta<0$, so it follows $-I(x)$. Curve 2 is blue: its minima sit at the nodes.",
+"t": "Red and blue optical lattices · Red-detuned curve",
+"s": "Intensity of a standing light wave and the dipole potential of a ground-state atom for two laser detunings of equal size.",
+"src": "fig-lattice-red-blue#0",
+"fig": [
+{
+"f": "quiz_c_lattice.svg",
+"w": 343,
+"h": 343
+}
+]
+},
+{
+"id": "L15-100",
+"lec": "L15",
+"type": "concept",
+"level": 1,
+"q": "What is the laser wavelength?",
+"choices": [
+"266 nm",
+"532 nm",
+"800 nm",
+"1064 nm",
+"2128 nm"
+],
+"answer": 3,
+"why": "Neighbouring intensity maxima are about 530 nm apart, and the lattice period is $\\lambda/2$, so $\\lambda\\approx1064$ nm. 532 nm takes the period for the wavelength.",
+"t": "Red and blue optical lattices · Laser wavelength",
+"s": "Intensity of a standing light wave and the dipole potential of a ground-state atom for two laser detunings of equal size.",
+"src": "fig-lattice-red-blue#1",
+"fig": [
+{
+"f": "quiz_c_lattice.svg",
+"w": 343,
+"h": 343
+}
+]
+},
+{
+"id": "L15-101",
+"lec": "L15",
+"type": "concept",
+"level": 1,
+"q": "At equal depth, in which lattice does a trapped, cold atom scatter fewer photons?",
+"choices": [
+"Curve 1, because it sits where the intensity is maximal",
+"Curve 1, because red photons carry less energy",
+"Both equally, since $\\abs\\Delta$ and depth are equal",
+"Curve 2, because it sits where the intensity vanishes",
+"Curve 2, because blue light does not couple to the atom"
+],
+"answer": 3,
+"why": "The scattering rate is proportional to the local intensity: near a node only the zero-point extension samples light. In the red lattice the atom sits at full intensity.",
+"t": "Red and blue optical lattices · Least heating",
+"s": "Intensity of a standing light wave and the dipole potential of a ground-state atom for two laser detunings of equal size.",
+"src": "fig-lattice-red-blue#2",
+"fig": [
+{
+"f": "quiz_c_lattice.svg",
+"w": 343,
+"h": 343
+}
+]
+},
+{
+"id": "L15-102",
+"lec": "L15",
+"type": "concept",
+"level": 1,
+"q": "How are the temperatures ordered?",
+"choices": [
+"$T_{\\rm iii}>T_{\\rm i}>T_{\\rm ii}$",
+"$T_{\\rm ii}>T_{\\rm i}>T_{\\rm iii}$",
+"$T_{\\rm i}>T_{\\rm iii}>T_{\\rm ii}$",
+"$T_{\\rm iii}>T_{\\rm ii}>T_{\\rm i}$",
+"$T_{\\rm i}>T_{\\rm ii}>T_{\\rm iii}$"
+],
+"answer": 0,
+"why": "iii is a broad Gaussian (thermal, above $T_c$), i is bimodal (condensate peak on thermal wings) and ii is an almost pure condensate. A higher peak means colder, not hotter.",
+"t": "Images across the BEC transition · Order by temperature",
+"s": "Density profiles after time of flight of three clouds with the same atom number, released from the same trap at different temperatures.",
+"src": "fig-bec-bimodal#0",
+"fig": [
+{
+"f": "quiz_c_bec.svg",
+"w": 343,
+"h": 343
+}
+]
+},
+{
+"id": "L15-103",
+"lec": "L15",
+"type": "concept",
+"level": 1,
+"q": "What are the broad wings and the narrow peak in panel i?",
+"choices": [
+"Wings: condensate; peak: thermal atoms",
+"Both thermal, at two different temperatures",
+"Wings: thermal atoms; peak: atoms in the condensate (ground state)",
+"Wings: imaging noise; peak: the whole gas",
+"Wings: fermions; peak: bosons"
+],
+"answer": 2,
+"why": "Thermal atoms have a large momentum spread and fly far; the condensate expands only slowly with the released interaction energy, giving the inverted-parabola-like peak.",
+"t": "Images across the BEC transition · Wings of panel i",
+"s": "Density profiles after time of flight of three clouds with the same atom number, released from the same trap at different temperatures.",
+"src": "fig-bec-bimodal#1",
+"fig": [
+{
+"f": "quiz_c_bec.svg",
+"w": 343,
+"h": 343
+}
+]
+},
+{
+"id": "L15-104",
+"lec": "L15",
+"type": "concept",
+"level": 1,
+"q": "For an ideal gas in a 3D harmonic trap, what condensate fraction is expected at $T=0.7\\,T_c$?",
+"choices": [
+"0 %",
+"30 %",
+"50 %",
+"65 %",
+"90 %"
+],
+"answer": 3,
+"why": "$N_0/N=1-(T/T_c)^3=1-0.34\\approx0.65$. $30\\%$ is $1-T/T_c$ and $50\\%$ is $1-(T/T_c)^2$, the powers for other dimensions or traps.",
+"t": "Images across the BEC transition · Condensate fraction",
+"s": "Density profiles after time of flight of three clouds with the same atom number, released from the same trap at different temperatures.",
+"src": "fig-bec-bimodal#2",
+"fig": [
+{
+"f": "quiz_c_bec.svg",
+"w": 343,
+"h": 343
+}
+]
 },
 {
 "id": "L16-001",
@@ -17630,6 +21790,240 @@ window.QUESTIONS = [
 "t": "Hartree–Fock and antisymmetrisation · Self-consistency",
 "s": "The Hartree–Fock method approximates the many-electron wave function by a single Slater determinant of orbitals.",
 "src": "q3-hartree-fock#3"
+},
+{
+"id": "L16-060",
+"lec": "L16",
+"type": "concept",
+"level": 1,
+"q": "Which panel is the $3d$ orbital?",
+"choices": [
+"Panel ii: no radial node",
+"Panel i: one radial node",
+"Panel iii: two radial nodes",
+"Panel iii: its outermost maximum is farthest out",
+"Panel i: its density starts most slowly"
+],
+"answer": 0,
+"why": "The number of radial nodes is $n-\\ell-1$: 0 for $d$, 1 for $p$ (panel i), 2 for $s$ (panel iii).",
+"t": "Valence orbitals and the core · Find the 3d orbital",
+"s": "Hydrogenic radial densities of three orbitals with $n=3$. The shaded region marks the closed-shell core of sodium (schematic).",
+"src": "fig-radial-penetration#0",
+"fig": [
+{
+"f": "quiz_c_radial.svg",
+"w": 343,
+"h": 372
+}
+]
+},
+{
+"id": "L16-061",
+"lec": "L16",
+"type": "concept",
+"level": 1,
+"q": "Which orbital gets the largest quantum defect in sodium, and why?",
+"choices": [
+"ii: it is compact and therefore closest to the nucleus",
+"iii: its outer maximum is farthest from the nucleus",
+"i: a single node gives the strongest screening",
+"ii: its large centrifugal barrier pushes it into the core",
+"iii: its inner lobes reach deep into the core, where the nucleus is poorly screened"
+],
+"answer": 4,
+"why": "Penetration lowers the energy: the $s$ orbital has finite weight near the nucleus where $Z_{\\rm eff}>1$. The $d$ orbital is kept outside by the centrifugal barrier, so $\\delta_d\\approx0$.",
+"t": "Valence orbitals and the core · Largest quantum defect",
+"s": "Hydrogenic radial densities of three orbitals with $n=3$. The shaded region marks the closed-shell core of sodium (schematic).",
+"src": "fig-radial-penetration#1",
+"fig": [
+{
+"f": "quiz_c_radial.svg",
+"w": 343,
+"h": 372
+}
+]
+},
+{
+"id": "L16-062",
+"lec": "L16",
+"type": "concept",
+"level": 1,
+"q": "What is the resulting energy order of the sodium levels?",
+"choices": [
+"$E(\\text{ii})<E(\\text{i})<E(\\text{iii})$",
+"$E(\\text{iii})<E(\\text{i})<E(\\text{ii})$",
+"$E(\\text{i})<E(\\text{iii})<E(\\text{ii})$",
+"All three are degenerate",
+"$E(\\text{ii})<E(\\text{iii})<E(\\text{i})$"
+],
+"answer": 1,
+"why": "More penetration means stronger binding: $3s$ (iii) lies below $3p$ (i) below $3d$ (ii). Degeneracy in $\\ell$ holds only for a pure $1/r$ potential.",
+"t": "Valence orbitals and the core · Energy order",
+"s": "Hydrogenic radial densities of three orbitals with $n=3$. The shaded region marks the closed-shell core of sodium (schematic).",
+"src": "fig-radial-penetration#2",
+"fig": [
+{
+"f": "quiz_c_radial.svg",
+"w": 343,
+"h": 372
+}
+]
+},
+{
+"id": "L16-063",
+"lec": "L16",
+"type": "concept",
+"level": 1,
+"q": "Which curve is physically correct?",
+"choices": [
+"Curve 2: 1 at the nucleus, 11 far outside",
+"Curve 3: 11 at the nucleus, 0 far outside",
+"Curve 4: constant 11",
+"Curve 1: 11 at the nucleus, 1 far outside",
+"None, since $Z_{\\rm eff}$ must be constant and equal to 1"
+],
+"answer": 3,
+"why": "Inside the core the electron sees the bare nucleus ($Z$); outside, 10 core electrons screen it to $+1$. Zero would require 11 screening electrons, but the valence electron does not screen itself.",
+"t": "The effective charge of sodium · Physical curve",
+"s": "Candidates for the effective nuclear charge $Z_{\\rm eff}(r)$ felt by the valence electron of a neutral sodium atom ($Z=11$), with $V(r)=-Z_{\\rm eff}(r)/r$ in atomic units.",
+"src": "fig-zeff-curves#0",
+"fig": [
+{
+"f": "quiz_c_zeff.svg",
+"w": 343,
+"h": 257
+}
+]
+},
+{
+"id": "L16-064",
+"lec": "L16",
+"type": "concept",
+"level": 1,
+"q": "If curve 4 applied to the valence electron, which degeneracy and energies would result?",
+"choices": [
+"Levels split in $\\ell$, at $E_n=-\\mathrm{Ry}/n^2$",
+"Levels independent of $\\ell$, at $E_n=-11\\,{\\rm Ry}/n^2$",
+"Levels split in $\\ell$, at $E_n=-121\\,{\\rm Ry}/n^2$",
+"Levels independent of $\\ell$, at $E_n=-121\\,{\\rm Ry}/n^2$",
+"Levels independent of $\\ell$, at $E_n=-\\mathrm{Ry}/n^2$"
+],
+"answer": 3,
+"why": "A constant $Z_{\\rm eff}$ is a pure Coulomb potential: $\\ell$-degenerate with $Z^2\\mathrm{Ry}/n^2$. The splitting in $\\ell$ comes from the $r$ dependence, as in curve 1.",
+"t": "The effective charge of sodium · Spectrum if constant",
+"s": "Candidates for the effective nuclear charge $Z_{\\rm eff}(r)$ felt by the valence electron of a neutral sodium atom ($Z=11$), with $V(r)=-Z_{\\rm eff}(r)/r$ in atomic units.",
+"src": "fig-zeff-curves#1",
+"fig": [
+{
+"f": "quiz_c_zeff.svg",
+"w": 343,
+"h": 257
+}
+]
+},
+{
+"id": "L16-065",
+"lec": "L16",
+"type": "concept",
+"level": 1,
+"q": "Which levels of sodium follow the hydrogen energies closely with curve 1?",
+"choices": [
+"$s$ states, which stay where $Z_{\\rm eff}=1$",
+"High-$\\ell$ states, which stay where $Z_{\\rm eff}=1$",
+"Low-$n$ states of any $\\ell$",
+"All states, since $Z_{\\rm eff}\\to1$",
+"Only the $3s$ ground state"
+],
+"answer": 1,
+"why": "The centrifugal barrier keeps high-$\\ell$ electrons outside the core ($r\\gtrsim2a_0$), where curve 1 is already 1. Low $\\ell$ and low $n$ sample the region with $Z_{\\rm eff}>1$.",
+"t": "The effective charge of sodium · Far from the core",
+"s": "Candidates for the effective nuclear charge $Z_{\\rm eff}(r)$ felt by the valence electron of a neutral sodium atom ($Z=11$), with $V(r)=-Z_{\\rm eff}(r)/r$ in atomic units.",
+"src": "fig-zeff-curves#2",
+"fig": [
+{
+"f": "quiz_c_zeff.svg",
+"w": 343,
+"h": 257
+}
+]
+},
+{
+"id": "L16-066",
+"lec": "L16",
+"type": "estimate",
+"level": 1,
+"q": "Which column shows the $s$ levels?",
+"choices": [
+"X",
+"Z",
+"H",
+"X and Z together",
+"Y"
+],
+"answer": 4,
+"why": "$s$ states penetrate the core most and are pulled furthest below hydrogen: column Y, with $3s$ at $-5$ eV. X is practically hydrogenic ($d$), Z is $p$.",
+"t": "Reading an alkali level scheme · Which column is s?",
+"s": "Lowest valence levels of sodium for three values of $\\ell$ (columns X, Y, Z) next to hydrogen.",
+"src": "fig-alkali-columns#0",
+"fig": [
+{
+"f": "quiz_c_alkali_levels.svg",
+"w": 343,
+"h": 343
+}
+]
+},
+{
+"id": "L16-067",
+"lec": "L16",
+"type": "estimate",
+"level": 1,
+"q": "The lowest level of column Y lies at about $-5.0$ eV. What is its quantum defect? (Ry $\\approx13.6$ eV)",
+"choices": [
+"0.01",
+"0.35",
+"0.86",
+"1.35",
+"2.65"
+],
+"answer": 3,
+"why": "$n^*=\\sqrt{13.6/5.0}\\approx1.65$, so $\\delta=3-1.65=1.35$. 0.86 is the $p$ value and $1.65$ would be $n^*$ itself.",
+"t": "Reading an alkali level scheme · Quantum defect",
+"s": "Lowest valence levels of sodium for three values of $\\ell$ (columns X, Y, Z) next to hydrogen.",
+"src": "fig-alkali-columns#1",
+"fig": [
+{
+"f": "quiz_c_alkali_levels.svg",
+"w": 343,
+"h": 343
+}
+]
+},
+{
+"id": "L16-068",
+"lec": "L16",
+"type": "estimate",
+"level": 1,
+"q": "Which transition gives the sodium D line near 590 nm (2.1 eV)?",
+"choices": [
+"Lowest level of Z to lowest level of Y",
+"Lowest level of X to lowest level of Z",
+"Lowest level of X to lowest level of Y",
+"Second level of Y to lowest level of Y",
+"$n=3$ to $n=2$ in column H"
+],
+"answer": 0,
+"why": "$3p\\to3s$: from $-3.0$ to $-5.0$ eV. $3d\\to3p$ is only 1.5 eV, $3d\\to3s$ and $4s\\to3s$ violate $\\Delta\\ell=\\pm1$, and the H line is 1.9 eV in hydrogen.",
+"t": "Reading an alkali level scheme · The yellow D line",
+"s": "Lowest valence levels of sodium for three values of $\\ell$ (columns X, Y, Z) next to hydrogen.",
+"src": "fig-alkali-columns#2",
+"fig": [
+{
+"f": "quiz_c_alkali_levels.svg",
+"w": 343,
+"h": 343
+}
+]
 },
 {
 "id": "L17-001",
@@ -19152,6 +23546,110 @@ window.QUESTIONS = [
 "src": "q3-exchange-singlet-triplet#3"
 },
 {
+"id": "L17-081",
+"lec": "L17",
+"type": "concept",
+"level": 2,
+"q": "Which system contains the triplet states, and why?",
+"choices": [
+"A: parallel spins repel magnetically, raising the energy",
+"B: the spin–spin magnetic interaction attracts parallel spins",
+"B: its spatially antisymmetric wavefunction keeps the electrons apart, lowering the energy",
+"A: triplets have three times the statistical weight and lie higher",
+"B: triplet electrons screen the nucleus more strongly"
+],
+"answer": 2,
+"why": "For the same configuration the triplet lies lower ($J-K$ versus $J+K$), an electrostatic effect of exchange symmetry. Magnetic spin–spin energies are thousands of times smaller.",
+"t": "Singlet and triplet helium · Which system is which?",
+"s": "Lowest singly excited levels of helium, sorted into two systems A and B.",
+"src": "fig-he-levels#0",
+"fig": [
+{
+"f": "quiz_c_he_levels.svg",
+"w": 343,
+"h": 343
+}
+]
+},
+{
+"id": "L17-082",
+"lec": "L17",
+"type": "concept",
+"level": 2,
+"q": "What is the exchange integral $K$ of the $1s2s$ configuration?",
+"choices": [
+"0.2 eV",
+"0.4 eV",
+"0.8 eV",
+"1.6 eV",
+"4 eV"
+],
+"answer": 1,
+"why": "The two $1s2s$ levels differ by $2K\\approx4.77-3.97=0.8$ eV, so $K\\approx0.4$ eV. 0.8 eV forgets the factor 2.",
+"t": "Singlet and triplet helium · Read the exchange integral",
+"s": "Lowest singly excited levels of helium, sorted into two systems A and B.",
+"src": "fig-he-levels#1",
+"fig": [
+{
+"f": "quiz_c_he_levels.svg",
+"w": 343,
+"h": 343
+}
+]
+},
+{
+"id": "L17-083",
+"lec": "L17",
+"type": "concept",
+"level": 2,
+"q": "Why is the A–B splitting smaller for $1s2p$ than for $1s2s$?",
+"choices": [
+"The $2p$ electron has a larger spin",
+"$K$ vanishes exactly for $\\ell\\ne0$",
+"The $2p$ level has a smaller direct integral, which cancels $K$",
+"Spin–orbit coupling reduces the gap",
+"The $2p$ orbital overlaps less with $1s$, so $K$ is smaller"
+],
+"answer": 4,
+"why": "$K=\\iint\\phi_{1s}^*\\phi_{n\\ell}(1)\\,r_{12}^{-1}\\,\\phi_{n\\ell}^*\\phi_{1s}(2)$ needs overlap; $p$ orbitals avoid the nucleus where $1s$ lives. $J$ shifts both systems equally.",
+"t": "Singlet and triplet helium · Smaller for 1s2p",
+"s": "Lowest singly excited levels of helium, sorted into two systems A and B.",
+"src": "fig-he-levels#2",
+"fig": [
+{
+"f": "quiz_c_he_levels.svg",
+"w": 343,
+"h": 343
+}
+]
+},
+{
+"id": "L17-084",
+"lec": "L17",
+"type": "concept",
+"level": 2,
+"q": "Which excited level shown is the most long-lived?",
+"choices": [
+"$1s2s$ of system A",
+"$1s2p$ of system B",
+"$1s2s$ of system B",
+"$1s2p$ of system A",
+"$1s3s$ of system B"
+],
+"answer": 2,
+"why": "$2\\,{}^3S_1\\to1\\,{}^1S_0$ needs a spin flip and is $0\\to0$ in $L$: lifetime of hours. $2\\,{}^1S$ decays by two photons in about 20 ms; the others have E1 channels.",
+"t": "Singlet and triplet helium · Longest-lived level",
+"s": "Lowest singly excited levels of helium, sorted into two systems A and B.",
+"src": "fig-he-levels#3",
+"fig": [
+{
+"f": "quiz_c_he_levels.svg",
+"w": 343,
+"h": 343
+}
+]
+},
+{
 "id": "L18-001",
 "lec": "L18",
 "type": "calc",
@@ -19441,7 +23939,7 @@ window.QUESTIONS = [
 "lec": "L18",
 "type": "quiz",
 "level": 1,
-"q": "Why does the electron in $\\sigma_u$ have a higher energy than in $\\sigma_g$?",
+"q": "Curves 1 and 2 are the two LCAO orbitals along the molecular axis. Why does an electron in orbital 2 have a higher energy than in orbital 1?",
 "choices": [
 "The electron is shielded from both nuclei",
 "The two nuclei repel more strongly",
@@ -19453,14 +23951,21 @@ window.QUESTIONS = [
 "why": "The node in the mid-plane forces the density away from where it would attract both nuclei, and extra curvature raises the kinetic energy. Shielding and Pauli are irrelevant for one electron, and $\\sigma_u$ is delocalised over both atoms.",
 "t": "Christmas quiz · Q14 — bonding orbital of $\\mathrm{H}_2^+$ · Antibonding",
 "s": "$\\mathrm{H}_2^+$ with the LCAO orbitals $\\sigma_g\\propto\\phi_A+\\phi_B$ and $\\sigma_u\\propto\\phi_A-\\phi_B$.",
-"src": "qz3-q14-h2plus-bonding#1"
+"src": "qz3-q14-h2plus-bonding#1",
+"fig": [
+{
+"f": "quiz_c_h2plus_orbitals.svg",
+"w": 343,
+"h": 219
+}
+]
 },
 {
 "id": "L18-017",
 "lec": "L18",
 "type": "quiz",
 "level": 1,
-"q": "What is the parity of $\\sigma_g\\propto\\phi_A+\\phi_B$ under inversion through the midpoint?",
+"q": "What is the parity of the orbital drawn as curve 1 under inversion through the midpoint?",
 "choices": [
 "Odd (ungerade)",
 "Even only for $R\\to\\infty$",
@@ -19472,7 +23977,14 @@ window.QUESTIONS = [
 "why": "Inversion exchanges $A$ and $B$ and $\\phi_A\\leftrightarrow\\phi_B$ for $1s$ orbitals, so the sum is even ($g$) and the difference odd ($u$). The homonuclear molecule has an inversion centre.",
 "t": "Christmas quiz · Q14 — bonding orbital of $\\mathrm{H}_2^+$ · Parity",
 "s": "$\\mathrm{H}_2^+$ with the LCAO orbitals $\\sigma_g\\propto\\phi_A+\\phi_B$ and $\\sigma_u\\propto\\phi_A-\\phi_B$.",
-"src": "qz3-q14-h2plus-bonding#2"
+"src": "qz3-q14-h2plus-bonding#2",
+"fig": [
+{
+"f": "quiz_c_h2plus_orbitals.svg",
+"w": 343,
+"h": 219
+}
+]
 },
 {
 "id": "L18-018",
@@ -19536,7 +24048,7 @@ window.QUESTIONS = [
 "lec": "L18",
 "type": "quiz",
 "level": 1,
-"q": "For $E_a-E_b=10|W|$, what is the energy gap between the two eigenstates?",
+"q": "Read the figure at $E_a-E_b=10|W|$. What is the energy gap between the two eigenstates?",
 "choices": [
 "About $|W|$",
 "About $10|W|$",
@@ -19548,7 +24060,14 @@ window.QUESTIONS = [
 "why": "$\\sqrt{(10W)^2+4W^2}=\\sqrt{104}|W|\\approx10.2|W|$: the gap is dominated by the energy difference, and the coupling only adds $\\approx2W^2/|E_a-E_b|=0.2|W|$.",
 "t": "Christmas quiz · Q15 — two-orbital model, $|E_a-E_b|\\gg|W|$ · Energy gap",
 "s": "Two orthonormal orbitals with energies $E_a,E_b$ and coupling $W$: $H=\\begin{pmatrix}E_a&W\\\\W&E_b\\end{pmatrix}$.",
-"src": "qz3-q15-heteronuclear-localisation#2"
+"src": "qz3-q15-heteronuclear-localisation#2",
+"fig": [
+{
+"f": "quiz_c_two_level.svg",
+"w": 343,
+"h": 267
+}
+]
 },
 {
 "id": "L18-022",
@@ -19567,7 +24086,14 @@ window.QUESTIONS = [
 "why": "The lower eigenstate is mostly the lower-energy atomic orbital, the upper eigenstate mostly the higher one. They are localised on different atoms, so \"both on the lower atom\" cannot be right; the sign of $W$ only changes the sign of the small admixture.",
 "t": "Christmas quiz · Q15 — two-orbital model, $|E_a-E_b|\\gg|W|$ · Where is the bonding orbital?",
 "s": "Two orthonormal orbitals with energies $E_a,E_b$ and coupling $W$: $H=\\begin{pmatrix}E_a&W\\\\W&E_b\\end{pmatrix}$.",
-"src": "qz3-q15-heteronuclear-localisation#3"
+"src": "qz3-q15-heteronuclear-localisation#3",
+"fig": [
+{
+"f": "quiz_c_two_level.svg",
+"w": 343,
+"h": 267
+}
+]
 },
 {
 "id": "L18-023",
@@ -19745,7 +24271,7 @@ window.QUESTIONS = [
 "lec": "L18",
 "type": "estimate",
 "level": 2,
-"q": "What is the binding energy $D_e$ of this curve?",
+"q": "What is the binding energy $D_e$ of the $\\sigma_g$ curve?",
 "choices": [
 "$2.13\\,\\Ry\\approx29$ eV",
 "$1.13\\,\\Ry\\approx15$ eV",
@@ -19756,8 +24282,15 @@ window.QUESTIONS = [
 "answer": 3,
 "why": "$D_e=1.13-1.00=0.13\\,\\Ry$. (B) forgets to subtract the atomic energy; (E) is the energy of the free atom; (C) is a decimal slip; (A) adds instead of subtracting.",
 "t": "Binding energy and thermal stability from the curve · Binding energy",
-"s": "The LCAO $\\sigma_g$ potential curve of H$_2^+$ has a minimum $\\approx-1.13\\,\\Ry$ at $R\\approx2.5a_0$, while at $R\\to\\infty$ it tends to $-1\\,\\Ry$.\nThe $\\sigma_u$ curve lies above $-1\\,\\Ry$ everywhere. Use $\\Ry\\approx13.6$ eV and $k_B\\cdot300\\,\\mathrm K\\approx0.026$ eV.",
-"src": "s10-binding-stability#0"
+"s": "LCAO potential curves of H$_2^+$ (nuclear repulsion included).\nUse $\\Ry\\approx13.6$ eV and $k_B\\cdot300\\,\\mathrm K\\approx0.026$ eV.",
+"src": "s10-binding-stability#0",
+"fig": [
+{
+"f": "quiz_c_h2plus_ry.svg",
+"w": 343,
+"h": 267
+}
+]
 },
 {
 "id": "L18-033",
@@ -19775,8 +24308,15 @@ window.QUESTIONS = [
 "answer": 1,
 "why": "$1.8/0.026\\approx70$, so the Boltzmann factor $\\ee^{-70}$ for dissociation is negligible. (C) has the wrong direction; (D) and (E) are slips of 10.",
 "t": "Binding energy and thermal stability from the curve · Stability at 300 K",
-"s": "The LCAO $\\sigma_g$ potential curve of H$_2^+$ has a minimum $\\approx-1.13\\,\\Ry$ at $R\\approx2.5a_0$, while at $R\\to\\infty$ it tends to $-1\\,\\Ry$.\nThe $\\sigma_u$ curve lies above $-1\\,\\Ry$ everywhere. Use $\\Ry\\approx13.6$ eV and $k_B\\cdot300\\,\\mathrm K\\approx0.026$ eV.",
-"src": "s10-binding-stability#1"
+"s": "LCAO potential curves of H$_2^+$ (nuclear repulsion included).\nUse $\\Ry\\approx13.6$ eV and $k_B\\cdot300\\,\\mathrm K\\approx0.026$ eV.",
+"src": "s10-binding-stability#1",
+"fig": [
+{
+"f": "quiz_c_h2plus_ry.svg",
+"w": 343,
+"h": 267
+}
+]
 },
 {
 "id": "L18-034",
@@ -19794,8 +24334,15 @@ window.QUESTIONS = [
 "answer": 4,
 "why": "The antibonding orbital has a node between the nuclei, no energy gain, and the curve decreases monotonically towards $-1\\,\\Ry$. (A) and (C) assume a minimum; (D) neglects the electron; (B) is absurd.",
 "t": "Binding energy and thermal stability from the curve · The σu curve",
-"s": "The LCAO $\\sigma_g$ potential curve of H$_2^+$ has a minimum $\\approx-1.13\\,\\Ry$ at $R\\approx2.5a_0$, while at $R\\to\\infty$ it tends to $-1\\,\\Ry$.\nThe $\\sigma_u$ curve lies above $-1\\,\\Ry$ everywhere. Use $\\Ry\\approx13.6$ eV and $k_B\\cdot300\\,\\mathrm K\\approx0.026$ eV.",
-"src": "s10-binding-stability#2"
+"s": "LCAO potential curves of H$_2^+$ (nuclear repulsion included).\nUse $\\Ry\\approx13.6$ eV and $k_B\\cdot300\\,\\mathrm K\\approx0.026$ eV.",
+"src": "s10-binding-stability#2",
+"fig": [
+{
+"f": "quiz_c_h2plus_ry.svg",
+"w": 343,
+"h": 267
+}
+]
 },
 {
 "id": "L18-035",
@@ -19813,8 +24360,15 @@ window.QUESTIONS = [
 "answer": 1,
 "why": "$1.8\\ \\mathrm{eV}\\times11600\\approx2\\times10^4$ K. (D) is a power of ten too high; (A), (C) and (E) are too low.",
 "t": "Binding energy and thermal stability from the curve · Temperature scale",
-"s": "The LCAO $\\sigma_g$ potential curve of H$_2^+$ has a minimum $\\approx-1.13\\,\\Ry$ at $R\\approx2.5a_0$, while at $R\\to\\infty$ it tends to $-1\\,\\Ry$.\nThe $\\sigma_u$ curve lies above $-1\\,\\Ry$ everywhere. Use $\\Ry\\approx13.6$ eV and $k_B\\cdot300\\,\\mathrm K\\approx0.026$ eV.",
-"src": "s10-binding-stability#3"
+"s": "LCAO potential curves of H$_2^+$ (nuclear repulsion included).\nUse $\\Ry\\approx13.6$ eV and $k_B\\cdot300\\,\\mathrm K\\approx0.026$ eV.",
+"src": "s10-binding-stability#3",
+"fig": [
+{
+"f": "quiz_c_h2plus_ry.svg",
+"w": 343,
+"h": 267
+}
+]
 },
 {
 "id": "L18-036",
@@ -19832,8 +24386,15 @@ window.QUESTIONS = [
 "answer": 2,
 "why": "The LCAO energy is a variational estimate, always above the exact energy; the true $D_e$ is 2.79 eV. (B) and (D) are false; (A) inverts the variational principle; (E) is only partly true, a bound exists.",
 "t": "Binding energy and thermal stability from the curve · Is the LCAO curve accurate?",
-"s": "The LCAO $\\sigma_g$ potential curve of H$_2^+$ has a minimum $\\approx-1.13\\,\\Ry$ at $R\\approx2.5a_0$, while at $R\\to\\infty$ it tends to $-1\\,\\Ry$.\nThe $\\sigma_u$ curve lies above $-1\\,\\Ry$ everywhere. Use $\\Ry\\approx13.6$ eV and $k_B\\cdot300\\,\\mathrm K\\approx0.026$ eV.",
-"src": "s10-binding-stability#4"
+"s": "LCAO potential curves of H$_2^+$ (nuclear repulsion included).\nUse $\\Ry\\approx13.6$ eV and $k_B\\cdot300\\,\\mathrm K\\approx0.026$ eV.",
+"src": "s10-binding-stability#4",
+"fig": [
+{
+"f": "quiz_c_h2plus_ry.svg",
+"w": 343,
+"h": 267
+}
+]
 },
 {
 "id": "L18-037",
@@ -19973,7 +24534,7 @@ window.QUESTIONS = [
 "lec": "L18",
 "type": "exam",
 "level": 3,
-"q": "The minimum is at $-1.13\\,\\Ry$ versus $-1\\,\\Ry$ at infinity. What is $D_e$ in eV (without calculator)?",
+"q": "Read the $\\sigma_g$ curve of the figure. What is its binding energy $D_e$ in eV?",
 "choices": [
 "About 0.18 eV",
 "About 1.8 eV",
@@ -19985,7 +24546,14 @@ window.QUESTIONS = [
 "why": "$0.13\\times13.6\\approx1.8$ eV. (D) is the total energy at the minimum; (A) and (C) are slips of 10.",
 "t": "H$_2^+$ LCAO — from Hamiltonian to thermal stability · Depth",
 "s": "Same setting as sheet 10, with the shorthand $\\Ry\\approx13.6$ eV: H$_2^+$, LCAO with the two $1s$ orbitals, nuclei fixed at $R$.",
-"src": "s10-exam-h2plus#3"
+"src": "s10-exam-h2plus#3",
+"fig": [
+{
+"f": "quiz_c_h2plus_ry.svg",
+"w": 343,
+"h": 267
+}
+]
 },
 {
 "id": "L18-045",
@@ -20100,6 +24668,110 @@ window.QUESTIONS = [
 "t": "What makes the bonding combination? · Strong overlap",
 "s": "Two identical atoms with orbitals $\\phi_A,\\phi_B$ form the combinations $\\phi_A\\pm\\phi_B$.",
 "src": "q3-lcao-bonding#3"
+},
+{
+"id": "L18-051",
+"lec": "L18",
+"type": "concept",
+"level": 2,
+"q": "Which curve is the exact ground state, and how can one know?",
+"choices": [
+"Curve 2: LCAO is variational, so the exact ground state lies above it",
+"Curve 3: LCAO is variational, so the exact ground state lies below it",
+"Curve 1: the exact state has no bond",
+"Curve 2: it has the shallower, more realistic minimum",
+"Curve 3: the exact energy is always a lower bound of zero"
+],
+"answer": 1,
+"why": "A trial function gives an upper bound at every $R$: of the two bound curves the lower one (3) is exact. Curve 1 is the antibonding LCAO state.",
+"t": "Three potential curves of H$_2^+$ · Which curve is exact?",
+"s": "Born–Oppenheimer potential curves of H$_2^+$ (nuclear repulsion included): two from the simple LCAO ansatz and one from an exact solution of the electronic problem.",
+"src": "fig-h2plus-curves#0",
+"fig": [
+{
+"f": "quiz_c_h2plus_three.svg",
+"w": 343,
+"h": 286
+}
+]
+},
+{
+"id": "L18-052",
+"lec": "L18",
+"type": "concept",
+"level": 2,
+"q": "What is the exact binding energy $D_e$ and bond length $R_e$?",
+"choices": [
+"1.8 eV, 2.5 $a_0$",
+"2.8 eV, 2.0 $a_0$",
+"4.7 eV, 1.4 $a_0$",
+"2.8 eV, 2.5 $a_0$",
+"13.6 eV, 2.0 $a_0$"
+],
+"answer": 1,
+"why": "The lowest curve has its minimum near $-2.8$ eV at $2a_0$. 1.8 eV at $2.5a_0$ is the LCAO value; 4.7 eV at $1.4a_0$ belongs to neutral H$_2$.",
+"t": "Three potential curves of H$_2^+$ · Binding energy",
+"s": "Born–Oppenheimer potential curves of H$_2^+$ (nuclear repulsion included): two from the simple LCAO ansatz and one from an exact solution of the electronic problem.",
+"src": "fig-h2plus-curves#1",
+"fig": [
+{
+"f": "quiz_c_h2plus_three.svg",
+"w": 343,
+"h": 286
+}
+]
+},
+{
+"id": "L18-053",
+"lec": "L18",
+"type": "concept",
+"level": 2,
+"q": "A photon excites the molecule from the exact minimum vertically to curve 1. Roughly which photon energy is needed?",
+"choices": [
+"3 eV",
+"6 eV",
+"9 eV",
+"12 eV",
+"19 eV"
+],
+"answer": 3,
+"why": "At $R=2a_0$ curve 1 is at about $+9$ eV and the ground state at $-2.8$ eV: about 12 eV. 9 eV forgets the binding energy of the initial state.",
+"t": "Three potential curves of H$_2^+$ · Vertical excitation",
+"s": "Born–Oppenheimer potential curves of H$_2^+$ (nuclear repulsion included): two from the simple LCAO ansatz and one from an exact solution of the electronic problem.",
+"src": "fig-h2plus-curves#2",
+"fig": [
+{
+"f": "quiz_c_h2plus_three.svg",
+"w": 343,
+"h": 286
+}
+]
+},
+{
+"id": "L18-054",
+"lec": "L18",
+"type": "concept",
+"level": 2,
+"q": "What happens after this excitation?",
+"choices": [
+"It vibrates around the minimum of curve 1",
+"It dissociates into p + p + e$^-$",
+"It dissociates into H + p with zero kinetic energy",
+"The molecule dissociates into H + p with about 9 eV of kinetic energy",
+"It stays at $R=2a_0$ and re-emits a photon"
+],
+"answer": 3,
+"why": "Curve 1 is purely repulsive and ends at H(1s)+p (zero), so the energy above the asymptote, about 9 eV, becomes kinetic energy of the fragments. The nuclei move long before fluorescence.",
+"t": "Three potential curves of H$_2^+$ · After excitation",
+"s": "Born–Oppenheimer potential curves of H$_2^+$ (nuclear repulsion included): two from the simple LCAO ansatz and one from an exact solution of the electronic problem.",
+"src": "fig-h2plus-curves#3",
+"fig": [
+{
+"f": "quiz_c_h2plus_three.svg",
+"w": 343,
+"h": 286
+}
+]
 },
 {
 "id": "L19-001",
@@ -20923,7 +25595,7 @@ window.QUESTIONS = [
 "lec": "L19",
 "type": "quiz",
 "level": 1,
-"q": "How can the wrong dissociation limit be repaired?",
+"q": "Curve 1 is this restricted HF energy, curve 2 the correct behaviour. How can the wrong dissociation limit be repaired?",
 "choices": [
 "Use a larger basis set for the same single determinant",
 "Add relativistic corrections",
@@ -20935,7 +25607,14 @@ window.QUESTIONS = [
 "why": "$\\sigma_g^2-\\lambda\\sigma_u^2$ with $\\lambda\\to1$ cancels the ionic terms and leaves $\\propto\\phi_A\\phi_B+\\phi_B\\phi_A$ (static correlation). A single determinant, however large the basis, keeps the $50\\%$ ionic part.",
 "t": "Christmas quiz · Q16 — restricted Hartree–Fock for $\\mathrm{H}_2$ · How to fix it",
 "s": "Restricted HF for $\\mathrm{H}_2$: both electrons in $\\sigma_g\\propto\\phi_A+\\phi_B$ (spin singlet), no spin-dependent interactions.",
-"src": "qz3-q16-rhf-dissociation#3"
+"src": "qz3-q16-rhf-dissociation#3",
+"fig": [
+{
+"f": "quiz_c_h2_two.svg",
+"w": 343,
+"h": 286
+}
+]
 },
 {
 "id": "L19-045",
@@ -21109,6 +25788,266 @@ window.QUESTIONS = [
 "src": "q3-exam-rhf-dissociation#4"
 },
 {
+"id": "L19-054",
+"lec": "L19",
+"type": "concept",
+"level": 1,
+"q": "Which curve is restricted Hartree–Fock, and what gives it away?",
+"choices": [
+"Curve 1: it does not approach two neutral H atoms",
+"Curve 2: it approaches two neutral atoms",
+"Curve 3: it is repulsive because HF neglects correlation",
+"Curve 1: it has no minimum",
+"Curve 2: it is the lowest, as a mean field should be"
+],
+"answer": 0,
+"why": "$\\sigma_g^2$ keeps $50\\%$ ionic terms at large $R$, so curve 1 ends several eV too high. Variationally it lies above CI everywhere.",
+"t": "Three curves of H$_2$ · Which is restricted HF?",
+"s": "Calculated potential curves of H$_2$ in a minimal basis: restricted Hartree–Fock, configuration interaction (CI), and the lowest triplet state.",
+"src": "fig-h2-dissociation#0",
+"fig": [
+{
+"f": "quiz_c_h2_three.svg",
+"w": 343,
+"h": 286
+}
+]
+},
+{
+"id": "L19-055",
+"lec": "L19",
+"type": "concept",
+"level": 1,
+"q": "Which state is curve 3?",
+"choices": [
+"$\\sigma_g^2$ with parallel spins, ${}^3\\Sigma_g^+$",
+"$\\sigma_u^2$, ${}^1\\Sigma_g^+$",
+"$\\sigma_g\\sigma_u$ with parallel spins, ${}^3\\Sigma_u^+$",
+"$\\sigma_g\\sigma_u$ singlet, ${}^1\\Sigma_u^+$",
+"The ionic state H$^+$H$^-$"
+],
+"answer": 2,
+"why": "The lowest triplet is $\\sigma_g\\sigma_u$: one bonding and one antibonding electron, repulsive, ending in two neutral atoms. $\\sigma_g^2$ cannot have parallel spins (Pauli).",
+"t": "Three curves of H$_2$ · The repulsive curve",
+"s": "Calculated potential curves of H$_2$ in a minimal basis: restricted Hartree–Fock, configuration interaction (CI), and the lowest triplet state.",
+"src": "fig-h2-dissociation#1",
+"fig": [
+{
+"f": "quiz_c_h2_three.svg",
+"w": 343,
+"h": 286
+}
+]
+},
+{
+"id": "L19-056",
+"lec": "L19",
+"type": "concept",
+"level": 1,
+"q": "Why do curves 1 and 2 nearly coincide near the minimum but not at large $R$?",
+"choices": [
+"$\\sigma_u^2$ is far above $\\sigma_g^2$ near $R_e$ (weak mixing) and becomes degenerate with it at large $R$",
+"The electrons stop repelling each other near $R_e$",
+"The overlap vanishes near $R_e$",
+"$\\sigma_u^2$ has the wrong symmetry near $R_e$ only",
+"CI includes the nuclear motion only at large $R$"
+],
+"answer": 0,
+"why": "Mixing is governed by coupling over energy gap. The gap $\\sigma_u^2-\\sigma_g^2$ closes as $R$ grows, giving a 50:50 mixture that cancels the ionic terms.",
+"t": "Three curves of H$_2$ · Where CI matters",
+"s": "Calculated potential curves of H$_2$ in a minimal basis: restricted Hartree–Fock, configuration interaction (CI), and the lowest triplet state.",
+"src": "fig-h2-dissociation#2",
+"fig": [
+{
+"f": "quiz_c_h2_three.svg",
+"w": 343,
+"h": 286
+}
+]
+},
+{
+"id": "L19-057",
+"lec": "L19",
+"type": "concept",
+"level": 2,
+"q": "Which panel is O$_2$ (6 valence electrons per atom)?",
+"choices": [
+"Panel ii",
+"Panel iii",
+"Panel iv",
+"None of the panels",
+"Panel i"
+],
+"answer": 4,
+"why": "O$_2$ has 12 valence electrons: panel i. Panel ii has 10 (N$_2$), iii has 14 (F$_2$), iv has 6 (B$_2$).",
+"t": "Molecular-orbital fillings · Which is O2?",
+"s": "Valence molecular orbitals of four homonuclear diatomics of the second period (orbital order kept the same in all panels). Each arrow is one electron.",
+"src": "fig-mo-diagrams#0",
+"fig": [
+{
+"f": "quiz_c_mo_diagrams.svg",
+"w": 343,
+"h": 478
+}
+]
+},
+{
+"id": "L19-058",
+"lec": "L19",
+"type": "concept",
+"level": 2,
+"q": "Which panels are paramagnetic?",
+"choices": [
+"Only i",
+"i and iv",
+"ii and iii",
+"Only iv",
+"iii and i"
+],
+"answer": 1,
+"why": "Unpaired electrons remain where a degenerate $\\pi$ level is half filled (Hund): panels i and iv. In ii and iii all spins are paired.",
+"t": "Molecular-orbital fillings · Paramagnetic ones",
+"s": "Valence molecular orbitals of four homonuclear diatomics of the second period (orbital order kept the same in all panels). Each arrow is one electron.",
+"src": "fig-mo-diagrams#1",
+"fig": [
+{
+"f": "quiz_c_mo_diagrams.svg",
+"w": 343,
+"h": 478
+}
+]
+},
+{
+"id": "L19-059",
+"lec": "L19",
+"type": "concept",
+"level": 2,
+"q": "What is the largest bond order among the four panels?",
+"choices": [
+"1",
+"1.5",
+"2",
+"3",
+"4"
+],
+"answer": 3,
+"why": "Panel ii: (8 bonding $-$ 2 antibonding)/2 $=3$, the triple bond. i has 2, iii and iv have 1.",
+"t": "Molecular-orbital fillings · Highest bond order",
+"s": "Valence molecular orbitals of four homonuclear diatomics of the second period (orbital order kept the same in all panels). Each arrow is one electron.",
+"src": "fig-mo-diagrams#2",
+"fig": [
+{
+"f": "quiz_c_mo_diagrams.svg",
+"w": 343,
+"h": 478
+}
+]
+},
+{
+"id": "L19-060",
+"lec": "L19",
+"type": "concept",
+"level": 2,
+"q": "In which of the panels i, ii and iv does removing the highest electron shorten the bond?",
+"choices": [
+"Panel ii, because the electron leaves a bonding orbital",
+"Panel iv, because the electron leaves a bonding orbital",
+"All panels, since the positive charge pulls the atoms together",
+"Panel i, because the electron leaves an antibonding orbital",
+"Panel i, because the electron leaves a bonding orbital"
+],
+"answer": 3,
+"why": "In i (also iii) the top electron sits in $\\pi_g^*$: removing it raises the bond order. In ii and iv it comes from a bonding orbital, which weakens the bond.",
+"t": "Molecular-orbital fillings · Ionise the molecule",
+"s": "Valence molecular orbitals of four homonuclear diatomics of the second period (orbital order kept the same in all panels). Each arrow is one electron.",
+"src": "fig-mo-diagrams#3",
+"fig": [
+{
+"f": "quiz_c_mo_diagrams.svg",
+"w": 343,
+"h": 478
+}
+]
+},
+{
+"id": "L19-061",
+"lec": "L19",
+"type": "concept",
+"level": 1,
+"q": "In which panel can the molecular orbitals be labelled $g$ and $u$?",
+"choices": [
+"Only panel iii",
+"Panels i and ii",
+"All panels",
+"Only panel i",
+"None"
+],
+"answer": 3,
+"why": "$g/u$ needs inversion symmetry, i.e. identical atoms with $E_a=E_b$. Unequal levels break it.",
+"t": "From covalent to ionic · g and u labels",
+"s": "Two-orbital model with the same coupling $W$ in all panels: atomic levels a and b (thin), molecular levels (thick). Two electrons form the bond.",
+"src": "fig-mo-hetero#0",
+"fig": [
+{
+"f": "quiz_c_hetero.svg",
+"w": 343,
+"h": 305
+}
+]
+},
+{
+"id": "L19-062",
+"lec": "L19",
+"type": "concept",
+"level": 1,
+"q": "In panel iii, where does the bonding pair sit?",
+"choices": [
+"Almost entirely on atom b",
+"Almost entirely on atom a",
+"Equally on both atoms",
+"Between the atoms, equally shared",
+"One electron on each atom"
+],
+"answer": 1,
+"why": "The lower molecular level lies close to level a, so it is nearly the orbital $\\phi_a$: the bond is ionic, a$^-$b$^+$.",
+"t": "From covalent to ionic · Where are the electrons?",
+"s": "Two-orbital model with the same coupling $W$ in all panels: atomic levels a and b (thin), molecular levels (thick). Two electrons form the bond.",
+"src": "fig-mo-hetero#1",
+"fig": [
+{
+"f": "quiz_c_hetero.svg",
+"w": 343,
+"h": 305
+}
+]
+},
+{
+"id": "L19-063",
+"lec": "L19",
+"type": "concept",
+"level": 1,
+"q": "In which panel does the coupling lower the occupied level the most below level a?",
+"choices": [
+"Panel iii",
+"Panel ii",
+"All the same, since $W$ is the same",
+"Panel iii, since its total splitting is largest",
+"Panel i"
+],
+"answer": 4,
+"why": "The lowering is $\\abs W$ for equal levels but only $\\approx W^2/(E_b-E_a)$ for distant ones. The large splitting in iii is mostly the atomic energy difference.",
+"t": "From covalent to ionic · Gain from coupling",
+"s": "Two-orbital model with the same coupling $W$ in all panels: atomic levels a and b (thin), molecular levels (thick). Two electrons form the bond.",
+"src": "fig-mo-hetero#2",
+"fig": [
+{
+"f": "quiz_c_hetero.svg",
+"w": 343,
+"h": 305
+}
+]
+},
+{
 "id": "L20-001",
 "lec": "L20",
 "type": "concept",
@@ -21257,15 +26196,22 @@ window.QUESTIONS = [
 "answer": 4,
 "why": "$E_{J+1}-E_J=2B(J+1)$, so neighbouring lines are $2B$ apart, and the rotor uses $\\Theta=\\mu R^2$. (A) and (B) have the wrong factor (and (B) the wrong mass); (D) uses the total mass; (C) is the gap at the band centre, not the line spacing.",
 "t": "Bond length from a rotational line spacing · Which formula?",
-"s": "The pure rotational spectrum of H$^{35}$Cl shows equidistant lines with spacing $\\Delta\\tilde\\nu\\approx21\\ \\mathrm{cm^{-1}}$.\nUse $\\tilde B\\approx 17\\ \\mathrm{cm^{-1}}/(\\mu[\\mathrm u]\\,R^2[\\text{Å}^2])$ and $\\mu_{\\rm HCl}\\approx m_{\\rm H}=1\\ \\mathrm u$ (to 2 %).",
-"src": "mol-bondlength-hcl#0"
+"s": "Part of the pure rotational absorption spectrum of H$^{35}$Cl.\nUse $\\tilde B\\approx 17\\ \\mathrm{cm^{-1}}/(\\mu[\\mathrm u]\\,R^2[\\text{Å}^2])$ with the reduced mass $\\mu$.",
+"src": "mol-bondlength-hcl#0",
+"fig": [
+{
+"f": "quiz_c_rot_hcl.svg",
+"w": 343,
+"h": 219
+}
+]
 },
 {
 "id": "L20-009",
 "lec": "L20",
 "type": "calc",
 "level": 1,
-"q": "What is $\\tilde B$ for a line spacing of $21\\ \\mathrm{cm^{-1}}$?",
+"q": "What is $\\tilde B$, using the line spacing read from the spectrum?",
 "choices": [
 "About $1\\ \\mathrm{cm^{-1}}$",
 "About $10\\ \\mathrm{cm^{-1}}$",
@@ -21276,8 +26222,15 @@ window.QUESTIONS = [
 "answer": 1,
 "why": "$\\tilde B=\\Delta\\tilde\\nu/2\\approx10.5\\ \\mathrm{cm^{-1}}$. (C) takes the spacing as $B$; (D) doubles instead of halving.",
 "t": "Bond length from a rotational line spacing · Rotational constant",
-"s": "The pure rotational spectrum of H$^{35}$Cl shows equidistant lines with spacing $\\Delta\\tilde\\nu\\approx21\\ \\mathrm{cm^{-1}}$.\nUse $\\tilde B\\approx 17\\ \\mathrm{cm^{-1}}/(\\mu[\\mathrm u]\\,R^2[\\text{Å}^2])$ and $\\mu_{\\rm HCl}\\approx m_{\\rm H}=1\\ \\mathrm u$ (to 2 %).",
-"src": "mol-bondlength-hcl#1"
+"s": "Part of the pure rotational absorption spectrum of H$^{35}$Cl.\nUse $\\tilde B\\approx 17\\ \\mathrm{cm^{-1}}/(\\mu[\\mathrm u]\\,R^2[\\text{Å}^2])$ with the reduced mass $\\mu$.",
+"src": "mol-bondlength-hcl#1",
+"fig": [
+{
+"f": "quiz_c_rot_hcl.svg",
+"w": 343,
+"h": 219
+}
+]
 },
 {
 "id": "L20-010",
@@ -21295,8 +26248,15 @@ window.QUESTIONS = [
 "answer": 0,
 "why": "$\\mu=m_{\\rm H}m_{\\rm Cl}/(m_{\\rm H}+m_{\\rm Cl})=35/36\\approx0.97$ u. (B) is the H$_2$ value; (D) is half the Cl mass; (E) is the total mass.",
 "t": "Bond length from a rotational line spacing · Reduced mass",
-"s": "The pure rotational spectrum of H$^{35}$Cl shows equidistant lines with spacing $\\Delta\\tilde\\nu\\approx21\\ \\mathrm{cm^{-1}}$.\nUse $\\tilde B\\approx 17\\ \\mathrm{cm^{-1}}/(\\mu[\\mathrm u]\\,R^2[\\text{Å}^2])$ and $\\mu_{\\rm HCl}\\approx m_{\\rm H}=1\\ \\mathrm u$ (to 2 %).",
-"src": "mol-bondlength-hcl#2"
+"s": "Part of the pure rotational absorption spectrum of H$^{35}$Cl.\nUse $\\tilde B\\approx 17\\ \\mathrm{cm^{-1}}/(\\mu[\\mathrm u]\\,R^2[\\text{Å}^2])$ with the reduced mass $\\mu$.",
+"src": "mol-bondlength-hcl#2",
+"fig": [
+{
+"f": "quiz_c_rot_hcl.svg",
+"w": 343,
+"h": 219
+}
+]
 },
 {
 "id": "L20-011",
@@ -21314,15 +26274,22 @@ window.QUESTIONS = [
 "answer": 3,
 "why": "$R^2\\approx17/(1\\times10.5)\\approx1.6\\ \\text{Å}^2$, so $R\\approx1.3$ Å (measured 1.27 Å). (C) is what one gets if the spacing is used as $B$ ($\\sqrt{17/21}$); (B) and (A) are order-of-magnitude slips.",
 "t": "Bond length from a rotational line spacing · Bond length",
-"s": "The pure rotational spectrum of H$^{35}$Cl shows equidistant lines with spacing $\\Delta\\tilde\\nu\\approx21\\ \\mathrm{cm^{-1}}$.\nUse $\\tilde B\\approx 17\\ \\mathrm{cm^{-1}}/(\\mu[\\mathrm u]\\,R^2[\\text{Å}^2])$ and $\\mu_{\\rm HCl}\\approx m_{\\rm H}=1\\ \\mathrm u$ (to 2 %).",
-"src": "mol-bondlength-hcl#3"
+"s": "Part of the pure rotational absorption spectrum of H$^{35}$Cl.\nUse $\\tilde B\\approx 17\\ \\mathrm{cm^{-1}}/(\\mu[\\mathrm u]\\,R^2[\\text{Å}^2])$ with the reduced mass $\\mu$.",
+"src": "mol-bondlength-hcl#3",
+"fig": [
+{
+"f": "quiz_c_rot_hcl.svg",
+"w": 343,
+"h": 219
+}
+]
 },
 {
 "id": "L20-012",
 "lec": "L20",
 "type": "calc",
 "level": 1,
-"q": "A student takes the line spacing $21\\ \\mathrm{cm^{-1}}$ directly as $\\tilde B$. How does the bond length come out?",
+"q": "A student takes the line spacing of this spectrum directly as $\\tilde B$. How does the bond length come out?",
 "choices": [
 "About $\\sqrt2$ too large",
 "About $\\sqrt2$ too small",
@@ -21333,8 +26300,15 @@ window.QUESTIONS = [
 "answer": 1,
 "why": "$R\\propto B^{-1/2}$ and $B$ comes out twice too large, so $R$ is $\\sqrt2$ too small (0.9 Å instead of 1.3 Å). (A) has the wrong direction; (C) and (E) forget the square root.",
 "t": "Bond length from a rotational line spacing · Typical error",
-"s": "The pure rotational spectrum of H$^{35}$Cl shows equidistant lines with spacing $\\Delta\\tilde\\nu\\approx21\\ \\mathrm{cm^{-1}}$.\nUse $\\tilde B\\approx 17\\ \\mathrm{cm^{-1}}/(\\mu[\\mathrm u]\\,R^2[\\text{Å}^2])$ and $\\mu_{\\rm HCl}\\approx m_{\\rm H}=1\\ \\mathrm u$ (to 2 %).",
-"src": "mol-bondlength-hcl#4"
+"s": "Part of the pure rotational absorption spectrum of H$^{35}$Cl.\nUse $\\tilde B\\approx 17\\ \\mathrm{cm^{-1}}/(\\mu[\\mathrm u]\\,R^2[\\text{Å}^2])$ with the reduced mass $\\mu$.",
+"src": "mol-bondlength-hcl#4",
+"fig": [
+{
+"f": "quiz_c_rot_hcl.svg",
+"w": 343,
+"h": 219
+}
+]
 },
 {
 "id": "L20-013",
@@ -21656,8 +26630,15 @@ window.QUESTIONS = [
 "answer": 1,
 "why": "$R_0-P_1=4\\tilde B$, centred on $\\tilde\\nu_0$, and the lines are $2\\tilde B$ apart. (A) swaps the direction of $J$; (C) ignores that $P$ means lower frequency; (D) misses the factor 2 from $J(J+1)$; (E) would put a line at $\\tilde\\nu_0$.",
 "t": "Ro-vibrational spectrum of HCl · Assign the lines",
-"s": "The $v=0\\to1$ absorption band of H$^{35}$Cl (gas, 300 K) shows near the band centre $\\tilde\\nu_0\\approx2890\\ \\mathrm{cm^{-1}}$ the lines\n$P_2=2850$, $P_1=2870$, $R_0=2910$, $R_1=2930\\ \\mathrm{cm^{-1}}$, and **no** line between $P_1$ and $R_0$.\nModel: $E(v,J)=\\hbar\\omega(v+\\frac12)+BJ(J+1)$, same $B$ in both levels. $\\mu\\approx1$ u $\\approx1.7\\times10^{-27}$ kg,\n$c=3\\times10^{10}\\ \\mathrm{cm/s}$, $\\tilde B\\approx17\\ \\mathrm{cm^{-1}}/(\\mu[\\mathrm u]R^2[\\text{Å}^2])$, $k_BT(300\\,\\mathrm K)\\approx210\\ \\mathrm{cm^{-1}}$.",
-"src": "mol-exam-hcl-spectrum#0"
+"s": "Central part of the $v=0\\to1$ absorption band of H$^{35}$Cl (gas, 300 K); the dashed line marks the band centre $\\tilde\\nu_0\\approx2890\\ \\mathrm{cm^{-1}}$.\nModel: $E(v,J)=\\hbar\\omega(v+\\frac12)+BJ(J+1)$, same $B$ in both levels. $\\mu\\approx1$ u $\\approx1.7\\times10^{-27}$ kg,\n$c=3\\times10^{10}\\ \\mathrm{cm/s}$, $\\tilde B\\approx17\\ \\mathrm{cm^{-1}}/(\\mu[\\mathrm u]R^2[\\text{Å}^2])$, $k_BT(300\\,\\mathrm K)\\approx210\\ \\mathrm{cm^{-1}}$.",
+"src": "mol-exam-hcl-spectrum#0",
+"fig": [
+{
+"f": "quiz_c_hcl_band.svg",
+"w": 343,
+"h": 219
+}
+]
 },
 {
 "id": "L20-030",
@@ -21675,8 +26656,15 @@ window.QUESTIONS = [
 "answer": 3,
 "why": "$R_0-P_1=40\\ \\mathrm{cm^{-1}}=4\\tilde B$. (C) uses the line spacing as $B$; (E) takes the gap as $B$; (B) and (A) divide too much.",
 "t": "Ro-vibrational spectrum of HCl · Rotational constant from the gap",
-"s": "The $v=0\\to1$ absorption band of H$^{35}$Cl (gas, 300 K) shows near the band centre $\\tilde\\nu_0\\approx2890\\ \\mathrm{cm^{-1}}$ the lines\n$P_2=2850$, $P_1=2870$, $R_0=2910$, $R_1=2930\\ \\mathrm{cm^{-1}}$, and **no** line between $P_1$ and $R_0$.\nModel: $E(v,J)=\\hbar\\omega(v+\\frac12)+BJ(J+1)$, same $B$ in both levels. $\\mu\\approx1$ u $\\approx1.7\\times10^{-27}$ kg,\n$c=3\\times10^{10}\\ \\mathrm{cm/s}$, $\\tilde B\\approx17\\ \\mathrm{cm^{-1}}/(\\mu[\\mathrm u]R^2[\\text{Å}^2])$, $k_BT(300\\,\\mathrm K)\\approx210\\ \\mathrm{cm^{-1}}$.",
-"src": "mol-exam-hcl-spectrum#1"
+"s": "Central part of the $v=0\\to1$ absorption band of H$^{35}$Cl (gas, 300 K); the dashed line marks the band centre $\\tilde\\nu_0\\approx2890\\ \\mathrm{cm^{-1}}$.\nModel: $E(v,J)=\\hbar\\omega(v+\\frac12)+BJ(J+1)$, same $B$ in both levels. $\\mu\\approx1$ u $\\approx1.7\\times10^{-27}$ kg,\n$c=3\\times10^{10}\\ \\mathrm{cm/s}$, $\\tilde B\\approx17\\ \\mathrm{cm^{-1}}/(\\mu[\\mathrm u]R^2[\\text{Å}^2])$, $k_BT(300\\,\\mathrm K)\\approx210\\ \\mathrm{cm^{-1}}$.",
+"src": "mol-exam-hcl-spectrum#1",
+"fig": [
+{
+"f": "quiz_c_hcl_band.svg",
+"w": 343,
+"h": 219
+}
+]
 },
 {
 "id": "L20-031",
@@ -21694,8 +26682,15 @@ window.QUESTIONS = [
 "answer": 4,
 "why": "The photon carries angular momentum 1 and the $\\Lambda=0$ electron cloud cannot compensate, so $\\Delta J=\\pm1$ only. (A) is false, HCl is polar; (B) is nonsense; (D) $J=0$ is populated; (C) the gap is 40 cm$^{-1}$ wide.",
 "t": "Ro-vibrational spectrum of HCl · Why is the centre line missing?",
-"s": "The $v=0\\to1$ absorption band of H$^{35}$Cl (gas, 300 K) shows near the band centre $\\tilde\\nu_0\\approx2890\\ \\mathrm{cm^{-1}}$ the lines\n$P_2=2850$, $P_1=2870$, $R_0=2910$, $R_1=2930\\ \\mathrm{cm^{-1}}$, and **no** line between $P_1$ and $R_0$.\nModel: $E(v,J)=\\hbar\\omega(v+\\frac12)+BJ(J+1)$, same $B$ in both levels. $\\mu\\approx1$ u $\\approx1.7\\times10^{-27}$ kg,\n$c=3\\times10^{10}\\ \\mathrm{cm/s}$, $\\tilde B\\approx17\\ \\mathrm{cm^{-1}}/(\\mu[\\mathrm u]R^2[\\text{Å}^2])$, $k_BT(300\\,\\mathrm K)\\approx210\\ \\mathrm{cm^{-1}}$.",
-"src": "mol-exam-hcl-spectrum#2"
+"s": "Central part of the $v=0\\to1$ absorption band of H$^{35}$Cl (gas, 300 K); the dashed line marks the band centre $\\tilde\\nu_0\\approx2890\\ \\mathrm{cm^{-1}}$.\nModel: $E(v,J)=\\hbar\\omega(v+\\frac12)+BJ(J+1)$, same $B$ in both levels. $\\mu\\approx1$ u $\\approx1.7\\times10^{-27}$ kg,\n$c=3\\times10^{10}\\ \\mathrm{cm/s}$, $\\tilde B\\approx17\\ \\mathrm{cm^{-1}}/(\\mu[\\mathrm u]R^2[\\text{Å}^2])$, $k_BT(300\\,\\mathrm K)\\approx210\\ \\mathrm{cm^{-1}}$.",
+"src": "mol-exam-hcl-spectrum#2",
+"fig": [
+{
+"f": "quiz_c_hcl_band.svg",
+"w": 343,
+"h": 219
+}
+]
 },
 {
 "id": "L20-032",
@@ -21713,8 +26708,15 @@ window.QUESTIONS = [
 "answer": 2,
 "why": "$P_J$ means $J\\to J-1$, impossible for $J=0$. (A) is $P_1$; (B) and (E) assume it exists; (D) the rule on $\\Delta v$ is satisfied by the whole band.",
 "t": "Ro-vibrational spectrum of HCl · A line P0?",
-"s": "The $v=0\\to1$ absorption band of H$^{35}$Cl (gas, 300 K) shows near the band centre $\\tilde\\nu_0\\approx2890\\ \\mathrm{cm^{-1}}$ the lines\n$P_2=2850$, $P_1=2870$, $R_0=2910$, $R_1=2930\\ \\mathrm{cm^{-1}}$, and **no** line between $P_1$ and $R_0$.\nModel: $E(v,J)=\\hbar\\omega(v+\\frac12)+BJ(J+1)$, same $B$ in both levels. $\\mu\\approx1$ u $\\approx1.7\\times10^{-27}$ kg,\n$c=3\\times10^{10}\\ \\mathrm{cm/s}$, $\\tilde B\\approx17\\ \\mathrm{cm^{-1}}/(\\mu[\\mathrm u]R^2[\\text{Å}^2])$, $k_BT(300\\,\\mathrm K)\\approx210\\ \\mathrm{cm^{-1}}$.",
-"src": "mol-exam-hcl-spectrum#3"
+"s": "Central part of the $v=0\\to1$ absorption band of H$^{35}$Cl (gas, 300 K); the dashed line marks the band centre $\\tilde\\nu_0\\approx2890\\ \\mathrm{cm^{-1}}$.\nModel: $E(v,J)=\\hbar\\omega(v+\\frac12)+BJ(J+1)$, same $B$ in both levels. $\\mu\\approx1$ u $\\approx1.7\\times10^{-27}$ kg,\n$c=3\\times10^{10}\\ \\mathrm{cm/s}$, $\\tilde B\\approx17\\ \\mathrm{cm^{-1}}/(\\mu[\\mathrm u]R^2[\\text{Å}^2])$, $k_BT(300\\,\\mathrm K)\\approx210\\ \\mathrm{cm^{-1}}$.",
+"src": "mol-exam-hcl-spectrum#3",
+"fig": [
+{
+"f": "quiz_c_hcl_band.svg",
+"w": 343,
+"h": 219
+}
+]
 },
 {
 "id": "L20-033",
@@ -21732,8 +26734,15 @@ window.QUESTIONS = [
 "answer": 1,
 "why": "$\\sqrt{17/10}\\approx1.3$ Å. (E), (A) and (C) differ by powers of ten or wrong roots; (D) comes from dropping the square root and shifting a decimal.",
 "t": "Ro-vibrational spectrum of HCl · Bond length",
-"s": "The $v=0\\to1$ absorption band of H$^{35}$Cl (gas, 300 K) shows near the band centre $\\tilde\\nu_0\\approx2890\\ \\mathrm{cm^{-1}}$ the lines\n$P_2=2850$, $P_1=2870$, $R_0=2910$, $R_1=2930\\ \\mathrm{cm^{-1}}$, and **no** line between $P_1$ and $R_0$.\nModel: $E(v,J)=\\hbar\\omega(v+\\frac12)+BJ(J+1)$, same $B$ in both levels. $\\mu\\approx1$ u $\\approx1.7\\times10^{-27}$ kg,\n$c=3\\times10^{10}\\ \\mathrm{cm/s}$, $\\tilde B\\approx17\\ \\mathrm{cm^{-1}}/(\\mu[\\mathrm u]R^2[\\text{Å}^2])$, $k_BT(300\\,\\mathrm K)\\approx210\\ \\mathrm{cm^{-1}}$.",
-"src": "mol-exam-hcl-spectrum#4"
+"s": "Central part of the $v=0\\to1$ absorption band of H$^{35}$Cl (gas, 300 K); the dashed line marks the band centre $\\tilde\\nu_0\\approx2890\\ \\mathrm{cm^{-1}}$.\nModel: $E(v,J)=\\hbar\\omega(v+\\frac12)+BJ(J+1)$, same $B$ in both levels. $\\mu\\approx1$ u $\\approx1.7\\times10^{-27}$ kg,\n$c=3\\times10^{10}\\ \\mathrm{cm/s}$, $\\tilde B\\approx17\\ \\mathrm{cm^{-1}}/(\\mu[\\mathrm u]R^2[\\text{Å}^2])$, $k_BT(300\\,\\mathrm K)\\approx210\\ \\mathrm{cm^{-1}}$.",
+"src": "mol-exam-hcl-spectrum#4",
+"fig": [
+{
+"f": "quiz_c_hcl_band.svg",
+"w": 343,
+"h": 219
+}
+]
 },
 {
 "id": "L20-034",
@@ -21751,8 +26760,15 @@ window.QUESTIONS = [
 "answer": 4,
 "why": "$\\omega\\approx2\\pi\\times3\\times10^{10}\\times2.9\\times10^3\\approx5.5\\times10^{14}\\ \\mathrm{s^{-1}}$ and $k\\approx1.7\\times10^{-27}\\times3\\times10^{29}\\approx500$ N/m. (E) is the correct ballpark of a single chemical bond; the others lose or gain a power of ten, e.g. by forgetting $2\\pi$ or squaring.",
 "t": "Ro-vibrational spectrum of HCl · Force constant",
-"s": "The $v=0\\to1$ absorption band of H$^{35}$Cl (gas, 300 K) shows near the band centre $\\tilde\\nu_0\\approx2890\\ \\mathrm{cm^{-1}}$ the lines\n$P_2=2850$, $P_1=2870$, $R_0=2910$, $R_1=2930\\ \\mathrm{cm^{-1}}$, and **no** line between $P_1$ and $R_0$.\nModel: $E(v,J)=\\hbar\\omega(v+\\frac12)+BJ(J+1)$, same $B$ in both levels. $\\mu\\approx1$ u $\\approx1.7\\times10^{-27}$ kg,\n$c=3\\times10^{10}\\ \\mathrm{cm/s}$, $\\tilde B\\approx17\\ \\mathrm{cm^{-1}}/(\\mu[\\mathrm u]R^2[\\text{Å}^2])$, $k_BT(300\\,\\mathrm K)\\approx210\\ \\mathrm{cm^{-1}}$.",
-"src": "mol-exam-hcl-spectrum#5"
+"s": "Central part of the $v=0\\to1$ absorption band of H$^{35}$Cl (gas, 300 K); the dashed line marks the band centre $\\tilde\\nu_0\\approx2890\\ \\mathrm{cm^{-1}}$.\nModel: $E(v,J)=\\hbar\\omega(v+\\frac12)+BJ(J+1)$, same $B$ in both levels. $\\mu\\approx1$ u $\\approx1.7\\times10^{-27}$ kg,\n$c=3\\times10^{10}\\ \\mathrm{cm/s}$, $\\tilde B\\approx17\\ \\mathrm{cm^{-1}}/(\\mu[\\mathrm u]R^2[\\text{Å}^2])$, $k_BT(300\\,\\mathrm K)\\approx210\\ \\mathrm{cm^{-1}}$.",
+"src": "mol-exam-hcl-spectrum#5",
+"fig": [
+{
+"f": "quiz_c_hcl_band.svg",
+"w": 343,
+"h": 219
+}
+]
 },
 {
 "id": "L20-035",
@@ -21770,8 +26786,15 @@ window.QUESTIONS = [
 "answer": 2,
 "why": "$\\sqrt{210/20}-0.5\\approx2.7\\approx3$, the maximum of $(2J+1)\\ee^{-BJ(J+1)/k_BT}$. (A) and (B) ignore the degeneracy $2J+1$; (D) and (E) come from $k_BT/B$ without the square root.",
 "t": "Ro-vibrational spectrum of HCl · Strongest line",
-"s": "The $v=0\\to1$ absorption band of H$^{35}$Cl (gas, 300 K) shows near the band centre $\\tilde\\nu_0\\approx2890\\ \\mathrm{cm^{-1}}$ the lines\n$P_2=2850$, $P_1=2870$, $R_0=2910$, $R_1=2930\\ \\mathrm{cm^{-1}}$, and **no** line between $P_1$ and $R_0$.\nModel: $E(v,J)=\\hbar\\omega(v+\\frac12)+BJ(J+1)$, same $B$ in both levels. $\\mu\\approx1$ u $\\approx1.7\\times10^{-27}$ kg,\n$c=3\\times10^{10}\\ \\mathrm{cm/s}$, $\\tilde B\\approx17\\ \\mathrm{cm^{-1}}/(\\mu[\\mathrm u]R^2[\\text{Å}^2])$, $k_BT(300\\,\\mathrm K)\\approx210\\ \\mathrm{cm^{-1}}$.",
-"src": "mol-exam-hcl-spectrum#6"
+"s": "Central part of the $v=0\\to1$ absorption band of H$^{35}$Cl (gas, 300 K); the dashed line marks the band centre $\\tilde\\nu_0\\approx2890\\ \\mathrm{cm^{-1}}$.\nModel: $E(v,J)=\\hbar\\omega(v+\\frac12)+BJ(J+1)$, same $B$ in both levels. $\\mu\\approx1$ u $\\approx1.7\\times10^{-27}$ kg,\n$c=3\\times10^{10}\\ \\mathrm{cm/s}$, $\\tilde B\\approx17\\ \\mathrm{cm^{-1}}/(\\mu[\\mathrm u]R^2[\\text{Å}^2])$, $k_BT(300\\,\\mathrm K)\\approx210\\ \\mathrm{cm^{-1}}$.",
+"src": "mol-exam-hcl-spectrum#6",
+"fig": [
+{
+"f": "quiz_c_hcl_band.svg",
+"w": 343,
+"h": 219
+}
+]
 },
 {
 "id": "L20-036",
@@ -21789,15 +26812,22 @@ window.QUESTIONS = [
 "answer": 0,
 "why": "$\\mu=m_pm_p/(2m_p)=m_p/2$. (D) is the total mass; (C) the single mass; (B) and (E) involve the electron, which does not contribute here.",
 "t": "Bond length and rotational constant from the curve · Reduced mass",
-"s": "H$_2^+$: reduced mass $\\mu=m_p/2$, $\\tilde B=h/(8\\pi^2c\\mu R^2)$. For reference, a molecule with $\\mu=0.5$ u and $R=0.74$ Å (H$_2$) has $\\tilde B=60.9\\ \\mathrm{cm^{-1}}$.\nThe LCAO minimum is at $R=2.5a_0$ ($a_0=0.53$ Å); the measured $\\tilde B$ is $30.2\\ \\mathrm{cm^{-1}}$.",
-"src": "s10-rotational-constant#0"
+"s": "The curve is the LCAO $\\sigma_g$ potential of H$_2^+$; $\\tilde B=h/(8\\pi^2c\\mu R^2)$ with the reduced mass $\\mu$.\nFor reference, a molecule with $\\mu=0.5$ u and $R=0.74$ Å (H$_2$) has $\\tilde B=60.9\\ \\mathrm{cm^{-1}}$.",
+"src": "s10-rotational-constant#0",
+"fig": [
+{
+"f": "quiz_c_h2plus_angstrom.svg",
+"w": 343,
+"h": 247
+}
+]
 },
 {
 "id": "L20-037",
 "lec": "L20",
 "type": "estimate",
 "level": 2,
-"q": "By what factor does $\\tilde B$ differ from the H$_2$ reference for $R=2.5a_0\\approx1.3$ Å (same $\\mu$)?",
+"q": "Read the bond length from the curve. By what factor does $\\tilde B$ then differ from the H$_2$ reference (same $\\mu$)?",
 "choices": [
 "Larger by about 1.8",
 "Smaller by about 10",
@@ -21808,15 +26838,22 @@ window.QUESTIONS = [
 "answer": 3,
 "why": "$(0.74/1.3)^2\\approx0.32$, a factor $\\approx3$ smaller. (A) and (E) have the wrong direction; (C) uses $R^{-1}$; (B) is too large a change.",
 "t": "Bond length and rotational constant from the curve · Scaling to R = 2.5 a0",
-"s": "H$_2^+$: reduced mass $\\mu=m_p/2$, $\\tilde B=h/(8\\pi^2c\\mu R^2)$. For reference, a molecule with $\\mu=0.5$ u and $R=0.74$ Å (H$_2$) has $\\tilde B=60.9\\ \\mathrm{cm^{-1}}$.\nThe LCAO minimum is at $R=2.5a_0$ ($a_0=0.53$ Å); the measured $\\tilde B$ is $30.2\\ \\mathrm{cm^{-1}}$.",
-"src": "s10-rotational-constant#1"
+"s": "The curve is the LCAO $\\sigma_g$ potential of H$_2^+$; $\\tilde B=h/(8\\pi^2c\\mu R^2)$ with the reduced mass $\\mu$.\nFor reference, a molecule with $\\mu=0.5$ u and $R=0.74$ Å (H$_2$) has $\\tilde B=60.9\\ \\mathrm{cm^{-1}}$.",
+"src": "s10-rotational-constant#1",
+"fig": [
+{
+"f": "quiz_c_h2plus_angstrom.svg",
+"w": 343,
+"h": 247
+}
+]
 },
 {
 "id": "L20-038",
 "lec": "L20",
 "type": "estimate",
 "level": 2,
-"q": "What is $\\tilde B$ at $R=2.5a_0$?",
+"q": "What is $\\tilde B$ at the bond length of this curve?",
 "choices": [
 "About $190\\ \\mathrm{cm^{-1}}$",
 "About $6\\ \\mathrm{cm^{-1}}$",
@@ -21827,8 +26864,15 @@ window.QUESTIONS = [
 "answer": 4,
 "why": "$60.9\\times0.32\\approx19\\ \\mathrm{cm^{-1}}$. (D) is the H$_2$ value; (B) comes from a factor 10 instead of 3; (C) and (A) are slips of powers of 10.",
 "t": "Bond length and rotational constant from the curve · Rotational constant of H$_2^+$",
-"s": "H$_2^+$: reduced mass $\\mu=m_p/2$, $\\tilde B=h/(8\\pi^2c\\mu R^2)$. For reference, a molecule with $\\mu=0.5$ u and $R=0.74$ Å (H$_2$) has $\\tilde B=60.9\\ \\mathrm{cm^{-1}}$.\nThe LCAO minimum is at $R=2.5a_0$ ($a_0=0.53$ Å); the measured $\\tilde B$ is $30.2\\ \\mathrm{cm^{-1}}$.",
-"src": "s10-rotational-constant#2"
+"s": "The curve is the LCAO $\\sigma_g$ potential of H$_2^+$; $\\tilde B=h/(8\\pi^2c\\mu R^2)$ with the reduced mass $\\mu$.\nFor reference, a molecule with $\\mu=0.5$ u and $R=0.74$ Å (H$_2$) has $\\tilde B=60.9\\ \\mathrm{cm^{-1}}$.",
+"src": "s10-rotational-constant#2",
+"fig": [
+{
+"f": "quiz_c_h2plus_angstrom.svg",
+"w": 343,
+"h": 247
+}
+]
 },
 {
 "id": "L20-039",
@@ -21846,8 +26890,15 @@ window.QUESTIONS = [
 "answer": 0,
 "why": "$R\\propto B^{-1/2}$ gives $2.5\\times\\sqrt{19/30}\\approx2.0a_0$. (B) is the wrong direction; (C) is not the issue (a factor 2 would change $B$ by 2); (D) not relevant for a ground-state $B$; (E) is absurd.",
 "t": "Bond length and rotational constant from the curve · Compare with experiment",
-"s": "H$_2^+$: reduced mass $\\mu=m_p/2$, $\\tilde B=h/(8\\pi^2c\\mu R^2)$. For reference, a molecule with $\\mu=0.5$ u and $R=0.74$ Å (H$_2$) has $\\tilde B=60.9\\ \\mathrm{cm^{-1}}$.\nThe LCAO minimum is at $R=2.5a_0$ ($a_0=0.53$ Å); the measured $\\tilde B$ is $30.2\\ \\mathrm{cm^{-1}}$.",
-"src": "s10-rotational-constant#3"
+"s": "The curve is the LCAO $\\sigma_g$ potential of H$_2^+$; $\\tilde B=h/(8\\pi^2c\\mu R^2)$ with the reduced mass $\\mu$.\nFor reference, a molecule with $\\mu=0.5$ u and $R=0.74$ Å (H$_2$) has $\\tilde B=60.9\\ \\mathrm{cm^{-1}}$.",
+"src": "s10-rotational-constant#3",
+"fig": [
+{
+"f": "quiz_c_h2plus_angstrom.svg",
+"w": 343,
+"h": 247
+}
+]
 },
 {
 "id": "L20-040",
@@ -21924,6 +26975,422 @@ window.QUESTIONS = [
 "t": "Merging Na and Cs in a tweezer · How to make the molecule",
 "s": "One Na atom and one Cs atom are held together in an optical tweezer of waist $w\\approx1\\ \\mu$m. The NaCs bond length is $\\approx4$ Å and its binding energy\n$\\sim5000\\ \\mathrm{cm^{-1}}$; the trap depth is $\\sim1$ mK, i.e. $\\sim1\\ \\mathrm{cm^{-1}}$ ($1$ K $\\approx0.7\\ \\mathrm{cm^{-1}}$ per $10^{-3}$).",
 "src": "s10-tweezer-molecule#3"
+},
+{
+"id": "L20-044",
+"lec": "L20",
+"type": "concept",
+"level": 1,
+"q": "What energy $D_0$ is needed to dissociate the molecule from its lowest level?",
+"choices": [
+"0.2 eV",
+"0.55 eV",
+"1.8 eV",
+"2.0 eV",
+"2.2 eV"
+],
+"answer": 2,
+"why": "$D_e=2.0$ eV is measured from the bottom of the well, and $v=0$ lies 0.2 eV above it: $D_0=1.8$ eV. 2.2 adds the zero-point energy instead of subtracting it.",
+"t": "Reading a potential curve with levels · Dissociation from v=0",
+"s": "Potential curve and vibrational levels of a diatomic molecule ($1$ eV $\\approx8066$ cm$^{-1}$).",
+"src": "fig-morse-levels#0",
+"fig": [
+{
+"f": "quiz_c_morse.svg",
+"w": 343,
+"h": 305
+}
+]
+},
+{
+"id": "L20-045",
+"lec": "L20",
+"type": "concept",
+"level": 1,
+"q": "Roughly at which wavenumber does the $v=0\\to1$ absorption lie?",
+"choices": [
+"$300$ cm$^{-1}$",
+"$1500$ cm$^{-1}$",
+"$2900$ cm$^{-1}$",
+"$4500$ cm$^{-1}$",
+"$16000$ cm$^{-1}$"
+],
+"answer": 2,
+"why": "The levels $v=0$ and $1$ are at about 0.2 and 0.56 eV: 0.36 eV $\\approx2900$ cm$^{-1}$. 1500 uses $E_0$ alone and 4500 uses $E_1$.",
+"t": "Reading a potential curve with levels · Infrared line",
+"s": "Potential curve and vibrational levels of a diatomic molecule ($1$ eV $\\approx8066$ cm$^{-1}$).",
+"src": "fig-morse-levels#1",
+"fig": [
+{
+"f": "quiz_c_morse.svg",
+"w": 343,
+"h": 305
+}
+]
+},
+{
+"id": "L20-046",
+"lec": "L20",
+"type": "concept",
+"level": 1,
+"q": "Why do the levels crowd together towards the top?",
+"choices": [
+"The well widens more than a parabola (anharmonicity), so the spacing shrinks",
+"Rotation adds levels near the dissociation limit",
+"The reduced mass grows with the bond length",
+"The well is narrower than a parabola at large $R$",
+"The harmonic oscillator also has this property"
+],
+"answer": 0,
+"why": "For the Morse potential $E_v=\\hbar\\omega_e(v+\\tfrac12)-\\hbar\\omega_ex_e(v+\\tfrac12)^2$: the soft outer wall gives a wider box, hence closer levels. A parabola has equal spacing.",
+"t": "Reading a potential curve with levels · Level spacing",
+"s": "Potential curve and vibrational levels of a diatomic molecule ($1$ eV $\\approx8066$ cm$^{-1}$).",
+"src": "fig-morse-levels#2",
+"fig": [
+{
+"f": "quiz_c_morse.svg",
+"w": 343,
+"h": 305
+}
+]
+},
+{
+"id": "L20-047",
+"lec": "L20",
+"type": "concept",
+"level": 1,
+"q": "The nuclei are replaced by four times heavier isotopes. What happens to $D_e$ and $D_0$?",
+"choices": [
+"$D_e$ increases, $D_0$ unchanged",
+"Both unchanged",
+"$D_e$ unchanged, $D_0$ increases",
+"$D_e$ unchanged, $D_0$ decreases",
+"Both increase by a factor 2"
+],
+"answer": 2,
+"why": "The BO curve does not depend on nuclear mass; $\\omega\\propto\\mu^{-1/2}$ halves, so the zero-point energy drops from 0.2 to 0.1 eV and $D_0$ rises to about 1.9 eV.",
+"t": "Reading a potential curve with levels · Heavier isotope",
+"s": "Potential curve and vibrational levels of a diatomic molecule ($1$ eV $\\approx8066$ cm$^{-1}$).",
+"src": "fig-morse-levels#3",
+"fig": [
+{
+"f": "quiz_c_morse.svg",
+"w": 343,
+"h": 305
+}
+]
+},
+{
+"id": "L20-048",
+"lec": "L20",
+"type": "estimate",
+"level": 2,
+"q": "What is $\\tilde B$?",
+"choices": [
+"1 cm$^{-1}$",
+"2 cm$^{-1}$",
+"4 cm$^{-1}$",
+"8 cm$^{-1}$",
+"20 cm$^{-1}$"
+],
+"answer": 1,
+"why": "Neighbouring lines are $2\\tilde B\\approx4$ cm$^{-1}$ apart (the central gap is $4\\tilde B\\approx8$), so $\\tilde B=2$ cm$^{-1}$. 4 takes the spacing and 8 the gap for $B$.",
+"t": "Two ro-vibrational bands of one molecule · Rotational constant",
+"s": "The same $v=0\\to1$ absorption band of a diatomic molecule at two temperatures (each panel scaled to its strongest line). Model: equal $B$ in both vibrational levels.",
+"src": "fig-rovib-temperature#0",
+"fig": [
+{
+"f": "quiz_c_two_bands.svg",
+"w": 343,
+"h": 324
+}
+]
+},
+{
+"id": "L20-049",
+"lec": "L20",
+"type": "estimate",
+"level": 2,
+"q": "Which spectrum is at the higher temperature, and why?",
+"choices": [
+"ii: its maxima are closer to the centre, so the lines are stronger",
+"i: the lines are farther apart",
+"ii: fewer lines appear, as hot molecules dissociate",
+"Neither: line positions are the same, so $T$ is the same",
+"i: higher $J$ are populated, so the intensity maxima move away from the centre"
+],
+"answer": 4,
+"why": "The strongest line follows $J_{\\max}\\approx\\sqrt{k_BT/2\\tilde B}-\\tfrac12$. Line positions do not depend on $T$; intensities do.",
+"t": "Two ro-vibrational bands of one molecule · Which is hotter?",
+"s": "The same $v=0\\to1$ absorption band of a diatomic molecule at two temperatures (each panel scaled to its strongest line). Model: equal $B$ in both vibrational levels.",
+"src": "fig-rovib-temperature#1",
+"fig": [
+{
+"f": "quiz_c_two_bands.svg",
+"w": 343,
+"h": 324
+}
+]
+},
+{
+"id": "L20-050",
+"lec": "L20",
+"type": "estimate",
+"level": 2,
+"q": "The strongest $J$ is about twice as large in one spectrum as in the other. What is the temperature ratio?",
+"choices": [
+"$\\sqrt2$",
+"2",
+"4",
+"8",
+"16"
+],
+"answer": 2,
+"why": "$J_{\\max}\\propto\\sqrt T$, so doubling $J_{\\max}$ needs a factor 4 (here 1200 K and 300 K). 2 forgets the square root.",
+"t": "Two ro-vibrational bands of one molecule · Temperature ratio",
+"s": "The same $v=0\\to1$ absorption band of a diatomic molecule at two temperatures (each panel scaled to its strongest line). Model: equal $B$ in both vibrational levels.",
+"src": "fig-rovib-temperature#2",
+"fig": [
+{
+"f": "quiz_c_two_bands.svg",
+"w": 343,
+"h": 324
+}
+]
+},
+{
+"id": "L20-051",
+"lec": "L20",
+"type": "concept",
+"level": 1,
+"q": "Which spectrum belongs to the curves shown?",
+"choices": [
+"i",
+"iii",
+"ii",
+"i and iii together",
+"None: only $v^\\prime=0$ can be reached"
+],
+"answer": 2,
+"why": "The excited curve is strongly shifted, so the vertical transition from $R_e^{\\prime\\prime}$ hits its inner wall high up: overlap is largest for $v^\\prime\\approx4$. iii would need no shift, i a small one.",
+"t": "Franck–Condon patterns · Matching spectrum",
+"s": "Top: ground and excited potential curves with the lowest ground-state wavefunction. Bottom: three candidate absorption intensities to the excited levels $v^\\prime$.",
+"src": "fig-franck-condon#0",
+"fig": [
+{
+"f": "quiz_c_franck_condon.svg",
+"w": 343,
+"h": 439
+}
+]
+},
+{
+"id": "L20-052",
+"lec": "L20",
+"type": "concept",
+"level": 1,
+"q": "If $R_e^\\prime=R_e^{\\prime\\prime}$ (equal frequencies), which panel results and why?",
+"choices": [
+"ii: the electronic transition always excites vibration",
+"iii: the two ladders share their eigenfunctions, so only $0\\to0$ overlaps",
+"i: the overlap with all $v^\\prime$ is equal",
+"iii: the selection rule $\\Delta v=\\pm1$ forbids all others",
+"i: the photon momentum excites one or two quanta"
+],
+"answer": 1,
+"why": "Identical wells give orthonormal states, so $\\abs{\\braket{v^\\prime}{0}}^2=\\delta_{v^\\prime0}$. $\\Delta v=\\pm1$ is the infrared rule within one electronic state, not here.",
+"t": "Franck–Condon patterns · Unshifted curve",
+"s": "Top: ground and excited potential curves with the lowest ground-state wavefunction. Bottom: three candidate absorption intensities to the excited levels $v^\\prime$.",
+"src": "fig-franck-condon#1",
+"fig": [
+{
+"f": "quiz_c_franck_condon.svg",
+"w": 343,
+"h": 439
+}
+]
+},
+{
+"id": "L20-053",
+"lec": "L20",
+"type": "concept",
+"level": 1,
+"q": "Which approximation justifies drawing the transition as a vertical line?",
+"choices": [
+"The nuclei follow the electrons adiabatically during the jump",
+"The photon momentum is absorbed by one nucleus",
+"The nuclei are infinitely heavy, so they never vibrate",
+"The electron jumps so fast that the nuclear positions and momenta do not change",
+"The dipole moment depends strongly on $R$"
+],
+"answer": 3,
+"why": "Franck–Condon principle: electronic rearrangement is much faster than nuclear motion, so the intensity is set by the vibrational overlap (with a roughly constant electronic dipole).",
+"t": "Franck–Condon patterns · Why vertical",
+"s": "Top: ground and excited potential curves with the lowest ground-state wavefunction. Bottom: three candidate absorption intensities to the excited levels $v^\\prime$.",
+"src": "fig-franck-condon#2",
+"fig": [
+{
+"f": "quiz_c_franck_condon.svg",
+"w": 343,
+"h": 439
+}
+]
+},
+{
+"id": "L20-054",
+"lec": "L20",
+"type": "concept",
+"level": 2,
+"q": "What is the vibrational wavenumber of the excited state (harmonic)?",
+"choices": [
+"70 cm$^{-1}$",
+"350 cm$^{-1}$",
+"700 cm$^{-1}$",
+"1400 cm$^{-1}$",
+"20000 cm$^{-1}$"
+],
+"answer": 2,
+"why": "Neighbouring peaks are 700 cm$^{-1}$ apart, the excited-state quantum. 20000 cm$^{-1}$ is the electronic energy; the ground-state frequency does not appear since only $v^{\\prime\\prime}=0$ is occupied.",
+"t": "A vibrational progression · Vibrational quantum",
+"s": "Electronic absorption band of a cold diatomic gas (all molecules initially in $v^{\\prime\\prime}=0$); rotation not resolved. The first peak is the $0\\to0$ line.",
+"src": "fig-fc-progression#0",
+"fig": [
+{
+"f": "quiz_c_fc_progression.svg",
+"w": 343,
+"h": 228
+}
+]
+},
+{
+"id": "L20-055",
+"lec": "L20",
+"type": "concept",
+"level": 2,
+"q": "What does the intensity pattern say about the excited state?",
+"choices": [
+"Its bond length is somewhat shifted from the ground state",
+"Its bond length equals that of the ground state",
+"It is purely repulsive",
+"Its bond length is shifted so far that $0\\to0$ is invisible",
+"Its frequency is zero"
+],
+"answer": 0,
+"why": "Several peaks with the maximum at $v^\\prime=1$ mean a small displacement. No shift would give one line; a large shift a broad bell with a weak $0\\to0$; a repulsive state a structureless continuum.",
+"t": "A vibrational progression · Geometry change",
+"s": "Electronic absorption band of a cold diatomic gas (all molecules initially in $v^{\\prime\\prime}=0$); rotation not resolved. The first peak is the $0\\to0$ line.",
+"src": "fig-fc-progression#1",
+"fig": [
+{
+"f": "quiz_c_fc_progression.svg",
+"w": 343,
+"h": 228
+}
+]
+},
+{
+"id": "L20-056",
+"lec": "L20",
+"type": "concept",
+"level": 2,
+"q": "Which new feature appears if the gas is heated?",
+"choices": [
+"Weak peaks above, shifted up by the ground-state quantum only",
+"All peaks move up by 700 cm$^{-1}$",
+"Weak hot bands from $v^{\\prime\\prime}=1$, shifted to lower wavenumber by the ground-state quantum",
+"The peak spacing of the main progression doubles",
+"The $0\\to0$ line disappears"
+],
+"answer": 2,
+"why": "A molecule that already vibrates needs less photon energy, so new lines start below the $0\\to0$ line at $20000-\\tilde\\omega^{\\prime\\prime}$. Existing line positions do not move.",
+"t": "A vibrational progression · Hot gas",
+"s": "Electronic absorption band of a cold diatomic gas (all molecules initially in $v^{\\prime\\prime}=0$); rotation not resolved. The first peak is the $0\\to0$ line.",
+"src": "fig-fc-progression#2",
+"fig": [
+{
+"f": "quiz_c_fc_progression.svg",
+"w": 343,
+"h": 228
+}
+]
+},
+{
+"id": "L20-057",
+"lec": "L20",
+"type": "concept",
+"level": 2,
+"q": "Which panel is H$_2$?",
+"choices": [
+"ii: odd $J$ are enhanced 3 : 1",
+"i: even $J$ are enhanced",
+"iii: no alternation",
+"i: odd $J$ are enhanced 3 : 1",
+"ii: even $J$ are enhanced 3 : 1"
+],
+"answer": 0,
+"why": "Protons are fermions: odd $J$ pairs with the three symmetric nuclear-spin states (ortho), even $J$ with the single antisymmetric one.",
+"t": "Ortho and para intensity alternation · Find H2",
+"s": "Rotational Raman line intensities of H$_2$, D$_2$ and HD (nuclear spin: H $1/2$, D $1$) at room temperature, in unknown order.",
+"src": "fig-nuclear-spin-raman#0",
+"fig": [
+{
+"f": "quiz_c_alternation.svg",
+"w": 343,
+"h": 372
+}
+]
+},
+{
+"id": "L20-058",
+"lec": "L20",
+"type": "concept",
+"level": 2,
+"q": "Which assignment of the remaining panels is correct?",
+"choices": [
+"i is HD, iii is D$_2$",
+"ii is D$_2$, iii is HD",
+"i and iii are both HD at two temperatures",
+"iii is D$_2$, ii is HD",
+"i is D$_2$, iii is HD"
+],
+"answer": 4,
+"why": "D$_2$ (bosons) favours even $J$ with weight 6 : 3. HD has distinguishable nuclei, so there is no symmetry requirement and no alternation.",
+"t": "Ortho and para intensity alternation · The other two",
+"s": "Rotational Raman line intensities of H$_2$, D$_2$ and HD (nuclear spin: H $1/2$, D $1$) at room temperature, in unknown order.",
+"src": "fig-nuclear-spin-raman#1",
+"fig": [
+{
+"f": "quiz_c_alternation.svg",
+"w": 343,
+"h": 372
+}
+]
+},
+{
+"id": "L20-059",
+"lec": "L20",
+"type": "concept",
+"level": 2,
+"q": "Where does the 2 : 1 ratio of D$_2$ come from?",
+"choices": [
+"The deuteron mass is twice the proton mass",
+"6 symmetric versus 3 antisymmetric nuclear-spin states of two spin-1 nuclei",
+"$2J+1$ degeneracy of even and odd levels",
+"3 triplet versus 1 singlet spin state",
+"The bond of D$_2$ is twice as stiff"
+],
+"answer": 1,
+"why": "Two $I=1$ nuclei give $(2I+1)^2=9$ states, $I_{\\rm tot}=0,2$ (6, symmetric) and $1$ (3, antisymmetric). Bosons need a total symmetric wavefunction, so even $J$ take the 6.",
+"t": "Ortho and para intensity alternation · Origin of the ratio",
+"s": "Rotational Raman line intensities of H$_2$, D$_2$ and HD (nuclear spin: H $1/2$, D $1$) at room temperature, in unknown order.",
+"src": "fig-nuclear-spin-raman#2",
+"fig": [
+{
+"f": "quiz_c_alternation.svg",
+"w": 343,
+"h": 372
+}
+]
 }
 ];
 window.LECTURES = [{"id": "L01", "title": "Matter waves in potentials"}, {"id": "L02", "title": "Wave packets, bound states, harmonic oscillator"}, {"id": "L03", "title": "Matrix QM and angular momentum"}, {"id": "L04", "title": "Spin and addition of angular momenta"}, {"id": "L05", "title": "Two-level systems and hydrogen"}, {"id": "L06", "title": "Approximation methods"}, {"id": "L07", "title": "Dirac equation, relativistic corrections"}, {"id": "L08", "title": "Fine structure of hydrogen"}, {"id": "L09", "title": "Hyperfine structure"}, {"id": "L10", "title": "Zeeman effect"}, {"id": "L11", "title": "Stark effect, DC and AC"}, {"id": "L12", "title": "Semi-classical atom-light, optical Bloch eqs"}, {"id": "L13", "title": "Light forces, quantum atom-light"}, {"id": "L14", "title": "Spontaneous emission, Lamb shift, selection rules"}, {"id": "L15", "title": "Laser cooling and trapping"}, {"id": "L16", "title": "Many-electron atoms I: central field, alkalis"}, {"id": "L17", "title": "Many-electron atoms II: two electrons"}, {"id": "L18", "title": "Molecules 1: Born-Oppenheimer"}, {"id": "L19", "title": "Molecules 2: many electrons, H2, MO diagrams"}, {"id": "L20", "title": "Nuclear motion: vibration and rotation"}];
