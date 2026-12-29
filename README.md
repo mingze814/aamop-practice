@@ -1,7 +1,8 @@
 # AAMOP Drill
 
-Offline phone quiz (static PWA) for an advanced AMO physics course: 426 selected single-choice questions (168 with a figure to read) in the style of the in-class quizzes (5 options A–E, <1 min each), exam 09.02.2027.
-Questions may carry figures (tap to enlarge; mode "Figure questions / 只做读图题"). No frameworks, no network calls; KaTeX is vendored in `vendor/katex/`. Progress lives in `localStorage` (Leitner boxes).
+Offline phone quiz (static PWA) for an advanced AMO physics course: 407 selected single-choice questions (168 with a figure to read) in the style of the in-class quizzes (5 options A–E, <1 min each), exam 09.02.2027.
+Questions may carry figures (tap to enlarge; mode "Figure questions / 只做读图题"). No frameworks, no network calls; KaTeX is vendored in `vendor/katex/`. Mode "Lecturer's quiz questions / 只刷老师原题" runs all 27 published quiz questions in her own wording (`tools/originals.yaml`), timed (target 15 s).
+Progress lives in `localStorage` (Leitner boxes), keyed by `SRC`.
 
 ## Refresh the question bank
 Only bank stages marked `KEEP` in `tools/selection.tsv` enter the app (high-value quiz-style questions; converted calculation steps and

@@ -14,7 +14,8 @@ Q: <stage prompt>
 A) … B) … C) … D) … E) …             exactly five choices, one per line
 ANS: C
 WHY: <explanation>
-SRC: <bank item id>#<stage index>    (optional) where it came from; stages with the same item id form a chain
+SRC: <bank item id>#<stage index>    (required) where it came from, key of the stored progress; stages with the same item id form a chain
+ORIG: yes                            (optional) lecturer's published quiz question in her own wording (tools/originals.yaml)
 ZH: <optional Chinese note>
 ```
 
@@ -23,7 +24,7 @@ Rules (`build.py` validates):
 * Header `### <ID> | <type> | <level>`; ID = `<file stem>-<3-digit running number>`, unique, running per file.
   type ∈ `quiz` (in-class quiz question + variants, from `80-quiz-drill.yaml`), `concept`, `calc` (bank kinds drill/derive),
   `estimate`, `debug`, `lab`, `exam`; level ∈ 1, 2, 3.
-* Five choices A–E, `ANS:` one letter A–E; options are shown in this fixed order (WHY texts cite option letters).
+* Five choices A–E (questions with `ORIG:` may have up to nine, A–I), `ANS:` one letter; options are shown in this fixed order (WHY texts cite option letters).
 * Fields `Q`, `WHY` continue over following lines (joined by spaces); `S` keeps its line breaks. Continuation lines must not
   start with a block keyword (`T: S: FIG: Q: A) … ANS: WHY: SRC: ZH:`); the importer escapes such lines.
 * Math: KaTeX in single `$...$` (no `$$`; the importer converts `$$x$$` to `$x$`). The notes' macros (`\ket \bra \braket \mel
@@ -32,7 +33,7 @@ Rules (`build.py` validates):
 * Figures: the bank's `figure:` (item and/or stage) becomes `FIG:`; the importer copies the files from
   `../figures/generated/` to `figures/` and deletes unused ones. `build.py` requires svg / png / webp, at most 250 KB
   (warns above 120 KB), stores the pixel size in the data and precaches the files for offline use.
-* The importer aborts if an existing ID would get another `SRC` (phones store progress by ID); override with
-  `--allow-renumber`. New items belong in the last bank files.
+* The running number is display only; progress is stored by `SRC`, so questions can be added or removed freely. Never rename a bank item id or
+  reorder its stages. `data/migrate-v3.js` converts progress of the first 426-question version.
 * Warnings only: `Q` > 300 characters, letter balance (> 35 % of one letter per file). `S` has no length limit.
-* Progress is stored in `localStorage` under a versioned key (`KEY` in `app.js`); bump it when ids change meaning.
+* Progress is stored in `localStorage` under a versioned key (`KEY` in `app.js`).

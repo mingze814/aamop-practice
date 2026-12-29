@@ -163,25 +163,6 @@ window.QUESTIONS = [
 "lec": "L01",
 "type": "calc",
 "level": 2,
-"q": "What are the populations $P_n$ and the angles $\\theta_n$ of the diffraction peaks?",
-"choices": [
-"$P_n=J_n(\\beta_0)$, $\\theta_n=n k_L/k_m$",
-"$P_n=J_n^2(\\beta_0)$, $\\theta_n=2nk_L/k_m$",
-"$P_n=J_n^2(\\beta_0)$, $\\theta_n=nk_L/k_m$",
-"$P_n=J_0(n\\beta_0)^2$, $\\theta_n=2nk_L/k_m$",
-"$P_n=\\ee^{-n\\beta_0}$, $\\theta_n=2nk_L/k_m$"
-],
-"answer": 1,
-"why": "Order $n$ carries momentum $2n\\hbar k_L$, so $\\theta_n=2nk_L/k_m$ and $P_n=\\abs{J_n(\\beta_0)}^2$ with $\\sum_nJ_n^2=1$. (A) forgets the square, (C) forgets that the grating period is $\\lambda_L/2$.",
-"t": "From phase grating to Bessel orders · Weights and angles",
-"s": "After the thin grating, $\\psi_s(x)=\\psi_0\\ee^{-\\ii\\beta_0}\\ee^{-\\ii\\beta_0\\cos(2k_Lx)}$ with\n$\\beta_0=V_0\\tau/2\\hbar$. Later, use $V_0=k_B\\times100$ µK and $\\hbar/k_B\\approx7.6\\ \\mu\\mathrm K\\cdot\\mu\\mathrm s$.",
-"src": "mw-phase-grating-orders#1"
-},
-{
-"id": "L01-010",
-"lec": "L01",
-"type": "calc",
-"level": 2,
 "q": "Which statement about the diffraction pattern is FALSE?",
 "choices": [
 "Odd multiples of $\\hbar k_L$ appear at large $\\beta_0$",
@@ -197,23 +178,27 @@ window.QUESTIONS = [
 "src": "mw-phase-grating-orders#4"
 },
 {
-"id": "L01-011",
+"id": "L01-010",
 "lec": "L01",
 "type": "quiz",
 "level": 1,
-"q": "Which sketch can be the eigenstate of energy $E_{(a)}$?",
+"q": "Which wavefunction can be the eigenstate of energy $E_{(a)}$?",
 "choices": [
-"Sketch iv",
-"Sketch viii",
-"Sketch v",
-"Sketch iii",
-"Sketch ii"
+"i",
+"ii",
+"iii",
+"iv",
+"v",
+"vi",
+"vii",
+"viii",
+"ix"
 ],
-"answer": 2,
+"answer": 4,
 "why": "The line $E_{(a)}$ lies above $V$ only in III, so there must be one nodeless hump there with exponential tails in II and IV: sketch v. Sketch viii cuts off to zero at $a_2,a_3$ as if those steps were infinite walls; iii, iv and ii oscillate in regions where $E<V$.",
-"t": "Quiz 1 · Q1 — eigenstate of the lowest energy $E_{(a)}$ · Which sketch for $E_{(a)}$?",
-"s": "The figure shows a stepped potential $V(x)$ (thick line; the vertical arrows are infinitely high walls), five regions I–V and three energies.",
+"t": "Quiz 1 · Question 1. matterwave (a)",
 "src": "qz1-q1-matterwave-a#0",
+"orig": 1,
 "fig": [
 {
 "f": "quiz_well_potential.svg",
@@ -228,7 +213,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L01-012",
+"id": "L01-011",
 "lec": "L01",
 "type": "quiz",
 "level": 1,
@@ -254,7 +239,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L01-013",
+"id": "L01-012",
 "lec": "L01",
 "type": "quiz",
 "level": 1,
@@ -280,23 +265,27 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L01-014",
+"id": "L01-013",
 "lec": "L01",
 "type": "quiz",
 "level": 1,
-"q": "Which sketch can be the eigenstate of energy $E_{(b)}$?",
+"q": "Which wavefunction can be the eigenstate of energy $E_{(b)}$?",
 "choices": [
-"Sketch iv",
-"Sketch iii",
-"Sketch vi",
-"Sketch vii",
-"Sketch v"
+"i",
+"ii",
+"iii",
+"iv",
+"v",
+"vi",
+"vii",
+"viii",
+"ix"
 ],
-"answer": 0,
+"answer": 3,
 "why": "$E_{(b)}$ is below the step in II but above those in III and IV: exponential in II, oscillation in III and IV with the longer wavelength (and larger amplitude) in IV, zero at both walls: sketch iv. iii has II and IV interchanged, vi oscillates in II, vii leaks through the infinite walls, v decays in IV although $E>V$ there.",
-"t": "Quiz 1 · Q2 — eigenstate of the intermediate energy $E_{(b)}$ · Which sketch for $E_{(b)}$?",
-"s": "The figure shows a stepped potential $V(x)$ (thick line; the vertical arrows are infinitely high walls), five regions I–V and three energies.",
+"t": "Quiz 1 · Question 2. matterwave (b)",
 "src": "qz1-q2-matterwave-b#0",
+"orig": 1,
 "fig": [
 {
 "f": "quiz_well_potential.svg",
@@ -311,7 +300,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L01-015",
+"id": "L01-014",
 "lec": "L01",
 "type": "quiz",
 "level": 1,
@@ -337,7 +326,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L01-016",
+"id": "L01-015",
 "lec": "L01",
 "type": "quiz",
 "level": 1,
@@ -363,23 +352,27 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L01-017",
+"id": "L01-016",
 "lec": "L01",
 "type": "quiz",
 "level": 1,
-"q": "Which sketch can be the eigenstate of energy $E_{(c)}$?",
+"q": "Which wavefunction can be the eigenstate of energy $E_{(c)}$?",
 "choices": [
-"Sketch i",
-"Sketch vii",
-"Sketch ix",
-"Sketch vi",
-"Sketch ii"
+"i",
+"ii",
+"iii",
+"iv",
+"v",
+"vi",
+"vii",
+"viii",
+"ix"
 ],
-"answer": 4,
+"answer": 1,
 "why": "$E_{(c)}$ is above every step, so $\\psi$ oscillates everywhere, with wavelength II > IV > III (kinetic energy $E-V$) and zeros at the walls: sketch ii. i has a kink at $a_2$ ($\\psi^\\prime$ jumps), vii penetrates the infinite walls, vi and ix have the same wavelength in III and IV although $V$ differs there.",
-"t": "Quiz 1 · Q3 — eigenstate of the highest energy $E_{(c)}$ · Which sketch for $E_{(c)}$?",
-"s": "The figure shows a stepped potential $V(x)$ (thick line; the vertical arrows are infinitely high walls), five regions I–V and three energies.",
+"t": "Quiz 1 · Question 3. matterwave (c)",
 "src": "qz1-q3-matterwave-c#0",
+"orig": 1,
 "fig": [
 {
 "f": "quiz_well_potential.svg",
@@ -394,7 +387,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L01-018",
+"id": "L01-017",
 "lec": "L01",
 "type": "quiz",
 "level": 1,
@@ -420,7 +413,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L01-019",
+"id": "L01-018",
 "lec": "L01",
 "type": "concept",
 "level": 2,
@@ -446,7 +439,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L01-020",
+"id": "L01-019",
 "lec": "L01",
 "type": "concept",
 "level": 2,
@@ -472,7 +465,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L01-021",
+"id": "L01-020",
 "lec": "L01",
 "type": "concept",
 "level": 2,
@@ -503,7 +496,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L01-022",
+"id": "L01-021",
 "lec": "L01",
 "type": "concept",
 "level": 2,
@@ -529,7 +522,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L01-023",
+"id": "L01-022",
 "lec": "L01",
 "type": "concept",
 "level": 2,
@@ -690,44 +683,6 @@ window.QUESTIONS = [
 {
 "id": "L02-008",
 "lec": "L02",
-"type": "calc",
-"level": 2,
-"q": "The criterion is \"separation of neighbouring maxima $\\ge2\\times$ width\". Where is it most easily evaluated?",
-"choices": [
-"In position space at time $t$, which needs $t$",
-"At $t=0$, before the release",
-"After one full trap period",
-"In the energy domain only",
-"In momentum (velocity) space, since separation and width both grow $\\propto t$ and $t$ drops out"
-],
-"answer": 4,
-"why": "For $t\\gg1/\\omega$, $\\Delta x=\\Delta v\\,t$ and $\\sigma_x=\\sigma_vt$, so the ratio is $t$-independent. (A) works but needs the unknown $t$.",
-"t": "Minimum gradient to resolve three sodium clouds · Where to apply the criterion",
-"s": "${}^{23}$Na in $F=1$ ($g_F=-\\frac12$), equally populating $m_F=-1,0,+1$, starts in the ground state of a 1D trap\nwith $\\omega/2\\pi=300$ Hz. The trap is switched off suddenly, and a gradient $B'$ acts for $t_1=3$ ms.\nThe atoms are imaged after a long time of flight ($t\\gg1/\\omega$). Use $m\\approx3.8\\times10^{-26}$ kg, $\\mu_B\\approx9.3\\times10^{-24}$ J/T,\n$\\hbar\\approx10^{-34}$ J s.",
-"src": "ho-sg-resolution#0"
-},
-{
-"id": "L02-009",
-"lec": "L02",
-"type": "calc",
-"level": 2,
-"q": "How does $B'_{\\min}$ change if the pulse duration $t_1$ is doubled and the trap is made 4 times stiffer?",
-"choices": [
-"It is unchanged",
-"It is multiplied by 2",
-"It is multiplied by 4",
-"It is divided by 2",
-"It is multiplied by 8"
-],
-"answer": 0,
-"why": "$B'_{\\min}\\propto\\sqrt{m\\omega}/t_1$: the factor $\\sqrt4=2$ from the trap is cancelled by the factor $1/2$ from the longer pulse.",
-"t": "Minimum gradient to resolve three sodium clouds · Scaling of $B'_{\\min}$",
-"s": "${}^{23}$Na in $F=1$ ($g_F=-\\frac12$), equally populating $m_F=-1,0,+1$, starts in the ground state of a 1D trap\nwith $\\omega/2\\pi=300$ Hz. The trap is switched off suddenly, and a gradient $B'$ acts for $t_1=3$ ms.\nThe atoms are imaged after a long time of flight ($t\\gg1/\\omega$). Use $m\\approx3.8\\times10^{-26}$ kg, $\\mu_B\\approx9.3\\times10^{-24}$ J/T,\n$\\hbar\\approx10^{-34}$ J s.",
-"src": "ho-sg-resolution#4"
-},
-{
-"id": "L02-010",
-"lec": "L02",
 "type": "exam",
 "level": 3,
 "q": "Which sketch shows the density $n(x)$ at $t=0$, $t=1/\\omega$ and $t=10$ ms for $B'>B'_{\\min}$?",
@@ -752,64 +707,65 @@ window.QUESTIONS = [
 ]
 },
 {
+"id": "L02-009",
+"lec": "L02",
+"type": "quiz",
+"level": 1,
+"q": "For bound states in a smooth one-dimension potential $V(x)$ (including the harmonic oscillator case), which statement on the node structure is correct:",
+"choices": [
+"All bound states have the same number of nodes.",
+"The number of nodes in one state is unrelated to the energy ordering.",
+"The number of nodes increases with the energy of the state but their exact value depends on the details of the potential.",
+"The number of nodes increases with the energy of the state, with the $n$-th excited state having $n$ nodes.",
+"The ground state has one node, and excited states have zero nodes.",
+"The number of nodes decreases with the energy of the state but their exact value depends on the details of the potential."
+],
+"answer": 3,
+"why": "The oscillation theorem holds for every smooth 1D potential: the $n$-th excited state has exactly $n$ nodes. Only the positions of the nodes depend on $V$, not their number. Reversed or constant counts contradict the shorter wavelength at higher energy.",
+"t": "Quiz 1 · Question 10. Bound states / Harmonic oscillator",
+"src": "qz1-q10-node-structure#0",
+"orig": 1
+},
+{
+"id": "L02-010",
+"lec": "L02",
+"type": "quiz",
+"level": 1,
+"q": "For the eigenstates $\\psi_n(x)$ of the 1D harmonic oscillator (centered at $x=0$), what is $\\ev x$?",
+"choices": [
+"Zero for all $n$.",
+"Nonzero for even $n$, zero for odd $n$.",
+"Nonzero for odd $n$, zero for even $n$.",
+"Nonzero for all $n$.",
+"Its value depends on the boundary conditions."
+],
+"answer": 0,
+"why": "$|\\psi_n|^2$ is even (definite parity) and $x$ is odd, so $\\int x|\\psi_n|^2\\dd x=0$ for every $n$. The even/odd distinction matters for $\\psi_n(0)$, not for $\\ev x$.",
+"t": "Quiz 1 · Question 11. Bound states / Harmonic oscillator",
+"src": "qz1-q11-expectation-x#0",
+"orig": 1
+},
+{
 "id": "L02-011",
 "lec": "L02",
 "type": "quiz",
 "level": 1,
-"q": "Which statement on the nodes of bound states of a smooth 1D potential is correct?",
+"q": "Which eigenstates of the 1D harmonic oscillator (centered at $x=0$) have nonzero probability to be found at $x=0$?",
 "choices": [
-"All bound states have the same number of nodes",
-"The number of nodes increases with the energy: the $n$-th excited state has $n$ nodes",
-"The ground state has one node and the excited states have none",
-"The number of nodes increases with the energy but its exact value depends on the details of the potential",
-"The number of nodes decreases with the energy"
-],
-"answer": 1,
-"why": "The oscillation theorem holds for every smooth 1D potential: the $n$-th excited state has exactly $n$ nodes. Only the positions of the nodes depend on $V$, not their number. Reversed or constant counts contradict the shorter wavelength at higher energy.",
-"t": "Quiz 1 · Q10 — node structure of bound states · Nodes and energy",
-"s": "Bound states of a smooth 1D potential $V(x)$.",
-"src": "qz1-q10-node-structure#0"
-},
-{
-"id": "L02-012",
-"lec": "L02",
-"type": "quiz",
-"level": 1,
-"q": "What is $\\ev{x}$ in $\\psi_n$?",
-"choices": [
-"Nonzero for even $n$, zero for odd $n$",
-"Nonzero for odd $n$, zero for even $n$",
-"Nonzero for all $n$",
-"It depends on the boundary conditions",
-"Zero for all $n$"
-],
-"answer": 4,
-"why": "$|\\psi_n|^2$ is even (definite parity) and $x$ is odd, so $\\int x|\\psi_n|^2\\dd x=0$ for every $n$. The even/odd distinction matters for $\\psi_n(0)$, not for $\\ev x$.",
-"t": "Quiz 1 · Q11 — $\\ev{x}$ in oscillator eigenstates · $\\ev{x}$",
-"s": "1D harmonic oscillator $V=\\frac12m\\omega^2x^2$ with eigenstates $\\psi_n$, $n=0,1,2,\\dots$ (energies $\\hbar\\omega(n+\\frac12)$).",
-"src": "qz1-q11-expectation-x#0"
-},
-{
-"id": "L02-013",
-"lec": "L02",
-"type": "quiz",
-"level": 1,
-"q": "Which oscillator eigenstates have nonzero probability density at $x=0$?",
-"choices": [
-"All states",
-"Only the ground state $n=0$",
-"Only even $n$",
-"Only odd $n$",
-"None"
+"All states.",
+"Only the ground state $n=0$.",
+"Only even $n$.",
+"Only odd $n$.",
+"None."
 ],
 "answer": 2,
 "why": "$\\psi_n(-x)=(-1)^n\\psi_n(x)$: odd states vanish at the origin (a node there), even states are nonzero ($\\psi_2$ has its nodes at $\\pm\\ell_0/\\sqrt2$, not at 0).",
-"t": "Quiz 1 · Q12 — probability at $x=0$ · Which $n$ at $x=0$?",
-"s": "1D harmonic oscillator $V=\\frac12m\\omega^2x^2$ with eigenstates $\\psi_n$, $n=0,1,2,\\dots$ (energies $\\hbar\\omega(n+\\frac12)$).",
-"src": "qz1-q12-probability-at-origin#0"
+"t": "Quiz 1 · Question 12. Bound states / Harmonic oscillator",
+"src": "qz1-q12-probability-at-origin#0",
+"orig": 1
 },
 {
-"id": "L02-014",
+"id": "L02-012",
 "lec": "L02",
 "type": "exam",
 "level": 3,
@@ -828,7 +784,7 @@ window.QUESTIONS = [
 "src": "ex-stern-gerlach-na#1"
 },
 {
-"id": "L02-015",
+"id": "L02-013",
 "lec": "L02",
 "type": "exam",
 "level": 3,
@@ -854,7 +810,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L02-016",
+"id": "L02-014",
 "lec": "L02",
 "type": "concept",
 "level": 2,
@@ -880,7 +836,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L02-017",
+"id": "L02-015",
 "lec": "L02",
 "type": "concept",
 "level": 2,
@@ -906,7 +862,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L02-018",
+"id": "L02-016",
 "lec": "L02",
 "type": "concept",
 "level": 2,
@@ -932,7 +888,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L02-019",
+"id": "L02-017",
 "lec": "L02",
 "type": "concept",
 "level": 2,
@@ -958,7 +914,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L02-020",
+"id": "L02-018",
 "lec": "L02",
 "type": "concept",
 "level": 2,
@@ -984,7 +940,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L02-021",
+"id": "L02-019",
 "lec": "L02",
 "type": "concept",
 "level": 2,
@@ -1076,25 +1032,6 @@ window.QUESTIONS = [
 {
 "id": "L03-004",
 "lec": "L03",
-"type": "calc",
-"level": 2,
-"q": "$L_z$ is measured and gives 0. The state right after is proportional to …",
-"choices": [
-"$z\\,\\ee^{-r^2/w^2}$",
-"$r\\,\\ee^{-r^2/w^2}$",
-"$(x+\\ii y)\\,\\ee^{-r^2/w^2}$",
-"$(2z+r)\\,\\ee^{-r^2/w^2}$",
-"$(x+\\ii y+2z)\\,\\ee^{-r^2/w^2}$"
-],
-"answer": 3,
-"why": "Projection postulate with a **degenerate** eigenvalue: project onto the whole $m=0$ subspace, keeping both components with their relative amplitude, then renormalise. (A) and (B) keep only one component, (C) is the $m=1$ part.",
-"t": "Measuring $\\vb L^2$ and $L_z$ on a mixed-$\\ell$ state · State after measuring $L_z=0$",
-"s": "$\\Psi(\\vb r)=N\\,(x+\\ii y+2\\,z+r)\\,\\ee^{-r^2/w^2}$. (Compared with On-site exercise 2, this state mixes\n$\\ell=0$ and $\\ell=1$.) In units of $\\frac{4\\pi}3$ the angular weights are $\\abs{x+\\ii y}^2\\to2$, $\\abs z^2\\to1$, $\\abs r^2\\to3$.",
-"src": "am-measure-mixed#4"
-},
-{
-"id": "L03-005",
-"lec": "L03",
 "type": "concept",
 "level": 2,
 "q": "Which expression gives $\\ev{L_x^2}$ in the state $\\ket{\\ell,m}$?",
@@ -1112,7 +1049,7 @@ window.QUESTIONS = [
 "src": "am-vector-model#0"
 },
 {
-"id": "L03-006",
+"id": "L03-005",
 "lec": "L03",
 "type": "concept",
 "level": 2,
@@ -1131,7 +1068,7 @@ window.QUESTIONS = [
 "src": "am-vector-model#3"
 },
 {
-"id": "L03-007",
+"id": "L03-006",
 "lec": "L03",
 "type": "calc",
 "level": 2,
@@ -1150,42 +1087,23 @@ window.QUESTIONS = [
 "src": "am-measure-lx#1"
 },
 {
-"id": "L03-008",
-"lec": "L03",
-"type": "exam",
-"level": 3,
-"q": "After the $L_z=0$ result, with what period does the angular density $\\abs{\\psi(\\theta,t)}^2$ oscillate?",
-"choices": [
-"$2\\pi I/\\hbar$",
-"$\\pi I/3\\hbar$",
-"$2\\pi I/3\\hbar$",
-"$4\\pi I/3\\hbar$",
-"It is stationary"
-],
-"answer": 2,
-"why": "$\\psi(t)=c_0Y_{00}+c_2\\ee^{-\\ii6\\hbar t/2I}Y_{20}$: the relative phase rotates at $\\omega=3\\hbar/I$, so the interference term $\\propto\\cos(\\omega t)(3\\cos^2\\theta-1)$ has period $2\\pi I/3\\hbar$. (E) would hold for a single $\\ell$; (B) uses $2\\omega$.",
-"t": "A rigid rotor prepared in a Cartesian state · Time evolution",
-"s": "A linear molecule is a rigid rotor, $H=\\vb L^2/2I$. Its orientation wavefunction is\n$\\psi(\\theta,\\varphi)=N\\,(xy+z^2)/r^2$, with $(x,y,z)/r$ the unit vector along the molecular axis.\nUseful: $Y_{2,\\pm2}=\\sqrt{\\frac{15}{32\\pi}}\\sin^2\\theta\\,\\ee^{\\pm2\\ii\\varphi}$,\n$Y_{20}=\\sqrt{\\frac5{16\\pi}}(3\\cos^2\\theta-1)$, $Y_{00}=1/\\sqrt{4\\pi}$. In units of $\\pi/45$ the weights of\n$Y_{2,2},Y_{2,-2},Y_{00},Y_{20}$ in $\\psi$ are $6,6,20,16$ (total 48).",
-"src": "am-exam-rotor#6"
-},
-{
-"id": "L03-009",
+"id": "L03-007",
 "lec": "L03",
 "type": "quiz",
 "level": 1,
-"q": "Which $(\\ell,m)$ belongs to picture iv?",
+"q": "The following diagrams visualize particular angular wavefunction $Y_{lm}(\\theta;\\varphi)$ for $\\ell\\le2$. The colors depict the complex phase of $Y_{lm}(\\theta;\\varphi)$. Assign quantum numbers $(\\ell,m)$ for the case (iv).",
 "choices": [
-"$(0,0)$",
-"$(1,\\pm1)$",
-"$(2,\\pm2)$",
-"$(1,0)$",
-"$(2,0)$"
+"$\\ell=0$, $m=0$",
+"$\\ell=1$, $m=1$",
+"$\\ell=1$, $m=0$",
+"$\\ell=2$, $m=2$",
+"$\\ell=2$, $m=0$"
 ],
-"answer": 2,
+"answer": 3,
 "why": "In picture iv the colour wheel runs twice around $z$; the phase is $\\ee^{\\ii m\\varphi}$, so $\\abs m=2$, which needs $\\ell\\ge2$: $(2,\\pm2)$, $\\abs{Y_{22}}\\propto\\sin^2\\theta$. $(1,\\pm1)$ would show one winding; $m=0$ states have none.",
-"t": "Quiz 1 · Q5 — $Y_{\\ell m}$ picture (iv) · Assign $(\\ell,m)$",
-"s": "The figure shows $Y_{\\ell m}(\\theta,\\varphi)$ with $\\ell\\le2$ as surfaces: distance from the origin $=\\abs{Y_{\\ell m}}$, colour $=$ complex phase.",
+"t": "Quiz 1 · Question 5. Hydrogen atom / Angular momenta",
 "src": "qz1-q5-ylm-torus#0",
+"orig": 1,
 "fig": [
 {
 "f": "quiz_ylm_four.webp",
@@ -1195,7 +1113,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L03-010",
+"id": "L03-008",
 "lec": "L03",
 "type": "quiz",
 "level": 1,
@@ -1221,23 +1139,75 @@ window.QUESTIONS = [
 ]
 },
 {
+"id": "L03-009",
+"lec": "L03",
+"type": "quiz",
+"level": 1,
+"q": "The following diagrams visualize angular wavefunction $Y_{lm}(\\theta;\\varphi)$ for $\\ell\\le2$. The colors depict the complex phase of $Y_{lm}(\\theta;\\varphi)$. Assign quantum numbers $(\\ell,m)$ for the case (i).",
+"choices": [
+"$\\ell=0$, $m=0$",
+"$\\ell=1$, $m=1$",
+"$\\ell=1$, $m=0$",
+"$\\ell=2$, $m=2$",
+"$\\ell=2$, $m=0$"
+],
+"answer": 4,
+"why": "Picture i has only two colours, i.e. a real function with signs $\\pm$, so $m=0$; the lobes on $z$ and the ring of opposite sign are separated by two nodal cones ($3\\cos^2\\theta=1$), so $\\ell=2$. $(1,0)$ has no ring; $(2,2)$ would show a colour wheel.",
+"t": "Quiz 1 · Question 6. Hydrogen atom / Angular momenta",
+"src": "qz1-q6-ylm-two-lobes-ring#0",
+"orig": 1,
+"fig": [
+{
+"f": "quiz_ylm_four.webp",
+"w": 752,
+"h": 684
+}
+]
+},
+{
+"id": "L03-010",
+"lec": "L03",
+"type": "quiz",
+"level": 1,
+"q": "The following diagrams visualize angular wavefunction $Y_{lm}(\\theta;\\varphi)$ for $\\ell\\le2$. The colors depict the complex phase of $Y_{lm}(\\theta;\\varphi)$. Assign quantum numbers $(\\ell,m)$ for the case (ii).",
+"choices": [
+"$\\ell=0$, $m=0$",
+"$\\ell=1$, $m=1$",
+"$\\ell=1$, $m=0$",
+"$\\ell=2$, $m=2$",
+"$\\ell=2$, $m=0$"
+],
+"answer": 0,
+"why": "Picture ii is a sphere of one colour: no angular node ($\\ell=0$) and no phase winding ($m=0$).",
+"t": "Quiz 1 · Question 6′. Hydrogen atom / Angular momenta",
+"src": "qz1-q6b-ylm-sphere#0",
+"orig": 1,
+"fig": [
+{
+"f": "quiz_ylm_four.webp",
+"w": 752,
+"h": 684
+}
+]
+},
+{
 "id": "L03-011",
 "lec": "L03",
 "type": "quiz",
 "level": 1,
-"q": "Which $(\\ell,m)$ belongs to picture i?",
+"q": "The following diagrams visualize angular wavefunction $Y_{lm}(\\theta;\\varphi)$ for $\\ell\\le2$. The colors depict the complex phase of $Y_{lm}(\\theta;\\varphi)$. Assign quantum numbers $(\\ell,m)$ for the case (iii).",
 "choices": [
-"$(2,0)$",
-"$(0,0)$",
-"$(1,1)$",
-"$(1,0)$",
-"$(2,2)$"
+"$\\ell=0$, $m=0$",
+"$\\ell=1$, $m=1$",
+"$\\ell=1$, $m=0$",
+"$\\ell=2$, $m=2$",
+"$\\ell=2$, $m=0$"
 ],
-"answer": 0,
-"why": "Picture i has only two colours, i.e. a real function with signs $\\pm$, so $m=0$; the lobes on $z$ and the ring of opposite sign are separated by two nodal cones ($3\\cos^2\\theta=1$), so $\\ell=2$. $(1,0)$ has no ring; $(2,2)$ would show a colour wheel.",
-"t": "Quiz 1 · Q6 — $Y_{\\ell m}$ picture (i) · Assign $(\\ell,m)$",
-"s": "The figure shows $Y_{\\ell m}(\\theta,\\varphi)$ with $\\ell\\le2$ as surfaces: distance from the origin $=\\abs{Y_{\\ell m}}$, colour $=$ complex phase.",
-"src": "qz1-q6-ylm-two-lobes-ring#0",
+"answer": 2,
+"why": "Picture iii has two colours (opposite signs, $m=0$) and one nodal plane at $z=0$: $Y_{10}\\propto\\cos\\theta$. $(2,0)$ would have two lobes of the same colour and a ring.",
+"t": "Quiz 1 · Question 6″. Hydrogen atom / Angular momenta",
+"src": "qz1-q6c-ylm-two-lobes#0",
+"orig": 1,
 "fig": [
 {
 "f": "quiz_ylm_four.webp",
@@ -1248,58 +1218,6 @@ window.QUESTIONS = [
 },
 {
 "id": "L03-012",
-"lec": "L03",
-"type": "quiz",
-"level": 1,
-"q": "Which $(\\ell,m)$ belongs to picture ii?",
-"choices": [
-"$(1,1)$",
-"$(1,0)$",
-"$(0,0)$",
-"$(2,2)$",
-"$(2,0)$"
-],
-"answer": 2,
-"why": "Picture ii is a sphere of one colour: no angular node ($\\ell=0$) and no phase winding ($m=0$).",
-"t": "Quiz 1 · Q6′ — $Y_{\\ell m}$ picture (ii) · Assign $(\\ell,m)$",
-"s": "The figure shows $Y_{\\ell m}(\\theta,\\varphi)$ with $\\ell\\le2$ as surfaces: distance from the origin $=\\abs{Y_{\\ell m}}$, colour $=$ complex phase.",
-"src": "qz1-q6b-ylm-sphere#0",
-"fig": [
-{
-"f": "quiz_ylm_four.webp",
-"w": 752,
-"h": 684
-}
-]
-},
-{
-"id": "L03-013",
-"lec": "L03",
-"type": "quiz",
-"level": 1,
-"q": "Which $(\\ell,m)$ belongs to picture iii?",
-"choices": [
-"$(1,0)$",
-"$(0,0)$",
-"$(1,1)$",
-"$(2,2)$",
-"$(2,0)$"
-],
-"answer": 0,
-"why": "Picture iii has two colours (opposite signs, $m=0$) and one nodal plane at $z=0$: $Y_{10}\\propto\\cos\\theta$. $(2,0)$ would have two lobes of the same colour and a ring.",
-"t": "Quiz 1 · Q6″ — $Y_{\\ell m}$ picture (iii) · Assign $(\\ell,m)$",
-"s": "The figure shows $Y_{\\ell m}(\\theta,\\varphi)$ with $\\ell\\le2$ as surfaces: distance from the origin $=\\abs{Y_{\\ell m}}$, colour $=$ complex phase.",
-"src": "qz1-q6c-ylm-two-lobes#0",
-"fig": [
-{
-"f": "quiz_ylm_four.webp",
-"w": 752,
-"h": 684
-}
-]
-},
-{
-"id": "L03-014",
 "lec": "L03",
 "type": "quiz",
 "level": 1,
@@ -1325,7 +1243,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L03-015",
+"id": "L03-013",
 "lec": "L03",
 "type": "quiz",
 "level": 1,
@@ -1351,26 +1269,27 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L03-016",
+"id": "L03-014",
 "lec": "L03",
 "type": "quiz",
 "level": 1,
-"q": "What is $L_\\pm\\ket{\\ell,m}$?",
+"q": "The ladder operators are defined $L_\\pm=L_x\\pm\\ii L_y$. Acting on an eigenstate $\\ket{\\ell,m}$ of $L^2$ and $L_z$ we have:",
 "choices": [
-"$\\hbar\\sqrt{\\ell(\\ell+1)-m(m\\pm1)}\\,\\ket{\\ell,m\\pm1}$",
-"$\\hbar\\sqrt{\\ell(\\ell+1)}\\,\\ket{\\ell,m}$",
-"$\\hbar\\sqrt{\\ell(\\ell+1)-m(m\\pm1)}\\,\\ket{\\ell\\pm1,m}$",
-"$\\hbar\\sqrt{m(m\\pm1)}\\,\\ket{\\ell,m\\pm1}$",
-"$0$ always"
+"$L_\\pm\\ket{\\ell,m}=\\hbar\\sqrt{\\ell(\\ell+1)}\\ket{\\ell,m}$",
+"$L_\\pm\\ket{\\ell,m}=\\hbar\\sqrt{\\ell(\\ell+1)-m(m\\pm1)}\\ket{\\ell,m\\pm1}$",
+"$L_\\pm\\ket{\\ell,m}=\\hbar\\sqrt{\\ell(\\ell+1)-m(m\\pm1)}\\ket{\\ell\\pm1,m}$",
+"$L_\\pm\\ket{\\ell,m}=\\hbar\\sqrt{\\ell(\\ell+1)}\\ket{\\ell\\pm1,m}$",
+"$L_\\pm\\ket{\\ell,m}=\\hbar\\sqrt{m(m\\pm1)}\\ket{\\ell,m\\pm1}$",
+"$L_\\pm\\ket{\\ell,m}=0$ always."
 ],
-"answer": 0,
+"answer": 1,
 "why": "$L_\\pm$ commutes with $L^2$ (so $\\ell$ is unchanged) and shifts $L_z$ by $\\pm\\hbar$ (so $m\\to m\\pm1$). The coefficient follows from $L_\\mp L_\\pm=L^2-L_z^2\\mp\\hbar L_z$; the options with $\\ell\\pm1$ confuse it with a dipole operator.",
-"t": "Quiz 1 · Q13 — ladder operators $L_\\pm$ · Action of $L_\\pm$",
-"s": "Eigenstates $\\ket{\\ell,m}$ of $L^2$ and $L_z$; $L_\\pm=L_x\\pm\\ii L_y$.",
-"src": "qz1-q13-ladder-lpm#0"
+"t": "Quiz 1 · Question 13. Angular momentum",
+"src": "qz1-q13-ladder-lpm#0",
+"orig": 1
 },
 {
-"id": "L03-017",
+"id": "L03-015",
 "lec": "L03",
 "type": "exam",
 "level": 3,
@@ -1389,7 +1308,7 @@ window.QUESTIONS = [
 "src": "pe-exam-sg-interferometer#0"
 },
 {
-"id": "L03-018",
+"id": "L03-016",
 "lec": "L03",
 "type": "exam",
 "level": 3,
@@ -1408,7 +1327,7 @@ window.QUESTIONS = [
 "src": "pe-exam-sg-interferometer#5"
 },
 {
-"id": "L03-019",
+"id": "L03-017",
 "lec": "L03",
 "type": "concept",
 "level": 2,
@@ -1434,7 +1353,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L03-020",
+"id": "L03-018",
 "lec": "L03",
 "type": "concept",
 "level": 2,
@@ -1464,25 +1383,6 @@ window.QUESTIONS = [
 "lec": "L04",
 "type": "calc",
 "level": 1,
-"q": "What is the total number of states $\\sum_J(2J+1)$?",
-"choices": [
-"12",
-"15",
-"18",
-"21",
-"28"
-],
-"answer": 3,
-"why": "Dimension check — the coupled basis has as many states as the product basis, $(2\\ell+1)(2s+1)=7\\cdot3=21$ ($5+7+9$). (A) is $4\\cdot3$, (E) is $4\\cdot7$.",
-"t": "Allowed $J$ values and state counting · Number of states",
-"s": "Couple an orbital angular momentum $\\ell=3$ with a spin $s=1$ to $\\vb J=\\vb L+\\vb S$.",
-"src": "sp-allowed-j#2"
-},
-{
-"id": "L04-002",
-"lec": "L04",
-"type": "calc",
-"level": 1,
 "q": "In which basis is $\\vb L\\cdot\\vb S$ diagonal?",
 "choices": [
 "Product basis $\\ket{\\ell,m_\\ell}\\ket{s,m_s}$",
@@ -1498,7 +1398,7 @@ window.QUESTIONS = [
 "src": "sp-ls-trick#0"
 },
 {
-"id": "L04-003",
+"id": "L04-002",
 "lec": "L04",
 "type": "calc",
 "level": 1,
@@ -1517,7 +1417,7 @@ window.QUESTIONS = [
 "src": "sp-ls-trick#2"
 },
 {
-"id": "L04-004",
+"id": "L04-003",
 "lec": "L04",
 "type": "calc",
 "level": 1,
@@ -1536,7 +1436,7 @@ window.QUESTIONS = [
 "src": "sp-ls-trick#4"
 },
 {
-"id": "L04-005",
+"id": "L04-004",
 "lec": "L04",
 "type": "concept",
 "level": 1,
@@ -1555,7 +1455,7 @@ window.QUESTIONS = [
 "src": "sp-exchange#1"
 },
 {
-"id": "L04-006",
+"id": "L04-005",
 "lec": "L04",
 "type": "concept",
 "level": 1,
@@ -1574,7 +1474,7 @@ window.QUESTIONS = [
 "src": "sp-exchange#3"
 },
 {
-"id": "L04-007",
+"id": "L04-006",
 "lec": "L04",
 "type": "exam",
 "level": 3,
@@ -1593,7 +1493,7 @@ window.QUESTIONS = [
 "src": "sp-exam-swap#2"
 },
 {
-"id": "L04-008",
+"id": "L04-007",
 "lec": "L04",
 "type": "exam",
 "level": 3,
@@ -1612,7 +1512,7 @@ window.QUESTIONS = [
 "src": "sp-exam-swap#3"
 },
 {
-"id": "L04-009",
+"id": "L04-008",
 "lec": "L04",
 "type": "exam",
 "level": 3,
@@ -1631,26 +1531,26 @@ window.QUESTIONS = [
 "src": "sp-exam-swap#5"
 },
 {
-"id": "L04-010",
+"id": "L04-009",
 "lec": "L04",
 "type": "quiz",
 "level": 1,
-"q": "An electron has $\\ell=2$ and $s=\\frac12$. Which $j$ are allowed?",
+"q": "An electron has orbital angular momentum $l=2$ and spin $s=1/2$. We define the total angular momentum $\\vb J=\\vb L+\\vb S$. Which total angular momentum quantum numbers $j$, associated to $\\vb J^2$, are allowed?",
 "choices": [
 "Only $j=2$",
 "$j=2$ and $3$",
-"$j=\\frac12,\\frac32,\\frac52$",
-"$j=\\frac32$ and $\\frac52$",
-"$j=\\frac32,2,\\frac52$"
+"$j=3/2$ and $5/2$",
+"$j=1/2$, $3/2$, and $5/2$",
+"$j=3/2$, $2$, and $5/2$"
 ],
-"answer": 3,
+"answer": 2,
 "why": "$j=|\\ell-s|,\\dots,\\ell+s=\\frac32,\\frac52$, in integer steps: half-integers only. Check by counting: $5\\times2=10=4+6$.",
-"t": "Quiz 1 · Q14 — allowed $j$ · $\\ell=2,\\ s=\\frac12$",
-"s": "Coupling of angular momenta, $\\vb J=\\vb L+\\vb S$.",
-"src": "qz1-q14-allowed-j#0"
+"t": "Quiz 1 · Question 14. Angular momentum",
+"src": "qz1-q14-allowed-j#0",
+"orig": 1
 },
 {
-"id": "L04-011",
+"id": "L04-010",
 "lec": "L04",
 "type": "quiz",
 "level": 1,
@@ -1669,26 +1569,26 @@ window.QUESTIONS = [
 "src": "qz1-q14-allowed-j#3"
 },
 {
-"id": "L04-012",
+"id": "L04-011",
 "lec": "L04",
 "type": "quiz",
 "level": 1,
-"q": "Which statement about the exchange symmetry of the coupled spin states of two spin-$\\frac12$ particles is correct?",
+"q": "Two spin-1/2 particles are combined into states of total spin $S$. Which statement about their spin states under particle exchange is correct?",
 "choices": [
-"The singlet is antisymmetric, the triplets are symmetric",
-"All four spin states are antisymmetric",
-"All four spin states are symmetric",
-"The singlet is symmetric, the triplets are antisymmetric",
-"The symmetry depends only on $M$ and is even for even $M$"
+"All four spin states are antisymmetric.",
+"All four spin states are symmetric.",
+"The singlet is symmetric; the triplets are antisymmetric.",
+"The singlet is antisymmetric; the triplets are symmetric.",
+"Exchange symmetry depends only on the magnetic quantum number $M$ and is even for $M$ even."
 ],
-"answer": 0,
+"answer": 3,
 "why": "$\\ket{1,\\pm1}=\\ket{\\uparrow\\uparrow},\\ket{\\downarrow\\downarrow}$ and $\\ket{1,0}=(\\ket{\\uparrow\\downarrow}+\\ket{\\downarrow\\uparrow})/\\sqrt2$ are symmetric; $\\ket{0,0}=(\\ket{\\uparrow\\downarrow}-\\ket{\\downarrow\\uparrow})/\\sqrt2$ is antisymmetric. It is set by $S$, not by $M$: $M=0$ occurs in both the singlet and the triplet.",
-"t": "Quiz 1 · Q15 — exchange symmetry of two spins · Exchange symmetry",
-"s": "Two spin-$\\frac12$ particles coupled to total spin $S$.",
-"src": "qz1-q15-exchange-symmetry#0"
+"t": "Quiz 1 · Question 15. Angular momentum",
+"src": "qz1-q15-exchange-symmetry#0",
+"orig": 1
 },
 {
-"id": "L04-013",
+"id": "L04-012",
 "lec": "L04",
 "type": "quiz",
 "level": 1,
@@ -1707,7 +1607,7 @@ window.QUESTIONS = [
 "src": "qz1-q15-exchange-symmetry#1"
 },
 {
-"id": "L04-014",
+"id": "L04-013",
 "lec": "L04",
 "type": "exam",
 "level": 3,
@@ -1726,26 +1626,7 @@ window.QUESTIONS = [
 "src": "pe-exam-spin-spin#1"
 },
 {
-"id": "L04-015",
-"lec": "L04",
-"type": "calc",
-"level": 2,
-"q": "What is the probability of finding $\\ket{0;\\uparrow}$ in $\\ket{3/2,1/2}$?",
-"choices": [
-"$\\frac13$",
-"$\\frac23$",
-"$\\frac12$",
-"$\\frac14$",
-"$\\frac34$"
-],
-"answer": 1,
-"why": "$\\ket{3/2,1/2}=\\sqrt{2/3}\\ket{0;\\uparrow}+\\sqrt{1/3}\\ket{1;\\downarrow}$; the $\\sqrt2$ from $L_-\\ket{1,1}$ gives $\\frac23$. (A) forgets the $\\sqrt2$.",
-"t": "Clebsch–Gordan coefficients of $1\\otimes\\frac12$ from lowering and orthogonality · Composition of $\\ket{3/2,1/2}$",
-"s": "Couple an orbital angular momentum $l=1$ with a spin $\\frac12$. Write $\\ket{m_l;m_s}$ for product states, $\\ket{J,M}$ for coupled states, and use the Condon–Shortley convention.",
-"src": "pe-cg-j1-half#1"
-},
-{
-"id": "L04-016",
+"id": "L04-014",
 "lec": "L04",
 "type": "concept",
 "level": 2,
@@ -1771,7 +1652,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L04-017",
+"id": "L04-015",
 "lec": "L04",
 "type": "concept",
 "level": 2,
@@ -1797,7 +1678,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L04-018",
+"id": "L04-016",
 "lec": "L04",
 "type": "concept",
 "level": 2,
@@ -1823,7 +1704,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L04-019",
+"id": "L04-017",
 "lec": "L04",
 "type": "concept",
 "level": 2,
@@ -1849,7 +1730,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L04-020",
+"id": "L04-018",
 "lec": "L04",
 "type": "concept",
 "level": 2,
@@ -1875,7 +1756,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L04-021",
+"id": "L04-019",
 "lec": "L04",
 "type": "concept",
 "level": 2,
@@ -2247,25 +2128,6 @@ window.QUESTIONS = [
 {
 "id": "L05-018",
 "lec": "L05",
-"type": "calc",
-"level": 2,
-"q": "Which statement about the result is correct?",
-"choices": [
-"Negative, $\\propto Z^4$, and equal to $-\\frac{E_n^2}{2mc^2}\\big[\\frac{4n}{\\ell+1/2}-3\\big]$ at $n=1$, $\\ell=0$",
-"Negative and $\\propto Z^2$, like the binding energy",
-"Positive, because $p^4\\ge0$",
-"Positive and $\\propto Z^4$",
-"Negative and independent of $Z$"
-],
-"answer": 0,
-"why": "$-\\frac{Z^4}{8c^2}(8-3)=-\\frac{5Z^4}{8c^2}$ ✓ — the correction is $(Z\\alpha)^2$ times the binding energy $\\propto Z^2$. The minus sign in $W_{\\rm mv}$ makes it negative although $p^4\\ge0$ (C, D); (B), (E) have the wrong $Z$-scaling.",
-"t": "Relativistic mass correction of the 1s level · Check sign and scaling",
-"s": "Hydrogen-like ion, $Z=2$, 1s state $R_{10}=2Z^{3/2}\\ee^{-Zr}$ (atomic units). In atomic units\n$W_{\\rm mv}=-\\frac{p^4}{8c^2}=-\\frac1{2c^2}(H_0-V)^2$ with $V=-Z/r$. Use $\\alpha^2E_h\\approx1.5$ meV.",
-"src": "hy-mass-velocity-1s#5"
-},
-{
-"id": "L05-019",
-"lec": "L05",
 "type": "exam",
 "level": 3,
 "q": "Which corrections can split the $3d$ level (not just shift it as a whole)?",
@@ -2283,26 +2145,26 @@ window.QUESTIONS = [
 "src": "hy-exam-3d-fine#0"
 },
 {
-"id": "L05-020",
+"id": "L05-019",
 "lec": "L05",
 "type": "quiz",
 "level": 1,
-"q": "Which expression is the probability $P_e(t)$ to find the atom in $\\ket e$?",
+"q": "We consider a 2-level atom (basis: $\\ket g,\\ket e$) coupled to light field via the Hamiltonian: $\\hat H=\\frac\\hbar2\\begin{pmatrix}\\Delta&\\Omega\\\\\\Omega&-\\Delta\\end{pmatrix}$ with $\\Omega\\in\\mathbb R$ and $\\Omega_{\\rm eff}=\\sqrt{\\Omega^2+\\Delta^2}$. If the atom starts in $\\ket g$ at $t=0$, what is the probability $P_e(t)$ to find it in $\\ket e$ at time $t$? Hint: do not do any calculation, just think about remarkable behaviors, for instance at $t=0,\\ \\Delta=0,\\ \\Delta\\gg\\Omega$…",
 "choices": [
-"$P_e=\\sin^2(\\Omega_{\\rm eff}t/2)$",
-"$P_e=\\dfrac{\\Omega^2}{\\Omega_{\\rm eff}^2}\\sin^2(\\Omega t/2)$",
-"$P_e=\\dfrac{\\Delta^2}{\\Omega_{\\rm eff}^2}\\sin^2(\\Omega t/2)$",
-"$P_e=\\dfrac{\\Omega^2}{\\Omega_{\\rm eff}^2}\\sin^2\\dfrac{\\Omega_{\\rm eff}t}{2}$",
-"$P_e=\\dfrac{\\Delta^2}{\\Omega_{\\rm eff}^2}\\cos^2(\\Omega_{\\rm eff}t/2)$"
+"$P_e(t)=\\sin^2(\\Omega_{\\rm eff}t/2)$",
+"$P_e(t)=\\dfrac{\\Omega^2}{\\Omega_{\\rm eff}^2}\\sin^2(\\Omega_{\\rm eff}t/2)$",
+"$P_e(t)=\\dfrac{\\Omega^2}{\\Omega_{\\rm eff}^2}\\sin^2(\\Omega t/2)$",
+"$P_e(t)=\\dfrac{\\Delta^2}{\\Omega_{\\rm eff}^2}\\sin^2(\\Omega t/2)$",
+"$P_e(t)=\\dfrac{\\Delta^2}{\\Omega_{\\rm eff}^2}\\cos^2(\\Omega_{\\rm eff}t/2)$"
 ],
-"answer": 3,
+"answer": 1,
 "why": "Test the limits: $P_e(0)=0$ kills the $\\cos^2$ form; $\\Delta\\gg\\Omega$ must give a tiny signal, which kills $\\sin^2(\\Omega_{\\rm eff}t/2)$ (amplitude 1) and $\\Delta^2/\\Omega_{\\rm eff}^2\\to1$. The frequency must be $\\Omega_{\\rm eff}$, not $\\Omega$.",
-"t": "Quiz 1 · Q7 — Rabi formula by limits · Which $P_e(t)$?",
-"s": "A two-level atom ($\\ket g,\\ket e$) with $H=\\frac\\hbar2\\begin{pmatrix}\\Delta&\\Omega\\\\\\Omega&-\\Delta\\end{pmatrix}$, $\\Omega\\in\\mathbb R$, $\\Omega_{\\rm eff}=\\sqrt{\\Omega^2+\\Delta^2}$, starting in $\\ket g$ at $t=0$.",
-"src": "qz1-q7-rabi-formula#0"
+"t": "Quiz 1 · Question 7. Two-level system",
+"src": "qz1-q7-rabi-formula#0",
+"orig": 1
 },
 {
-"id": "L05-021",
+"id": "L05-020",
 "lec": "L05",
 "type": "quiz",
 "level": 1,
@@ -2321,26 +2183,27 @@ window.QUESTIONS = [
 "src": "qz1-q7-rabi-formula#1"
 },
 {
-"id": "L05-022",
+"id": "L05-021",
 "lec": "L05",
 "type": "quiz",
 "level": 1,
-"q": "What happens to the oscillations in $P_e(t)$ for a large detuning $\\Delta$?",
+"q": "We consider the same 2-level system with $\\hat H=\\frac\\hbar2\\begin{pmatrix}\\Delta&\\Omega\\\\\\Omega&-\\Delta\\end{pmatrix}$ with $\\Omega\\in\\mathbb R$ and starting in $\\ket g$ at $t=0$. What happens to the oscillations in $P_e(t)$ if the light has a large detuning $\\Delta$?",
 "choices": [
-"The amplitude drops, but the frequency stays $\\Omega$",
-"The frequency increases to $\\sqrt{\\Omega^2+\\Delta^2}$ and the amplitude drops to $\\Omega^2/(\\Omega^2+\\Delta^2)$",
-"The frequency drops to $|\\Omega|-|\\Delta|$ and the amplitude to $\\Omega/(|\\Omega|+|\\Delta|)$",
-"The frequency increases to $|\\Omega|+|\\Delta|$ and the amplitude to $\\Omega/(|\\Omega|+|\\Delta|)$",
-"The oscillations stop completely"
+"The amplitude decreases but the oscillation frequency stays the same as on resonance.",
+"The oscillation frequency decreases to $|\\Omega|-|\\Delta|$ and the amplitude decreases to $\\frac{\\Omega}{\\Omega+|\\Delta|}$.",
+"The oscillation frequency increases to $\\sqrt{\\Omega^2+\\Delta^2}$, and the oscillation amplitude decreases to $\\frac{\\Omega^2}{\\Omega^2+\\Delta^2}$.",
+"The oscillation frequency increases to $\\Omega+|\\Delta|$ and the oscillation amplitude decreases to $\\frac{\\Omega}{\\Omega+|\\Delta|}$.",
+"The amplitude decreases while the oscillation frequency always match the frequency of the driving field $\\omega$.",
+"The oscillations stop completely."
 ],
-"answer": 1,
-"why": "Both frequency and amplitude follow from $\\Omega_{\\rm eff}$: faster ($\\Omega_{\\rm eff}>\\Omega$) and weaker ($\\Omega^2/\\Omega_{\\rm eff}^2<1$). Frequencies add in quadrature, not linearly; the oscillation never disappears, it just becomes small.",
-"t": "Quiz 1 · Q8 — large detuning · Large $\\Delta$: oscillations",
-"s": "A two-level atom ($\\ket g,\\ket e$) with $H=\\frac\\hbar2\\begin{pmatrix}\\Delta&\\Omega\\\\\\Omega&-\\Delta\\end{pmatrix}$, $\\Omega\\in\\mathbb R$, $\\Omega_{\\rm eff}=\\sqrt{\\Omega^2+\\Delta^2}$, starting in $\\ket g$ at $t=0$.",
-"src": "qz1-q8-large-detuning#0"
+"answer": 2,
+"why": "Both frequency and amplitude follow from $\\Omega_{\\rm eff}$: faster ($\\Omega_{\\rm eff}>\\Omega$) and weaker ($\\Omega^2/\\Omega_{\\rm eff}^2<1$). Frequencies add in quadrature, not linearly; the oscillation never disappears, it just becomes small. The populations never oscillate at the optical frequency $\\omega$ of the drive; that frequency is removed by going to the rotating frame.",
+"t": "Quiz 1 · Question 8. Two-level system",
+"src": "qz1-q8-large-detuning#0",
+"orig": 1
 },
 {
-"id": "L05-023",
+"id": "L05-022",
 "lec": "L05",
 "type": "quiz",
 "level": 1,
@@ -2359,23 +2222,23 @@ window.QUESTIONS = [
 "src": "qz1-q8-large-detuning#3"
 },
 {
-"id": "L05-024",
+"id": "L05-023",
 "lec": "L05",
 "type": "quiz",
 "level": 1,
-"q": "What is the motion of the Bloch vector on resonance, $\\Delta=0$, $\\Omega$ real?",
+"q": "We consider the same 2-level system with $\\hat H=\\frac\\hbar2\\begin{pmatrix}\\Delta&\\Omega\\\\\\Omega&-\\Delta\\end{pmatrix}$ with $\\Omega\\in\\mathbb R$ and starting in $\\ket g$ at $t=0$; $\\ket\\psi=\\cos\\frac\\theta2\\ket g+\\ee^{\\ii\\varphi}\\sin\\frac\\theta2\\ket e$. What is the time evolution of the state on the Bloch sphere on resonance $\\Delta=0$?",
 "choices": [
-"No motion",
-"Rotation about the $z$ axis",
-"A spiral from the north to the south pole",
-"Rotation about an axis tilted from $x$ by $\\arcsin(\\Omega_{\\rm eff}/\\Omega)$",
-"Rotation about the $x$ axis"
+"No motion — the Bloch vector remains fixed.",
+"Rotation around the $z$-axis.",
+"Spiral evolution from the north pole to the south pole, around the $z$-axis.",
+"Rotation around an axis tilted from $x$ by $\\arcsin(\\Omega_{\\rm eff}/\\Omega)$.",
+"Rotation around the $x$-axis."
 ],
 "answer": 4,
 "why": "$H=\\frac\\hbar2\\Omega\\sigma_x$ generates a rotation about $x$ with angular frequency $\\Omega$: the vector goes pole → equator → other pole. Rotation about $z$ is the pure detuning term; $\\arcsin(\\Omega_{\\rm eff}/\\Omega)$ is $>1$ and meaningless.",
-"t": "Quiz 1 · Q9 — Bloch-sphere motion · Motion at $\\Delta=0$",
-"s": "A two-level atom ($\\ket g,\\ket e$) with $H=\\frac\\hbar2\\begin{pmatrix}\\Delta&\\Omega\\\\\\Omega^*&-\\Delta\\end{pmatrix}$, $\\Omega\\in\\mathbb R$, $\\Omega_{\\rm eff}=\\sqrt{\\Omega^2+\\Delta^2}$, starting in $\\ket g$ at $t=0$. The figure defines the Bloch sphere.",
+"t": "Quiz 1 · Question 9. Two-level system",
 "src": "qz1-q9-bloch-resonance#0",
+"orig": 1,
 "fig": [
 {
 "f": "quiz_bloch_axes.svg",
@@ -2385,7 +2248,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L05-025",
+"id": "L05-024",
 "lec": "L05",
 "type": "quiz",
 "level": 1,
@@ -2411,7 +2274,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L05-026",
+"id": "L05-025",
 "lec": "L05",
 "type": "quiz",
 "level": 1,
@@ -2437,7 +2300,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L05-027",
+"id": "L05-026",
 "lec": "L05",
 "type": "quiz",
 "level": 1,
@@ -2463,7 +2326,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L05-028",
+"id": "L05-027",
 "lec": "L05",
 "type": "exam",
 "level": 3,
@@ -2482,7 +2345,7 @@ window.QUESTIONS = [
 "src": "pe-exam-light-shift#2"
 },
 {
-"id": "L05-029",
+"id": "L05-028",
 "lec": "L05",
 "type": "exam",
 "level": 3,
@@ -2501,7 +2364,7 @@ window.QUESTIONS = [
 "src": "pe-exam-light-shift#4"
 },
 {
-"id": "L05-030",
+"id": "L05-029",
 "lec": "L05",
 "type": "exam",
 "level": 3,
@@ -2520,7 +2383,7 @@ window.QUESTIONS = [
 "src": "pe-exam-exotic-atoms#0"
 },
 {
-"id": "L05-031",
+"id": "L05-030",
 "lec": "L05",
 "type": "exam",
 "level": 3,
@@ -2539,7 +2402,7 @@ window.QUESTIONS = [
 "src": "pe-exam-exotic-atoms#1"
 },
 {
-"id": "L05-032",
+"id": "L05-031",
 "lec": "L05",
 "type": "concept",
 "level": 2,
@@ -2565,7 +2428,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L05-033",
+"id": "L05-032",
 "lec": "L05",
 "type": "concept",
 "level": 2,
@@ -2591,7 +2454,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L05-034",
+"id": "L05-033",
 "lec": "L05",
 "type": "concept",
 "level": 2,
@@ -2617,7 +2480,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L05-035",
+"id": "L05-034",
 "lec": "L05",
 "type": "concept",
 "level": 2,
@@ -2643,7 +2506,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L05-036",
+"id": "L05-035",
 "lec": "L05",
 "type": "concept",
 "level": 2,
@@ -2669,7 +2532,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L05-037",
+"id": "L05-036",
 "lec": "L05",
 "type": "concept",
 "level": 2,
@@ -2695,7 +2558,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L05-038",
+"id": "L05-037",
 "lec": "L05",
 "type": "concept",
 "level": 2,
@@ -2721,7 +2584,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L05-039",
+"id": "L05-038",
 "lec": "L05",
 "type": "concept",
 "level": 2,
@@ -2747,7 +2610,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L05-040",
+"id": "L05-039",
 "lec": "L05",
 "type": "concept",
 "level": 2,
@@ -2773,7 +2636,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L05-041",
+"id": "L05-040",
 "lec": "L05",
 "type": "concept",
 "level": 2,
@@ -2803,25 +2666,6 @@ window.QUESTIONS = [
 "lec": "L06",
 "type": "calc",
 "level": 1,
-"q": "Exactly, $\\omega'=\\omega\\sqrt{1+\\epsilon}\\approx\\omega(1+\\frac\\epsilon2-\\frac{\\epsilon^2}8)$ and $E_0=\\frac12\\hbar\\omega'$. Which statement is correct?",
-"choices": [
-"The first-order result agrees with the linear term of the exact expansion; the second-order correction to the ground state is negative",
-"The first-order result is exact because $W$ is quadratic in $x$",
-"The second-order correction is positive because the trap gets stiffer",
-"The first-order result disagrees with the exact expansion by a factor 2",
-"The second-order correction vanishes because $\\mel nWn$ is non-zero"
-],
-"answer": 0,
-"why": "The $\\epsilon^2$ term of $E_0$ is $-\\frac{\\epsilon^2}{16}\\hbar\\omega<0$ — the ground state is always pushed down at second order (the coupling $\\mel 2W0\\ne0$ produces it). (B) and (C) ignore the $-\\epsilon^2/8$ term; (D) is wrong, the linear terms agree; (E) mixes up diagonal and off-diagonal elements.",
-"t": "First-order shift from a stiffer trap · Check against the exact result",
-"s": "An atom sits in a harmonic trap $H_0=\\frac{p^2}{2m}+\\frac12m\\omega^2x^2$ with $\\omega/2\\pi=1$ kHz.\nAn extra laser beam makes the trap slightly stiffer: $W=\\frac12m\\,\\epsilon\\,\\omega^2x^2$ with\n$\\epsilon=4\\,\\%$. Treat $W$ as a perturbation.",
-"src": "pt-first-order-stiffness#3"
-},
-{
-"id": "L06-002",
-"lec": "L06",
-"type": "calc",
-"level": 1,
 "q": "What happens to the upper level $\\ket2$ at second order?",
 "choices": [
 "It moves down by the same amount (both levels shift together)",
@@ -2837,7 +2681,7 @@ window.QUESTIONS = [
 "src": "pt-level-repulsion#4"
 },
 {
-"id": "L06-003",
+"id": "L06-002",
 "lec": "L06",
 "type": "concept",
 "level": 1,
@@ -2856,7 +2700,7 @@ window.QUESTIONS = [
 "src": "pt-parity-selection#0"
 },
 {
-"id": "L06-004",
+"id": "L06-003",
 "lec": "L06",
 "type": "concept",
 "level": 1,
@@ -2875,7 +2719,7 @@ window.QUESTIONS = [
 "src": "pt-parity-selection#2"
 },
 {
-"id": "L06-005",
+"id": "L06-004",
 "lec": "L06",
 "type": "concept",
 "level": 1,
@@ -2894,7 +2738,7 @@ window.QUESTIONS = [
 "src": "pt-parity-selection#3"
 },
 {
-"id": "L06-006",
+"id": "L06-005",
 "lec": "L06",
 "type": "estimate",
 "level": 2,
@@ -2913,7 +2757,7 @@ window.QUESTIONS = [
 "src": "pt-sudden-beta-decay#0"
 },
 {
-"id": "L06-007",
+"id": "L06-006",
 "lec": "L06",
 "type": "estimate",
 "level": 2,
@@ -2932,26 +2776,7 @@ window.QUESTIONS = [
 "src": "pt-sudden-beta-decay#3"
 },
 {
-"id": "L06-008",
-"lec": "L06",
-"type": "exam",
-"level": 3,
-"q": "The usual criterion $\\abs{W_{n\\pm1,n}}\\ll\\hbar\\omega$ reads $e\\mathcal E\\ell_0/\\sqrt2\\ll\\hbar\\omega$ (here $e\\mathcal E\\ell_0/\\sqrt2h\\approx2.7$ MHz against $\\omega/2\\pi=1$ MHz). What follows?",
-"choices": [
-"The criterion is satisfied, so PT is justified",
-"PT is irrelevant, because the ion is classical",
-"The criterion is violated, so the result must be wrong",
-"The criterion is marginal or violated, yet second order is exact because all higher orders vanish for a linear perturbation of the oscillator",
-"The criterion is violated, so the energy shift is first order"
-],
-"answer": 3,
-"why": "The criterion is sufficient, not necessary; the series terminates because $W$ is linear in $x$ (completing the square). (A) misreads the numbers ($2.7>1$); (C) ignores that the exact shift is $\\frac12e\\mathcal Ex_0$; (B), (E) are false.",
-"t": "Trapped ion in a static field — perturbation theory meets the exact answer · Check validity",
-"s": "A $^{40}$Ca$^+$ ion (charge $+e$, $m\\approx6.6\\times10^{-26}$ kg) is held in a harmonic trap with $\\omega/2\\pi=1$ MHz along $x$\n($\\omega\\approx6\\times10^6$ s$^{-1}$, $\\omega^2\\approx4\\times10^{13}$ s$^{-2}$). A stray static field $\\mathcal E=1$ V/m points along $x$: $W=-e\\mathcal Ex$.\nUse $e\\approx1.6\\times10^{-19}$ C and $h\\approx6.6\\times10^{-34}$ J s.",
-"src": "pt-exam-charged-oscillator#4"
-},
-{
-"id": "L06-009",
+"id": "L06-007",
 "lec": "L06",
 "type": "exam",
 "level": 3,
@@ -2977,26 +2802,26 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L06-010",
+"id": "L06-008",
 "lec": "L06",
 "type": "quiz",
 "level": 1,
-"q": "Which hydrogen eigenstates have a finite probability density per unit volume at $r=0$?",
+"q": "Which Hydrogen eigenstates show a finite spatial probability densities (per unit volume) at $r=0$, i.e. in the atomic nucleus?",
 "choices": [
-"All states with $\\ell$ even",
-"All states with $\\ell$ odd",
-"Only the ground state $n=1$, $\\ell=0$",
-"None",
-"All states with $\\ell=0$"
+"All $\\ell$ even",
+"All $\\ell$ odd",
+"All $\\ell=0$",
+"Only $n=1$, $\\ell=0$",
+"None"
 ],
-"answer": 4,
+"answer": 2,
 "why": "Near the origin $R_{n\\ell}\\propto r^\\ell$ (the centrifugal term $\\ell(\\ell+1)/r^2$ keeps $\\ell\\ge1$ away), so $\\psi(0)\\ne0$ only for $\\ell=0$, for every $n$. Even $\\ell\\ge2$ still vanishes; $n=1$ is not special.",
-"t": "Quiz 1 · Q4 — density at the nucleus · Which states at $r=0$?",
-"s": "Non-relativistic hydrogen eigenstates $\\psi_{n\\ell m}=R_{n\\ell}(r)Y_{\\ell m}(\\theta,\\varphi)$.",
-"src": "qz1-q4-density-at-nucleus#0"
+"t": "Quiz 1 · Question 4. Hydrogen atom",
+"src": "qz1-q4-density-at-nucleus#0",
+"orig": 1
 },
 {
-"id": "L06-011",
+"id": "L06-009",
 "lec": "L06",
 "type": "quiz",
 "level": 1,
@@ -3015,26 +2840,26 @@ window.QUESTIONS = [
 "src": "qz1-q4-density-at-nucleus#1"
 },
 {
-"id": "L06-012",
+"id": "L06-010",
 "lec": "L06",
 "type": "quiz",
 "level": 1,
-"q": "What is the radial probability density per unit length $P(r)=r^2R_{n\\ell}^2$ of the $1s$ state at $r=0$?",
+"q": "Which Hydrogen eigenstates show a finite probability density at $r=0$ — which solution holds if you consider the radial probability densities (per unit length) at $r=0$?",
 "choices": [
-"$|\\psi_{100}(0)|^2$, the density per volume",
-"Maximal, equal to $4/a_0$",
-"Zero, because of the factor $r^2$",
-"Finite but smaller than at $r=a_0$",
-"Infinite, because of the Coulomb singularity"
+"All $\\ell$ even",
+"All $\\ell$ odd",
+"All $\\ell=0$",
+"Only $n=1$, $\\ell=0$",
+"None"
 ],
-"answer": 2,
+"answer": 4,
 "why": "$P(r)\\dd r$ is the probability in the shell of volume $4\\pi r^2\\dd r$; the shell has zero volume at $r=0$, so $P(0)=0$ for all states, even though the density per unit volume of an $s$ state is maximal there. The $1s$ maximum of $P$ is at $a_0$.",
-"t": "Quiz 1 · Q4 — density at the nucleus · Per unit length",
-"s": "Non-relativistic hydrogen eigenstates $\\psi_{n\\ell m}=R_{n\\ell}(r)Y_{\\ell m}(\\theta,\\varphi)$.",
-"src": "qz1-q4-density-at-nucleus#2"
+"t": "Quiz 1 · Question 4, part 2. Hydrogen atom",
+"src": "qz1-q4-density-at-nucleus#2",
+"orig": 1
 },
 {
-"id": "L06-013",
+"id": "L06-011",
 "lec": "L06",
 "type": "quiz",
 "level": 1,
@@ -3053,26 +2878,26 @@ window.QUESTIONS = [
 "src": "qz1-q4-density-at-nucleus#3"
 },
 {
-"id": "L06-014",
+"id": "L06-012",
 "lec": "L06",
 "type": "quiz",
 "level": 1,
-"q": "If $\\mel nVn=0$, what can be concluded?",
+"q": "In perturbation theory, if a non-degenerate state $\\ket n$ satisfies $\\mel nVn=0$, with $V$ the perturbation, what can we conclude?",
 "choices": [
-"The lowest order at which the state $\\ket n$ can change is second order",
-"The state $\\ket n$ is unchanged at every order",
-"The energy $E_n$ is unchanged at every order",
-"The lowest order at which $E_n$ can change is second order",
-"Perturbation theory cannot be applied"
+"The lowest order at which the state $\\ket n$ can change is second order.",
+"The lowest order at which the energy $E_n$ can change is second order.",
+"The state $\\ket n$ is unchanged at every order.",
+"The energy $E_n$ is unchanged at every order.",
+"Perturbation theory cannot be applied."
 ],
-"answer": 3,
+"answer": 1,
 "why": "$E_n^{(1)}=\\mel nVn=0$, but $E_n^{(2)}=\\sum_{k\\ne n}|V_{kn}|^2/(E_n-E_k)$ is generally nonzero, and the state already changes at first order ($V_{kn}\\ne0$ for $k\\ne n$). Nothing breaks the theory.",
-"t": "Quiz 1 · Q16 — first-order perturbation theory · What follows?",
-"s": "Non-degenerate perturbation theory, $H=H_0+V$, with $\\mel nVn=0$ for the state $\\ket n$.",
-"src": "qz1-q16-pt-vanishing-first-order#0"
+"t": "Quiz 1 · Question 16. Perturbation theory",
+"src": "qz1-q16-pt-vanishing-first-order#0",
+"orig": 1
 },
 {
-"id": "L06-015",
+"id": "L06-013",
 "lec": "L06",
 "type": "quiz",
 "level": 1,
@@ -3091,26 +2916,26 @@ window.QUESTIONS = [
 "src": "qz1-q16-pt-vanishing-first-order#1"
 },
 {
-"id": "L06-016",
+"id": "L06-014",
 "lec": "L06",
 "type": "quiz",
 "level": 1,
-"q": "Which quantum numbers determine the non-relativistic bound-state energy of hydrogen?",
+"q": "In the nonrelativistic hydrogen atom, following the notation of the lecture, which quantum numbers are needed to determine the bound-state energy?",
 "choices": [
-"$n'$, $\\ell$ and $m_\\ell$",
-"$n$ only",
-"$n$ and $\\ell$",
+"$n'$, $l$ and $m_l$",
+"$n$ and $l$",
 "$n'$ only",
-"$\\ell$ only"
+"$l$ only",
+"$n$ only"
 ],
-"answer": 1,
+"answer": 4,
 "why": "$E_n=-\\mathrm{Ry}/n^2$ with $n=n'+\\ell+1$: the pure $1/r$ potential gives the accidental $\\ell$ degeneracy. $n'$ alone does not fix $n$, and $m_\\ell$ never enters (spherical symmetry).",
-"t": "Quiz 1 · Q17 — hydrogen energy depends on $n$ only · Which quantum numbers?",
-"s": "Non-relativistic hydrogen, $n=n'+\\ell+1$ with $n'$ the radial quantum number.",
-"src": "qz1-q17-hydrogen-energy#0"
+"t": "Quiz 1 · Question 17. Hydrogen atom",
+"src": "qz1-q17-hydrogen-energy#0",
+"orig": 1
 },
 {
-"id": "L06-017",
+"id": "L06-015",
 "lec": "L06",
 "type": "quiz",
 "level": 1,
@@ -3129,7 +2954,7 @@ window.QUESTIONS = [
 "src": "qz1-q17-hydrogen-energy#1"
 },
 {
-"id": "L06-018",
+"id": "L06-016",
 "lec": "L06",
 "type": "quiz",
 "level": 1,
@@ -3148,7 +2973,7 @@ window.QUESTIONS = [
 "src": "qz1-q17-hydrogen-energy#2"
 },
 {
-"id": "L06-019",
+"id": "L06-017",
 "lec": "L06",
 "type": "exam",
 "level": 3,
@@ -3167,26 +2992,7 @@ window.QUESTIONS = [
 "src": "pe-exam-pt-3x3#1"
 },
 {
-"id": "L06-020",
-"lec": "L06",
-"type": "exam",
-"level": 3,
-"q": "Which combination of $\\ket b,\\ket c$ does $V$ connect to $\\ket0$, and with which matrix element?",
-"choices": [
-"$\\ket b$ and $\\ket c$ separately with $v$ each, treated independently",
-"$\\ket B$ with matrix element $v$",
-"$\\ket D=(\\ket b-\\ket c)/\\sqrt2$ with $\\sqrt2\\,v$",
-"$\\ket B=(\\ket b+\\ket c)/\\sqrt2$ with $\\sqrt2\\,v$; the orthogonal $\\ket D$ is decoupled",
-"$\\ket B$ with matrix element $2v$"
-],
-"answer": 3,
-"why": "$V\\ket0=v(\\ket b+\\ket c)=\\sqrt2v\\ket B$ and $V\\ket D=0$; the problem reduces to a $2\\times2$ block plus a decoupled state.",
-"t": "A bright and a dark state — perturbation theory on a 3×3 matrix · Which combination couples",
-"s": "In the basis $(\\ket0,\\ket b,\\ket c)$: $H_0=\\mathrm{diag}(0,\\Delta,\\Delta)$ with $\\Delta=4$ and\n$V=v\\begin{pmatrix}0&1&1\\\\1&0&0\\\\1&0&0\\end{pmatrix}$, $v=\\frac12$ (energies in one common unit). $V$ is treated as the perturbation.",
-"src": "pe-exam-pt-3x3#2"
-},
-{
-"id": "L06-021",
+"id": "L06-018",
 "lec": "L06",
 "type": "concept",
 "level": 2,
@@ -3212,7 +3018,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L06-022",
+"id": "L06-019",
 "lec": "L06",
 "type": "concept",
 "level": 2,
@@ -3238,7 +3044,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L06-023",
+"id": "L06-020",
 "lec": "L06",
 "type": "concept",
 "level": 2,
@@ -3264,7 +3070,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L06-024",
+"id": "L06-021",
 "lec": "L06",
 "type": "concept",
 "level": 2,
@@ -3295,7 +3101,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L06-025",
+"id": "L06-022",
 "lec": "L06",
 "type": "concept",
 "level": 2,
@@ -3326,7 +3132,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L06-026",
+"id": "L06-023",
 "lec": "L06",
 "type": "concept",
 "level": 2,
@@ -3352,7 +3158,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L06-027",
+"id": "L06-024",
 "lec": "L06",
 "type": "concept",
 "level": 2,
@@ -3378,7 +3184,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L06-028",
+"id": "L06-025",
 "lec": "L06",
 "type": "concept",
 "level": 2,
@@ -3404,7 +3210,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L06-029",
+"id": "L06-026",
 "lec": "L06",
 "type": "concept",
 "level": 2,
@@ -3430,7 +3236,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L06-030",
+"id": "L06-027",
 "lec": "L06",
 "type": "concept",
 "level": 2,
@@ -3456,7 +3262,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L06-031",
+"id": "L06-028",
 "lec": "L06",
 "type": "concept",
 "level": 2,
@@ -3762,7 +3568,7 @@ window.QUESTIONS = [
 ],
 "answer": 0,
 "why": "Fine structure is $\\sim\\alpha^2Z^4\\mathrm{Ry}/n^3$: the factor $(Z\\alpha)^2$ from $(v/c)^2$ times the binding energy $\\propto Z^2$. $Z^2$ is the scaling of the gross level energy itself.",
-"t": "Quiz 2 (mid-November) · fine-structure scaling · Scaling with $Z$",
+"t": "Quiz 2 topic (own question) · fine-structure scaling · Scaling with $Z$",
 "s": "Fine structure of hydrogen-like ions: relativistic kinetic energy, spin–orbit and Darwin terms, all of order $\\alpha^2\\times$ binding energy.",
 "src": "qz2-fs-scaling#0"
 },
@@ -3781,7 +3587,7 @@ window.QUESTIONS = [
 ],
 "answer": 0,
 "why": "The Dirac energy depends on $n$ and $j$ only: same $n=2$ and $j=\\frac12$ for $s$ and $p$. The $p_{1/2}$ and $p_{3/2}$ levels differ in $j$ (the fine-structure splitting).",
-"t": "Quiz 2 (mid-November) · what lifts the Dirac degeneracy · Degenerate pairs",
+"t": "Quiz 2 topic (own question) · what lifts the Dirac degeneracy · Degenerate pairs",
 "s": "The Dirac equation gives hydrogen energies depending on $n$ and $j$ only.",
 "src": "qz2-fs-lamb#0"
 },
@@ -4127,7 +3933,7 @@ window.QUESTIONS = [
 ],
 "answer": 3,
 "why": "The contact term is a delta function at the nucleus, $\\propto\\delta(\\vb r)$, so it samples $|\\psi(0)|^2$, finite only for $s$ states (since $R_{n\\ell}\\propto r^\\ell$). $p$ states still have a (smaller) dipolar and orbital hyperfine interaction, so not all hyperfine coupling is absent.",
-"t": "Quiz 2 (mid-November) · Fermi contact term · Why only $s$?",
+"t": "Quiz 2 topic (own question) · Fermi contact term · Why only $s$?",
 "s": "Magnetic hyperfine interaction between the electron and the nuclear spin $I$.",
 "src": "qz2-hfs-contact#0"
 },
@@ -4146,7 +3952,7 @@ window.QUESTIONS = [
 ],
 "answer": 4,
 "why": "$F=|J-I|,\\dots,J+I$ with $J=\\frac12$: $F=3,4$. The number of levels is $2\\min(J,I)+1=2$. $8$ is the number of nuclear-spin projections $2I+1$, not the number of hyperfine levels.",
-"t": "Quiz 2 (mid-November) · Fermi contact term · Number of levels",
+"t": "Quiz 2 topic (own question) · Fermi contact term · Number of levels",
 "s": "Magnetic hyperfine interaction between the electron and the nuclear spin $I$.",
 "src": "qz2-hfs-contact#1"
 },
@@ -4165,7 +3971,7 @@ window.QUESTIONS = [
 ],
 "answer": 1,
 "why": "$E_F-E_{F-1}=\\frac A2[F(F+1)-(F-1)F]=AF$ (Landé interval rule). Squares or inverse powers do not arise since the energy is quadratic in $F$.",
-"t": "Quiz 2 (mid-November) · hyperfine interval rule · Interval rule",
+"t": "Quiz 2 topic (own question) · hyperfine interval rule · Interval rule",
 "s": "Magnetic dipole hyperfine energy $E_F=\\frac A2[F(F+1)-I(I+1)-J(J+1)]$.",
 "src": "qz2-hfs-interval#0"
 },
@@ -4274,44 +4080,6 @@ window.QUESTIONS = [
 {
 "id": "L10-005",
 "lec": "L10",
-"type": "estimate",
-"level": 1,
-"q": "What are the eigenenergies of $\\ket{1,0,0,m_s}$ under $H_0+\\xi\\,\\vb l\\cdot\\vb s+H_Z$?",
-"choices": [
-"$E_1+m_s\\mu_BB$, i.e. $E_1\\pm\\frac12\\mu_BB$",
-"$E_1+g_jm_j\\mu_BB$ with $g_j=\\frac23$",
-"$E_1+m_s\\mu_BB$ plus a spin–orbit shift $\\xi m_s$",
-"They are not eigenstates: spin–orbit mixes $m_s=\\pm\\frac12$",
-"$E_1+2m_s\\mu_BB$, i.e. $E_1\\pm\\mu_BB$"
-],
-"answer": 4,
-"why": "For $\\ell=0$, $\\vb l$ annihilates the state, so $\\xi\\vb l\\cdot\\vb s$ and $\\omega_Ll_z$ give 0; $g_e\\omega_Ls_z$ gives $2m_s\\hbar\\omega_L=2m_s\\mu_BB$. (A) forgets $g_e=2$; (B) uses a $p_{1/2}$ value; (C),(D) invoke spin–orbit for an $s$ state.",
-"t": "Which field for an ESR line at a given microwave frequency? · Sublevel energies",
-"s": "Free hydrogen atoms in the $1s$ state (hyperfine structure neglected, $g_e=2$) sit in a field $B\\hat z$.\nMicrowaves of frequency $f=10$ GHz (X-band ESR) drive transitions between the two Zeeman sublevels. $H_Z=\\omega_L(l_z+g_es_z)$, $\\omega_L=eB/2m_e$.\nUse $\\mu_B/h\\approx14$ GHz/T.",
-"src": "zm-esr-field#0"
-},
-{
-"id": "L10-006",
-"lec": "L10",
-"type": "estimate",
-"level": 1,
-"q": "For atoms in the metastable $2s$ state with the same $f$, the resonance field is …",
-"choices": [
-"the same",
-"four times smaller",
-"twice larger",
-"eight times smaller, following $n^{-3}$",
-"larger because of the Darwin shift"
-],
-"answer": 0,
-"why": "$E=E_n\\pm\\mu_BB$ for every $n$: the splitting does not depend on $n$ (mass–velocity and Darwin shift $E_n$ but not the splitting). (B),(D) wrongly attach $n$ scaling; (E) confuses the shift of the level with the splitting.",
-"t": "Which field for an ESR line at a given microwave frequency? · Same line for $2s$?",
-"s": "Free hydrogen atoms in the $1s$ state (hyperfine structure neglected, $g_e=2$) sit in a field $B\\hat z$.\nMicrowaves of frequency $f=10$ GHz (X-band ESR) drive transitions between the two Zeeman sublevels. $H_Z=\\omega_L(l_z+g_es_z)$, $\\omega_L=eB/2m_e$.\nUse $\\mu_B/h\\approx14$ GHz/T.",
-"src": "zm-esr-field#3"
-},
-{
-"id": "L10-007",
-"lec": "L10",
 "type": "concept",
 "level": 1,
 "q": "Why do $H_{\\rm mv}$ and $H_{\\rm D}$ not shape the Zeeman pattern inside one $(n,\\ell)$ manifold?",
@@ -4329,7 +4097,7 @@ window.QUESTIONS = [
 "src": "zm-why-so-identities#0"
 },
 {
-"id": "L10-008",
+"id": "L10-006",
 "lec": "L10",
 "type": "calc",
 "level": 2,
@@ -4348,7 +4116,7 @@ window.QUESTIONS = [
 "src": "zm-paschen-back-3d#0"
 },
 {
-"id": "L10-009",
+"id": "L10-007",
 "lec": "L10",
 "type": "calc",
 "level": 2,
@@ -4367,7 +4135,7 @@ window.QUESTIONS = [
 "src": "zm-paschen-back-3d#2"
 },
 {
-"id": "L10-010",
+"id": "L10-008",
 "lec": "L10",
 "type": "calc",
 "level": 2,
@@ -4386,7 +4154,7 @@ window.QUESTIONS = [
 "src": "zm-paschen-back-3d#3"
 },
 {
-"id": "L10-011",
+"id": "L10-009",
 "lec": "L10",
 "type": "calc",
 "level": 2,
@@ -4405,7 +4173,7 @@ window.QUESTIONS = [
 "src": "zm-lande-sodium#1"
 },
 {
-"id": "L10-012",
+"id": "L10-010",
 "lec": "L10",
 "type": "calc",
 "level": 2,
@@ -4424,7 +4192,7 @@ window.QUESTIONS = [
 "src": "zm-lande-sodium#4"
 },
 {
-"id": "L10-013",
+"id": "L10-011",
 "lec": "L10",
 "type": "exam",
 "level": 3,
@@ -4450,7 +4218,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L10-014",
+"id": "L10-012",
 "lec": "L10",
 "type": "calc",
 "level": 1,
@@ -4469,7 +4237,7 @@ window.QUESTIONS = [
 "src": "zm-axis-eigenvalues#2"
 },
 {
-"id": "L10-015",
+"id": "L10-013",
 "lec": "L10",
 "type": "calc",
 "level": 1,
@@ -4488,7 +4256,7 @@ window.QUESTIONS = [
 "src": "zm-axis-eigenvalues#3"
 },
 {
-"id": "L10-016",
+"id": "L10-014",
 "lec": "L10",
 "type": "calc",
 "level": 2,
@@ -4507,7 +4275,7 @@ window.QUESTIONS = [
 "src": "zm-tilted-precession#1"
 },
 {
-"id": "L10-017",
+"id": "L10-015",
 "lec": "L10",
 "type": "quiz",
 "level": 1,
@@ -4521,12 +4289,12 @@ window.QUESTIONS = [
 ],
 "answer": 3,
 "why": "When the Zeeman energy is small compared with the hyperfine coupling, $\\vb F=\\vb I+\\vb J$ stays a good quantum number and the field acts as a small perturbation giving a shift $g_F\\mu_Bm_FB$. $m_J,m_I$ are good in the Paschen–Back (strong-field) regime.",
-"t": "Quiz 2 (mid-November) · weak and strong field regimes · Good quantum numbers",
+"t": "Quiz 2 topic (own question) · weak and strong field regimes · Good quantum numbers",
 "s": "Zeeman effect of the hydrogen ground state $1s$, with $A_{\\rm hfs}/h\\approx1420$ MHz and $\\mu_B/h\\approx1.4$ MHz/G.",
 "src": "qz2-zeeman-regimes#0"
 },
 {
-"id": "L10-018",
+"id": "L10-016",
 "lec": "L10",
 "type": "quiz",
 "level": 1,
@@ -4540,12 +4308,12 @@ window.QUESTIONS = [
 ],
 "answer": 0,
 "why": "$g_J=1+\\frac{J(J+1)+S(S+1)-L(L+1)}{2J(J+1)}=1+\\frac{15/4+3/4-2}{2\\cdot15/4}=\\frac43$. $2$ is the $^2S_{1/2}$ value, $2/3$ the $^2P_{1/2}$ value.",
-"t": "Quiz 2 (mid-November) · Landé factors and linear Zeeman shift · $g_J$ values",
+"t": "Quiz 2 topic (own question) · Landé factors and linear Zeeman shift · $g_J$ values",
 "s": "Linear Zeeman shift $\\Delta E=g\\mu_Bm\\,B$. Use $\\mu_B/h\\approx1.4$ MHz/G and $g_s=2$.",
 "src": "qz2-zeeman-g#0"
 },
 {
-"id": "L10-019",
+"id": "L10-017",
 "lec": "L10",
 "type": "exam",
 "level": 3,
@@ -4564,7 +4332,7 @@ window.QUESTIONS = [
 "src": "pe-exam-zeeman-pb#5"
 },
 {
-"id": "L10-020",
+"id": "L10-018",
 "lec": "L10",
 "type": "concept",
 "level": 2,
@@ -4590,7 +4358,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L10-021",
+"id": "L10-019",
 "lec": "L10",
 "type": "concept",
 "level": 2,
@@ -4616,7 +4384,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L10-022",
+"id": "L10-020",
 "lec": "L10",
 "type": "concept",
 "level": 2,
@@ -4642,7 +4410,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L10-023",
+"id": "L10-021",
 "lec": "L10",
 "type": "concept",
 "level": 3,
@@ -4668,7 +4436,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L10-024",
+"id": "L10-022",
 "lec": "L10",
 "type": "concept",
 "level": 3,
@@ -4694,7 +4462,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L10-025",
+"id": "L10-023",
 "lec": "L10",
 "type": "concept",
 "level": 3,
@@ -4725,7 +4493,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L10-026",
+"id": "L10-024",
 "lec": "L10",
 "type": "concept",
 "level": 2,
@@ -4751,7 +4519,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L10-027",
+"id": "L10-025",
 "lec": "L10",
 "type": "concept",
 "level": 2,
@@ -4777,7 +4545,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L10-028",
+"id": "L10-026",
 "lec": "L10",
 "type": "concept",
 "level": 2,
@@ -4803,7 +4571,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L10-029",
+"id": "L10-027",
 "lec": "L10",
 "type": "concept",
 "level": 2,
@@ -4852,25 +4620,6 @@ window.QUESTIONS = [
 "lec": "L11",
 "type": "calc",
 "level": 2,
-"q": "What are the dimensions of the blocks for $m=0,\\ \\pm1,\\ \\pm2$?",
-"choices": [
-"$1,\\ 2,\\ 3$",
-"$3,\\ 3,\\ 3$",
-"$9$ (no block structure)",
-"$3,\\ 2,\\ 1$",
-"$3,\\ 2,\\ 2$"
-],
-"answer": 3,
-"why": "At fixed $m$: $\\ell\\ge\\abs m$ and $\\ell\\le2$. $m=0$: $3s,3p,3d$; $m=\\pm1$: $3p,3d$; $m=\\pm2$: $3d$ only. (A) is the reverse; (E) forgets that $3p$ has no $m=\\pm2$.",
-"t": "Route for the linear Stark effect of a hydrogen level · Block sizes",
-"s": "Hydrogen in $\\vb{\\mathcal E}=\\mathcal E\\hat z$, fine structure neglected. You want the first-order energies of the\n$n=3$ shell (9 states). Plan the calculation before computing anything.",
-"src": "st-route-n3#2"
-},
-{
-"id": "L11-003",
-"lec": "L11",
-"type": "calc",
-"level": 2,
 "q": "Which pair of states has a non-zero matrix element of $z$?",
 "choices": [
 "$3s$ — $3d_0$",
@@ -4886,7 +4635,7 @@ window.QUESTIONS = [
 "src": "st-n3-blocks#0"
 },
 {
-"id": "L11-004",
+"id": "L11-003",
 "lec": "L11",
 "type": "estimate",
 "level": 2,
@@ -4905,7 +4654,7 @@ window.QUESTIONS = [
 "src": "st-rydberg-scaling#3"
 },
 {
-"id": "L11-005",
+"id": "L11-004",
 "lec": "L11",
 "type": "exam",
 "level": 3,
@@ -4931,7 +4680,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L11-006",
+"id": "L11-005",
 "lec": "L11",
 "type": "calc",
 "level": 2,
@@ -4950,7 +4699,7 @@ window.QUESTIONS = [
 "src": "lm-phase-halfwidth#2"
 },
 {
-"id": "L11-007",
+"id": "L11-006",
 "lec": "L11",
 "type": "calc",
 "level": 2,
@@ -4969,7 +4718,7 @@ window.QUESTIONS = [
 "src": "lm-refractive-index#0"
 },
 {
-"id": "L11-008",
+"id": "L11-007",
 "lec": "L11",
 "type": "calc",
 "level": 2,
@@ -4988,7 +4737,7 @@ window.QUESTIONS = [
 "src": "lm-refractive-index#3"
 },
 {
-"id": "L11-009",
+"id": "L11-008",
 "lec": "L11",
 "type": "exam",
 "level": 3,
@@ -5007,7 +4756,7 @@ window.QUESTIONS = [
 "src": "lm-exam-sodium-oscillator#4"
 },
 {
-"id": "L11-010",
+"id": "L11-009",
 "lec": "L11",
 "type": "exam",
 "level": 3,
@@ -5033,7 +4782,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L11-011",
+"id": "L11-010",
 "lec": "L11",
 "type": "concept",
 "level": 2,
@@ -5052,7 +4801,7 @@ window.QUESTIONS = [
 "src": "pe-stark-yesno#0"
 },
 {
-"id": "L11-012",
+"id": "L11-011",
 "lec": "L11",
 "type": "concept",
 "level": 2,
@@ -5071,7 +4820,7 @@ window.QUESTIONS = [
 "src": "pe-stark-yesno#1"
 },
 {
-"id": "L11-013",
+"id": "L11-012",
 "lec": "L11",
 "type": "concept",
 "level": 2,
@@ -5090,7 +4839,7 @@ window.QUESTIONS = [
 "src": "pe-stark-yesno#5"
 },
 {
-"id": "L11-014",
+"id": "L11-013",
 "lec": "L11",
 "type": "concept",
 "level": 2,
@@ -5116,7 +4865,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L11-015",
+"id": "L11-014",
 "lec": "L11",
 "type": "concept",
 "level": 2,
@@ -5142,7 +4891,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L11-016",
+"id": "L11-015",
 "lec": "L11",
 "type": "concept",
 "level": 2,
@@ -5168,7 +4917,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L11-017",
+"id": "L11-016",
 "lec": "L11",
 "type": "concept",
 "level": 2,
@@ -5194,7 +4943,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L11-018",
+"id": "L11-017",
 "lec": "L11",
 "type": "concept",
 "level": 2,
@@ -5220,7 +4969,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L11-019",
+"id": "L11-018",
 "lec": "L11",
 "type": "concept",
 "level": 2,
@@ -5246,7 +4995,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L11-020",
+"id": "L11-019",
 "lec": "L11",
 "type": "concept",
 "level": 2,
@@ -5544,44 +5293,6 @@ window.QUESTIONS = [
 {
 "id": "L13-004",
 "lec": "L13",
-"type": "calc",
-"level": 2,
-"q": "Which expression gives $\\varphi_m$, the relative phase of $\\ket2$ with respect to $\\ket1$ after $\\tau$?",
-"choices": [
-"$\\varphi_m=\\delta\\tau+\\dfrac{2m\\,g^2\\tau}{\\delta}$",
-"$\\varphi_m=\\delta\\tau+\\dfrac{(m+1)\\,g^2\\tau}{\\delta}$",
-"$\\varphi_m=\\delta\\tau+\\dfrac{(2m+2)\\,g^2\\tau}{\\delta}$",
-"$\\varphi_m=\\delta\\tau-\\dfrac{(2m+1)\\,g^2\\tau}{\\delta}$",
-"$\\varphi_m=\\delta\\tau+\\dfrac{(2m+1)\\,g^2\\tau}{\\delta}$"
-],
-"answer": 4,
-"why": "$\\ket2$ acquires $e^{\\ii[\\delta+g^2(m+1)/\\delta]\\tau}$ and $\\ket1$ acquires $e^{-\\ii g^2m\\tau/\\delta}$; the ratio has phase $\\delta\\tau+(2m+1)g^2\\tau/\\delta$. (A), (C) shift the bookkeeping by one photon; (B) forgets the shift of $\\ket1$; (D) has the wrong sign.",
-"t": "Phase per photon and light shift · Phase for $m$ photons",
-"s": "Rydberg atoms cross a microwave cavity: $g/2\\pi=50$ kHz, $\\delta/2\\pi=300$ kHz, flight time $\\tau=30\\ \\mu$s.\nDispersive limit, $\\delta>0$. The dressed energies are $E^{(+)}_m\\approx-\\hbar\\delta-\\hbar g^2(m+1)/\\delta$ (for $\\ket{2,m}$)\nand $E^{(-)}_m\\approx+\\hbar g^2(m+1)/\\delta$ (for $\\ket{1,m+1}$). Useful: $(g/2\\pi)^2/(\\delta/2\\pi)\\approx8.3$ kHz.",
-"src": "jc-phase-per-photon#2"
-},
-{
-"id": "L13-005",
-"lec": "L13",
-"type": "calc",
-"level": 2,
-"q": "The flight time is doubled at fixed $\\Delta\\varphi=\\pi$. How must the detuning change?",
-"choices": [
-"It doubles",
-"It stays the same",
-"It is divided by 2",
-"It is multiplied by 4",
-"It is divided by 4"
-],
-"answer": 0,
-"why": "$\\delta_\\pi\\propto g^2\\tau$: a longer interaction needs a larger detuning for the same phase, which also improves the dispersive approximation. (C), (E) have the inverse scaling; (D) squares the dependence on $\\tau$.",
-"t": "Which detuning gives a $\\pi$ phase per photon? · Scaling",
-"s": "A cavity with $g/2\\pi=50$ kHz is crossed by atoms with $\\tau=40\\ \\mu$s. For a parity-type measurement the phase per\nphoton should be $\\Delta\\varphi=\\pi$ (even and odd photon numbers give opposite Ramsey fringes).",
-"src": "jc-pi-detuning#3"
-},
-{
-"id": "L13-006",
-"lec": "L13",
 "type": "exam",
 "level": 3,
 "q": "Which statement about the measurement is correct?",
@@ -5599,7 +5310,7 @@ window.QUESTIONS = [
 "src": "jc-exam-photon-counting#4"
 },
 {
-"id": "L13-007",
+"id": "L13-005",
 "lec": "L13",
 "type": "exam",
 "level": 3,
@@ -5618,7 +5329,7 @@ window.QUESTIONS = [
 "src": "pe-exam-field-quadratures#1"
 },
 {
-"id": "L13-008",
+"id": "L13-006",
 "lec": "L13",
 "type": "exam",
 "level": 3,
@@ -5637,7 +5348,7 @@ window.QUESTIONS = [
 "src": "pe-exam-field-quadratures#3"
 },
 {
-"id": "L13-009",
+"id": "L13-007",
 "lec": "L13",
 "type": "exam",
 "level": 3,
@@ -5656,7 +5367,7 @@ window.QUESTIONS = [
 "src": "pe-exam-field-quadratures#6"
 },
 {
-"id": "L13-010",
+"id": "L13-008",
 "lec": "L13",
 "type": "exam",
 "level": 3,
@@ -5675,7 +5386,7 @@ window.QUESTIONS = [
 "src": "pe-exam-field-quadratures#7"
 },
 {
-"id": "L13-011",
+"id": "L13-009",
 "lec": "L13",
 "type": "exam",
 "level": 3,
@@ -5694,7 +5405,7 @@ window.QUESTIONS = [
 "src": "pe-exam-shot-noise#0"
 },
 {
-"id": "L13-012",
+"id": "L13-010",
 "lec": "L13",
 "type": "exam",
 "level": 3,
@@ -5713,7 +5424,7 @@ window.QUESTIONS = [
 "src": "pe-exam-shot-noise#1"
 },
 {
-"id": "L13-013",
+"id": "L13-011",
 "lec": "L13",
 "type": "concept",
 "level": 2,
@@ -5739,7 +5450,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L13-014",
+"id": "L13-012",
 "lec": "L13",
 "type": "concept",
 "level": 2,
@@ -5765,7 +5476,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L13-015",
+"id": "L13-013",
 "lec": "L13",
 "type": "concept",
 "level": 2,
@@ -5791,7 +5502,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L13-016",
+"id": "L13-014",
 "lec": "L13",
 "type": "concept",
 "level": 1,
@@ -5817,7 +5528,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L13-017",
+"id": "L13-015",
 "lec": "L13",
 "type": "concept",
 "level": 1,
@@ -5843,7 +5554,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L13-018",
+"id": "L13-016",
 "lec": "L13",
 "type": "concept",
 "level": 1,
@@ -5892,25 +5603,6 @@ window.QUESTIONS = [
 "lec": "L14",
 "type": "calc",
 "level": 1,
-"q": "What must hold for the metastables to give a current?",
-"choices": [
-"$E^*>E_{\\rm ion}$",
-"$\\frac32k_BT>\\phi$",
-"$E^*<\\phi$, so that the atom stays bound",
-"$E^*>\\phi$ (and the lifetime exceeds the flight time)",
-"$E_{\\rm ion}>2\\phi$ for any atom"
-],
-"answer": 3,
-"why": "Energy conservation at the surface: $E^*>\\phi$ (here $10.2>4.5$ eV for hydrogen on tungsten); no ionisation of the free atom is needed. (A) is the free-atom condition, (B) is thermal emission of ground-state atoms, (C) is reversed.",
-"t": "Can a metastable atom eject an electron from a metal? · Condition for a current",
-"s": "Metastable helium He$(2\\,{}^3S)$ has an excitation energy $E^*=19.82$ eV; the ionisation energy of ground-state He is $24.59$ eV.\nThe detector foil has a work function $\\phi=5.1$ eV. The beam has temperature $T=1000$ K ($k_B\\approx8.6\\times10^{-5}$ eV/K).\n(Same logic as the metastable $2s$ hydrogen atoms of Sheet 8.)",
-"src": "lr-metastable-energy#3"
-},
-{
-"id": "L14-003",
-"lec": "L14",
-"type": "calc",
-"level": 1,
 "q": "Why is the line to $2p_{3/2}(m_J=+\\frac32)$ exactly linear in $B$ up to several kG?",
 "choices": [
 "Because $g_J=\\frac43$ is exact at all fields",
@@ -5926,7 +5618,7 @@ window.QUESTIONS = [
 "src": "lr-zeeman-slope#4"
 },
 {
-"id": "L14-004",
+"id": "L14-003",
 "lec": "L14",
 "type": "exam",
 "level": 3,
@@ -5945,7 +5637,7 @@ window.QUESTIONS = [
 "src": "lr-exam-ion#2"
 },
 {
-"id": "L14-005",
+"id": "L14-004",
 "lec": "L14",
 "type": "calc",
 "level": 1,
@@ -5964,7 +5656,7 @@ window.QUESTIONS = [
 "src": "ld-gamma-scaling#0"
 },
 {
-"id": "L14-006",
+"id": "L14-005",
 "lec": "L14",
 "type": "calc",
 "level": 1,
@@ -5983,7 +5675,7 @@ window.QUESTIONS = [
 "src": "ld-gamma-scaling#3"
 },
 {
-"id": "L14-007",
+"id": "L14-006",
 "lec": "L14",
 "type": "concept",
 "level": 2,
@@ -6002,7 +5694,7 @@ window.QUESTIONS = [
 "src": "ld-cg-branching#2"
 },
 {
-"id": "L14-008",
+"id": "L14-007",
 "lec": "L14",
 "type": "concept",
 "level": 2,
@@ -6021,7 +5713,7 @@ window.QUESTIONS = [
 "src": "ld-cg-branching#3"
 },
 {
-"id": "L14-009",
+"id": "L14-008",
 "lec": "L14",
 "type": "concept",
 "level": 2,
@@ -6040,7 +5732,7 @@ window.QUESTIONS = [
 "src": "ld-cg-branching#4"
 },
 {
-"id": "L14-010",
+"id": "L14-009",
 "lec": "L14",
 "type": "estimate",
 "level": 2,
@@ -6059,7 +5751,7 @@ window.QUESTIONS = [
 "src": "ld-bethe-estimate#3"
 },
 {
-"id": "L14-011",
+"id": "L14-010",
 "lec": "L14",
 "type": "exam",
 "level": 3,
@@ -6078,7 +5770,7 @@ window.QUESTIONS = [
 "src": "pe-exam-spont-omega3#1"
 },
 {
-"id": "L14-012",
+"id": "L14-011",
 "lec": "L14",
 "type": "exam",
 "level": 3,
@@ -6097,7 +5789,7 @@ window.QUESTIONS = [
 "src": "pe-exam-spont-omega3#3"
 },
 {
-"id": "L14-013",
+"id": "L14-012",
 "lec": "L14",
 "type": "exam",
 "level": 3,
@@ -6116,7 +5808,7 @@ window.QUESTIONS = [
 "src": "pe-exam-cavity-decay#2"
 },
 {
-"id": "L14-014",
+"id": "L14-013",
 "lec": "L14",
 "type": "concept",
 "level": 1,
@@ -6142,7 +5834,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L14-015",
+"id": "L14-014",
 "lec": "L14",
 "type": "concept",
 "level": 1,
@@ -6168,7 +5860,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L14-016",
+"id": "L14-015",
 "lec": "L14",
 "type": "concept",
 "level": 1,
@@ -6194,7 +5886,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L14-017",
+"id": "L14-016",
 "lec": "L14",
 "type": "concept",
 "level": 1,
@@ -6220,7 +5912,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L14-018",
+"id": "L14-017",
 "lec": "L14",
 "type": "concept",
 "level": 1,
@@ -6246,7 +5938,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L14-019",
+"id": "L14-018",
 "lec": "L14",
 "type": "concept",
 "level": 1,
@@ -6331,25 +6023,6 @@ window.QUESTIONS = [
 {
 "id": "L15-004",
 "lec": "L15",
-"type": "lab",
-"level": 2,
-"q": "At small $s$ the friction coefficient is largest at $\\Delta=-\\Gamma/(2\\sqrt3)\\approx-0.29\\,\\Gamma$. At which detuning is the Doppler temperature smallest?",
-"choices": [
-"$\\Delta=-0.29\\,\\Gamma$ as well",
-"$\\Delta=-\\Gamma/2$",
-"$\\Delta=-\\Gamma$",
-"$\\Delta\\to-\\infty$",
-"$\\Delta=0$"
-],
-"answer": 1,
-"why": "The temperature is $D_p/\\alpha$, and the momentum diffusion $D_p$ also depends on $\\Delta$: $k_BT\\propto(1+4\\Delta^2/\\Gamma^2)/\\abs\\Delta$ is minimal at $\\Delta=-\\Gamma/2$. (A) would hold if $D_p$ were constant; (E) gives no friction.",
-"t": "Friction coefficient of a caesium molasses · Two different optima",
-"s": "Cs D2 line ($\\lambda=852.3$ nm, $\\Gamma/2\\pi=5.22$ MHz, $m=132.9$ u), two counter-propagating beams, saturation parameter $s$ **per beam**,\ndetuning $\\Delta/\\Gamma$. The recoil rate is $\\hbar k^2/m\\approx2.6\\times10^4\\ \\mathrm{s^{-1}}$. Use the app (`laser-cooling.html`, atom: Cs) to see $F(v)$.",
-"src": "lc-friction-cs#3"
-},
-{
-"id": "L15-005",
-"lec": "L15",
 "type": "calc",
 "level": 2,
 "q": "What happens to an atom with $v<v_0$ entering the slower?",
@@ -6367,7 +6040,7 @@ window.QUESTIONS = [
 "src": "lc-slower-cs#5"
 },
 {
-"id": "L15-006",
+"id": "L15-005",
 "lec": "L15",
 "type": "estimate",
 "level": 2,
@@ -6386,7 +6059,7 @@ window.QUESTIONS = [
 "src": "lc-odt-frequencies#4"
 },
 {
-"id": "L15-007",
+"id": "L15-006",
 "lec": "L15",
 "type": "calc",
 "level": 2,
@@ -6405,7 +6078,7 @@ window.QUESTIONS = [
 "src": "lc-mot-spring-na#0"
 },
 {
-"id": "L15-008",
+"id": "L15-007",
 "lec": "L15",
 "type": "exam",
 "level": 3,
@@ -6424,7 +6097,7 @@ window.QUESTIONS = [
 "src": "lc-exam-psd-path#3"
 },
 {
-"id": "L15-009",
+"id": "L15-008",
 "lec": "L15",
 "type": "exam",
 "level": 3,
@@ -6443,7 +6116,7 @@ window.QUESTIONS = [
 "src": "lc-exam-psd-path#5"
 },
 {
-"id": "L15-010",
+"id": "L15-009",
 "lec": "L15",
 "type": "exam",
 "level": 3,
@@ -6462,7 +6135,7 @@ window.QUESTIONS = [
 "src": "lc-exam-psd-path#6"
 },
 {
-"id": "L15-011",
+"id": "L15-010",
 "lec": "L15",
 "type": "exam",
 "level": 3,
@@ -6481,7 +6154,7 @@ window.QUESTIONS = [
 "src": "pe-exam-cooling-bec#0"
 },
 {
-"id": "L15-012",
+"id": "L15-011",
 "lec": "L15",
 "type": "exam",
 "level": 3,
@@ -6500,7 +6173,7 @@ window.QUESTIONS = [
 "src": "pe-exam-cooling-bec#1"
 },
 {
-"id": "L15-013",
+"id": "L15-012",
 "lec": "L15",
 "type": "exam",
 "level": 3,
@@ -6519,7 +6192,7 @@ window.QUESTIONS = [
 "src": "pe-exam-cooling-bec#2"
 },
 {
-"id": "L15-014",
+"id": "L15-013",
 "lec": "L15",
 "type": "exam",
 "level": 3,
@@ -6538,7 +6211,7 @@ window.QUESTIONS = [
 "src": "pe-exam-cooling-bec#8"
 },
 {
-"id": "L15-015",
+"id": "L15-014",
 "lec": "L15",
 "type": "concept",
 "level": 1,
@@ -6557,7 +6230,7 @@ window.QUESTIONS = [
 "src": "t8-circular-basis#2"
 },
 {
-"id": "L15-016",
+"id": "L15-015",
 "lec": "L15",
 "type": "concept",
 "level": 2,
@@ -6576,7 +6249,7 @@ window.QUESTIONS = [
 "src": "t8-level-scheme#1"
 },
 {
-"id": "L15-017",
+"id": "L15-016",
 "lec": "L15",
 "type": "concept",
 "level": 2,
@@ -6595,7 +6268,7 @@ window.QUESTIONS = [
 "src": "t8-level-scheme#3"
 },
 {
-"id": "L15-018",
+"id": "L15-017",
 "lec": "L15",
 "type": "concept",
 "level": 2,
@@ -6621,7 +6294,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L15-019",
+"id": "L15-018",
 "lec": "L15",
 "type": "concept",
 "level": 2,
@@ -6647,7 +6320,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L15-020",
+"id": "L15-019",
 "lec": "L15",
 "type": "concept",
 "level": 2,
@@ -6666,7 +6339,7 @@ window.QUESTIONS = [
 "src": "t8-detuning-sign#2"
 },
 {
-"id": "L15-021",
+"id": "L15-020",
 "lec": "L15",
 "type": "concept",
 "level": 2,
@@ -6692,7 +6365,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L15-022",
+"id": "L15-021",
 "lec": "L15",
 "type": "concept",
 "level": 2,
@@ -6718,7 +6391,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L15-023",
+"id": "L15-022",
 "lec": "L15",
 "type": "concept",
 "level": 2,
@@ -6744,7 +6417,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L15-024",
+"id": "L15-023",
 "lec": "L15",
 "type": "concept",
 "level": 1,
@@ -6770,7 +6443,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L15-025",
+"id": "L15-024",
 "lec": "L15",
 "type": "concept",
 "level": 1,
@@ -6796,7 +6469,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L15-026",
+"id": "L15-025",
 "lec": "L15",
 "type": "concept",
 "level": 1,
@@ -6822,7 +6495,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L15-027",
+"id": "L15-026",
 "lec": "L15",
 "type": "estimate",
 "level": 1,
@@ -6848,7 +6521,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L15-028",
+"id": "L15-027",
 "lec": "L15",
 "type": "concept",
 "level": 1,
@@ -6874,7 +6547,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L15-029",
+"id": "L15-028",
 "lec": "L15",
 "type": "concept",
 "level": 1,
@@ -6900,7 +6573,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L15-030",
+"id": "L15-029",
 "lec": "L15",
 "type": "concept",
 "level": 1,
@@ -6926,7 +6599,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L15-031",
+"id": "L15-030",
 "lec": "L15",
 "type": "concept",
 "level": 1,
@@ -7068,43 +6741,24 @@ window.QUESTIONS = [
 {
 "id": "L16-007",
 "lec": "L16",
-"type": "exam",
-"level": 3,
-"q": "How do the lines of the principal series $3s\\to n\\,p$ behave with increasing $n$?",
+"type": "quiz",
+"level": 1,
+"q": "Why is the degeneracy between states of the same principal quantum number $n$ but different orbital angular momentum $l$ lifted in alkali atoms, even without relativistic corrections?",
 "choices": [
-"They are equally spaced in wavelength",
-"They converge towards the limit at 241 nm with spacing shrinking like $1/{n^*}^3$",
-"They move to longer wavelengths without limit",
-"Their spacing grows with $n$",
-"They converge towards the $3s\\to3p$ line"
+"The centrifugal term in the effective radial potential depends on $l$.",
+"The presence of the core makes the valence electron spin interacts with its orbital angular momentum.",
+"The valence electron experiences a potential that is no longer spherically symmetric.",
+"The valence electron experiences a central potential that deviates from a purely Coulombic potential.",
+"The presence of the core electrons breaks the conservation of the orbital angular momentum of the valence electron."
 ],
-"answer": 1,
-"why": "Rydberg series: $E_b\\propto1/{n^*}^2$, so the spacing in energy shrinks as ${n^*}^{-3}$ and the lines pile up at the ionisation limit. (A), (C), (D) are the opposite; (E) is the first member, not the limit.",
-"t": "Sodium principal series · Convergence",
-"s": "The ionisation energy of the Na ground state ($3s$) is $E_{\\rm IP}=5.14$ eV. The principal series $3s\\to n\\,p$ contains a line at\n$\\lambda_{4p}=330$ nm ($3s\\to4p$). Use $hc\\approx1240$ eV nm, $\\Ry\\approx13.6$ eV.",
-"src": "me-exam-na-principal#5"
+"answer": 3,
+"why": "Core screening/penetration changes $V(r)$ from $-e^2/4\\pi\\epsilon_0r$ at short distance; only for exactly $1/r$ does the hidden symmetry give $\\ell$-degeneracy. The centrifugal term is also present in hydrogen; spin-orbit is a relativistic effect; the central-field potential is still spherical, so $\\ell$ is conserved.",
+"t": "Christmas quiz · Question 9. Multi-electron atoms 1",
+"src": "qz3-q9-alkali-l-degeneracy#0",
+"orig": 1
 },
 {
 "id": "L16-008",
-"lec": "L16",
-"type": "quiz",
-"level": 1,
-"q": "Why is the degeneracy between states of the same $n$ but different $\\ell$ lifted in alkali atoms, even without relativistic corrections?",
-"choices": [
-"The centrifugal term in the effective radial potential depends on $\\ell$",
-"The core makes the valence-electron spin interact with its orbital angular momentum",
-"The potential is no longer spherically symmetric",
-"The core electrons break the conservation of the orbital angular momentum",
-"The valence electron sees a central potential that deviates from a pure $1/r$ Coulomb potential"
-],
-"answer": 4,
-"why": "Core screening/penetration changes $V(r)$ from $-e^2/4\\pi\\epsilon_0r$ at short distance; only for exactly $1/r$ does the hidden symmetry give $\\ell$-degeneracy. The centrifugal term is also present in hydrogen; spin-orbit is a relativistic effect; the central-field potential is still spherical, so $\\ell$ is conserved.",
-"t": "Christmas quiz · Q9 — lifting of the $\\ell$ degeneracy in alkalis · Why lifted?",
-"s": "Valence electron of an alkali atom in the central-field approximation (no relativistic corrections).",
-"src": "qz3-q9-alkali-l-degeneracy#0"
-},
-{
-"id": "L16-009",
 "lec": "L16",
 "type": "quiz",
 "level": 1,
@@ -7123,26 +6777,26 @@ window.QUESTIONS = [
 "src": "qz3-q9-alkali-l-degeneracy#3"
 },
 {
-"id": "L16-010",
+"id": "L16-009",
 "lec": "L16",
 "type": "quiz",
 "level": 1,
-"q": "Why is the quantum defect generally larger for $s$ states than for high-$\\ell$ states?",
+"q": "Why is the quantum defect generally larger for $s$ states than for high-$l$ states of an alkali atom?",
 "choices": [
-"The centrifugal barrier increases the overlap of high-$\\ell$ orbitals with the core",
-"High-$\\ell$ states feel a stronger nuclear attraction at short distance",
-"The $s$ electron penetrates the ionic core more strongly",
-"The $s$ electron experiences stronger screening by the core electrons",
-"The quantum defect accounts for an orbital kinetic energy that is absent for $s$ states"
+"The centrifugal barrier increases the overlap of high-$l$ orbitals with the electronic core.",
+"High-$l$ states experience a stronger nuclear attraction at short distances.",
+"The $s$ electron penetrates the ionic core more strongly.",
+"The $s$ electron experiences stronger screening of the nuclear charge by the core electrons.",
+"The quantum defect accounts for the orbital contribution to the kinetic energy, which is absent for $s$ states."
 ],
 "answer": 2,
 "why": "Penetration: $s$ electrons spend time inside the core where the nuclear charge is less screened, so they are more bound, i.e. a larger $\\delta$. The centrifugal barrier keeps high-$\\ell$ orbitals away from the core (opposite of option 1); inside the core, screening is weaker, not stronger.",
-"t": "Christmas quiz · Q10 — quantum defect · Why larger for $s$?",
-"s": "Alkali energies $E_{n\\ell}=-\\mathrm{Ry}/(n-\\delta_\\ell)^2$ with quantum defect $\\delta_\\ell$.",
-"src": "qz3-q10-quantum-defect#0"
+"t": "Christmas quiz · Question 10. Multi-electron atoms 2",
+"src": "qz3-q10-quantum-defect#0",
+"orig": 1
 },
 {
-"id": "L16-011",
+"id": "L16-010",
 "lec": "L16",
 "type": "quiz",
 "level": 1,
@@ -7161,26 +6815,26 @@ window.QUESTIONS = [
 "src": "qz3-q10-quantum-defect#3"
 },
 {
-"id": "L16-012",
+"id": "L16-011",
 "lec": "L16",
 "type": "quiz",
 "level": 1,
-"q": "What is the essential improvement of Hartree–Fock over the Hartree product approximation?",
+"q": "What is the essential improvement of the Hartree–Fock approximation over the original Hartree product approximation?",
 "choices": [
-"Each electron experiences the Coulomb field of the others",
-"The electron–electron interaction is treated exactly",
-"The many-electron wavefunction is antisymmetrised, which introduces exchange",
-"Relativistic corrections are included",
-"Spin–spin interactions are included"
+"Each electron is allowed to experience the Coulomb field of the other electrons.",
+"The electron–electron interaction is treated exactly.",
+"Relativistic corrections are included.",
+"Spin-spin interactions of the electrons are included.",
+"The many-electron wavefunction is antisymmetrized, introducing exchange."
 ],
-"answer": 2,
+"answer": 4,
 "why": "Hartree already includes the mean Coulomb field of the other electrons; HF replaces the product by a Slater determinant, which adds the exchange term. The interaction is still treated in a mean-field way (not exactly), and no relativistic or spin-spin terms are added.",
-"t": "Christmas quiz · Q13 — Hartree versus Hartree–Fock · Essential improvement",
-"s": "Mean-field methods for many-electron atoms.",
-"src": "qz3-q13-hartree-fock#0"
+"t": "Christmas quiz · Question 13. Multi-electron atoms 5",
+"src": "qz3-q13-hartree-fock#0",
+"orig": 1
 },
 {
-"id": "L16-013",
+"id": "L16-012",
 "lec": "L16",
 "type": "quiz",
 "level": 1,
@@ -7199,7 +6853,7 @@ window.QUESTIONS = [
 "src": "qz3-q13-hartree-fock#2"
 },
 {
-"id": "L16-014",
+"id": "L16-013",
 "lec": "L16",
 "type": "quiz",
 "level": 1,
@@ -7218,7 +6872,7 @@ window.QUESTIONS = [
 "src": "qz3-q13-hartree-fock#3"
 },
 {
-"id": "L16-015",
+"id": "L16-014",
 "lec": "L16",
 "type": "concept",
 "level": 1,
@@ -7244,7 +6898,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L16-016",
+"id": "L16-015",
 "lec": "L16",
 "type": "concept",
 "level": 1,
@@ -7270,7 +6924,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L16-017",
+"id": "L16-016",
 "lec": "L16",
 "type": "concept",
 "level": 1,
@@ -7296,7 +6950,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L16-018",
+"id": "L16-017",
 "lec": "L16",
 "type": "concept",
 "level": 1,
@@ -7322,7 +6976,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L16-019",
+"id": "L16-018",
 "lec": "L16",
 "type": "estimate",
 "level": 1,
@@ -7348,7 +7002,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L16-020",
+"id": "L16-019",
 "lec": "L16",
 "type": "estimate",
 "level": 1,
@@ -7644,19 +7298,19 @@ window.QUESTIONS = [
 "lec": "L17",
 "type": "quiz",
 "level": 1,
-"q": "Why is the triplet generally lower in energy than the singlet?",
+"q": "Why is the triplet state generally lower in energy than the singlet state for two electrons occupying the same pair of distinct orthonormal spatial orbitals, within a nonrelativistic description?",
 "choices": [
-"The antisymmetric spatial wavefunction gives a smaller direct Coulomb integral than the singlet",
-"The antisymmetric spatial wavefunction reduces the kinetic energy",
-"The symmetric spin wavefunction increases the attraction to the nucleus",
-"The symmetric spin wavefunction increases the magnetic attraction between the electrons",
-"The antisymmetric spatial wavefunction reduces the probability of finding the electrons close to each other, which lowers the Coulomb repulsion"
+"The antisymmetric spatial wavefunction of the triplet yields a smaller direct Coulomb integral compared to the singlet state.",
+"The antisymmetric spatial wavefunction of the triplet reduces the probability of finding the two electrons close to each other, thereby reducing their Coulomb repulsion.",
+"The antisymmetric spatial wavefunction of the triplet reduces the kinetic energy of the electrons.",
+"The symmetric spin wavefunction of the triplet increases the attraction of the electrons to the nucleus.",
+"The symmetric spin wavefunction of the triplet increases the magnetic attraction between the two electrons."
 ],
-"answer": 4,
+"answer": 1,
 "why": "The triplet has an antisymmetric orbital part that vanishes for $\\vb r_1=\\vb r_2$ (exchange hole), so the repulsion is smaller. The direct integral $J$ is the same for both; the kinetic and nuclear terms are identical to this order; the magnetic spin-spin interaction is tiny and spin-dependent forces are neglected here.",
-"t": "Christmas quiz · Q12 — triplet below singlet · Why is the triplet lower?",
-"s": "Two electrons in two distinct orthonormal spatial orbitals $a\\ne b$ (non-relativistic).",
-"src": "qz3-q12-triplet-below-singlet#0"
+"t": "Christmas quiz · Question 12. Multi-electron atoms 4",
+"src": "qz3-q12-triplet-below-singlet#0",
+"orig": 1
 },
 {
 "id": "L17-016",
@@ -7976,19 +7630,19 @@ window.QUESTIONS = [
 "lec": "L18",
 "type": "quiz",
 "level": 1,
-"q": "Why is the symmetric combination of two hydrogen $1s$ orbitals energetically favoured over the antisymmetric one?",
+"q": "In the $\\mathrm{H}_2^+$ molecular ion, why is the symmetric combination of the two hydrogen $1s$ orbitals energetically favored over the antisymmetric combination?",
 "choices": [
-"Constructive interference enhances the density between the nuclei and avoids an extra node",
-"The symmetric state has a smaller internuclear Coulomb repulsion at fixed separation",
-"The symmetric combination attracts to both nuclei, the antisymmetric one does not",
-"The antisymmetric state is unfavourable because of the Pauli principle",
-"The symmetric combination is more localised around the individual nuclei"
+"The symmetric state has a smaller internuclear Coulomb repulsion at fixed separation.",
+"Constructive interference enhances the electron density between the nuclei and avoids an additional node in the wavefunction.",
+"The symmetric combination allows the electron to interact attractively with both nuclei, whereas the antisymmetric combination does not.",
+"The antisymmetric state is energetically unfavorable because of the Pauli exclusion principle.",
+"The symmetric combination is more strongly localized around the individual nuclei, increasing the electron–nucleus attraction."
 ],
-"answer": 0,
+"answer": 1,
 "why": "The internuclear repulsion is the same at fixed $R$. The antisymmetric state also attracts to both nuclei but has a nodal plane between them (higher kinetic energy, less density in the bond region). Only one electron is present, so Pauli plays no role.",
-"t": "Christmas quiz · Q14 — bonding orbital of $\\mathrm{H}_2^+$ · Why is the symmetric combination favoured?",
-"s": "$\\mathrm{H}_2^+$ with the LCAO orbitals $\\sigma_g\\propto\\phi_A+\\phi_B$ and $\\sigma_u\\propto\\phi_A-\\phi_B$.",
-"src": "qz3-q14-h2plus-bonding#0"
+"t": "Christmas quiz · Question 14. Molecules 1",
+"src": "qz3-q14-h2plus-bonding#0",
+"orig": 1
 },
 {
 "id": "L18-005",
@@ -8040,19 +7694,19 @@ window.QUESTIONS = [
 "lec": "L18",
 "type": "quiz",
 "level": 1,
-"q": "What happens when $|E_a-E_b|\\gg|W|$?",
+"q": "Consider two orthonormalized atomic orbitals with energies $E_a$ and $E_b$ and a coupling matrix element $W$. In this two-orbital model of a heteronuclear molecule, what happens when $|E_a-E_b|$ becomes much larger than $|W|$?",
 "choices": [
-"They acquire definite $g$ and $u$ symmetry",
-"They become equal-weight symmetric and antisymmetric superpositions",
-"The bonding–antibonding separation tends to zero",
-"The eigenstates become increasingly localised on single atoms",
-"Both orbitals become localised on the atom with the lower energy"
+"The molecular eigenstates acquire definite gerade and ungerade symmetries.",
+"The molecular eigenstates become equal-weight symmetric and antisymmetric superpositions of the atomic orbitals.",
+"The bonding–antibonding energy separation tends to zero.",
+"The molecular eigenstates become increasingly localized on individual atoms.",
+"Both molecular orbitals become predominantly localized on the atom with the lower orbital energy."
 ],
 "answer": 3,
 "why": "Mixing angle $\\tan2\\theta=2W/(E_a-E_b)\\to0$: each eigenstate is almost a pure atomic orbital. The splitting tends to $|E_a-E_b|$, not zero. $g/u$ symmetry exists only if the molecule has an inversion centre (the equal-weight case $E_a=E_b$).",
-"t": "Christmas quiz · Q15 — two-orbital model, $|E_a-E_b|\\gg|W|$ · Large energy difference",
-"s": "Two orthonormal orbitals with energies $E_a,E_b$ and coupling $W$: $H=\\begin{pmatrix}E_a&W\\\\W&E_b\\end{pmatrix}$.",
-"src": "qz3-q15-heteronuclear-localisation#0"
+"t": "Christmas quiz · Question 15. Molecules 2",
+"src": "qz3-q15-heteronuclear-localisation#0",
+"orig": 1
 },
 {
 "id": "L18-008",
@@ -8429,19 +8083,19 @@ window.QUESTIONS = [
 "lec": "L19",
 "type": "quiz",
 "level": 1,
-"q": "What is the main problem of this description at very large internuclear separation?",
+"q": "In the restricted Hartree–Fock description of $\\mathrm{H}_2$, both electrons occupy the single-electron bonding orbital $\\sigma_g$ proportional to $\\phi_A+\\phi_B$. Neglect spin-dependent interactions, what is the main problem with this description in the limit of very large internuclear separation?",
 "choices": [
-"The wavefunction remains a spin singlet, while the spins should become uncorrelated",
-"The wavefunction retains a finite probability to find both electrons on the same atom",
-"The density does not recover the spherical symmetry of the atomic orbitals",
-"It violates the Pauli principle because both electrons are in the same orbital",
-"The density remains equally distributed over the two atoms, while dissociation requires an asymmetric distribution"
+"The electronic wavefunction remains a spin singlet, whereas the two electronic spins should become uncorrelated at infinite internuclear separation.",
+"The electronic density does not recover the spherical symmetry of the individual atomic orbitals.",
+"The electronic wavefunction retains a finite probability of finding both electrons on the same atom, even at infinite internuclear separation.",
+"The electronic wavefunction violates the Pauli exclusion principle because both electrons occupy the same spatial orbital.",
+"The electronic density remains equally distributed between the two atoms, whereas dissociation requires an asymmetric charge distribution."
 ],
-"answer": 1,
+"answer": 2,
 "why": "$\\sigma_g(1)\\sigma_g(2)\\propto\\phi_A\\phi_A+\\phi_B\\phi_B+\\phi_A\\phi_B+\\phi_B\\phi_A$ contains ionic terms ($\\mathrm{H}^-\\mathrm{H}^+$) with 50 % weight even at $R\\to\\infty$, whereas two neutral H atoms have no ionic part. The Pauli principle is satisfied (opposite spins).",
-"t": "Christmas quiz · Q16 — restricted Hartree–Fock for $\\mathrm{H}_2$ · The problem at large $R$",
-"s": "Restricted HF for $\\mathrm{H}_2$: both electrons in $\\sigma_g\\propto\\phi_A+\\phi_B$ (spin singlet), no spin-dependent interactions.",
-"src": "qz3-q16-rhf-dissociation#0"
+"t": "Christmas quiz · Question 16. Molecules 3",
+"src": "qz3-q16-rhf-dissociation#0",
+"orig": 1
 },
 {
 "id": "L19-010",

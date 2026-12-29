@@ -36,7 +36,7 @@ mw-raman-nath#2	DROP	numerical estimate with units
 mw-raman-nath#3	DROP	numerical estimate with units
 mw-raman-nath#4	KEEP	Raman-Nath: thin grating, atom barely moves
 mw-phase-grating-orders#0	DROP	choose the first calculation step
-mw-phase-grating-orders#1	KEEP	Bessel populations and momentum transfer of orders
+mw-phase-grating-orders#1	DROP	exercise step, not a quiz question
 mw-phase-grating-orders#2	DROP	Taylor expansion exercise step
 mw-phase-grating-orders#3	DROP	numerical estimate with units
 mw-phase-grating-orders#4	KEEP	only even recoil momenta, symmetric orders
@@ -71,11 +71,11 @@ ho-virial-release#2	KEEP	free expansion: variances add in quadrature
 ho-virial-release#3	DROP	numerical estimate with units
 ho-virial-release#4	DROP	numerical time estimate with units
 ho-virial-release#5	KEEP	adiabatic versus sudden release momentum width
-ho-sg-resolution#0	KEEP	long time of flight maps velocity distribution
+ho-sg-resolution#0	DROP	exercise step, not a quiz question
 ho-sg-resolution#1	DROP	numerical estimate with units
 ho-sg-resolution#2	DROP	numerical estimate with units
 ho-sg-resolution#3	DROP	width convention trivia
-ho-sg-resolution#4	KEEP	scaling of resolving gradient with trap, pulse
+ho-sg-resolution#4	DROP	exercise step, not a quiz question
 ho-release-lab#0	DROP	app readout numerical estimate
 ho-release-lab#1	DROP	app numerical estimate
 ho-release-lab#2	DROP	app slider instruction
@@ -106,7 +106,7 @@ am-measure-mixed#0	DROP	choose the route
 am-measure-mixed#1	DROP	ratio of weights given in stem
 am-measure-mixed#2	DROP	ratio of weights given in stem
 am-measure-mixed#3	DROP	arithmetic on given weights
-am-measure-mixed#4	KEEP	projection onto degenerate eigenspace after measurement
+am-measure-mixed#4	DROP	exercise step, not a quiz question
 am-measure-mixed#5	DROP	depends on previous stage's state
 am-spot-ladder#0	DROP	find wrong line in calculation
 am-spot-ladder#1	DROP	matrix element calculation step
@@ -126,10 +126,10 @@ am-exam-rotor#2	DROP	ratio of weights given in stem
 am-exam-rotor#3	DROP	arithmetic on given weights
 am-exam-rotor#4	DROP	near-duplicate of degenerate projection question
 am-exam-rotor#5	DROP	depends on previous stage
-am-exam-rotor#6	KEEP	beat period set by level energy difference
+am-exam-rotor#6	DROP	exercise step, not a quiz question
 sp-allowed-j#0	DROP	near-duplicate of allowed j question
 sp-allowed-j#1	DROP	near-duplicate of allowed j question
-sp-allowed-j#2	KEEP	dimension of coupled equals product basis
+sp-allowed-j#2	DROP	exercise step, not a quiz question
 sp-allowed-j#3	DROP	near-duplicate of allowed j question
 sp-allowed-j#4	DROP	duplicate of qz1-q14-allowed-j#0
 sp-ls-trick#0	KEEP	L.S diagonal in coupled basis
@@ -236,7 +236,7 @@ hy-mass-velocity-1s#1	DROP	Integral calculation step.
 hy-mass-velocity-1s#2	DROP	Integral calculation step.
 hy-mass-velocity-1s#3	DROP	Algebra calculation.
 hy-mass-velocity-1s#4	DROP	Unit conversion estimate.
-hy-mass-velocity-1s#5	KEEP	Mass-velocity shift negative, scales Z^4
+hy-mass-velocity-1s#5	DROP	exercise step, not a quiz question
 hy-exam-3d-fine#0	KEEP	Only spin-orbit splits a given l level
 hy-exam-3d-fine#1	DROP	duplicate of qz1-q14-allowed-j#0
 hy-exam-3d-fine#2	DROP	Plugging into given formula.
@@ -247,7 +247,7 @@ hy-exam-3d-fine#6	DROP	duplicate of fs-term-scheme-n3#4
 pt-first-order-stiffness#0	DROP	Choose-the-route question.
 pt-first-order-stiffness#1	DROP	Exercise calculation step.
 pt-first-order-stiffness#2	DROP	Numerical estimate with units.
-pt-first-order-stiffness#3	KEEP	Ground state second-order shift is negative
+pt-first-order-stiffness#3	DROP	exercise step, not a quiz question
 pt-level-repulsion#0	DROP	duplicate of qz1-q16-pt-vanishing-first-order#0
 pt-level-repulsion#1	DROP	Numerical estimate.
 pt-level-repulsion#2	DROP	Numerical comparison.
@@ -273,7 +273,7 @@ pt-exam-charged-oscillator#0	DROP	Near-duplicate parity selection question.
 pt-exam-charged-oscillator#1	DROP	Perturbation sum calculation.
 pt-exam-charged-oscillator#2	DROP	Numerical estimate with units.
 pt-exam-charged-oscillator#3	DROP	Numerical estimate with units.
-pt-exam-charged-oscillator#4	KEEP	Linear perturbation: second order is exact
+pt-exam-charged-oscillator#4	DROP	exercise step, not a quiz question
 pt-exam-charged-oscillator#5	KEEP	Field shifts oscillator, quadratic Stark, dipole
 ex-standing-wave-lithium#0	DROP	duplicate of mw-standing-wave-force#0
 ex-standing-wave-lithium#1	DROP	Numerical estimate with units.
@@ -386,10 +386,10 @@ pv-zeeman-regimes#0	DROP	choose-the-route step
 pv-zeeman-regimes#1	DROP	numerical estimate
 pv-zeeman-regimes#2	KEEP	weak vs strong field quantum numbers
 pv-zeeman-regimes#3	KEEP	clock states: only quadratic Zeeman shift
-zm-esr-field#0	KEEP	l=0 Zeeman splitting with g=2
+zm-esr-field#0	DROP	exercise step, not a quiz question
 zm-esr-field#1	DROP	numerical estimate
 zm-esr-field#2	DROP	numerical estimate
-zm-esr-field#3	KEEP	s-state spin splitting independent of n
+zm-esr-field#3	DROP	exercise step, not a quiz question
 zm-why-so-identities#0	KEEP	scalar terms shift manifold uniformly
 zm-why-so-identities#1	DROP	which-sequence question
 zm-why-so-identities#2	DROP	algebra identity step
@@ -441,7 +441,7 @@ pv-dipole-trap#2	DROP	Numerical estimate with units
 pv-dipole-trap#3	DROP	duplicate of fig-lightshift-vs-detuning#2
 st-route-n3#0	DROP	route choice, answer given away
 st-route-n3#1	DROP	Ordering or route-planning step
-st-route-n3#2	KEEP	Delta m=0 block sizes for n=3
+st-route-n3#2	DROP	exercise step, not a quiz question
 st-n3-blocks#0	KEEP	parity and Delta m=0 selection rules
 st-n3-blocks#1	DROP	Numerical estimate with units
 st-n3-blocks#2	DROP	Written calculation of matrix elements or eigenvalues
@@ -499,12 +499,12 @@ jc-dispersive-route#2	DROP	Ordering or route-planning step
 jc-dispersive-route#3	KEEP	delta much larger than g sqrt(m+1)
 jc-phase-per-photon#0	DROP	Numerical estimate with units
 jc-phase-per-photon#1	DROP	Plugging numbers or numerical estimate
-jc-phase-per-photon#2	KEEP	relative phase carries (2m+1) g^2 tau/delta
+jc-phase-per-photon#2	DROP	exercise step, not a quiz question
 jc-phase-per-photon#3	DROP	Weak distractors; sign flip is obvious
 jc-pi-detuning#0	DROP	Algebraic formula step, not a central idea
 jc-pi-detuning#1	DROP	Numerical estimate with units
 jc-pi-detuning#2	DROP	Needs results of earlier stages
-jc-pi-detuning#3	KEEP	phase per photon scales as g^2 tau/delta
+jc-pi-detuning#3	DROP	exercise step, not a quiz question
 jc-spot-manifold#0	DROP	Find wrong line in multi-line argument
 jc-spot-manifold#1	DROP	Near-duplicate of a better kept question
 jc-spot-manifold#2	DROP	Depends on student calculation; exercise-specific error size
@@ -526,7 +526,7 @@ lr-transit-time#4	DROP	Niche experimental design detail
 lr-metastable-energy#0	DROP	Trivial comparison of given numbers
 lr-metastable-energy#1	DROP	Plugging numbers or numerical estimate
 lr-metastable-energy#2	DROP	Plugging numbers or numerical estimate
-lr-metastable-energy#3	KEEP	metastable detection needs E* above work function
+lr-metastable-energy#3	DROP	exercise step, not a quiz question
 lr-zeeman-slope#0	DROP	Algebraic formula step, not a central idea
 lr-zeeman-slope#1	DROP	Numerical estimate with units
 lr-zeeman-slope#2	DROP	Numerical estimate with units
@@ -588,7 +588,7 @@ dip-exam-blue-lattice#6	DROP	duplicate of fig-lattice-red-blue#2
 lc-friction-cs#0	KEEP	red detuning: Doppler shift favours opposing beam
 lc-friction-cs#1	DROP	Prefactor-level formula from a derivation
 lc-friction-cs#2	DROP	Numerical estimate
-lc-friction-cs#3	KEEP	Doppler temperature minimal at detuning -Gamma/2
+lc-friction-cs#3	DROP	exercise step, not a quiz question
 lc-doppler-limit-li#0	DROP	Plugging constants into a formula
 lc-doppler-limit-li#1	DROP	Plugging constants into a formula
 lc-doppler-limit-li#2	DROP	Square-root arithmetic on a given ratio
@@ -655,7 +655,7 @@ me-exam-na-principal#1	DROP	Numerical calculation with units
 me-exam-na-principal#2	DROP	Numerical calculation with units
 me-exam-na-principal#3	DROP	Numerical calculation with units
 me-exam-na-principal#4	DROP	Numerical calculation with units
-me-exam-na-principal#5	KEEP	series converges to limit, spacing n*^-3
+me-exam-na-principal#5	DROP	exercise step, not a quiz question
 me-exam-na-principal#6	DROP	Near-duplicate of me-why-concepts#1
 he-first-order-variational#0	DROP	Calculation step with numbers
 he-first-order-variational#1	DROP	Calculation step with numbers
@@ -928,7 +928,7 @@ pe-exam-shot-noise#5	DROP	numerical relative noise
 pe-exam-shot-noise#6	DROP	numerical averaging time
 pe-exam-pt-3x3#0	DROP	trivially read off this matrix
 pe-exam-pt-3x3#1	KEEP	degenerate PT: block of V decides splitting
-pe-exam-pt-3x3#2	KEEP	only bright combination couples; dark decoupled
+pe-exam-pt-3x3#2	DROP	exercise step, not a quiz question
 pe-exam-pt-3x3#3	DROP	numerical second-order energy
 pe-exam-pt-3x3#4	DROP	diagonalisation algebra step
 pe-exam-pt-3x3#5	DROP	numerical accuracy estimate
@@ -983,7 +983,7 @@ pe-exam-spin-spin#5	DROP	plugging numbers into dipolar Hamiltonian
 pe-exam-spin-spin#6	DROP	numerical transition frequency
 pe-exam-spin-spin#7	DROP	niche dipolar Hamiltonian; correct option gives reason
 pe-cg-j1-half#0	DROP	ordering of derivation steps
-pe-cg-j1-half#1	KEEP	CG weight of m=0, spin up in |3/2,1/2>
+pe-cg-j1-half#1	DROP	exercise step, not a quiz question
 pe-cg-j1-half#2	DROP	near-duplicate of CG probability question
 pe-cg-j1-half#3	DROP	duplicate of fs-spin-orbit-3d#1
 pe-cg-j1-half#4	DROP	near-duplicate of L·S question

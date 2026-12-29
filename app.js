@@ -1,20 +1,22 @@
 (function () {
 "use strict";
 var QS = window.QUESTIONS || [], LECS = window.LECTURES || [];
-var KEY = "aamop-practice-v3-selected", DAYS = [0, 1, 3, 7, 21], DAY = 86400000;
-var TYPES = [["quiz", "In-class quiz", "课堂小测"], ["concept", "Concept why", "概念辨析"], ["calc", "Calculation", "计算"], ["estimate", "Estimate", "估算"], ["debug", "Find the error", "找错"], ["lab", "Experiment", "实验"], ["exam", "Exam chain", "考试大题链"]];
-TYPES = TYPES.filter(function (t) { return QS.some(function (q) { return q.type === t[0]; }); });
+var KEY = "aamop-practice-v4-src", DAYS = [0, 1, 3, 7, 21], DAY = 86400000;
 var MACROS = { "\\ket": "|#1\\rangle", "\\bra": "\\langle #1|", "\\braket": "\\langle #1|#2\\rangle", "\\mel": "\\langle #1|#2|#3\\rangle", "\\ev": "\\langle #1\\rangle", "\\abs": "\\lvert #1\\rvert", "\\norm": "\\lVert #1\\rVert", "\\comm": "[#1,#2]", "\\dd": "\\mathrm{d}", "\\ii": "\\mathrm{i}", "\\ee": "\\mathrm{e}", "\\vb": "\\mathbf{#1}", "\\op": "\\hat{#1}", "\\Ry": "\\mathrm{Ry}", "\\order": "\\mathcal{O}(#1)", "\\tr": "\\operatorname{tr}", "\\sgn": "\\operatorname{sgn}" };  // identical to tools/check_katex.js
-var MODES = [["smart", "Smart (spaced repetition)", "智能复习"], ["new", "New only", "只做新题"], ["fig", "Figure questions", "只做读图题"], ["chain", "Exam-chain order", "按题链连续做"], ["mistakes", "Mistakes only", "只做错题"], ["random", "Random", "随机"]];
-var BYID = {}; QS.forEach(function (q) { BYID[q.id] = q; });
+var MODES = [["smart", "Smart (spaced repetition)", "智能复习"], ["new", "New only", "只做新题"], ["orig", "Lecturer's quiz questions", "只刷老师原题"], ["fig", "Figure questions", "只做读图题"], ["chain", "Same topic in a row", "同一主题连着做"], ["mistakes", "Mistakes only", "只做错题"], ["random", "Random", "随机"]];
+var BYID = {}; QS.forEach(function (q) { q.num = q.id; q.id = q.src; BYID[q.id] = q; });  // stable id = source; num is display only
+var ORIG = QS.filter(function (q) { return q.orig; }), FAST = 15;  // originals: answer within FAST seconds
 var LEC_IDS = LECS.map(function (l) { return l.id; });
 
 // ---------- storage ----------
-function defaults() { return { v: 1, cards: {}, flags: {}, days: {}, prefs: { types: TYPES.map(function (t) { return t[0]; }), lecs: LEC_IDS.slice(), mode: "smart", size: "q10" } }; }
+function defaults() { return { v: 1, cards: {}, flags: {}, days: {}, prefs: { lecs: LEC_IDS.slice(), mode: "smart", size: "q10" } }; }
 var store = load();
 function load() {
   var d = defaults();
-  try { var s = JSON.parse(localStorage.getItem(KEY) || "null"); if (s && s.v === 1) { for (var k in d) if (s[k] == null) s[k] = d[k]; for (var p in d.prefs) if (s.prefs[p] == null) s.prefs[p] = d.prefs[p]; return s; } } catch (e) {}
+  try { var s = JSON.parse(localStorage.getItem(KEY) || "null"); if (s && s.v === 1) { for (var k in d) if (s[k] == null) s[k] = d[k]; for (var p in d.prefs) if (s.prefs[p] == null) s.prefs[p] = d.prefs[p]; return s; }
+    var o = JSON.parse(localStorage.getItem("aamop-practice-v3-selected") || "null"), M = window.MIGRATE_V3 || {};
+    if (o && o.v === 1) { ["cards", "flags"].forEach(function (f) { for (var id in o[f]) if (M[id]) d[f][M[id]] = o[f][id]; }); d.days = o.days || {}; if (o.prefs && o.prefs.lecs) { d.prefs.lecs = o.prefs.lecs; d.prefs.size = o.prefs.size || d.prefs.size; d.prefs.mode = o.prefs.mode || d.prefs.mode; } }
+  } catch (e) {}
   return d;
 }
 function save() { try { localStorage.setItem(KEY, JSON.stringify(store)); } catch (e) {} }
@@ -37,7 +39,7 @@ function rich(t) {
     if (i % 2 === 0) { out += fmt(parts[i]); continue; }
     var h;
     try { h = window.katex.renderToString(parts[i], { throwOnError: false, macros: Object.assign({}, MACROS), strict: "ignore" }); } catch (e) { h = esc(parts[i]); }
-    out += '<span class="m">' + h + "</span>";
+    out += '<span class="m">' + h.replace(/\n/g, " ") + "</span>";  // newlines inside KaTeX svg paths must not become <br>
   }
   return out;
 }
@@ -49,7 +51,6 @@ function toast(m) { var t = $("#toast"); t.textContent = m; t.className = "show"
 function pct(a, b) { return b ? Math.round(100 * a / b) : 0; }
 function bar(a, b, cls) { return '<div class="bar ' + (cls || "") + '"><i style="width:' + pct(a, b) + '%"></i></div>'; }
 function lecTitle(id) { for (var i = 0; i < LECS.length; i++) if (LECS[i].id === id) return LECS[i].title; return id; }
-function typeName(t) { for (var i = 0; i < TYPES.length; i++) if (TYPES[i][0] === t) return TYPES[i][1]; return t; }
 function streak() {
   var n = 0, t = Date.now();
   if (!(store.days[dkey(t)] && store.days[dkey(t)].n)) t -= DAY;
@@ -60,13 +61,13 @@ function streak() {
 // ---------- selection ----------
 function pool() {
   var p = store.prefs;
-  return QS.filter(function (q) { return p.types.indexOf(q.type) >= 0 && p.lecs.indexOf(q.lec) >= 0; });
+  return QS.filter(function (q) { return p.lecs.indexOf(q.lec) >= 0; });
 }
 function interleave(list) {
   var out = [], rest = list.slice();
   while (rest.length) {
     var prev = out[out.length - 1], k = 0;
-    if (prev) { for (var i = 0; i < Math.min(rest.length, 12); i++) { if (rest[i].lec !== prev.lec && rest[i].type !== prev.type) { k = i; break; } if (rest[i].lec !== prev.lec && k === 0) k = i; } }
+    if (prev) { for (var i = 0; i < Math.min(rest.length, 12); i++) { if (rest[i].lec !== prev.lec) { k = i; break; } } }
     out.push(rest.splice(k, 1)[0]);
   }
   return out;
@@ -74,6 +75,7 @@ function interleave(list) {
 function buildQueue(limit) {
   var m = store.prefs.mode, now = Date.now(), P = pool(), list;
   function seen(q) { return !!store.cards[q.id]; }
+  if (m === "orig") return shuffle(ORIG);   // always all of them, whatever lectures are ticked
   if (m === "fig") P = P.filter(function (q) { return q.fig; });
   if (m === "smart" || m === "fig") {
     var due = shuffle(P.filter(function (q) { var c = store.cards[q.id]; return c && c.d <= now; }));
@@ -115,19 +117,18 @@ function head(active) {
 function vHome() {
   var p = store.prefs, td = store.days[dkey()] || { n: 0, c: 0 }, P = pool();
   if (p.mode === "fig") P = P.filter(function (q) { return q.fig; });
+  if (p.mode === "orig") P = ORIG;
   var nm = P.filter(function (q) { return mastered(q.id); }).length;
   var h = head("home");
   h += '<div class="card stats"><div class="stat"><b>' + td.n + '</b><span class="sub">answered today<br>今日已答</span></div>' +
     '<div class="stat"><b>' + (td.n ? pct(td.c, td.n) + "%" : "–") + '</b><span class="sub">accuracy<br>正确率</span></div>' +
     '<div class="stat"><b>' + streak() + '</b><span class="sub">day streak<br>连续天数</span></div></div>';
   h += '<button class="btn" data-act="start">Start drill</button>';
-  h += '<div class="sub" style="text-align:center;margin:6px 0 4px">' + P.length + " questions selected · " + nm + " mastered</div>";
+  h += '<div class="sub" style="text-align:center;margin:6px 0 4px">' + P.length + " questions selected · " + nm + " mastered" + (p.mode === "orig" ? "<br>all in one run, target: right within " + FAST + " s 全部过一遍，目标 " + FAST + " 秒内答对" : "") + "</div>";
   h += '<h2>Session 本次长度</h2><div class="chips">' + [["q10", "10 questions"], ["q20", "20 questions"], ["t5", "5 min"]].map(function (s) {
     return '<button class="chip' + (p.size === s[0] ? " on" : "") + '" data-act="size" data-v="' + s[0] + '">' + s[1] + "</button>"; }).join("") + "</div>";
   h += '<h2>Mode 模式</h2><div class="chips">' + MODES.map(function (m) {
     return '<button class="chip wide' + (p.mode === m[0] ? " on" : "") + '" data-act="mode" data-v="' + m[0] + '">' + m[1] + " <span class=\"sub\" style=\"color:inherit\">" + m[2] + "</span></button>"; }).join("") + "</div>";
-  h += '<h2>Question type 题型</h2><div class="chips">' + TYPES.map(function (t) {
-    return '<button class="chip wide' + (p.types.indexOf(t[0]) >= 0 ? " on" : "") + '" data-act="type" data-v="' + t[0] + '">' + t[1] + " " + t[2] + "</button>"; }).join("") + "</div>";
   h += '<h2>Lectures 讲座</h2><div class="quick"><button data-act="lecs" data-v="all">all</button><button data-act="lecs" data-v="none">none</button><button data-act="lecs" data-v="L01-L10">L01–L11</button><button data-act="lecs" data-v="L11-L25">L12–L20</button></div><div class="grid">';
   LEC_IDS.forEach(function (id) {
     var qs = QS.filter(function (q) { return q.lec === id; }), m = qs.filter(function (q) { return mastered(q.id); }).length;
@@ -140,10 +141,10 @@ function vHome() {
 function startSession(queue, label) {
   if (!queue.length) { toast(store.prefs.mode === "smart" || store.prefs.mode === "fig" ? "Nothing due or new here. Try Random." : "No matching questions."); return; }
   var sz = store.prefs.size;
-  S.sess = { queue: queue, i: 0, results: [], start: Date.now(), limit: label === "retry" ? 0 : (sz === "t5" ? 300000 : 0), answered: false, order: null, chosen: null, guess: false };
+  S.sess = { queue: queue, i: 0, results: [], start: Date.now(), orig: store.prefs.mode === "orig", limit: label === "retry" || store.prefs.mode === "orig" ? 0 : (sz === "t5" ? 300000 : 0), answered: false, order: null, chosen: null, guess: false };
   prepare(); go("quiz");
 }
-function prepare() { var s = S.sess; s.order = [0, 1, 2, 3, 4]; /* bank order kept: WHY texts cite option letters */ s.answered = false; s.chosen = null; s.guess = false; }
+function prepare() { var s = S.sess; s.order = s.queue[s.i].choices.map(function (_, i) { return i; }); s.t0 = Date.now(); /* bank order kept: WHY texts cite option letters */ s.answered = false; s.chosen = null; s.guess = false; }
 function vQuiz() {
   var s = S.sess, q = s.queue[s.i], last = s.i + 1 >= s.queue.length || (s.limit && Date.now() - s.start >= s.limit && s.answered);
   var h = '<div class="qhead"><button class="x" data-act="quit" aria-label="Quit">✕</button><div class="prog"><i style="width:' + pct(s.i + (s.answered ? 1 : 0), s.queue.length) + '%"></i></div><span class="sub">' + (s.i + 1) + "/" + s.queue.length + "</span></div>";
@@ -180,7 +181,7 @@ function toggleZoom() {
 }
 document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeZoom(); });
 function cardHTML(q, order, chosen, live) {
-  var done = chosen != null, h = '<div class="badges"><span class="badge">' + q.lec + " · " + esc(lecTitle(q.lec)) + '</span><span class="badge">' + q.type + '</span>' + (q.fig ? '<span class="badge">figure 读图</span>' : "") + '<span class="badge lvl">lvl ' + q.level + "</span></div>";
+  var done = chosen != null, h = '<div class="badges"><span class="badge">' + q.lec + " · " + esc(lecTitle(q.lec)) + '</span>' + (q.orig ? '<span class="badge">original 老师原题</span>' : "") + (q.fig ? '<span class="badge">figure 读图</span>' : "") + '<span class="badge lvl">lvl ' + q.level + "</span></div>";
   if (q.t) h += '<div class="qt">' + rich(q.t) + "</div>";
   if (q.s) h += '<div class="ctx"><div>' + richML(q.s) + "</div></div>";
   if (q.fig) h += q.fig.map(figHTML).join("");
@@ -188,7 +189,7 @@ function cardHTML(q, order, chosen, live) {
   order.forEach(function (ci) {
     var cls = "choice";
     if (done) { if (ci === q.answer) cls += " ok"; else if (ci === chosen) cls += " bad"; else cls += " dim"; }
-    h += '<button class="' + cls + '" data-act="pick" data-v="' + ci + '"' + (done ? " disabled" : "") + '><b class="lt">' + "ABCDE"[order.indexOf(ci)] + "</b> " + rich(q.choices[ci]) + "</button>";
+    h += '<button class="' + cls + '" data-act="pick" data-v="' + ci + '"' + (done ? " disabled" : "") + '><b class="lt">' + "ABCDEFGHI"[order.indexOf(ci)] + "</b> " + rich(q.choices[ci]) + "</button>";
   });
   if (live || done) {
     h += '<div class="tools"><button class="tog' + (store.flags[q.id] ? " on" : "") + '" data-act="flag" data-id="' + q.id + '">' + (store.flags[q.id] ? "⚑ Flagged" : "⚐ Flag") + "</button>";
@@ -197,7 +198,7 @@ function cardHTML(q, order, chosen, live) {
   }
   if (done) {
     var ok = chosen === q.answer;
-    h += '<div class="verdict ' + (ok ? "ok" : "bad") + '">' + (ok ? "Correct 正确" : "Not quite 答错") + '</div><div class="explain">' + richML(q.why) + (q.zh ? '<div class="zh">' + rich(q.zh) + "</div>" : "") + "</div>";
+    h += '<div class="verdict ' + (ok ? "ok" : "bad") + '">' + (ok ? "Correct 正确" : "Not quite 答错") + (live ? " · " + S.sess.sec + " s" + (S.sess.orig && ok && S.sess.sec > FAST ? " · slow 太慢" : "") : "") + '</div><div class="explain">' + richML(q.why) + (q.zh ? '<div class="zh">' + rich(q.zh) + "</div>" : "") + "</div>";
   }
   return h;
 }
@@ -205,7 +206,7 @@ function answer(ci, skipped) {
   var s = S.sess, q = s.queue[s.i];
   if (s.answered) return;
   var ok = !skipped && ci === q.answer, now = Date.now();
-  s.answered = true; s.chosen = skipped ? -1 : ci;
+  s.answered = true; s.chosen = skipped ? -1 : ci; s.sec = Math.round((now - s.t0) / 1000);
   var c = store.cards[q.id] || { b: 0, d: 0, n: 0, w: 0, l: 1 };
   c.n++; if (!ok) c.w++;
   var guess = s.guess && ok;
@@ -213,7 +214,7 @@ function answer(ci, skipped) {
   c.d = now + DAYS[c.b] * DAY; c.l = ok ? 1 : 0;
   store.cards[q.id] = c;
   var dk = dkey(), d = store.days[dk] || (store.days[dk] = { n: 0, c: 0 }); d.n++; if (ok) d.c++;
-  s.results.push({ id: q.id, ok: ok });
+  s.results.push({ id: q.id, ok: ok, sec: s.sec, slow: s.orig && ok && s.sec > FAST });
   save(); render();
   var v = document.querySelector(".verdict");
   if (v && v.scrollIntoView) { try { v.scrollIntoView({ behavior: "smooth", block: "center" }); } catch (e) { v.scrollIntoView(); } }
@@ -221,32 +222,32 @@ function answer(ci, skipped) {
 
 // ---------- summary / review ----------
 function vSummary() {
-  var r = S.sess.results, ok = r.filter(function (x) { return x.ok; }).length, bad = r.filter(function (x) { return !x.ok; });
-  var h = '<div class="top"><h1>Session done 完成</h1></div><div class="card"><div class="big">' + ok + " / " + r.length + '</div>' + bar(ok, r.length) + '<div class="sub" style="text-align:center;margin-top:6px">' + pct(ok, r.length) + "% correct · " + Math.round((Date.now() - S.sess.start) / 1000) + " s</div></div>";
+  var r = S.sess.results, ok = r.filter(function (x) { return x.ok; }).length, bad = r.filter(function (x) { return !x.ok || x.slow; });
+  var h = '<div class="top"><h1>Session done 完成</h1></div><div class="card"><div class="big">' + ok + " / " + r.length + '</div>' + bar(ok, r.length) + '<div class="sub" style="text-align:center;margin-top:6px">' + pct(ok, r.length) + "% correct · " + Math.round((Date.now() - S.sess.start) / 1000) + " s" + (S.sess.orig ? "<br>right within " + FAST + " s 秒答: " + r.filter(function (x) { return x.ok && !x.slow; }).length + " / " + r.length : "") + "</div></div>";
   if (bad.length) {
-    h += "<h2>Missed 错题 (tap to review)</h2>";
-    bad.forEach(function (x) { var q = BYID[x.id]; h += '<button class="item" data-act="review" data-id="' + q.id + '"><span class="sub">' + q.id + " · " + q.type + "</span><br>" + rich(q.q) + "</button>"; });
+    h += "<h2>Missed 错题" + (S.sess.orig ? " / slow 太慢" : "") + " (tap to review)</h2>";
+    bad.forEach(function (x) { var q = BYID[x.id]; h += '<button class="item" data-act="review" data-id="' + q.id + '"><span class="sub">' + q.num + (x.slow ? " · " + x.sec + " s" : "") + "</span><br>" + rich(q.q) + "</button>"; });
     h += '<div style="height:6px"></div><button class="btn" data-act="retry">Retry mistakes (' + bad.length + ")</button><div style=\"height:8px\"></div>";
   } else h += '<div class="card">No mistakes. 全对!</div>';
   return h + '<button class="btn sec" data-act="home">Home</button>';
 }
 function vReview() {
-  var q = BYID[S.review.id], order = [0, 1, 2, 3, 4];
-  return '<div class="top"><button class="tab" data-act="back">← Back</button><span class="sub">' + q.id + "</span></div>" + cardHTML(q, order, -1, false).replace(/class="verdict bad">Not quite 答错/, 'class="verdict">Review 回顾');
+  var q = BYID[S.review.id], order = q.choices.map(function (_, i) { return i; });
+  return '<div class="top"><button class="tab" data-act="back">← Back</button><span class="sub">' + q.num + "</span></div>" + cardHTML(q, order, -1, false).replace(/class="verdict bad">Not quite 答错/, 'class="verdict">Review 回顾');
 }
 
 // ---------- progress ----------
 function vProgress() {
   var h = head("progress"), tm = QS.filter(function (q) { return mastered(q.id); }).length;
   h += '<div class="card"><div class="pl"><b>Overall 总体</b><span>' + tm + "/" + QS.length + " mastered</span></div>" + bar(tm, QS.length) + "</div>";
-  h += "<h2>By type 按题型</h2><div class=\"card\">";
-  TYPES.forEach(function (t) { var qs = QS.filter(function (q) { return q.type === t[0]; }), m = qs.filter(function (q) { return mastered(q.id); }).length; h += '<div class="pl"><span>' + t[1] + " " + t[2] + "</span><span>" + m + "/" + qs.length + "</span></div>" + bar(m, qs.length); });
-  h += "</div><h2>By lecture 按讲座</h2><div class=\"card\">";
+  var om = ORIG.filter(function (q) { return mastered(q.id); }).length;
+  h += '<div class="card"><div class="pl"><b>Lecturer\'s quiz questions 老师原题</b><span>' + om + "/" + ORIG.length + " mastered</span></div>" + bar(om, ORIG.length) + "</div>";
+  h += "<h2>By lecture 按讲座</h2><div class=\"card\">";
   LECS.forEach(function (l) { var qs = QS.filter(function (q) { return q.lec === l.id; }); if (!qs.length) return; var m = qs.filter(function (q) { return mastered(q.id); }).length, sn = qs.filter(function (q) { return store.cards[q.id]; }).length; h += '<div class="pl"><span>' + l.id + " " + esc(l.title) + "</span><span>" + m + "/" + qs.length + (sn < qs.length ? " · " + sn + " seen" : "") + "</span></div>" + bar(m, qs.length); });
   h += "</div>";
   var fl = QS.filter(function (q) { return store.flags[q.id]; });
   h += "<h2>Flagged 收藏 (" + fl.length + ")</h2>";
-  fl.forEach(function (q) { h += '<button class="item" data-act="review" data-id="' + q.id + '"><span class="sub">' + q.id + " · " + q.type + "</span><br>" + rich(q.q) + "</button>"; });
+  fl.forEach(function (q) { h += '<button class="item" data-act="review" data-id="' + q.id + '"><span class="sub">' + q.num + "</span><br>" + rich(q.q) + "</button>"; });
   if (!fl.length) h += '<div class="sub">Nothing flagged yet.</div>';
   h += '<h2>Backup 备份</h2><textarea id="io" placeholder="Export fills this box; paste JSON here and tap Import." autocapitalize="off" autocorrect="off" spellcheck="false"></textarea><div class="row" style="margin-top:8px"><button class="btn sec" data-act="export">Export</button><button class="btn sec" data-act="import">Import</button></div>';
   return h + '<div style="height:16px"></div><button class="btn danger" data-act="reset">Reset progress 清除进度</button>';
@@ -265,7 +266,6 @@ document.addEventListener("click", function (e) {
     case "progress": go("progress"); break;
     case "size": p.size = v; save(); render(); break;
     case "mode": p.mode = v; save(); render(); break;
-    case "type": toggle(p.types, v); if (!p.types.length) p.types = [v]; save(); render(); break;
     case "lec": toggle(p.lecs, v); save(); render(); break;
     case "lecs":
       p.lecs = v === "all" ? LEC_IDS.slice() : v === "none" ? [] : LEC_IDS.filter(function (id) { var n = parseInt(id.slice(1), 10); return v === "A" ? id[0] === "A" : v === "L01-L10" ? id[0] === "L" && n <= 11 : id[0] === "L" && n >= 12; });
@@ -280,7 +280,7 @@ document.addEventListener("click", function (e) {
       else { s.i++; prepare(); go("quiz"); }
       break;
     case "quit": if (s && s.results.length === 0 || confirm("End this session?")) { if (s.results.length) go("summary"); else { S.sess = null; go("home"); } } break;
-    case "retry": var ids = s.results.filter(function (x) { return !x.ok; }).map(function (x) { return BYID[x.id]; }); startSession(shuffle(ids), "retry"); break;
+    case "retry": var ids = s.results.filter(function (x) { return !x.ok || x.slow; }).map(function (x) { return BYID[x.id]; }); startSession(shuffle(ids), "retry"); break;
     case "review": S.review = { id: el.dataset.id, from: S.screen }; go("review"); break;
     case "back": go(S.review.from); break;
     case "export":

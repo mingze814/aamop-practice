@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Convert the notes' self-test bank (selftest/bank/*.yaml) into questions/L01.md … L20.md.
 
-Usage: python3 tools/import_bank.py [bank_dir] [--allow-renumber]     (default ../selftest/bank)
+Usage: python3 tools/import_bank.py [bank_dir]     (default ../selftest/bank)
 One block per STAGE of every bank item (see FORMAT.md). Do not edit questions/*.md by hand.
 Figures named in `figure:` are copied from <bank_dir>/../../figures/generated to figures/ (stale ones are deleted).
 
-Phones store progress by question id, so the run aborts (nothing written) if an existing id would get another
-SRC; pass --allow-renumber to do it anyway (then also bump KEY in app.js).
+Phones store progress by SRC (<item id>#<stage>), so questions can be added or removed freely; never rename an item id
+or reorder its stages. tools/originals.yaml replaces the text of the lecturer's published questions by her own wording (ORIG: yes).
 
 Only stages marked KEEP in tools/selection.tsv (<item id>#<stage> TAB KEEP|DROP TAB reason) enter the app: the bank also
 holds converted calculation steps that are not worth phone time. Stages missing from the file are reported and left out.
@@ -15,15 +15,14 @@ import glob, os, re, shutil, sys
 import yaml
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-ALLOW_RENUMBER = "--allow-renumber" in sys.argv[1:]
-ARGS = [a for a in sys.argv[1:] if a != "--allow-renumber"]
+ARGS = sys.argv[1:]
 BANK = ARGS[0] if ARGS else os.path.join(ROOT, "..", "selftest", "bank")
 FIGSRC = os.path.join(BANK, "..", "..", "figures", "generated")
-KEYWORD = re.compile(r"^\s*(###|[TSQ]:|FIG:|ANS:|WHY:|SRC:|ZH:|[A-E]\))")
+KEYWORD = re.compile(r"^\s*(###|[TSQ]:|FIG:|ANS:|WHY:|SRC:|ORIG:|ZH:|[A-I]\))")
 SELECTION = os.path.join(ROOT, "tools", "selection.tsv")
 KIND = {"concept": "concept", "drill": "calc", "derive": "calc", "estimate": "estimate",
         "debug": "debug", "lab": "lab", "exam": "exam"}
-LETTERS = "ABCDE"
+LETTERS = "ABCDEFGHI"
 transforms = {}
 
 def note(k):
@@ -54,17 +53,6 @@ def figure_names(obj):
         return []
     return list(f) if isinstance(f, list) else [f]
 
-def id_map(text):
-    """question id -> SRC for the blocks of one questions/*.md file."""
-    out, qid = {}, None
-    for line in text.split("\n"):
-        if line.startswith("### "):
-            qid = line[4:].split("|")[0].strip()
-            out[qid] = None
-        elif line.startswith("SRC:") and qid:
-            out[qid] = line[4:].strip()
-    return out
-
 def load_selection():
     sel = {}
     for n, line in enumerate(open(SELECTION, encoding="utf-8"), 1):
@@ -78,6 +66,7 @@ def load_selection():
 
 def main():
     sel, unreviewed, seen = load_selection(), [], set()
+    originals = yaml.safe_load(open(os.path.join(ROOT, "tools", "originals.yaml"), encoding="utf-8"))
     items = []                           # (chapter, file, item)
     for f in sorted(glob.glob(os.path.join(BANK, "*.yaml"))):
         d = yaml.safe_load(open(f, encoding="utf-8"))
@@ -97,7 +86,13 @@ def main():
             seen.add(src)
             if src not in sel: unreviewed.append(src)
             if sel.get(src) != "KEEP": continue
-            per.setdefault("L" + m.group(1), []).append((typ, it, stem, si, st))
+            o = originals.pop(src, None)
+            if o:                        # lecturer's wording; the slide has no extra context text
+                why = st["why"].strip() + (" " + o["why_add"] if o.get("why_add") else "")
+                st = dict(st, prompt=o["prompt"], options=o["options"], answer=o["answer"], why=why, original=o["title"])
+            per.setdefault("L" + m.group(1), []).append((typ, it, "" if o else stem, si, st))
+    if originals:
+        sys.exit("abort: originals.yaml names stages that are not selected: " + ", ".join(originals))
     stale = sorted(set(sel) - seen)
     if stale:
         sys.exit("abort: selection.tsv names stages that are not in the bank: " + ", ".join(stale[:10]))
@@ -106,7 +101,7 @@ def main():
         buf = []
         for n, (typ, it, stem, si, st) in enumerate(rows, 1):
             b = ["### %s-%03d | %s | %s" % (lec, n, typ, it.get("level", 1))]
-            b.append("T: " + clean("%s · %s" % (it["title"], st["label"])))
+            b.append("T: " + clean(st.get("original") or "%s · %s" % (it["title"], st["label"])))
             if stem: b.append("S: " + stem)
             figs = figure_names(it) + figure_names(st)
             if figs:
@@ -118,6 +113,7 @@ def main():
             b.append("ANS: " + LETTERS[int(st["answer"])])
             b.append("WHY: " + clean(st["why"], True))
             b.append("SRC: %s#%d" % (it["id"], si))
+            if st.get("original"): b.append("ORIG: yes")
             buf.append("\n".join(b))
         outputs[lec + ".md"] = "\n\n".join(buf) + "\n"
         summary.append("%s %d" % (lec, len(rows)))
@@ -127,22 +123,6 @@ def main():
     missing = [n for n in used if os.path.basename(n) != n or not os.path.isfile(os.path.join(FIGSRC, n))]
     if missing:
         sys.exit("abort: figure(s) not found in %s: %s" % (os.path.normpath(FIGSRC), ", ".join(missing)))
-    old, new = {}, {}
-    for p in glob.glob(os.path.join(out_dir, "*.md")):
-        old.update(id_map(open(p, encoding="utf-8").read()))
-    for text in outputs.values():
-        new.update(id_map(text))
-    moved = [(q, s, new[q]) for q, s in sorted(old.items()) if s and q in new and new[q] != s]
-    if moved and not ALLOW_RENUMBER:
-        msg = ["abort: %d existing question id(s) would get another source; progress stored on phones" % len(moved),
-               "(by id) would be attached to the wrong question. Nothing was written."]
-        msg += ["  %s: %s -> %s" % m for m in moved[:10]]
-        if len(moved) > 10:
-            msg.append("  … and %d more" % (len(moved) - 10))
-        msg.append("Add new items in the last bank files (97-figures-*.yaml) and do not insert or remove stages")
-        msg.append("in older files, or rerun with --allow-renumber if this is intended.")
-        sys.exit("\n".join(msg))
-
     os.makedirs(out_dir, exist_ok=True)
     for p in glob.glob(os.path.join(out_dir, "*.md")):
         os.remove(p)

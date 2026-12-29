@@ -1,0 +1,212 @@
+# The lecturer's published quiz questions, wording and option order as on her slides (2026-11-02 quiz on L1-6, 2026-12-19 Christmas quiz).
+# Key = bank stage it replaces in the app; WHY comes from the bank, `why_add` is appended. `answer` is 0-based.
+# Quiz 2 (mid-November) was never published: the qz2-* items are our own questions and do not belong here.
+qz1-q1-matterwave-a#0:
+  title: "Quiz 1 · Question 1. matterwave (a)"
+  prompt: "Which wavefunction can be the eigenstate of energy $E_{(a)}$?"
+  options: &nine ["i", "ii", "iii", "iv", "v", "vi", "vii", "viii", "ix"]
+  answer: 4
+qz1-q2-matterwave-b#0:
+  title: "Quiz 1 · Question 2. matterwave (b)"
+  prompt: "Which wavefunction can be the eigenstate of energy $E_{(b)}$?"
+  options: *nine
+  answer: 3
+qz1-q3-matterwave-c#0:
+  title: "Quiz 1 · Question 3. matterwave (c)"
+  prompt: "Which wavefunction can be the eigenstate of energy $E_{(c)}$?"
+  options: *nine
+  answer: 1
+qz1-q4-density-at-nucleus#0:
+  title: "Quiz 1 · Question 4. Hydrogen atom"
+  prompt: "Which Hydrogen eigenstates show a finite spatial probability densities (per unit volume) at $r=0$, i.e. in the atomic nucleus?"
+  options: &dens ["All $\\ell$ even", "All $\\ell$ odd", "All $\\ell=0$", "Only $n=1$, $\\ell=0$", "None"]
+  answer: 2
+qz1-q4-density-at-nucleus#2:
+  title: "Quiz 1 · Question 4, part 2. Hydrogen atom"
+  prompt: "Which Hydrogen eigenstates show a finite probability density at $r=0$ — which solution holds if you consider the radial probability densities (per unit length) at $r=0$?"
+  options: *dens
+  answer: 4
+qz1-q5-ylm-torus#0:
+  title: "Quiz 1 · Question 5. Hydrogen atom / Angular momenta"
+  prompt: "The following diagrams visualize particular angular wavefunction $Y_{lm}(\\theta;\\varphi)$ for $\\ell\\le2$. The colors depict the complex phase of $Y_{lm}(\\theta;\\varphi)$. Assign quantum numbers $(\\ell,m)$ for the case (iv)."
+  options: &lm ["$\\ell=0$, $m=0$", "$\\ell=1$, $m=1$", "$\\ell=1$, $m=0$", "$\\ell=2$, $m=2$", "$\\ell=2$, $m=0$"]
+  answer: 3
+qz1-q6-ylm-two-lobes-ring#0:
+  title: "Quiz 1 · Question 6. Hydrogen atom / Angular momenta"
+  prompt: "The following diagrams visualize angular wavefunction $Y_{lm}(\\theta;\\varphi)$ for $\\ell\\le2$. The colors depict the complex phase of $Y_{lm}(\\theta;\\varphi)$. Assign quantum numbers $(\\ell,m)$ for the case (i)."
+  options: *lm
+  answer: 4
+qz1-q6b-ylm-sphere#0:
+  title: "Quiz 1 · Question 6′. Hydrogen atom / Angular momenta"
+  prompt: "The following diagrams visualize angular wavefunction $Y_{lm}(\\theta;\\varphi)$ for $\\ell\\le2$. The colors depict the complex phase of $Y_{lm}(\\theta;\\varphi)$. Assign quantum numbers $(\\ell,m)$ for the case (ii)."
+  options: *lm
+  answer: 0
+qz1-q6c-ylm-two-lobes#0:
+  title: "Quiz 1 · Question 6″. Hydrogen atom / Angular momenta"
+  prompt: "The following diagrams visualize angular wavefunction $Y_{lm}(\\theta;\\varphi)$ for $\\ell\\le2$. The colors depict the complex phase of $Y_{lm}(\\theta;\\varphi)$. Assign quantum numbers $(\\ell,m)$ for the case (iii)."
+  options: *lm
+  answer: 2
+qz1-q7-rabi-formula#0:
+  title: "Quiz 1 · Question 7. Two-level system"
+  prompt: "We consider a 2-level atom (basis: $\\ket g,\\ket e$) coupled to light field via the Hamiltonian: $\\hat H=\\frac\\hbar2\\begin{pmatrix}\\Delta&\\Omega\\\\\\Omega&-\\Delta\\end{pmatrix}$ with $\\Omega\\in\\mathbb R$ and $\\Omega_{\\rm eff}=\\sqrt{\\Omega^2+\\Delta^2}$. If the atom starts in $\\ket g$ at $t=0$, what is the probability $P_e(t)$ to find it in $\\ket e$ at time $t$? Hint: do not do any calculation, just think about remarkable behaviors, for instance at $t=0,\\ \\Delta=0,\\ \\Delta\\gg\\Omega$…"
+  options:
+    - "$P_e(t)=\\sin^2(\\Omega_{\\rm eff}t/2)$"
+    - "$P_e(t)=\\dfrac{\\Omega^2}{\\Omega_{\\rm eff}^2}\\sin^2(\\Omega_{\\rm eff}t/2)$"
+    - "$P_e(t)=\\dfrac{\\Omega^2}{\\Omega_{\\rm eff}^2}\\sin^2(\\Omega t/2)$"
+    - "$P_e(t)=\\dfrac{\\Delta^2}{\\Omega_{\\rm eff}^2}\\sin^2(\\Omega t/2)$"
+    - "$P_e(t)=\\dfrac{\\Delta^2}{\\Omega_{\\rm eff}^2}\\cos^2(\\Omega_{\\rm eff}t/2)$"
+  answer: 1
+qz1-q8-large-detuning#0:
+  title: "Quiz 1 · Question 8. Two-level system"
+  prompt: "We consider the same 2-level system with $\\hat H=\\frac\\hbar2\\begin{pmatrix}\\Delta&\\Omega\\\\\\Omega&-\\Delta\\end{pmatrix}$ with $\\Omega\\in\\mathbb R$ and starting in $\\ket g$ at $t=0$. What happens to the oscillations in $P_e(t)$ if the light has a large detuning $\\Delta$?"
+  options:
+    - "The amplitude decreases but the oscillation frequency stays the same as on resonance."
+    - "The oscillation frequency decreases to $|\\Omega|-|\\Delta|$ and the amplitude decreases to $\\frac{\\Omega}{\\Omega+|\\Delta|}$."
+    - "The oscillation frequency increases to $\\sqrt{\\Omega^2+\\Delta^2}$, and the oscillation amplitude decreases to $\\frac{\\Omega^2}{\\Omega^2+\\Delta^2}$."
+    - "The oscillation frequency increases to $\\Omega+|\\Delta|$ and the oscillation amplitude decreases to $\\frac{\\Omega}{\\Omega+|\\Delta|}$."
+    - "The amplitude decreases while the oscillation frequency always match the frequency of the driving field $\\omega$."
+    - "The oscillations stop completely."
+  answer: 2
+  why_add: "The populations never oscillate at the optical frequency $\\omega$ of the drive; that frequency is removed by going to the rotating frame."
+qz1-q9-bloch-resonance#0:
+  title: "Quiz 1 · Question 9. Two-level system"
+  prompt: "We consider the same 2-level system with $\\hat H=\\frac\\hbar2\\begin{pmatrix}\\Delta&\\Omega\\\\\\Omega&-\\Delta\\end{pmatrix}$ with $\\Omega\\in\\mathbb R$ and starting in $\\ket g$ at $t=0$; $\\ket\\psi=\\cos\\frac\\theta2\\ket g+\\ee^{\\ii\\varphi}\\sin\\frac\\theta2\\ket e$. What is the time evolution of the state on the Bloch sphere on resonance $\\Delta=0$?"
+  options:
+    - "No motion — the Bloch vector remains fixed."
+    - "Rotation around the $z$-axis."
+    - "Spiral evolution from the north pole to the south pole, around the $z$-axis."
+    - "Rotation around an axis tilted from $x$ by $\\arcsin(\\Omega_{\\rm eff}/\\Omega)$."
+    - "Rotation around the $x$-axis."
+  answer: 4
+qz1-q10-node-structure#0:
+  title: "Quiz 1 · Question 10. Bound states / Harmonic oscillator"
+  prompt: "For bound states in a smooth one-dimension potential $V(x)$ (including the harmonic oscillator case), which statement on the node structure is correct:"
+  options:
+    - "All bound states have the same number of nodes."
+    - "The number of nodes in one state is unrelated to the energy ordering."
+    - "The number of nodes increases with the energy of the state but their exact value depends on the details of the potential."
+    - "The number of nodes increases with the energy of the state, with the $n$-th excited state having $n$ nodes."
+    - "The ground state has one node, and excited states have zero nodes."
+    - "The number of nodes decreases with the energy of the state but their exact value depends on the details of the potential."
+  answer: 3
+qz1-q11-expectation-x#0:
+  title: "Quiz 1 · Question 11. Bound states / Harmonic oscillator"
+  prompt: "For the eigenstates $\\psi_n(x)$ of the 1D harmonic oscillator (centered at $x=0$), what is $\\ev x$?"
+  options: ["Zero for all $n$.", "Nonzero for even $n$, zero for odd $n$.", "Nonzero for odd $n$, zero for even $n$.", "Nonzero for all $n$.", "Its value depends on the boundary conditions."]
+  answer: 0
+qz1-q12-probability-at-origin#0:
+  title: "Quiz 1 · Question 12. Bound states / Harmonic oscillator"
+  prompt: "Which eigenstates of the 1D harmonic oscillator (centered at $x=0$) have nonzero probability to be found at $x=0$?"
+  options: ["All states.", "Only the ground state $n=0$.", "Only even $n$.", "Only odd $n$.", "None."]
+  answer: 2
+qz1-q13-ladder-lpm#0:
+  title: "Quiz 1 · Question 13. Angular momentum"
+  prompt: "The ladder operators are defined $L_\\pm=L_x\\pm\\ii L_y$. Acting on an eigenstate $\\ket{\\ell,m}$ of $L^2$ and $L_z$ we have:"
+  options:
+    - "$L_\\pm\\ket{\\ell,m}=\\hbar\\sqrt{\\ell(\\ell+1)}\\ket{\\ell,m}$"
+    - "$L_\\pm\\ket{\\ell,m}=\\hbar\\sqrt{\\ell(\\ell+1)-m(m\\pm1)}\\ket{\\ell,m\\pm1}$"
+    - "$L_\\pm\\ket{\\ell,m}=\\hbar\\sqrt{\\ell(\\ell+1)-m(m\\pm1)}\\ket{\\ell\\pm1,m}$"
+    - "$L_\\pm\\ket{\\ell,m}=\\hbar\\sqrt{\\ell(\\ell+1)}\\ket{\\ell\\pm1,m}$"
+    - "$L_\\pm\\ket{\\ell,m}=\\hbar\\sqrt{m(m\\pm1)}\\ket{\\ell,m\\pm1}$"
+    - "$L_\\pm\\ket{\\ell,m}=0$ always."
+  answer: 1
+qz1-q14-allowed-j#0:
+  title: "Quiz 1 · Question 14. Angular momentum"
+  prompt: "An electron has orbital angular momentum $l=2$ and spin $s=1/2$. We define the total angular momentum $\\vb J=\\vb L+\\vb S$. Which total angular momentum quantum numbers $j$, associated to $\\vb J^2$, are allowed?"
+  options: ["Only $j=2$", "$j=2$ and $3$", "$j=3/2$ and $5/2$", "$j=1/2$, $3/2$, and $5/2$", "$j=3/2$, $2$, and $5/2$"]
+  answer: 2
+qz1-q15-exchange-symmetry#0:
+  title: "Quiz 1 · Question 15. Angular momentum"
+  prompt: "Two spin-1/2 particles are combined into states of total spin $S$. Which statement about their spin states under particle exchange is correct?"
+  options:
+    - "All four spin states are antisymmetric."
+    - "All four spin states are symmetric."
+    - "The singlet is symmetric; the triplets are antisymmetric."
+    - "The singlet is antisymmetric; the triplets are symmetric."
+    - "Exchange symmetry depends only on the magnetic quantum number $M$ and is even for $M$ even."
+  answer: 3
+qz1-q16-pt-vanishing-first-order#0:
+  title: "Quiz 1 · Question 16. Perturbation theory"
+  prompt: "In perturbation theory, if a non-degenerate state $\\ket n$ satisfies $\\mel nVn=0$, with $V$ the perturbation, what can we conclude?"
+  options:
+    - "The lowest order at which the state $\\ket n$ can change is second order."
+    - "The lowest order at which the energy $E_n$ can change is second order."
+    - "The state $\\ket n$ is unchanged at every order."
+    - "The energy $E_n$ is unchanged at every order."
+    - "Perturbation theory cannot be applied."
+  answer: 1
+qz1-q17-hydrogen-energy#0:
+  title: "Quiz 1 · Question 17. Hydrogen atom"
+  prompt: "In the nonrelativistic hydrogen atom, following the notation of the lecture, which quantum numbers are needed to determine the bound-state energy?"
+  options: ["$n'$, $l$ and $m_l$", "$n$ and $l$", "$n'$ only", "$l$ only", "$n$ only"]
+  answer: 4
+qz3-q9-alkali-l-degeneracy#0:
+  title: "Christmas quiz · Question 9. Multi-electron atoms 1"
+  prompt: "Why is the degeneracy between states of the same principal quantum number $n$ but different orbital angular momentum $l$ lifted in alkali atoms, even without relativistic corrections?"
+  options:
+    - "The centrifugal term in the effective radial potential depends on $l$."
+    - "The presence of the core makes the valence electron spin interacts with its orbital angular momentum."
+    - "The valence electron experiences a potential that is no longer spherically symmetric."
+    - "The valence electron experiences a central potential that deviates from a purely Coulombic potential."
+    - "The presence of the core electrons breaks the conservation of the orbital angular momentum of the valence electron."
+  answer: 3
+qz3-q10-quantum-defect#0:
+  title: "Christmas quiz · Question 10. Multi-electron atoms 2"
+  prompt: "Why is the quantum defect generally larger for $s$ states than for high-$l$ states of an alkali atom?"
+  options:
+    - "The centrifugal barrier increases the overlap of high-$l$ orbitals with the electronic core."
+    - "High-$l$ states experience a stronger nuclear attraction at short distances."
+    - "The $s$ electron penetrates the ionic core more strongly."
+    - "The $s$ electron experiences stronger screening of the nuclear charge by the core electrons."
+    - "The quantum defect accounts for the orbital contribution to the kinetic energy, which is absent for $s$ states."
+  answer: 2
+qz3-q12-triplet-below-singlet#0:
+  title: "Christmas quiz · Question 12. Multi-electron atoms 4"
+  prompt: "Why is the triplet state generally lower in energy than the singlet state for two electrons occupying the same pair of distinct orthonormal spatial orbitals, within a nonrelativistic description?"
+  options:
+    - "The antisymmetric spatial wavefunction of the triplet yields a smaller direct Coulomb integral compared to the singlet state."
+    - "The antisymmetric spatial wavefunction of the triplet reduces the probability of finding the two electrons close to each other, thereby reducing their Coulomb repulsion."
+    - "The antisymmetric spatial wavefunction of the triplet reduces the kinetic energy of the electrons."
+    - "The symmetric spin wavefunction of the triplet increases the attraction of the electrons to the nucleus."
+    - "The symmetric spin wavefunction of the triplet increases the magnetic attraction between the two electrons."
+  answer: 1
+qz3-q13-hartree-fock#0:
+  title: "Christmas quiz · Question 13. Multi-electron atoms 5"
+  prompt: "What is the essential improvement of the Hartree–Fock approximation over the original Hartree product approximation?"
+  options:
+    - "Each electron is allowed to experience the Coulomb field of the other electrons."
+    - "The electron–electron interaction is treated exactly."
+    - "Relativistic corrections are included."
+    - "Spin-spin interactions of the electrons are included."
+    - "The many-electron wavefunction is antisymmetrized, introducing exchange."
+  answer: 4
+qz3-q14-h2plus-bonding#0:
+  title: "Christmas quiz · Question 14. Molecules 1"
+  prompt: "In the $\\mathrm{H}_2^+$ molecular ion, why is the symmetric combination of the two hydrogen $1s$ orbitals energetically favored over the antisymmetric combination?"
+  options:
+    - "The symmetric state has a smaller internuclear Coulomb repulsion at fixed separation."
+    - "Constructive interference enhances the electron density between the nuclei and avoids an additional node in the wavefunction."
+    - "The symmetric combination allows the electron to interact attractively with both nuclei, whereas the antisymmetric combination does not."
+    - "The antisymmetric state is energetically unfavorable because of the Pauli exclusion principle."
+    - "The symmetric combination is more strongly localized around the individual nuclei, increasing the electron–nucleus attraction."
+  answer: 1
+qz3-q15-heteronuclear-localisation#0:
+  title: "Christmas quiz · Question 15. Molecules 2"
+  prompt: "Consider two orthonormalized atomic orbitals with energies $E_a$ and $E_b$ and a coupling matrix element $W$. In this two-orbital model of a heteronuclear molecule, what happens when $|E_a-E_b|$ becomes much larger than $|W|$?"
+  options:
+    - "The molecular eigenstates acquire definite gerade and ungerade symmetries."
+    - "The molecular eigenstates become equal-weight symmetric and antisymmetric superpositions of the atomic orbitals."
+    - "The bonding–antibonding energy separation tends to zero."
+    - "The molecular eigenstates become increasingly localized on individual atoms."
+    - "Both molecular orbitals become predominantly localized on the atom with the lower orbital energy."
+  answer: 3
+qz3-q16-rhf-dissociation#0:
+  title: "Christmas quiz · Question 16. Molecules 3"
+  prompt: "In the restricted Hartree–Fock description of $\\mathrm{H}_2$, both electrons occupy the single-electron bonding orbital $\\sigma_g$ proportional to $\\phi_A+\\phi_B$. Neglect spin-dependent interactions, what is the main problem with this description in the limit of very large internuclear separation?"
+  options:
+    - "The electronic wavefunction remains a spin singlet, whereas the two electronic spins should become uncorrelated at infinite internuclear separation."
+    - "The electronic density does not recover the spherical symmetry of the individual atomic orbitals."
+    - "The electronic wavefunction retains a finite probability of finding both electrons on the same atom, even at infinite internuclear separation."
+    - "The electronic wavefunction violates the Pauli exclusion principle because both electrons occupy the same spatial orbital."
+    - "The electronic density remains equally distributed between the two atoms, whereas dissociation requires an asymmetric charge distribution."
+  answer: 2

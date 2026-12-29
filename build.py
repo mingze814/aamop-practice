@@ -96,11 +96,11 @@ def parse_file(path, stem):
         if typ not in TYPES: err(path, ln, f"{qid}: type must be one of {TYPES}, got '{typ}'")
         if lvl not in ("1", "2", "3"): err(path, ln, f"{qid}: level must be 1, 2 or 3")
         if not re.fullmatch(re.escape(stem) + r"-\d{3}", qid): err(path, ln, f"id '{qid}' must be {stem}-NNN (3 digits)")
-        f = {"Q": [], "T": [], "S": [], "SRC": [], "FIG": [], "A": None, "B": None, "C": None, "D": None, "E": None, "ANS": None, "WHY": [], "ZH": []}
+        f = {"Q": [], "T": [], "S": [], "SRC": [], "ORIG": [], "FIG": [], **{k: None for k in "ABCDEFGHI"}, "ANS": None, "WHY": [], "ZH": []}
         field = None
         for i, line in b["lines"]:
-            mm = re.match(r"^(Q|T|S|SRC|FIG|WHY|ZH|ANS):\s?(.*)$", line)
-            mc = re.match(r"^([A-E])\)\s?(.*)$", line)
+            mm = re.match(r"^(Q|T|S|SRC|ORIG|FIG|WHY|ZH|ANS):\s?(.*)$", line)
+            mc = re.match(r"^([A-I])\)\s?(.*)$", line)
             if not line.strip():
                 if field in ("S", "WHY", "Q"): f[field].append("")
                 continue
@@ -127,6 +127,8 @@ def parse_file(path, stem):
         if not q: err(path, ln, f"{qid}: missing/empty Q:")
         if not why: err(path, ln, f"{qid}: missing/empty WHY:")
         ch = []
+        LET = "ABCDEFGHI"[:max(5, sum(f[k] is not None for k in "ABCDEFGHI"))]   # 5 choices; lecturer's originals may have more
+        if len(LET) > 5 and not f["ORIG"]: err(path, ln, f"{qid}: more than 5 choices")
         for k in LET:
             if f[k] is None or not f[k][1]: err(path, ln, f"{qid}: missing/empty choice {k})"); ch.append("")
             else: ch.append(f[k][1])
@@ -138,7 +140,7 @@ def parse_file(path, stem):
             else: figs.append(info)
         ans = None
         if f["ANS"] is None: err(path, ln, f"{qid}: missing ANS:")
-        elif f["ANS"][1] not in list(LET): err(path, f["ANS"][0], f"{qid}: ANS must be a single letter A-E, got '{f['ANS'][1]}'")
+        elif f["ANS"][1] not in list(LET): err(path, f["ANS"][0], f"{qid}: ANS must be a single letter of a choice, got '{f['ANS'][1]}'")
         else: ans = LET.index(f["ANS"][1])
         for label, tx in (("Q", q), ("A-E", " ".join(ch)), ("WHY", why), ("ZH", zh), ("T", t), ("S", ctx)):
             if "$$" in tx: err(path, ln, f"{qid}: '$$' not allowed in {label}")
@@ -146,12 +148,14 @@ def parse_file(path, stem):
         for label, tx in [("Q", q), ("WHY", why), ("ZH", zh), ("T", t), ("S", ctx)] + [(k, c) for k, c in zip(LET, ch)]:
             if tx.count("$") % 2: err(path, ln, f"{qid}: unbalanced $ in {label}")
         if len(q) > 300: warn(path, ln, f"{qid}: Q is {len(q)} chars (>300)")
-        if len(set(ch)) < 5 and all(ch): err(path, ln, f"{qid}: duplicate choices")
+        if len(set(ch)) < len(ch) and all(ch): err(path, ln, f"{qid}: duplicate choices")
         for c in ch:
             if re.search(r"\b(all|none) of the above\b|\bA and B\b", c, re.I): err(path, ln, f"{qid}: forbidden 'all/none of the above' style choice")
         out.append({"id": qid, "lec": stem, "type": typ, "level": int(lvl) if lvl.isdigit() else 0,
                     "q": q, "choices": ch, "answer": ans if ans is not None else 0, "why": why, "_ln": ln, "_path": path}
-                   | ({"t": t} if t else {}) | ({"s": ctx} if ctx else {}) | ({"src": src} if src else {}) | ({"fig": figs} if figs else {}) | ({"zh": zh} if zh else {}))
+                   | ({"t": t} if t else {}) | ({"s": ctx} if ctx else {}) | ({"src": src} if src else {}) | ({"orig": 1} if f["ORIG"] else {}) | ({"fig": figs} if figs else {}) | ({"zh": zh} if zh else {}))
+    for x in out:
+        if not x.get("src"): err(path, x["_ln"], f"{x['id']}: missing SRC (progress is stored by it)")
     # numbering
     nums = [int(x["id"].rsplit("-", 1)[1]) for x in out if re.search(r"-\d{3}$", x["id"])]
     if nums and nums != list(range(1, len(nums) + 1)): warn(path, 1, "ids are not a running sequence 001..N")
@@ -169,14 +173,14 @@ def main():
             if x["id"] in seen: err(p, x["_ln"], f"duplicate id {x['id']} (also {seen[x['id']]})")
             seen[x["id"]] = os.path.relpath(p, ROOT)
         if qs:
-            cnt = {a: sum(1 for x in qs if x["answer"] == a) for a in range(5)}
+            cnt = {a: sum(1 for x in qs if x["answer"] == a) for a in range(9)}
             for a, n in cnt.items():
-                if n / len(qs) > 0.35 and len(qs) >= 5: warn(p, 1, f"answer letter {'ABCDE'[a]} is {n}/{len(qs)} (>35%)")
+                if n / len(qs) > 0.35 and len(qs) >= 5: warn(p, 1, f"answer letter {'ABCDEFGHI'[a]} is {n}/{len(qs)} (>35%)")
         rows.append((stem, qs)); allq += qs
     # katex
     segs = []
     for x in allq:
-        for label, t in [("Q", x["q"]), ("WHY", x["why"]), ("ZH", x.get("zh", "")), ("T", x.get("t", "")), ("S", x.get("s", ""))] + list(zip(LET, x["choices"])):
+        for label, t in [("Q", x["q"]), ("WHY", x["why"]), ("ZH", x.get("zh", "")), ("T", x.get("t", "")), ("S", x.get("s", ""))] + list(zip("ABCDEFGHI", x["choices"])):
             if t and t.count("$") % 2 == 0:
                 for s in math_segments(t):
                     segs.append({"id": f"{x['id']}.{label}", "tex": s})
@@ -230,7 +234,7 @@ def main():
     # sw.js: version + precache list
     fonts = sorted(os.path.relpath(p, ROOT) for p in glob.glob(os.path.join(ROOT, "vendor/katex/fonts/*.woff2")))
     pre = ["./", "index.html", "style.css", "app.js", "manifest.webmanifest", "apple-touch-icon.png", "icon-512.png",
-           "data/questions.js", "vendor/katex/katex.min.js", "vendor/katex/katex.min.css"] + fonts + ["figures/" + n for n in used]
+           "data/questions.js", "data/migrate-v3.js", "vendor/katex/katex.min.js", "vendor/katex/katex.min.css"] + fonts + ["figures/" + n for n in used]
     swp = os.path.join(ROOT, "sw.js")
     sw = open(swp, encoding="utf-8").read()
     sw = re.sub(r'const CACHE_VERSION = "[^"]*";', f'const CACHE_VERSION = "{ver}";', sw)
