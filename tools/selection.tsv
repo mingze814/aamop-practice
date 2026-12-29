@@ -1,0 +1,1344 @@
+# <item id>#<stage>	KEEP|DROP	reason or tested idea. Judged 2026-12-29 against: standalone, < 1 min, no arithmetic with units, central idea
+# of the course (why / condition / limit / symmetry / scaling / picture / key formula) in the style of the in-class quizzes, no near-duplicates.
+# Only KEEP enters the app (tools/import_bank.py). Add a line for every new bank stage. The notes and mock exams keep the full bank.
+mw-debroglie-scale#0	DROP	numerical estimate with units
+mw-debroglie-scale#1	DROP	numerical estimate with units
+mw-debroglie-scale#2	DROP	numerical estimate with units
+mw-debroglie-scale#3	DROP	distractors absurd, answer obvious
+mw-standing-wave-force#0	KEEP	interference: standing wave peaks at 4 I1
+mw-standing-wave-force#1	DROP	derivative algebra step of exercise
+mw-standing-wave-force#2	DROP	numerical estimate with units
+mw-standing-wave-force#3	DROP	numerical estimate with units
+mw-standing-wave-force#4	DROP	duplicate of fig-lattice-red-blue#0
+mw-sketch-rules#0	KEEP	WKB wavelength and amplitude from potential figure
+mw-sketch-rules#1	KEEP	wavefunction shape in classically forbidden region
+mw-sketch-rules#2	KEEP	bound states must be normalisable
+mw-sketch-rules#3	DROP	duplicate of qz1-q1-matterwave-a#1
+mw-sketch-rules#4	KEEP	node theorem and parity of excited states
+mw-sketch-rules#5	DROP	duplicate of qz1-q10-node-structure#0
+mw-diffraction-lab#0	DROP	app instructions plus numerical estimate
+mw-diffraction-lab#1	DROP	app slider instruction, Bessel zero accident
+mw-diffraction-lab#2	DROP	plugging numbers in app exercise
+mw-diffraction-lab#3	DROP	app instruction question
+mw-diffraction-lab#4	DROP	app stem; near-duplicate of phase-grating angles
+mw-thermal-coherence#0	KEEP	mean speed sets wavelength, spread sets coherence
+mw-thermal-coherence#1	DROP	numerical estimate with units
+mw-thermal-coherence#2	DROP	numerical estimate with units
+mw-thermal-coherence#3	DROP	near-duplicate of velocity selection question
+mw-thermal-coherence#4	DROP	number specific to this exercise
+mw-thermal-coherence#5	KEEP	velocity selection lengthens coherence length
+mw-coherence-debug#0	DROP	find wrong line in calculation
+mw-coherence-debug#1	DROP	numerical estimate, depends on earlier stage
+mw-coherence-debug#2	DROP	plugging numbers into ratio
+mw-raman-nath#0	DROP	trivial elimination, absurd correct option
+mw-raman-nath#1	DROP	algebra expansion step
+mw-raman-nath#2	DROP	numerical estimate with units
+mw-raman-nath#3	DROP	numerical estimate with units
+mw-raman-nath#4	KEEP	Raman-Nath: thin grating, atom barely moves
+mw-phase-grating-orders#0	DROP	choose the first calculation step
+mw-phase-grating-orders#1	KEEP	Bessel populations and momentum transfer of orders
+mw-phase-grating-orders#2	DROP	Taylor expansion exercise step
+mw-phase-grating-orders#3	DROP	numerical estimate with units
+mw-phase-grating-orders#4	KEEP	only even recoil momenta, symmetric orders
+mw-exam-sodium-kd#0	DROP	duplicate of standing-wave intensity question
+mw-exam-sodium-kd#1	DROP	numerical estimate with units
+mw-exam-sodium-kd#2	DROP	near-duplicate of red-detuned atom position
+mw-exam-sodium-kd#3	DROP	numerical estimate with units
+mw-exam-sodium-kd#4	DROP	numerical estimate with units
+mw-exam-sodium-kd#5	DROP	plugging numbers into formula
+mw-exam-sodium-kd#6	DROP	plugging numbers into formula
+mw-exam-sodium-kd#7	DROP	long stem; near-duplicate of diffraction orders
+ho-coherent-width#0	DROP	numerical estimate with units
+ho-coherent-width#1	DROP	numerical estimate with units
+ho-coherent-width#2	KEEP	coherent state keeps width while oscillating
+ho-coherent-width#3	KEEP	ground-state width scales as omega^-1/2
+ho-nodes-parity#0	DROP	duplicate of asymmetric well node question
+ho-nodes-parity#1	DROP	duplicate of qz1-q12-probability-at-origin#0
+ho-nodes-parity#2	KEEP	parity selection rules for matrix elements
+ho-nodes-parity#3	KEEP	double-well doublet: even and odd states
+ho-ladder-moments#0	DROP	find wrong line in calculation
+ho-ladder-moments#1	DROP	answer given away by stem line 5
+ho-ladder-moments#2	DROP	answer given away by stem line 5
+ho-ladder-moments#3	DROP	plugging into given ladder formula
+ho-ladder-moments#4	DROP	duplicate of pt-parity-selection#0
+ho-sg-kick#0	DROP	near-duplicate of deflection direction question
+ho-sg-kick#1	KEEP	sign of g_F m_F sets deflection direction
+ho-sg-kick#2	DROP	numerical estimate with units
+ho-sg-kick#3	DROP	numerical estimate with units
+ho-virial-release#0	DROP	choose the sequence of ideas
+ho-virial-release#1	DROP	numerical estimate with units
+ho-virial-release#2	KEEP	free expansion: variances add in quadrature
+ho-virial-release#3	DROP	numerical estimate with units
+ho-virial-release#4	DROP	numerical time estimate with units
+ho-virial-release#5	KEEP	adiabatic versus sudden release momentum width
+ho-sg-resolution#0	KEEP	long time of flight maps velocity distribution
+ho-sg-resolution#1	DROP	numerical estimate with units
+ho-sg-resolution#2	DROP	numerical estimate with units
+ho-sg-resolution#3	DROP	width convention trivia
+ho-sg-resolution#4	KEEP	scaling of resolving gradient with trap, pulse
+ho-release-lab#0	DROP	app readout numerical estimate
+ho-release-lab#1	DROP	app numerical estimate
+ho-release-lab#2	DROP	app slider instruction
+ho-release-lab#3	DROP	app instruction; duplicates coherent-state question
+ho-exam-rb-sg#0	DROP	choose chain of results
+ho-exam-rb-sg#1	DROP	numerical estimate with units
+ho-exam-rb-sg#2	DROP	numerical estimate with units
+ho-exam-rb-sg#3	DROP	numerical estimate with units
+ho-exam-rb-sg#4	DROP	numerical estimate with units
+ho-exam-rb-sg#5	DROP	numerical estimate with units
+ho-exam-rb-sg#6	DROP	depends on previous numerical stages
+ho-exam-rb-sg#7	KEEP	Stern-Gerlach splitting and spreading read from sketches
+am-ladder-coeff#0	DROP	plugging into given formula
+am-ladder-coeff#1	DROP	plugging into given formula
+am-ladder-coeff#2	DROP	algebra rewriting step
+am-ladder-coeff#3	DROP	answer readable from given formula
+am-ladder-coeff#4	DROP	near-duplicate of <Lx^2> formula question
+am-decompose-y#0	DROP	choose first rewriting step
+am-decompose-y#1	DROP	phase-convention algebra step
+am-decompose-y#2	KEEP	measurement probabilities from m = +-1 superposition
+am-decompose-y#3	KEEP	rotational symmetry: y/r has L_y = 0
+am-ylm-lab#0	DROP	app stem; figure question tests same
+am-ylm-lab#1	DROP	app stem; figure question tests nodes
+am-ylm-lab#2	KEEP	read l and m from Y_lm picture
+am-ylm-lab#3	DROP	duplicate of qz1-q6c-ylm-two-lobes#2
+am-ylm-lab#4	DROP	ambiguous: complex Y_lm lacks |m| nodal planes
+am-measure-mixed#0	DROP	choose the route
+am-measure-mixed#1	DROP	ratio of weights given in stem
+am-measure-mixed#2	DROP	ratio of weights given in stem
+am-measure-mixed#3	DROP	arithmetic on given weights
+am-measure-mixed#4	KEEP	projection onto degenerate eigenspace after measurement
+am-measure-mixed#5	DROP	depends on previous stage's state
+am-spot-ladder#0	DROP	find wrong line in calculation
+am-spot-ladder#1	DROP	matrix element calculation step
+am-spot-ladder#2	DROP	sum-rule calculation step
+am-vector-model#0	KEEP	<Lx^2> from L^2 minus Lz^2 symmetry
+am-vector-model#1	DROP	plug-in of previous formula
+am-vector-model#2	DROP	needs inverse cosine estimate
+am-vector-model#3	KEEP	only l=0 has all components sharp
+am-measure-lx#0	DROP	choose the route
+am-measure-lx#1	KEEP	measuring L_x on an L_z eigenstate
+am-measure-lx#2	DROP	near-duplicate of L_x=0 probability
+am-measure-lx#3	DROP	answer given by stem hint
+am-measure-lx#4	DROP	near-duplicate of y/r L_z probability
+am-exam-rotor#0	DROP	choose rewriting step
+am-exam-rotor#1	DROP	ratio of weights given in stem
+am-exam-rotor#2	DROP	ratio of weights given in stem
+am-exam-rotor#3	DROP	arithmetic on given weights
+am-exam-rotor#4	DROP	near-duplicate of degenerate projection question
+am-exam-rotor#5	DROP	depends on previous stage
+am-exam-rotor#6	KEEP	beat period set by level energy difference
+sp-allowed-j#0	DROP	near-duplicate of allowed j question
+sp-allowed-j#1	DROP	near-duplicate of allowed j question
+sp-allowed-j#2	KEEP	dimension of coupled equals product basis
+sp-allowed-j#3	DROP	near-duplicate of allowed j question
+sp-allowed-j#4	DROP	duplicate of qz1-q14-allowed-j#0
+sp-ls-trick#0	KEEP	L.S diagonal in coupled basis
+sp-ls-trick#1	DROP	near-duplicate of general L.S formula
+sp-ls-trick#2	KEEP	L.S eigenvalue via J^2 - L^2 - S^2
+sp-ls-trick#3	DROP	near-duplicate of general L.S formula
+sp-ls-trick#4	KEEP	spin-orbit centre of gravity unchanged
+sp-ls-trick#5	DROP	near-duplicate of hyperfine I.S question
+sp-exchange#0	DROP	duplicate of qz1-q15-exchange-symmetry#0
+sp-exchange#1	KEEP	Pauli: antisymmetric space requires spin triplet
+sp-exchange#2	DROP	duplicate of qz1-q15-exchange-symmetry#1
+sp-exchange#3	KEEP	I.S eigenvalues for hyperfine levels
+sp-exchange#4	DROP	numerical wavelength calculation
+sp-triplet-order#0	DROP	choose first construction step
+sp-triplet-order#1	DROP	plugging into ladder formula
+sp-triplet-order#2	DROP	trivial normalisation step
+sp-triplet-order#3	DROP	contradictory options give answer away
+sp-triplet-order#4	DROP	ladder algebra step
+sp-spot-s2#0	DROP	find wrong line in calculation
+sp-spot-s2#1	DROP	depends on corrected earlier result
+sp-spot-s2#2	DROP	near-duplicate of singlet-triplet expansion question
+sp-spot-s2#3	DROP	long stem; near-duplicate of expansion question
+sp-coupled-d-lab#0	DROP	app exercise, trivial m bookkeeping
+sp-coupled-d-lab#1	DROP	CG coefficient calculation in app
+sp-coupled-d-lab#2	DROP	CG calculation and sign convention
+sp-coupled-d-lab#3	DROP	depends on previous CG result
+sp-coupled-d-lab#4	DROP	CG arithmetic depends on earlier stage
+sp-exam-swap#0	DROP	duplicate of coupled-basis question
+sp-exam-swap#1	DROP	duplicate of hyperfine singlet eigenvalue
+sp-exam-swap#2	KEEP	product state splits into singlet and triplet
+sp-exam-swap#3	KEEP	oscillation frequency from singlet-triplet splitting
+sp-exam-swap#4	DROP	numerical time estimate
+sp-exam-swap#5	KEEP	uniform field leaves M=0 dynamics unchanged
+sp-exam-swap#6	DROP	stem relative phase gives answer away
+tl-rabi-formula#0	DROP	Route selection for solving dynamics.
+tl-rabi-formula#1	DROP	duplicate of qz1-q7-rabi-formula#0
+tl-rabi-formula#2	DROP	duplicate of qz1-q8-large-detuning#0
+tl-rabi-formula#3	DROP	Plugging numbers into the formula.
+tl-rabi-formula#4	DROP	Numerical estimate with units.
+tl-eigen-limits#0	DROP	Algebra step: choosing expansion.
+tl-eigen-limits#1	DROP	duplicate of pe-exam-light-shift#4
+tl-eigen-limits#2	DROP	Algebra expansion, mirrors the far-detuned case.
+tl-eigen-limits#3	DROP	duplicate of fig-avoided-crossing#0
+tl-lz-estimate#0	KEEP	Landau-Zener parameter Omega^2 over sweep rate
+tl-lz-estimate#1	DROP	Numerical plug-in.
+tl-lz-estimate#2	DROP	Numerical evaluation of exponential.
+tl-lz-estimate#3	KEEP	What makes a sweep more adiabatic
+tl-adiabatic-route#0	DROP	Which-sequence question.
+tl-adiabatic-route#1	KEEP	Adiabaticity hardest at minimum gap
+tl-adiabatic-route#2	DROP	duplicate of tl-lz-estimate#0
+tl-adiabatic-route#3	DROP	Numerical exponential evaluation.
+tl-hadamard#0	KEEP	Hadamard as pi rotation about diagonal axis
+tl-hadamard#1	DROP	Trivial axis step, overlaps other questions.
+tl-hadamard#2	DROP	Numerical estimate with units.
+tl-cz-debug#0	DROP	Which-line-is-wrong question.
+tl-cz-debug#1	KEEP	Rydberg blockade shifts doubly excited state
+tl-cz-debug#2	DROP	Gate-algebra detail, peripheral.
+tl-ramsey-lab#0	KEEP	Free precession at detuning between pulses
+tl-ramsey-lab#1	DROP	Numerical estimate with units.
+tl-ramsey-lab#2	DROP	Marked answer's pulse-area claim is doubtful.
+tl-axis-from-h#0	KEEP	Rotation axis from Omega and Delta
+tl-axis-from-h#1	DROP	Arithmetic step, repeats axis question.
+tl-axis-from-h#2	DROP	Plug-in, repeats Rabi amplitude.
+tl-axis-from-h#3	KEEP	Far detuning: poles frozen, equator precesses
+tl-trajectory-order#0	DROP	Which-sequence question.
+tl-trajectory-order#1	KEEP	Half rotation about tilted axis
+tl-trajectory-order#2	DROP	Repeats generalised Rabi frequency timing.
+tl-hadamard-pulse-time#0	DROP	Near-duplicate of Hadamard axis question.
+tl-hadamard-pulse-time#1	DROP	Exercise step, timing formula.
+tl-hadamard-pulse-time#2	DROP	Numerical estimate with units.
+tl-hadamard-pulse-time#3	DROP	Which-line-is-wrong question.
+tl-t-gate-far-detuned#0	DROP	Near-duplicate of far-detuned limit question.
+tl-t-gate-far-detuned#1	DROP	Numerical estimate with units.
+tl-t-gate-far-detuned#2	DROP	Numerical estimate.
+tl-exam-spin-arp#0	DROP	Algebra mapping step.
+tl-exam-spin-arp#1	DROP	Numerical estimate with units.
+tl-exam-spin-arp#2	DROP	Numerical plug-in.
+tl-exam-spin-arp#3	DROP	duplicate of fig-avoided-crossing#2
+tl-exam-spin-arp#4	KEEP	Adiabatic versus diabatic paths at crossing
+hy-quantum-numbers#0	KEEP	n from radial nodes and l
+hy-quantum-numbers#1	DROP	Numerical energy with units.
+hy-quantum-numbers#2	DROP	duplicate of qz1-q17-hydrogen-energy#1
+hy-quantum-numbers#3	KEEP	Nodal surfaces and parity of orbitals
+hy-atomic-units#0	DROP	Trivia on constants.
+hy-atomic-units#1	KEEP	Hydrogen-like energy -Z^2/2n^2
+hy-atomic-units#2	DROP	Numerical plug-in.
+hy-atomic-units#3	DROP	Constant trivia, order of magnitude.
+hy-atomic-units#4	DROP	Constant trivia.
+hy-atomic-units#5	KEEP	Relativistic corrections are order alpha^2 E_h
+hy-radial-order#0	DROP	Which-sequence question.
+hy-radial-order#1	DROP	Written integral calculation.
+hy-radial-order#2	DROP	Calculation exercise step.
+hy-radial-order#3	KEEP	<1/r> = Z/n^2, not 1/<r>
+hy-spot-rmax#0	DROP	Which-line-is-wrong question.
+hy-spot-rmax#1	KEEP	Most probable radius n^2 a0
+hy-spot-rmax#2	DROP	Near-duplicate of 2p most probable radius.
+hy-spot-rmax#3	KEEP	Mean exceeds mode: long tail
+hy-density-nucleus#0	DROP	duplicate of qz1-q4-density-at-nucleus#0
+hy-density-nucleus#1	DROP	duplicate of qz1-q4-density-at-nucleus#2
+hy-density-nucleus#2	DROP	Formula value calculation.
+hy-density-nucleus#3	DROP	Numerical estimate with units.
+hy-mass-velocity-1s#0	DROP	Choose-the-route question.
+hy-mass-velocity-1s#1	DROP	Integral calculation step.
+hy-mass-velocity-1s#2	DROP	Integral calculation step.
+hy-mass-velocity-1s#3	DROP	Algebra calculation.
+hy-mass-velocity-1s#4	DROP	Unit conversion estimate.
+hy-mass-velocity-1s#5	KEEP	Mass-velocity shift negative, scales Z^4
+hy-exam-3d-fine#0	KEEP	Only spin-orbit splits a given l level
+hy-exam-3d-fine#1	DROP	duplicate of qz1-q14-allowed-j#0
+hy-exam-3d-fine#2	DROP	Plugging into given formula.
+hy-exam-3d-fine#3	DROP	duplicate of sp-ls-trick#2
+hy-exam-3d-fine#4	DROP	Numerical estimate with units.
+hy-exam-3d-fine#5	DROP	duplicate of sp-ls-trick#4
+hy-exam-3d-fine#6	DROP	duplicate of fs-term-scheme-n3#4
+pt-first-order-stiffness#0	DROP	Choose-the-route question.
+pt-first-order-stiffness#1	DROP	Exercise calculation step.
+pt-first-order-stiffness#2	DROP	Numerical estimate with units.
+pt-first-order-stiffness#3	KEEP	Ground state second-order shift is negative
+pt-level-repulsion#0	DROP	duplicate of qz1-q16-pt-vanishing-first-order#0
+pt-level-repulsion#1	DROP	Numerical estimate.
+pt-level-repulsion#2	DROP	Numerical comparison.
+pt-level-repulsion#3	DROP	Which-line-is-wrong question.
+pt-level-repulsion#4	KEEP	Coupled levels repel symmetrically
+pt-parity-selection#0	KEEP	x^3: zero first order, nonzero state correction
+pt-parity-selection#1	DROP	Near-duplicate of oscillator selection rule.
+pt-parity-selection#2	KEEP	Stark couples 1s to all np, m=0
+pt-parity-selection#3	KEEP	Only odd z mixes different l
+pt-degenerate-good-basis#0	DROP	Which-sequence question.
+pt-degenerate-good-basis#1	DROP	duplicate of pe-stark-yesno#1
+pt-degenerate-good-basis#2	DROP	Numerical estimate with units.
+pt-degenerate-good-basis#3	DROP	Which-line-is-wrong question.
+pt-variational-gaussian#0	DROP	Algebra setup step.
+pt-variational-gaussian#1	DROP	Algebra minimisation.
+pt-variational-gaussian#2	DROP	Numerical estimate.
+pt-variational-gaussian#3	DROP	Option E is also true: ambiguous.
+pt-sudden-beta-decay#0	KEEP	Sudden versus adiabatic by time scale
+pt-sudden-beta-decay#1	DROP	Overlap integral calculation.
+pt-sudden-beta-decay#2	DROP	Numerical plug-in.
+pt-sudden-beta-decay#3	KEEP	Sudden change populates only s states
+pt-exam-charged-oscillator#0	DROP	Near-duplicate parity selection question.
+pt-exam-charged-oscillator#1	DROP	Perturbation sum calculation.
+pt-exam-charged-oscillator#2	DROP	Numerical estimate with units.
+pt-exam-charged-oscillator#3	DROP	Numerical estimate with units.
+pt-exam-charged-oscillator#4	KEEP	Linear perturbation: second order is exact
+pt-exam-charged-oscillator#5	KEEP	Field shifts oscillator, quadratic Stark, dipole
+ex-standing-wave-lithium#0	DROP	duplicate of mw-standing-wave-force#0
+ex-standing-wave-lithium#1	DROP	Numerical estimate with units.
+ex-standing-wave-lithium#2	DROP	Numerical estimate with units.
+ex-standing-wave-lithium#3	DROP	Numerical plug-in.
+ex-standing-wave-lithium#4	DROP	Long, exercise-specific statement check.
+ex-standing-wave-lithium#5	DROP	Needs Bessel function values to discriminate.
+ex-standing-wave-lithium#6	DROP	duplicate of fig-diffraction-beams#2
+ex-stern-gerlach-na#0	DROP	Plan-the-route question.
+ex-stern-gerlach-na#1	KEEP	Oscillator kinetic energy is hbar omega/4
+ex-stern-gerlach-na#2	DROP	Numerical estimate with units.
+ex-stern-gerlach-na#3	DROP	duplicate of ho-sg-kick#1
+ex-stern-gerlach-na#4	DROP	Numerical estimate with units.
+ex-stern-gerlach-na#5	DROP	Numerical multiplication.
+ex-stern-gerlach-na#6	KEEP	Gradient separates clouds, widths unchanged
+ex-fs-zeeman-ion#0	KEEP	Weak field: coupled basis with g_J
+ex-fs-zeeman-ion#1	DROP	duplicate of qz2-fs-scaling#0
+ex-fs-zeeman-ion#2	DROP	duplicate of qz2-zeeman-g#0
+ex-fs-zeeman-ion#3	DROP	Numerical estimate with units.
+ex-fs-zeeman-ion#4	DROP	Numerical estimate with units.
+ex-fs-zeeman-ion#5	DROP	Contradictory options C and E give it away.
+ex-fs-zeeman-ion#6	KEEP	Zeeman to Paschen-Back level diagram
+fs-atomic-units#0	DROP	unit-convention trivia
+fs-atomic-units#1	KEEP	2s radial function: node and decay
+fs-atomic-units#2	DROP	numerical estimate with units
+fs-atomic-units#3	DROP	unit conversion
+fs-radial-r3#0	DROP	choose-the-route exercise step
+fs-radial-r3#1	DROP	written integral calculation
+fs-radial-r3#2	DROP	exercise formula, checked by arithmetic
+fs-radial-r3#3	KEEP	s states: r^-3 diverges, L.S vanishes
+fs-mass-velocity#0	DROP	choose-the-route exercise step
+fs-mass-velocity#1	DROP	long formula from algebra step
+fs-mass-velocity#2	DROP	numerical estimate
+fs-mass-velocity#3	KEEP	mass-velocity negative, largest for s
+fs-darwin#0	DROP	find the wrong line
+fs-darwin#1	DROP	plug-in algebra, factor hunting
+fs-darwin#2	DROP	numerical estimate
+fs-darwin#3	KEEP	Darwin term only for s states
+fs-spin-orbit-3d#0	DROP	duplicate of sp-ls-trick#0
+fs-spin-orbit-3d#1	KEEP	<L.S> in coupled basis
+fs-spin-orbit-3d#2	DROP	numerical estimate
+fs-spin-orbit-3d#3	DROP	numerical estimate
+fs-spin-orbit-3d#4	DROP	duplicate of sp-ls-trick#4
+fs-term-scheme-n3#0	DROP	find the wrong line
+fs-term-scheme-n3#1	KEEP	fine-structure E_nj depends only n, j
+fs-term-scheme-n3#2	DROP	duplicate of fs-term-scheme-n3#4
+fs-term-scheme-n3#3	DROP	numerical estimate
+fs-term-scheme-n3#4	KEEP	n=3 fine-structure sketch
+fs-dirac-small-component#0	DROP	numerical estimate
+fs-dirac-small-component#1	DROP	numerical estimate
+fs-dirac-small-component#2	KEEP	Z alpha scaling; perturbation theory fails
+fs-dirac-small-component#3	DROP	Taylor algebra step
+fs-dirac-small-component#4	KEEP	Klein-Gordon problems
+fs-dirac-g2-size#0	DROP	which-sequence question
+fs-dirac-g2-size#1	DROP	numerical estimate
+fs-dirac-g2-size#2	DROP	unit conversion estimate
+fs-dirac-g2-size#3	DROP	duplicate of fig-fs-three-steps#2
+fs-si-route#0	DROP	constant identities, algebra step
+fs-si-route#1	DROP	plug-in algebra, duplicates Darwin formula
+fs-si-route#2	DROP	numerical estimate
+fs-si-route#3	DROP	find the wrong line
+kl-klein-regimes#0	KEEP	Klein regime: propagating positron-like wave
+kl-klein-regimes#1	DROP	numerical calculation
+kl-klein-regimes#2	DROP	numerical calculation
+kl-klein-regimes#3	DROP	duplicate of kl-klein-argument#1
+kl-klein-rt#0	DROP	algebra step
+kl-klein-rt#1	DROP	numerical calculation
+kl-klein-rt#2	DROP	numerical calculation
+kl-klein-rt#3	DROP	numerical calculation
+kl-klein-rt#4	DROP	find the wrong line
+kl-klein-rt#5	KEEP	R>1 means pair creation
+kl-klein-argument#0	DROP	which-sequence question
+kl-klein-argument#1	KEEP	evanescent regime window
+kl-exam-klein-numbers#0	DROP	numerical calculation
+kl-exam-klein-numbers#1	DROP	duplicate regime comparison with numbers
+kl-exam-klein-numbers#2	DROP	numerical calculation
+kl-exam-klein-numbers#3	DROP	numerical calculation
+kl-exam-klein-numbers#4	DROP	numerical calculation
+kl-exam-klein-numbers#5	DROP	duplicate of kl-klein-rt#5; loosely worded
+hfs-interval-rule#0	KEEP	number of hyperfine F levels
+hfs-interval-rule#1	KEEP	I.J first-order hyperfine energy
+hfs-interval-rule#2	DROP	duplicate of qz2-hfs-interval#0
+hfs-interval-rule#3	DROP	multi-interval sum, near-duplicate
+hfs-interval-rule#4	DROP	find the wrong line
+hfs-contact-transfer#0	DROP	which-sequence question
+hfs-contact-transfer#1	KEEP	|psi(0)|^2 scales Z^3/n^3
+hfs-contact-transfer#2	DROP	numerical estimate
+hfs-contact-transfer#3	KEEP	negative g_I inverts hyperfine order
+hfs-contact-transfer#4	DROP	numerical estimate
+hfs-hydrogen-scaling#0	KEEP	hyperfine diagonal in F, m_F
+hfs-hydrogen-scaling#1	DROP	which-sequence question
+hfs-hydrogen-scaling#2	DROP	find the wrong line
+hfs-hydrogen-scaling#3	DROP	exercise-level formula normalised to 1s
+hfs-hydrogen-scaling#4	DROP	numerical estimate
+hfs-quadrupole-ab#0	KEEP	quadrupole needs I>=1 and j>=1
+hfs-quadrupole-ab#1	DROP	choose-the-route exercise step
+hfs-quadrupole-ab#2	DROP	numerical extraction from data
+hfs-quadrupole-ab#3	DROP	numerical extraction from data
+hfs-quadrupole-ab#4	DROP	numerical extraction from data
+hfs-quadrupole-ab#5	KEEP	quadrupole breaks interval rule
+pv-21cm-estimate#0	DROP	numerical estimate
+pv-21cm-estimate#1	DROP	unit conversion
+pv-21cm-estimate#2	DROP	numerical estimate
+pv-21cm-estimate#3	DROP	ambiguous: 87Rb 5P3/2 quadrupole breaks 1:2:3
+pv-lande-gf#0	KEEP	Lande g_F projection formula
+pv-lande-gf#1	DROP	numerical estimate with units
+pv-lande-gf#2	DROP	plugging numbers into formula
+pv-lande-gf#3	KEEP	lower hyperfine level has negative g_F
+pv-zeeman-regimes#0	DROP	choose-the-route step
+pv-zeeman-regimes#1	DROP	numerical estimate
+pv-zeeman-regimes#2	KEEP	weak vs strong field quantum numbers
+pv-zeeman-regimes#3	KEEP	clock states: only quadratic Zeeman shift
+zm-esr-field#0	KEEP	l=0 Zeeman splitting with g=2
+zm-esr-field#1	DROP	numerical estimate
+zm-esr-field#2	DROP	numerical estimate
+zm-esr-field#3	KEEP	s-state spin splitting independent of n
+zm-why-so-identities#0	KEEP	scalar terms shift manifold uniformly
+zm-why-so-identities#1	DROP	which-sequence question
+zm-why-so-identities#2	DROP	algebra identity step
+zm-why-so-identities#3	DROP	find the wrong line
+zm-paschen-back-3d#0	KEEP	Paschen-Back: uncoupled basis
+zm-paschen-back-3d#1	DROP	numerical estimate
+zm-paschen-back-3d#2	KEEP	degeneracies of m_l+2m_s
+zm-paschen-back-3d#3	KEEP	Paschen-Back spin-orbit shift m_l m_s
+zm-paschen-back-3d#4	DROP	numerical estimate
+zm-paschen-back-3d#5	DROP	find the wrong line
+zm-paschen-back-3d#6	DROP	numerical estimate
+zm-lande-sodium#0	DROP	which-sequence question
+zm-lande-sodium#1	KEEP	Lande g_j formula
+zm-lande-sodium#2	DROP	numerical estimate
+zm-lande-sodium#3	DROP	duplicate of fig-zeeman-line-patterns#2
+zm-lande-sodium#4	KEEP	g_j neglects mixing between j
+zm-exam-hydrogen-3p#0	DROP	duplicate of zm-why-so-identities#0
+zm-exam-hydrogen-3p#1	DROP	numerical estimate
+zm-exam-hydrogen-3p#2	DROP	numerical estimate
+zm-exam-hydrogen-3p#3	DROP	plug-in, duplicates g_j formula
+zm-exam-hydrogen-3p#4	DROP	numerical estimate
+zm-exam-hydrogen-3p#5	DROP	numerical estimate
+zm-exam-hydrogen-3p#6	DROP	written projection calculation
+zm-exam-hydrogen-3p#7	KEEP	3p levels from weak to strong field
+zm-axis-eigenvalues#0	DROP	route step, duplicates #3
+zm-axis-eigenvalues#1	DROP	algebra step
+zm-axis-eigenvalues#2	KEEP	spin projection probability cos^2(theta/2)
+zm-axis-eigenvalues#3	KEEP	quantisation axis leaves energies unchanged
+zm-mhz-per-gauss#0	DROP	find the wrong line
+zm-mhz-per-gauss#1	DROP	numerical estimate
+zm-mhz-per-gauss#2	DROP	numerical estimate
+zm-mhz-per-gauss#3	DROP	duplicate of zm-axis-eigenvalues#3
+zm-tilted-precession#0	DROP	numerical estimate
+zm-tilted-precession#1	KEEP	precession probability in tilted field
+zm-tilted-precession#2	DROP	follow-on arithmetic, duplicates #1
+zm-tilted-precession#3	DROP	follow-on arithmetic, duplicates #1
+zm-exam-tilted-field#0	DROP	choose-the-route step
+zm-exam-tilted-field#1	DROP	numerical calculation
+zm-exam-tilted-field#2	DROP	numerical calculation
+zm-exam-tilted-field#3	DROP	numerical calculation
+zm-exam-tilted-field#4	DROP	duplicate of zm-axis-eigenvalues#3
+zm-exam-tilted-field#5	DROP	duplicate of zm-axis-eigenvalues#2
+pv-stark-sign#0	DROP	Find wrong line in multi-line argument
+pv-stark-sign#1	DROP	Numerical estimate with units
+pv-stark-sign#2	KEEP	quadratic Stark shift scales as field squared
+pv-dipole-trap#0	DROP	duplicate of fig-lattice-red-blue#0
+pv-dipole-trap#1	DROP	Numerical estimate with units
+pv-dipole-trap#2	DROP	Numerical estimate with units
+pv-dipole-trap#3	DROP	duplicate of fig-lightshift-vs-detuning#2
+st-route-n3#0	DROP	route choice, answer given away
+st-route-n3#1	DROP	Ordering or route-planning step
+st-route-n3#2	KEEP	Delta m=0 block sizes for n=3
+st-n3-blocks#0	KEEP	parity and Delta m=0 selection rules
+st-n3-blocks#1	DROP	Numerical estimate with units
+st-n3-blocks#2	DROP	Written calculation of matrix elements or eigenvalues
+st-n3-blocks#3	DROP	Counting requires diagonalising all blocks first
+st-rydberg-scaling#0	DROP	Stem states the answer formula
+st-rydberg-scaling#1	DROP	Numerical estimate with units
+st-rydberg-scaling#2	DROP	Numerical estimate with units
+st-rydberg-scaling#3	KEEP	linear Stark fans cross at n^-5
+st-field-for-shift#0	DROP	Numerical estimate with units
+st-field-for-shift#1	DROP	Numerical estimate with units
+st-spot-delta-m#0	DROP	Find wrong line in multi-line argument
+st-spot-delta-m#1	DROP	Near-duplicate of a better kept question
+st-spot-delta-m#2	DROP	duplicate of fig-stark-n2-fan#0
+st-lorentz-sodium#0	DROP	Numerical estimate with units
+st-lorentz-sodium#1	DROP	Near-duplicate of a better kept question
+st-lorentz-sodium#2	DROP	duplicate of fig-polarisability#2
+st-exam-hydrogen-n3#0	DROP	Near-duplicate of a better kept question
+st-exam-hydrogen-n3#1	DROP	Near-duplicate of a better kept question
+st-exam-hydrogen-n3#2	DROP	Written calculation of matrix elements or eigenvalues
+st-exam-hydrogen-n3#3	DROP	Written calculation of matrix elements or eigenvalues
+st-exam-hydrogen-n3#4	DROP	Numerical estimate with units
+st-exam-hydrogen-n3#5	DROP	Needs results of earlier stages
+st-exam-hydrogen-n3#6	DROP	Numerical estimate with units
+st-exam-hydrogen-n3#7	KEEP	1s quadratic, degenerate shells fan linearly
+lm-limits-route#0	DROP	Near-duplicate of a better kept question
+lm-limits-route#1	DROP	Answer nearly given; only remaining term
+lm-limits-route#2	DROP	duplicate of lm-exam-sodium-oscillator#7
+lm-limits-route#3	DROP	Ordering or route-planning step
+lm-ratio-detuning#0	DROP	Plugging numbers or numerical estimate
+lm-ratio-detuning#1	DROP	Exercise-specific comparison with tabulated limit
+lm-ratio-detuning#2	DROP	Plugging numbers or numerical estimate
+lm-ratio-detuning#3	DROP	Niche mirror-frequency property of this exercise
+lm-phase-halfwidth#0	DROP	Algebraic formula step, not a central idea
+lm-phase-halfwidth#1	DROP	Near-duplicate of a better kept question
+lm-phase-halfwidth#2	KEEP	lag 135 degrees at upper half-width
+lm-phase-halfwidth#3	DROP	Long statements; lead/lag by pi makes it ambiguous
+lm-refractive-index#0	KEEP	Re alpha dispersion, Im alpha absorption
+lm-refractive-index#1	DROP	Numerical estimate with units
+lm-refractive-index#2	DROP	Numerical estimate with units
+lm-refractive-index#3	KEEP	normal dispersion below resonance
+lm-spot-fast-driving#0	DROP	Find wrong line in multi-line argument
+lm-spot-fast-driving#1	DROP	Plugging numbers or numerical estimate
+lm-spot-fast-driving#2	DROP	Procedural recipe, answer evident from wording
+lm-exam-sodium-oscillator#0	DROP	Ordering or route-planning step
+lm-exam-sodium-oscillator#1	DROP	Plugging numbers or numerical estimate
+lm-exam-sodium-oscillator#2	DROP	Numerical estimate with units
+lm-exam-sodium-oscillator#3	DROP	Numerical estimate with units
+lm-exam-sodium-oscillator#4	KEEP	absorption FWHM equals damping rate
+lm-exam-sodium-oscillator#5	DROP	Near-duplicate of a better kept question
+lm-exam-sodium-oscillator#6	DROP	duplicate of fig-polarisability#0
+lm-exam-sodium-oscillator#7	KEEP	phase lag 0, pi/2, pi sketches
+jc-dispersive-route#0	KEEP	dressed states evolve by pure phases
+jc-dispersive-route#1	KEEP	|1,m> pairs with |2,m-1>
+jc-dispersive-route#2	DROP	Ordering or route-planning step
+jc-dispersive-route#3	KEEP	delta much larger than g sqrt(m+1)
+jc-phase-per-photon#0	DROP	Numerical estimate with units
+jc-phase-per-photon#1	DROP	Plugging numbers or numerical estimate
+jc-phase-per-photon#2	KEEP	relative phase carries (2m+1) g^2 tau/delta
+jc-phase-per-photon#3	DROP	Weak distractors; sign flip is obvious
+jc-pi-detuning#0	DROP	Algebraic formula step, not a central idea
+jc-pi-detuning#1	DROP	Numerical estimate with units
+jc-pi-detuning#2	DROP	Needs results of earlier stages
+jc-pi-detuning#3	KEEP	phase per photon scales as g^2 tau/delta
+jc-spot-manifold#0	DROP	Find wrong line in multi-line argument
+jc-spot-manifold#1	DROP	Near-duplicate of a better kept question
+jc-spot-manifold#2	DROP	Depends on student calculation; exercise-specific error size
+jc-exam-photon-counting#0	DROP	Ordering or route-planning step
+jc-exam-photon-counting#1	DROP	Plugging numbers or numerical estimate
+jc-exam-photon-counting#2	DROP	Plugging numbers or numerical estimate
+jc-exam-photon-counting#3	DROP	Needs results of earlier stages
+jc-exam-photon-counting#4	KEEP	dispersive QND: photon number conserved
+jc-exam-photon-counting#5	DROP	Plugging numbers or numerical estimate
+lr-route-lines#0	DROP	Ordering or route-planning step
+lr-route-lines#1	DROP	Ordering or route-planning step
+lr-route-lines#2	KEEP	E1 forbids Delta m_J=2
+lr-route-lines#3	DROP	Numerical estimate with units
+lr-transit-time#0	DROP	Numerical estimate with units
+lr-transit-time#1	DROP	Numerical estimate with units
+lr-transit-time#2	DROP	Plugging numbers or numerical estimate
+lr-transit-time#3	DROP	Numerical estimate with units
+lr-transit-time#4	DROP	Niche experimental design detail
+lr-metastable-energy#0	DROP	Trivial comparison of given numbers
+lr-metastable-energy#1	DROP	Plugging numbers or numerical estimate
+lr-metastable-energy#2	DROP	Plugging numbers or numerical estimate
+lr-metastable-energy#3	KEEP	metastable detection needs E* above work function
+lr-zeeman-slope#0	DROP	Algebraic formula step, not a central idea
+lr-zeeman-slope#1	DROP	Numerical estimate with units
+lr-zeeman-slope#2	DROP	Numerical estimate with units
+lr-zeeman-slope#3	DROP	Numerical estimate with units
+lr-zeeman-slope#4	KEEP	stretched state cannot mix, stays linear
+lr-lamb-extrapolation#0	DROP	Algebraic formula step, not a central idea
+lr-lamb-extrapolation#1	DROP	Numerical estimate with units
+lr-lamb-extrapolation#2	DROP	Plugging numbers or numerical estimate
+lr-lamb-extrapolation#3	DROP	Plugging numbers or numerical estimate
+lr-lamb-extrapolation#4	DROP	duplicate of fig-stark-lamb-crossover#0
+lr-spot-selection#0	DROP	Find wrong line in multi-line argument
+lr-spot-selection#1	DROP	Stem lists the targets, giving the count
+lr-spot-selection#2	DROP	Near-duplicate of a better kept question
+lr-exam-ion#0	DROP	Numerical estimate with units
+lr-exam-ion#1	DROP	Numerical estimate with units
+lr-exam-ion#2	KEEP	Gamma scales as omega^3 d^2 = Z^4
+lr-exam-ion#3	DROP	Plugging numbers or numerical estimate
+lr-exam-ion#4	DROP	Plugging numbers or numerical estimate
+lr-exam-ion#5	DROP	Numerical estimate with units
+lr-exam-ion#6	DROP	Long correct option gives the answer away
+ld-gamma-scaling#0	KEEP	spontaneous rate goes as omega^3 d^2
+ld-gamma-scaling#1	DROP	Near-duplicate of a better kept question
+ld-gamma-scaling#2	DROP	Numerical estimate with units
+ld-gamma-scaling#3	KEEP	lifetime scales as wavelength cubed
+ld-cg-branching#0	DROP	Trivial m+1 step, weak distractors
+ld-cg-branching#1	DROP	Near-duplicate of a better kept question
+ld-cg-branching#2	KEEP	decay branching from CG squares
+ld-cg-branching#3	KEEP	line strength sum rule D2:D1 = 2
+ld-cg-branching#4	KEEP	stretched D1 sublevel is dark to sigma+
+ld-closed-leak#0	DROP	Ordering or route-planning step
+ld-closed-leak#1	DROP	Plugging numbers or numerical estimate
+ld-closed-leak#2	DROP	Plugging numbers or numerical estimate
+ld-closed-leak#3	DROP	Correct option shows the calculation, giving it away
+ld-bethe-estimate#0	DROP	Numerical estimate with units
+ld-bethe-estimate#1	DROP	Numerical estimate with units
+ld-bethe-estimate#2	DROP	Numerical estimate with units
+ld-bethe-estimate#3	KEEP	Lamb shift is a contact term
+dip-dressed-route#0	KEEP	adiabatic dressed energy is the dipole potential
+dip-dressed-route#1	DROP	Sequence-of-steps question
+dip-dressed-route#2	KEEP	which dressed branch connects to g for blue
+dip-lightshift-numbers#0	DROP	Algebra step: rewriting the shift formula
+dip-lightshift-numbers#1	DROP	Plugging numbers with units
+dip-lightshift-numbers#2	DROP	Plugging numbers with units
+dip-lightshift-numbers#3	DROP	Numerical estimate of a correction
+dip-force-gaussian#0	DROP	Derivative algebra
+dip-force-gaussian#1	DROP	Numerical estimate
+dip-force-gaussian#2	DROP	Requires written differentiation; exercise detail
+dip-force-gaussian#3	DROP	duplicate of fig-lattice-red-blue#0
+dip-spot-force#0	DROP	Find the wrong line
+dip-spot-force#1	DROP	Derivative algebra
+dip-spot-force#2	DROP	Depends on the student derivation
+dip-exam-blue-lattice#0	DROP	Near-duplicate of dip-dressed-route#2
+dip-exam-blue-lattice#1	DROP	Substitution into a formula
+dip-exam-blue-lattice#2	DROP	Derivative algebra
+dip-exam-blue-lattice#3	DROP	duplicate of fig-lattice-red-blue#0
+dip-exam-blue-lattice#4	DROP	Numerical estimate
+dip-exam-blue-lattice#5	DROP	Numerical estimate
+dip-exam-blue-lattice#6	DROP	duplicate of fig-lattice-red-blue#2
+lc-friction-cs#0	KEEP	red detuning: Doppler shift favours opposing beam
+lc-friction-cs#1	DROP	Prefactor-level formula from a derivation
+lc-friction-cs#2	DROP	Numerical estimate
+lc-friction-cs#3	KEEP	Doppler temperature minimal at detuning -Gamma/2
+lc-doppler-limit-li#0	DROP	Plugging constants into a formula
+lc-doppler-limit-li#1	DROP	Plugging constants into a formula
+lc-doppler-limit-li#2	DROP	Square-root arithmetic on a given ratio
+lc-doppler-limit-li#3	DROP	Near-duplicate of lc-doppler-limit-li#4
+lc-doppler-limit-li#4	DROP	duplicate of pe-exam-cooling-bec#1
+lc-slower-cs#0	DROP	Sequence-of-steps question
+lc-slower-cs#1	DROP	Numerical estimate with units
+lc-slower-cs#2	DROP	Numerical estimate with units
+lc-slower-cs#3	DROP	Numerical estimate with units
+lc-slower-cs#4	DROP	Ambiguous: option B is also a true reason
+lc-slower-cs#5	KEEP	Zeeman slower catches slower atoms further along
+lc-odt-frequencies#0	DROP	Algebra from given potential
+lc-odt-frequencies#1	DROP	Numerical estimate
+lc-odt-frequencies#2	DROP	Algebra from given potential
+lc-odt-frequencies#3	DROP	Numerical estimate
+lc-odt-frequencies#4	KEEP	trap frequency scales as waist^-2 at fixed power
+lc-mot-spring-na#0	KEEP	Zeeman shift plus polarisation gives restoring force
+lc-mot-spring-na#1	DROP	Plugging numbers into a formula
+lc-mot-spring-na#2	DROP	Exercise-specific damping-ratio scaling
+lc-mot-spring-na#3	DROP	Numerical estimate
+lc-mot-spring-na#4	DROP	Generic oscillator fact; stem nearly gives answer
+lc-mot-spring-na#5	DROP	Unit and time-scale arithmetic
+lc-exam-psd-path#0	DROP	Numerical estimate
+lc-exam-psd-path#1	DROP	Numerical estimate
+lc-exam-psd-path#2	DROP	Numerical estimate
+lc-exam-psd-path#3	KEEP	harmonic trap phase-space density scales as N/T^3
+lc-exam-psd-path#4	DROP	Numerical calculation
+lc-exam-psd-path#5	KEEP	evaporation removes hot atoms, then rethermalisation
+lc-exam-psd-path#6	KEEP	limits of phase-space density in laser cooling
+me-why-concepts#0	DROP	duplicate of qz3-q9-alkali-l-degeneracy#0
+me-why-concepts#1	DROP	duplicate of qz3-q10-quantum-defect#0
+me-why-concepts#2	KEEP	screening versus core penetration
+me-why-concepts#3	DROP	duplicate of qz3-q13-hartree-fock#0
+me-why-concepts#4	KEEP	exchange acts only between parallel spins
+me-why-concepts#5	DROP	duplicate of qz3-q13-hartree-fock#2
+me-why-concepts#6	DROP	duplicate of fig-zeff-curves#0
+me-hartree-scf-order#0	KEEP	potential depends on the unknown orbitals
+me-hartree-scf-order#1	DROP	Sequence-of-steps question
+me-hartree-scf-order#2	KEEP	Hartree total energy is not sum of eigenvalues
+me-qd-wavelength#0	DROP	Choose-the-route question
+me-qd-wavelength#1	DROP	Plugging numbers into a formula
+me-qd-wavelength#2	DROP	Plugging numbers into a formula
+me-qd-wavelength#3	DROP	Plugging numbers into a formula
+me-qd-wavelength#4	DROP	Numerical sensitivity estimate
+me-zeff-ionisation#0	DROP	Algebra rearrangement
+me-zeff-ionisation#1	DROP	Plugging numbers into a formula
+me-zeff-ionisation#2	DROP	Plugging numbers into a formula
+me-zeff-ionisation#3	DROP	Near-duplicate of me-why-concepts#6
+me-zeff-ionisation#4	DROP	Near-duplicate of me-why-concepts#1
+me-nstar-term#0	DROP	Unit conversion and number plugging
+me-nstar-term#1	DROP	Unit conversion and number plugging
+me-nstar-term#2	DROP	Unit conversion and number plugging
+me-nstar-term#3	DROP	Correct option explains itself, giving the answer away
+me-spot-wrong-defect#0	DROP	Find the wrong line
+me-spot-wrong-defect#1	DROP	Numerical calculation
+me-spot-wrong-defect#2	KEEP	quantum defect set by l through core penetration
+me-config-4s-3d#0	DROP	Basic configuration recall
+me-config-4s-3d#1	KEEP	4s below 3d by penetration, not radius
+me-config-4s-3d#2	DROP	Formula given in the question
+me-config-4s-3d#3	DROP	Correct option wording gives it away
+me-config-4s-3d#4	DROP	Exception case; long answer stands out, exchange covered
+me-exam-na-principal#0	DROP	Choose-the-route question
+me-exam-na-principal#1	DROP	Numerical calculation with units
+me-exam-na-principal#2	DROP	Numerical calculation with units
+me-exam-na-principal#3	DROP	Numerical calculation with units
+me-exam-na-principal#4	DROP	Numerical calculation with units
+me-exam-na-principal#5	KEEP	series converges to limit, spacing n*^-3
+me-exam-na-principal#6	DROP	Near-duplicate of me-why-concepts#1
+he-first-order-variational#0	DROP	Calculation step with numbers
+he-first-order-variational#1	DROP	Calculation step with numbers
+he-first-order-variational#2	DROP	Calculation step with numbers
+he-first-order-variational#3	DROP	Calculation step with numbers
+he-first-order-variational#4	KEEP	variational energy is an upper bound
+he-variational-route#0	DROP	Choose-the-trick route question
+he-variational-route#1	DROP	Sequence-of-steps question
+he-variational-route#2	DROP	Depends on the previous minimisation stage
+he-variational-drill#0	DROP	Plugging numbers into a formula
+he-variational-drill#1	DROP	Plugging numbers into a formula
+he-variational-drill#2	DROP	Plugging numbers into a formula
+he-variational-drill#3	DROP	Near-duplicate of variational bound item
+he-ionisation-energy-drill#0	DROP	Number plugging
+he-ionisation-energy-drill#1	DROP	Number plugging
+he-ionisation-energy-drill#2	DROP	Algebra step
+he-ionisation-energy-drill#3	KEEP	variational atom energy gives lower bound on IE
+he-spot-variational#0	DROP	Find the wrong line
+he-spot-variational#1	DROP	Find the wrong line
+he-spot-variational#2	DROP	Recalculation of an exercise number
+he-exam-hminus#0	DROP	Plugging numbers into a formula
+he-exam-hminus#1	DROP	Depends on the computed number
+he-exam-hminus#2	DROP	Plugging numbers into a formula
+he-exam-hminus#3	DROP	Plugging numbers into a formula
+he-exam-hminus#4	DROP	Relies on previous stage result
+he-exam-hminus#5	DROP	Weak distractors; long answer stands out
+he-exam-hminus#6	DROP	Inequality calculation
+he-singlet-triplet-exchange#0	DROP	duplicate of sp-exchange#1
+he-singlet-triplet-exchange#1	DROP	duplicate of qz3-q12-triplet-below-singlet#0
+he-singlet-triplet-exchange#2	DROP	duplicate of fig-he-levels#1
+he-singlet-triplet-exchange#3	DROP	duplicate of pe-exam-he-excited#1
+he-singlet-triplet-exchange#4	DROP	broken answer text (raw dict)
+he-yesno-statements#0	DROP	Near-duplicate of selection-rule items
+he-yesno-statements#1	DROP	duplicate of pe-symmetry-table#0
+he-yesno-statements#2	DROP	Near-duplicate of singlet symmetry item
+he-yesno-statements#3	DROP	duplicate of q3-exchange-singlet-triplet#3
+he-yesno-statements#4	KEEP	doubly excited helium lies above ionisation threshold
+he-yesno-statements#5	DROP	duplicate of pe-symmetry-table#4
+he-yesno-statements#6	DROP	Obvious false statement; duplicates Fermi-hole items
+he-jk-splitting#0	DROP	Adding given numbers
+he-jk-splitting#1	DROP	Adding given numbers
+he-jk-splitting#2	DROP	Adding given numbers
+he-jk-splitting#3	DROP	Near-duplicate of triplet and selection-rule items
+he-ls-terms#0	KEEP	nsnp gives 1P and 3P
+he-ls-terms#1	KEEP	nsnp has 12 states
+he-ls-terms#2	KEEP	equivalent p^2 gives 1S, 3P, 1D
+he-ls-terms#3	DROP	Correct option wording gives it away
+he-ls-terms#4	DROP	Near-duplicate of he-coupling-concepts#5
+he-ls-terms#5	KEEP	ground level of p^2 is 3P0
+he-ls-terms#6	KEEP	ground level of p^4 is 3P2
+he-coupling-concepts#0	KEEP	LS valid if spin-orbit much weaker
+he-coupling-concepts#1	KEEP	spin-orbit grows with Z, favouring jj
+he-coupling-concepts#2	KEEP	J and parity good in any coupling
+he-coupling-concepts#3	KEEP	Lande interval rule ratio
+he-coupling-concepts#4	KEEP	spin-orbit mixing allows intercombination lines
+he-coupling-concepts#5	DROP	duplicate of qz3-q12-triplet-below-singlet#0
+he-coupling-concepts#6	KEEP	number of J=1 levels in sp
+mol-yesno-block#0	DROP	duplicate of mol-isotope-dcl#0
+mol-yesno-block#1	DROP	Duplicate of isotope scaling in mol-isotope-dcl#0
+mol-yesno-block#2	DROP	Duplicate of BO isotope independence
+mol-yesno-block#3	DROP	Duplicate of O2 dipole question
+mol-yesno-block#4	KEEP	No permanent dipole: no rotational spectrum
+mol-yesno-block#5	KEEP	P branch cannot have P0
+mol-yesno-block#6	KEEP	D0 isotope shift from zero-point energy
+mol-bo-order#0	KEEP	Mass ratio justifies Born-Oppenheimer separation
+mol-bo-order#1	DROP	Which-sequence question
+mol-bo-order#2	DROP	Near-duplicate of BO isotope questions
+mol-bo-order#3	KEEP	Electronic, vibrational, rotational energy scales
+mol-bondlength-hcl#0	KEEP	Rigid-rotor line spacing is 2B, reduced mass
+mol-bondlength-hcl#1	DROP	Numerical estimate with units
+mol-bondlength-hcl#2	DROP	Plugging numbers for reduced mass
+mol-bondlength-hcl#3	DROP	Numerical estimate with units
+mol-bondlength-hcl#4	DROP	Exercise error check, overlaps line-spacing formula
+mol-isotope-dcl#0	KEEP	Isotope scaling of B, omega, Re, De
+mol-isotope-dcl#1	DROP	Numerical estimate with units
+mol-isotope-dcl#2	DROP	Numerical estimate with units
+mol-isotope-dcl#3	DROP	Unit-conversion arithmetic
+mol-isotope-dcl#4	DROP	Duplicate of D0 question
+mol-nlevels-estimate#0	DROP	Numerical estimate
+mol-nlevels-estimate#1	DROP	Plugging numbers
+mol-nlevels-estimate#2	DROP	Relies on counts from earlier stages
+mol-nlevels-estimate#3	KEEP	Morse level number scales with De/omega
+mol-coulomb-explosion#0	DROP	Numerical estimate
+mol-coulomb-explosion#1	DROP	Numerical exercise step
+mol-coulomb-explosion#2	DROP	Numerical estimate
+mol-spot-hd-temperature#0	DROP	Which line is wrong
+mol-spot-hd-temperature#1	DROP	Numerical exercise step
+mol-spot-hd-temperature#2	DROP	Numerical estimate
+mol-spot-hd-temperature#3	KEEP	Exchange symmetry only for identical nuclei
+mol-lcao-h2plus#0	DROP	Numerical evaluation
+mol-lcao-h2plus#1	DROP	Duplicate of overlap-normalisation formula
+mol-lcao-h2plus#2	DROP	Exercise-specific J,K notation; duplicate energy formula
+mol-lcao-h2plus#3	DROP	Numerical estimate
+mol-lcao-h2plus#4	DROP	Duplicate of large-R limit
+mol-term-symbols#0	DROP	Near-duplicate of orbital-label question
+mol-term-symbols#1	DROP	Near-duplicate of orbital-label question
+mol-term-symbols#2	KEEP	sigma/pi and g/u from nodal planes
+mol-term-symbols#3	DROP	duplicate of mol2-h2-excited-states#0
+mol-term-symbols#4	DROP	Covered by configuration-terms question
+mol-exam-hcl-spectrum#0	KEEP	P and R line positions, central gap
+mol-exam-hcl-spectrum#1	DROP	Numerical estimate
+mol-exam-hcl-spectrum#2	KEEP	No Q branch for 1Sigma molecule
+mol-exam-hcl-spectrum#3	DROP	Duplicate of P0 question
+mol-exam-hcl-spectrum#4	DROP	Numerical estimate
+mol-exam-hcl-spectrum#5	DROP	Calculator-style order of magnitude
+mol-exam-hcl-spectrum#6	DROP	Plugging numbers into formula
+mol2-h2-mo-vs-hl#0	DROP	Algebra step, covered by RHF question
+mol2-h2-mo-vs-hl#1	DROP	Trivial follow-up count, duplicate
+mol2-h2-mo-vs-hl#2	DROP	Duplicate of RHF dissociation question
+mol2-h2-mo-vs-hl#3	DROP	Numerical estimate
+mol2-h2-mo-vs-hl#4	DROP	Marked answer wrong: HL beats simple MO at Re
+mol2-rhf-ci#0	DROP	duplicate of qz3-q16-rhf-dissociation#0
+mol2-rhf-ci#1	KEEP	CI mixes only same-symmetry configurations
+mol2-rhf-ci#2	DROP	duplicate of qz3-q16-rhf-dissociation#3
+mol2-rhf-ci#3	DROP	Duplicate of CI sign question
+mol2-rhf-ci#4	DROP	Numerical recall, low value
+mol2-two-state-model#0	DROP	duplicate of qz3-q15-heteronuclear-localisation#1
+mol2-two-state-model#1	DROP	Duplicate of localisation weight question
+mol2-two-state-model#2	DROP	Numerical estimate
+mol2-two-state-model#3	DROP	duplicate of fig-mo-hetero#1
+mol2-two-state-model#4	KEEP	Polar bond and dipole direction
+mol2-homonuclear-bond-order#0	DROP	Trivial, covered by He2+ question
+mol2-homonuclear-bond-order#1	DROP	Trivial counting
+mol2-homonuclear-bond-order#2	KEEP	Bond order: He2 unbound, He2+ bound
+mol2-homonuclear-bond-order#3	DROP	Duplicate of O2 ionisation; numbers give away
+mol2-homonuclear-bond-order#4	DROP	Near-duplicate of term counting
+mol2-n2-o2#0	DROP	Trivial counting
+mol2-n2-o2#1	DROP	Duplicate closed-shell term
+mol2-n2-o2#2	DROP	Duplicate, covered by O2 ionisation
+mol2-n2-o2#3	KEEP	O2 paramagnetism from pi* electrons
+mol2-n2-o2#4	DROP	duplicate of fig-mo-diagrams#3
+mol2-sigma-pi-labels#0	DROP	Too basic, covered by labels
+mol2-sigma-pi-labels#1	KEEP	Bonding orbitals are sigma_g and pi_u
+mol2-sigma-pi-labels#2	DROP	Trivial counting
+mol2-sigma-pi-labels#3	DROP	Duplicate parity of pi orbitals
+mol2-hybridisation#0	DROP	Geometry trivia
+mol2-hybridisation#1	DROP	Chemistry trivia
+mol2-hybridisation#2	DROP	Bond-counting trivia
+mol2-hybridisation#3	KEEP	sp hybridisation leaves two pi bonds
+mol2-hybridisation#4	DROP	Chemistry trivia
+mol2-hybridisation#5	DROP	Constant trivia
+mol2-h2-excited-states#0	KEEP	Terms from sigma_g, sigma_u configurations
+mol2-h2-excited-states#1	DROP	Duplicate of helium triplet question
+mol2-h2-excited-states#2	KEEP	E1 needs parity change, same spin
+mol2-h2-excited-states#3	DROP	duplicate of fig-h2-dissociation#1
+mol2-h2-excited-states#4	DROP	Vague question
+s10-bo-hamiltonian#0	KEEP	BO drops nuclear kinetic energy only
+s10-bo-hamiltonian#1	DROP	Near-duplicate of BO term question
+s10-bo-hamiltonian#2	DROP	Duplicate BO isotope independence
+s10-bo-hamiltonian#3	DROP	Duplicate of BO justification
+s10-lcao-normalisation#0	DROP	Too easy, covered by LCAO formulas
+s10-lcao-normalisation#1	DROP	Covered by LCAO energy formula
+s10-lcao-normalisation#2	KEEP	LCAO energies with overlap denominator
+s10-lcao-normalisation#3	DROP	Numerical plugging
+s10-lcao-normalisation#4	DROP	Needs numbers from previous stage
+s10-binding-stability#0	DROP	Numerical estimate
+s10-binding-stability#1	DROP	Numerical ratio exercise
+s10-binding-stability#2	KEEP	Antibonding curve is repulsive, dissociates
+s10-binding-stability#3	DROP	Unit conversion
+s10-binding-stability#4	KEEP	LCAO energy is a variational upper bound
+s10-rotational-constant#0	DROP	Trivial
+s10-rotational-constant#1	DROP	Exercise-specific numbers
+s10-rotational-constant#2	DROP	Numerical estimate
+s10-rotational-constant#3	DROP	Depends on previous numerical result
+s10-improve-lcao#0	KEEP	Effective charge contracts orbitals in molecule
+s10-improve-lcao#1	KEEP	2p_z admixture describes polarisation
+s10-improve-lcao#2	DROP	Duplicate of variational bound
+s10-improve-lcao#3	DROP	Negated list, low value
+s10-exam-h2plus#0	DROP	Duplicate BO parameter
+s10-exam-h2plus#1	DROP	Duplicate energy formula
+s10-exam-h2plus#2	DROP	Duplicate; reasoning incomplete for S>0
+s10-exam-h2plus#3	DROP	Numerical reading with units
+s10-exam-h2plus#4	DROP	Numerical ratio, duplicate
+s10-exam-h2plus#5	DROP	Duplicate large-R limit
+s10-tweezer-molecule#0	DROP	Numerical estimate
+s10-tweezer-molecule#1	DROP	Numerical estimate
+s10-tweezer-molecule#2	KEEP	Two-body collision cannot form bound molecule
+s10-tweezer-molecule#3	DROP	Niche experimental techniques
+t8-circular-basis#0	DROP	Read directly off stem formula
+t8-circular-basis#1	DROP	Plugging z=0
+t8-circular-basis#2	KEEP	Equal sigma+ and sigma- give linear light
+t8-circular-basis#3	DROP	Overlaps polarisation-pattern question
+t8-level-scheme#0	DROP	Duplicate of dark-state question
+t8-level-scheme#1	KEEP	Dark ground state in sigma+ light
+t8-level-scheme#2	DROP	Answer given in stem
+t8-level-scheme#3	KEEP	Rabi frequency proportional to CG coefficient
+t8-level-scheme#4	DROP	Answer given in stem
+t8-dipole-potentials#0	DROP	Read off the stem
+t8-dipole-potentials#1	DROP	duplicate of fig-lattice-red-blue#0
+t8-dipole-potentials#2	DROP	Option wording gives answer away
+t8-dipole-potentials#3	DROP	duplicate of fig-lightshift-vs-detuning#2
+t8-dipole-potentials#4	DROP	Trigonometric identity only
+t8-sisyphus-cycle#0	DROP	Obvious, covered by pumping question
+t8-sisyphus-cycle#1	KEEP	Pumping occurs at the potential hilltop
+t8-sisyphus-cycle#2	DROP	Duplicate of energy-balance question
+t8-sisyphus-cycle#3	KEEP	Sisyphus energy leaves with blue-shifted photon
+t8-sisyphus-cycle#4	DROP	Trivial arithmetic
+t8-detuning-sign#0	DROP	Duplicate of pumping-position question
+t8-detuning-sign#1	DROP	Covered by cooling-sign question
+t8-detuning-sign#2	KEEP	Gray molasses cools for blue detuning
+t8-detuning-sign#3	DROP	Duplicate of detuning sign
+t8-exam-gray-molasses#0	DROP	Duplicate of polarisation pattern
+t8-exam-gray-molasses#1	DROP	Duplicate of coupling and dark state
+t8-exam-gray-molasses#2	DROP	Duplicate of potentials
+t8-exam-gray-molasses#3	DROP	Duplicate of dark state
+t8-exam-gray-molasses#4	DROP	Duplicate of pumping question
+t8-exam-gray-molasses#5	DROP	Duplicate of energy balance
+t8-exam-gray-molasses#6	DROP	Duplicate of red-detuning behaviour
+q3-alkali-penetration#0	DROP	duplicate of qz3-q9-alkali-l-degeneracy#0
+q3-alkali-penetration#1	DROP	duplicate of qz3-q10-quantum-defect#0
+q3-alkali-penetration#2	DROP	Numerical estimate
+q3-alkali-penetration#3	DROP	Ambiguous: screening option also valid
+q3-exchange-singlet-triplet#0	DROP	duplicate of qz3-q12-triplet-below-singlet#0
+q3-exchange-singlet-triplet#1	DROP	Trivial subtraction from stem formula
+q3-exchange-singlet-triplet#2	KEEP	Antisymmetric spatial function vanishes at coincidence
+q3-exchange-singlet-triplet#3	KEEP	No 1s2 triplet from one orbital
+q3-hartree-fock#0	DROP	duplicate of qz3-q13-hartree-fock#0
+q3-hartree-fock#1	DROP	Counting trivia
+q3-hartree-fock#2	DROP	duplicate of qz3-q13-hartree-fock#2
+q3-hartree-fock#3	DROP	duplicate of me-hartree-scf-order#0
+q3-lcao-bonding#0	DROP	duplicate of qz3-q14-h2plus-bonding#0
+q3-lcao-bonding#1	DROP	Trivial
+q3-lcao-bonding#2	KEEP	Splitting vanishes with overlap at large R
+q3-lcao-bonding#3	DROP	Duplicate of pi bonding labels
+q3-heteronuclear-transfer#0	DROP	Plugging numbers
+q3-heteronuclear-transfer#1	KEEP	Resonant Rabi-like transfer, period h/2|W|
+q3-heteronuclear-transfer#2	DROP	Duplicate of polar-bond question
+q3-heteronuclear-transfer#3	KEEP	Off-resonant bonding gain is W^2/dE
+q3-exam-rhf-dissociation#0	DROP	Duplicate algebra step
+q3-exam-rhf-dissociation#1	DROP	Numerical estimate
+q3-exam-rhf-dissociation#2	DROP	Duplicate of RHF failure
+q3-exam-rhf-dissociation#3	DROP	Duplicate of CI sign
+q3-exam-rhf-dissociation#4	DROP	Muddled, weak distractors
+pe-exam-light-shift#0	DROP	sign convention of this exercise, read off matrix
+pe-exam-light-shift#1	DROP	duplicate of qz1-q8-large-detuning#0
+pe-exam-light-shift#2	KEEP	Rabi frequency depends on polarisation via d·E
+pe-exam-light-shift#3	DROP	square-root arithmetic with numbers
+pe-exam-light-shift#4	KEEP	light shift of ground state is Ω²/4Δ
+pe-exam-light-shift#5	DROP	numerical accuracy estimate
+pe-exam-light-shift#6	DROP	unit conversion to microkelvin
+pe-exam-light-shift#7	DROP	near-duplicate of red-detuned trap question in cooling
+pe-rabi-numbers#0	DROP	plugging numbers into generalised Rabi frequency
+pe-rabi-numbers#1	DROP	number plugging; amplitude idea covered elsewhere
+pe-rabi-numbers#2	DROP	numerical time with units
+pe-rabi-numbers#3	KEEP	detuned drive never fully inverts
+pe-rabi-numbers#4	KEEP	P_e even in Δ, light shift odd
+pe-rabi-numbers#5	DROP	number plugging; correct option stands out by wording
+pe-exam-rate-eq#0	KEEP	no steady-state inversion in two-level system
+pe-exam-rate-eq#1	DROP	numerical cross section
+pe-exam-rate-eq#2	DROP	numerical intensity
+pe-exam-rate-eq#3	DROP	numerical photon flux
+pe-exam-rate-eq#4	DROP	numerical pumping rate
+pe-exam-rate-eq#5	DROP	algebra step from given rate equation
+pe-exam-rate-eq#6	DROP	numerical scattering rate
+pe-exam-rate-eq#7	DROP	arithmetic relying on earlier stage rates
+pe-exam-field-quadratures#0	DROP	duplicate of pe-exam-field-quadratures#6
+pe-exam-field-quadratures#1	KEEP	Fock state mean field vanishes
+pe-exam-field-quadratures#2	DROP	number plugging; Poisson spread covered by shot-noise#0
+pe-exam-field-quadratures#3	KEEP	laser: phase and Poisson statistics, coherent state
+pe-exam-field-quadratures#4	DROP	answer given in option; overlaps time-dependent field question
+pe-exam-field-quadratures#5	DROP	simple ratio of quantities given in question
+pe-exam-field-quadratures#6	KEEP	coherent-state quadrature noise independent of amplitude
+pe-exam-field-quadratures#7	KEEP	coherent state mean field oscillates as cos ωt
+pe-exam-shot-noise#0	KEEP	photon-number spread: Fock zero, coherent |α|
+pe-exam-shot-noise#1	KEEP	large n̄: only relative width shrinks
+pe-exam-shot-noise#2	DROP	ordering of derivation steps
+pe-exam-shot-noise#3	DROP	numerical photon number
+pe-exam-shot-noise#4	DROP	numerical square root
+pe-exam-shot-noise#5	DROP	numerical relative noise
+pe-exam-shot-noise#6	DROP	numerical averaging time
+pe-exam-pt-3x3#0	DROP	trivially read off this matrix
+pe-exam-pt-3x3#1	KEEP	degenerate PT: block of V decides splitting
+pe-exam-pt-3x3#2	KEEP	only bright combination couples; dark decoupled
+pe-exam-pt-3x3#3	DROP	numerical second-order energy
+pe-exam-pt-3x3#4	DROP	diagonalisation algebra step
+pe-exam-pt-3x3#5	DROP	numerical accuracy estimate
+pe-exam-pt-3x3#6	DROP	algebra step for this matrix
+pe-exam-pt-3x3#7	DROP	near-duplicate of bright/dark question
+pe-spot-state-correction#0	DROP	find the wrong line in calculation
+pe-spot-state-correction#1	DROP	numerical coefficient from long stem
+pe-spot-state-correction#2	DROP	duplicate of qz1-q16-pt-vanishing-first-order#1
+pe-spot-state-correction#3	DROP	numerical relative error
+pe-spot-state-correction#4	DROP	answer stated in stem line 5
+pe-exam-exotic-atoms#0	KEEP	positronium binding is half of hydrogen
+pe-exam-exotic-atoms#1	KEEP	muonic hydrogen radius shrinks as 1/μ
+pe-exam-exotic-atoms#2	DROP	duplicate of qz1-q17-hydrogen-energy#2
+pe-exam-exotic-atoms#3	DROP	scaling given away by formula in question
+pe-exam-exotic-atoms#4	DROP	numerical binding energy
+pe-exam-exotic-atoms#5	DROP	numerical radius
+pe-exam-exotic-atoms#6	DROP	numerical wavelength
+pe-exam-exotic-atoms#7	DROP	numerical X-ray energy
+pe-exam-exotic-atoms#8	DROP	trivial inverse of Z² with exercise numbers
+pe-exam-fs-scaling#0	DROP	duplicate of qz2-fs-lamb#0
+pe-exam-fs-scaling#1	DROP	near-duplicate of 2s/2p j-degeneracy question
+pe-exam-fs-scaling#2	KEEP	Lamb shift scales with |ψ(0)|²
+pe-exam-fs-scaling#3	DROP	duplicate of qz2-fs-scaling#0
+pe-exam-fs-scaling#4	DROP	numerical line energy
+pe-exam-fs-scaling#5	DROP	numerical splitting
+pe-exam-fs-scaling#6	DROP	numerical resolution
+pe-exam-fs-scaling#7	DROP	numerical ratio
+pe-exam-fs-scaling#8	DROP	numerical solve for Z
+pe-exam-zeeman-pb#0	DROP	stem states |m_l m_s> are eigenstates: given away
+pe-exam-zeeman-pb#1	DROP	stem formula gives answer directly
+pe-exam-zeeman-pb#2	DROP	stem states the strong-field condition
+pe-exam-zeeman-pb#3	DROP	duplicate of zm-paschen-back-3d#2
+pe-exam-zeeman-pb#4	DROP	numerical shift with units
+pe-exam-zeeman-pb#5	KEEP	Paschen-Back E1 lines form normal triplet
+pe-exam-zeeman-pb#6	DROP	numerical line spacing
+pe-exam-zeeman-pb#7	DROP	numerical splitting
+pe-exam-zeeman-pb#8	DROP	numerical critical field
+pe-stark-yesno#0	KEEP	ground state Stark shift quadratic, negative
+pe-stark-yesno#1	KEEP	linear Stark needs degeneracy with opposite parity
+pe-stark-yesno#2	DROP	duplicate of fig-stark-n2-fan#0
+pe-stark-yesno#3	DROP	exercise step; factor recall, overlaps linear Stark question
+pe-stark-yesno#4	DROP	near-duplicate of m_l selection rule question
+pe-stark-yesno#5	KEEP	Rydberg s state: quadratic Stark due to defect
+pe-stark-yesno#6	DROP	numerical shift
+pe-stark-yesno#7	DROP	numerical field
+pe-exam-spin-spin#0	DROP	trivial product-state eigenvalue
+pe-exam-spin-spin#1	KEEP	ladder terms in S·S flip both spins
+pe-exam-spin-spin#2	DROP	duplicate of sp-exchange#3
+pe-exam-spin-spin#3	DROP	niche dipolar exercise step
+pe-exam-spin-spin#4	DROP	plugging numbers into dipolar Hamiltonian
+pe-exam-spin-spin#5	DROP	plugging numbers into dipolar Hamiltonian
+pe-exam-spin-spin#6	DROP	numerical transition frequency
+pe-exam-spin-spin#7	DROP	niche dipolar Hamiltonian; correct option gives reason
+pe-cg-j1-half#0	DROP	ordering of derivation steps
+pe-cg-j1-half#1	KEEP	CG weight of m=0, spin up in |3/2,1/2>
+pe-cg-j1-half#2	DROP	near-duplicate of CG probability question
+pe-cg-j1-half#3	DROP	duplicate of fs-spin-orbit-3d#1
+pe-cg-j1-half#4	DROP	near-duplicate of L·S question
+pe-cg-j1-half#5	DROP	phase convention trivia
+pe-exam-sg-interferometer#0	KEEP	homogeneous field gives no spatial splitting
+pe-exam-sg-interferometer#1	DROP	duplicate of fig-stern-gerlach#1
+pe-exam-sg-interferometer#2	DROP	duplicate of fig-stern-gerlach#2
+pe-exam-sg-interferometer#3	DROP	near-duplicate of blocked-arm superposition idea
+pe-exam-sg-interferometer#4	DROP	numerical phase
+pe-exam-sg-interferometer#5	KEEP	relative phase φ gives P=cos²(φ/2)
+pe-exam-sg-interferometer#6	DROP	numerical time
+pe-exam-sg-interferometer#7	DROP	duplicate of fig-stern-gerlach#3
+pe-exam-sg-interferometer#8	DROP	plugging angle into formula
+pe-exam-spont-omega3#0	DROP	duplicate of ld-gamma-scaling#3
+pe-exam-spont-omega3#1	KEEP	3p→2p forbidden by parity
+pe-exam-spont-omega3#2	DROP	duplicate of fig-emission-patterns#2
+pe-exam-spont-omega3#3	KEEP	3p decays to 1s and 2s
+pe-exam-spont-omega3#4	DROP	duplicate of pe-exam-spont-omega3#1
+pe-exam-spont-omega3#5	DROP	numerical wavelength
+pe-exam-spont-omega3#6	DROP	numerical wavelength
+pe-exam-spont-omega3#7	DROP	numerical lifetime
+pe-exam-spont-omega3#8	DROP	numerical branching ratio
+pe-exam-cavity-decay#0	DROP	niche waveguide cut-off from other lecturer
+pe-exam-cavity-decay#1	DROP	niche waveguide cut-off from other lecturer
+pe-exam-cavity-decay#2	KEEP	environment changes decay via density of states
+pe-exam-cavity-decay#3	DROP	numerical linewidth
+pe-exam-cavity-decay#4	DROP	near-duplicate of ω³ scaling question
+pe-exam-cavity-decay#5	DROP	numerical lifetime
+pe-exam-cavity-decay#6	DROP	niche cut-off wavelength number
+pe-exam-cavity-decay#7	DROP	niche cavity cut-off consequence
+pe-exam-he-excited#0	KEEP	1s2p ¹P₁ to ground state allowed
+pe-exam-he-excited#1	KEEP	2³S₁ decay forbidden by parity and spin
+pe-exam-he-excited#2	DROP	near-duplicate E1 rule check
+pe-exam-he-excited#3	DROP	near-duplicate of why triplet is lower
+pe-exam-he-excited#4	DROP	numerical zeroth-order energy
+pe-exam-he-excited#5	DROP	trivial from stem formula, numbers
+pe-exam-he-excited#6	DROP	duplicate of qz3-q12-triplet-below-singlet#0
+pe-exam-he-excited#7	DROP	numerical autoionisation margin
+pe-exam-he-excited#8	DROP	algebraic closed form from integrals
+pe-exam-cooling-bec#0	KEEP	molasses damps velocity but does not confine
+pe-exam-cooling-bec#1	KEEP	Doppler temperature independent of mass
+pe-exam-cooling-bec#2	KEEP	polarised fermions lack s-wave collisions
+pe-exam-cooling-bec#3	DROP	duplicate of fig-polarisability#2
+pe-exam-cooling-bec#4	DROP	numerical temperature
+pe-exam-cooling-bec#5	DROP	numerical photon count
+pe-exam-cooling-bec#6	DROP	numerical stopping distance
+pe-exam-cooling-bec#7	DROP	numerical critical temperature
+pe-exam-cooling-bec#8	KEEP	harmonic trap: N0/N=1-(T/Tc)³
+pe-symmetry-table#0	KEEP	product state has parity but no exchange symmetry
+pe-symmetry-table#1	DROP	near-duplicate of exchange/parity question
+pe-symmetry-table#2	KEEP	s-p superposition has no definite parity
+pe-symmetry-table#3	DROP	near-duplicate of parity and Pauli questions
+pe-symmetry-table#4	KEEP	parity is (-1)^(l1+l2), spin irrelevant
+pe-symmetry-table#5	DROP	duplicate of qz1-q15-exchange-symmetry#1
+pe-symmetry-table#6	DROP	near-duplicate of helium singlet question
+qz1-q1-matterwave-a#0	KEEP	eigenstate sketch from allowed and forbidden regions
+qz1-q1-matterwave-a#1	KEEP	continuity of psi and psi' at finite step
+qz1-q1-matterwave-a#2	KEEP	decay constant grows with barrier depth
+qz1-q1-matterwave-a#3	DROP	near-duplicate of the node theorem question
+qz1-q2-matterwave-b#0	KEEP	eigenstate sketch with one evanescent region
+qz1-q2-matterwave-b#1	DROP	repeats oscillating versus evanescent idea of sketch question
+qz1-q2-matterwave-b#2	KEEP	finite wall lets wave tunnel in
+qz1-q2-matterwave-b#3	KEEP	slow region means larger amplitude
+qz1-q3-matterwave-c#0	KEEP	eigenstate sketch above all steps
+qz1-q3-matterwave-c#1	KEEP	local wavelength set by kinetic energy
+qz1-q3-matterwave-c#2	DROP	near-duplicate of the amplitude question for E_b
+qz1-q3-matterwave-c#3	DROP	near-duplicate of node theorem question
+qz1-q4-density-at-nucleus#0	KEEP	only s states have density at nucleus
+qz1-q4-density-at-nucleus#1	KEEP	centrifugal barrier gives R proportional r^l
+qz1-q4-density-at-nucleus#2	KEEP	radial versus volume density at origin
+qz1-q4-density-at-nucleus#3	KEEP	nucleus density scales as n^-3
+qz1-q5-ylm-torus#0	KEEP	read m from phase winding
+qz1-q5-ylm-torus#1	DROP	repeats winding count of assignment question
+qz1-q5-ylm-torus#2	DROP	marked option gives formula away
+qz1-q5-ylm-torus#3	KEEP	sign of m sets phase winding sense
+qz1-q6-ylm-two-lobes-ring#0	KEEP	identify Y20 from colours and nodes
+qz1-q6-ylm-two-lobes-ring#1	DROP	minor node counting with revealing option
+qz1-q6-ylm-two-lobes-ring#2	DROP	near-duplicate of phase winding questions
+qz1-q6-ylm-two-lobes-ring#3	DROP	near-duplicate of the parity question for picture iii
+qz1-q6b-ylm-sphere#0	KEEP	identify Y00 from uniform sphere
+qz1-q6b-ylm-sphere#1	DROP	normalisation constant trivia
+qz1-q6b-ylm-sphere#2	DROP	trivial evaluation for l=0
+qz1-q6b-ylm-sphere#3	DROP	same answer set as density at nucleus question
+qz1-q6c-ylm-two-lobes#0	KEEP	identify Y10 from nodal plane
+qz1-q6c-ylm-two-lobes#1	DROP	trivial eigenvalue lookup
+qz1-q6c-ylm-two-lobes#2	KEEP	parity is (-1)^l, independent of m
+qz1-q6c-ylm-two-lobes#3	KEEP	superposing m=+-1 gives real p orbital
+qz1-q7-rabi-formula#0	KEEP	Rabi formula recognised by limits
+qz1-q7-rabi-formula#1	KEEP	pi pulse duration on resonance
+qz1-q7-rabi-formula#2	DROP	arithmetic on amplitude, covered by other questions
+qz1-q7-rabi-formula#3	DROP	plugging numbers into generalised Rabi frequency
+qz1-q8-large-detuning#0	KEEP	detuning raises frequency, lowers amplitude
+qz1-q8-large-detuning#1	DROP	plugging numbers into amplitude formula
+qz1-q8-large-detuning#2	DROP	duplicate of qz1-q8-large-detuning#0
+qz1-q8-large-detuning#3	KEEP	light shift from second-order perturbation
+qz1-q9-bloch-resonance#0	KEEP	resonant Bloch rotation about x
+qz1-q9-bloch-resonance#1	KEEP	large detuning rotates near z axis
+qz1-q9-bloch-resonance#2	KEEP	coupling phase sets rotation axis
+qz1-q9-bloch-resonance#3	KEEP	pi/2 pulse reaches the equator
+qz1-q10-node-structure#0	KEEP	node theorem in 1D
+qz1-q10-node-structure#1	DROP	trivial node counting
+qz1-q10-node-structure#2	DROP	near-duplicate of node theorem question
+qz1-q10-node-structure#3	DROP	trivial node counting
+qz1-q11-expectation-x#0	KEEP	parity makes <x> vanish
+qz1-q11-expectation-x#1	DROP	positivity obvious, formula in option gives it away
+qz1-q11-expectation-x#2	DROP	trivial shift of symmetry centre
+qz1-q11-expectation-x#3	DROP	duplicate of qz1-q11-expectation-x#0
+qz1-q12-probability-at-origin#0	KEEP	parity decides density at origin
+qz1-q12-probability-at-origin#1	DROP	answer given away by option wording
+qz1-q12-probability-at-origin#2	DROP	near-duplicate of parity at origin
+qz1-q12-probability-at-origin#3	DROP	near-duplicate of parity at origin
+qz1-q13-ladder-lpm#0	KEEP	ladder operator action on |l,m>
+qz1-q13-ladder-lpm#1	DROP	special case of ladder formula
+qz1-q13-ladder-lpm#2	DROP	plugging numbers into ladder coefficient
+qz1-q13-ladder-lpm#3	DROP	covered by the ladder action question
+qz1-q14-allowed-j#0	KEEP	allowed j from l and s
+qz1-q14-allowed-j#1	DROP	near-duplicate of allowed j question
+qz1-q14-allowed-j#2	DROP	simple product counting, near-duplicate
+qz1-q14-allowed-j#3	KEEP	coupling two spin-1 gives S=0,1,2
+qz1-q15-exchange-symmetry#0	KEEP	singlet antisymmetric, triplet symmetric
+qz1-q15-exchange-symmetry#1	KEEP	Pauli forces singlet in same orbital
+qz1-q15-exchange-symmetry#2	DROP	near-duplicate of exchange symmetry question
+qz1-q15-exchange-symmetry#3	DROP	near-duplicate of exchange symmetry question
+qz1-q16-pt-vanishing-first-order#0	KEEP	vanishing first order: energy changes at second
+qz1-q16-pt-vanishing-first-order#1	KEEP	state changes at first order via off-diagonals
+qz1-q16-pt-vanishing-first-order#2	DROP	duplicate of pt-level-repulsion#4
+qz1-q16-pt-vanishing-first-order#3	DROP	requires calculation or completing the square
+qz1-q17-hydrogen-energy#0	KEEP	hydrogen energy depends on n only
+qz1-q17-hydrogen-energy#1	KEEP	n^2 degeneracy of hydrogen shell
+qz1-q17-hydrogen-energy#2	KEEP	Z^2/n^2 energy scaling
+qz1-q17-hydrogen-energy#3	DROP	near-duplicate of n-only dependence
+qz3-q9-alkali-l-degeneracy#0	KEEP	non-Coulomb core potential lifts l degeneracy
+qz3-q9-alkali-l-degeneracy#1	DROP	near-duplicate of penetration questions
+qz3-q9-alkali-l-degeneracy#2	DROP	duplicate of high-l hydrogenic question with Zeff
+qz3-q9-alkali-l-degeneracy#3	KEEP	l degeneracy needs extra Runge-Lenz symmetry
+qz3-q10-quantum-defect#0	KEEP	core penetration raises quantum defect
+qz3-q10-quantum-defect#1	DROP	plugging numbers into Rydberg formula
+qz3-q10-quantum-defect#2	DROP	near-duplicate of penetration question
+qz3-q10-quantum-defect#3	KEEP	quantum defect nearly independent of n
+qz3-q12-triplet-below-singlet#0	KEEP	exchange hole lowers triplet energy
+qz3-q12-triplet-below-singlet#1	KEEP	singlet-triplet gap equals 2K
+qz3-q12-triplet-below-singlet#2	DROP	near-duplicate of the 2K question
+qz3-q12-triplet-below-singlet#3	DROP	near-duplicate of why triplet is lower
+qz3-q13-hartree-fock#0	KEEP	antisymmetrisation adds exchange in Hartree-Fock
+qz3-q13-hartree-fock#1	DROP	near-duplicate of essential improvement question
+qz3-q13-hartree-fock#2	KEEP	Hartree-Fock misses correlation
+qz3-q13-hartree-fock#3	KEEP	Hartree-Fock energy is variational upper bound
+qz3-q14-h2plus-bonding#0	KEEP	bonding from density between nuclei
+qz3-q14-h2plus-bonding#1	DROP	near-duplicate of bonding versus antibonding
+qz3-q14-h2plus-bonding#2	KEEP	gerade parity of bonding orbital
+qz3-q14-h2plus-bonding#3	KEEP	united-atom correlation of sigma_u
+qz3-q15-heteronuclear-localisation#0	KEEP	large asymmetry localises eigenstates
+qz3-q15-heteronuclear-localisation#1	KEEP	degenerate limit: equal mixing, splitting 2W
+qz3-q15-heteronuclear-localisation#2	KEEP	figure version restored
+qz3-q15-heteronuclear-localisation#3	DROP	near-duplicate of heteronuclear bonding pair question
+qz3-q16-rhf-dissociation#0	KEEP	RHF keeps ionic terms at dissociation
+qz3-q16-rhf-dissociation#1	DROP	number repeats the ionic-terms idea
+qz3-q16-rhf-dissociation#2	KEEP	Heitler-London describes neutral atoms
+qz3-q16-rhf-dissociation#3	KEEP	CI with sigma_u^2 repairs dissociation
+qz2-fs-scaling#0	KEEP	fine structure scales as Z^4
+qz2-fs-scaling#1	DROP	near-duplicate of Z^4 scaling
+qz2-fs-lamb#0	KEEP	Dirac degeneracy of equal n, j
+qz2-fs-lamb#1	DROP	duplicate of fig-fs-three-steps#2
+qz2-hfs-contact#0	KEEP	contact term samples density at nucleus
+qz2-hfs-contact#1	KEEP	counting hyperfine levels for j=1/2
+qz2-hfs-interval#0	KEEP	Lande interval rule
+qz2-hfs-interval#1	DROP	plugging numbers into interval rule
+qz2-zeeman-regimes#0	KEEP	weak-field good quantum numbers F, m_F
+qz2-zeeman-regimes#1	DROP	numerical estimate with units
+qz2-zeeman-g#0	KEEP	Lande g_J of P3/2
+qz2-zeeman-g#1	DROP	numerical Zeeman shift calculation
+fig-scatter-density#0	KEEP	ripples reveal incident plus reflected side
+fig-scatter-density#1	DROP	multi-step calculation from fringe contrast
+fig-scatter-density#2	DROP	calculation depending on previous reflection result
+fig-scatter-density#3	DROP	depends on reflection probability from earlier stage
+fig-transmission-resonances#0	KEEP	full transmission at half wavelength inside
+fig-transmission-resonances#1	DROP	arithmetic extrapolation of resonance positions
+fig-transmission-resonances#2	KEEP	wider barrier: less tunnelling, denser resonances
+fig-transmission-resonances#3	DROP	reading plus arithmetic on first resonance
+fig-diffraction-beams#0	KEEP	velocity spread smears diffraction orders
+fig-diffraction-beams#1	DROP	requires memorised Bessel zero
+fig-diffraction-beams#2	KEEP	slower atoms: wider spacing, more orders
+fig-diffraction-beams#3	DROP	numeric variant of diffraction scaling
+fig-ho-density#0	KEEP	quantum number from node count
+fig-ho-density#1	DROP	follows from the node-count stage
+fig-ho-density#2	DROP	calculation depending on n from earlier stage
+fig-ho-density#3	DROP	calculation depending on n from earlier stage
+fig-wavepacket#0	DROP	calculation of time from peak height
+fig-wavepacket#1	KEEP	mean momentum from centre motion
+fig-wavepacket#2	DROP	needs earlier time result and arithmetic
+fig-level-ladders#0	KEEP	box spectrum grows as n^2
+fig-level-ladders#1	KEEP	figure version restored
+fig-level-ladders#2	KEEP	Morse spacing shrinks, finite level number
+fig-level-ladders#3	KEEP	harmonic ladder cannot isolate two levels
+fig-ylm-polar#0	KEEP	only m=0 nonzero on z axis
+fig-ylm-polar#1	DROP	near-duplicate polar-cut identification
+fig-ylm-polar#2	KEEP	nodal cones give l-|m|
+fig-ylm-polar#3	DROP	near-duplicate of counting cones
+fig-stern-gerlach#0	KEEP	figure version restored
+fig-stern-gerlach#1	KEEP	measurement along x erases z information
+fig-stern-gerlach#2	KEEP	unmeasured paths recombine coherently
+fig-stern-gerlach#3	KEEP	sequential projections give cos^2 half angle
+fig-coupling-multiplets#0	KEEP	read j1, j2 from multiplets
+fig-coupling-multiplets#1	DROP	simple state counting
+fig-coupling-multiplets#2	DROP	trivial counting of bars
+fig-coupling-multiplets#3	KEEP	only stretched states are product states
+fig-rabi-traces#0	DROP	axis reading of Rabi period
+fig-rabi-traces#1	KEEP	detuning read from oscillation amplitude
+fig-rabi-traces#2	KEEP	figure version restored
+fig-rabi-traces#3	DROP	arithmetic depending on earlier amplitude reading
+fig-avoided-crossing#0	KEEP	minimum gap equals coupling
+fig-avoided-crossing#1	KEEP	figure version restored
+fig-avoided-crossing#2	KEEP	adiabatic passage swaps state character
+fig-avoided-crossing#3	DROP	numerical time calculation
+fig-bloch-paths#0	KEEP	figure version restored
+fig-bloch-paths#1	KEEP	Delta=Omega tilts rotation axis 45 degrees
+fig-bloch-paths#2	DROP	duplicates coupling phase question, sign fiddly
+fig-bloch-paths#3	KEEP	figure version restored
+fig-radial-densities#0	KEEP	figure version restored
+fig-radial-densities#1	DROP	near-duplicate of radial node identification
+fig-radial-densities#2	DROP	near-duplicate of radial node identification
+fig-radial-densities#3	KEEP	figure version restored
+fig-h-radial-states#0	KEEP	radial nodes n-l-1 identify state
+fig-h-radial-states#1	DROP	near-duplicate of node identification
+fig-h-radial-states#2	KEEP	per-length density hides nonzero psi(0)
+fig-h-radial-states#3	KEEP	hydrogenic lengths scale as 1/Z
+fig-h-centrifugal#0	DROP	trivial identification of Coulomb curve
+fig-h-centrifugal#1	KEEP	match radial function to centrifugal potential
+fig-h-centrifugal#2	KEEP	figure version restored
+fig-pt-level-curves#0	KEEP	first-order shift is initial slope
+fig-pt-level-curves#1	KEEP	second order is curvature, ground pushed down
+fig-pt-level-curves#2	KEEP	uncoupled states cross, coupled repel
+fig-pt-level-curves#3	KEEP	figure version restored
+fig-var-gaussian#0	DROP	mostly reading the curve minimum
+fig-var-gaussian#1	KEEP	variational bound, Gaussian lacks cusp
+fig-var-gaussian#2	KEEP	scaling of variational curve with Z
+fig-dirac-dispersion#0	KEEP	Dirac spectrum: two branches with gap
+fig-dirac-dispersion#1	DROP	near-duplicate dispersion recognition
+fig-dirac-dispersion#2	DROP	constant recall with units
+fig-dirac-dispersion#3	DROP	near-duplicate dispersion recognition
+fig-fs-three-steps#0	KEEP	Darwin term shifts only s states
+fig-fs-three-steps#1	KEEP	final n=2 levels ordered by j
+fig-fs-three-steps#2	KEEP	figure version restored
+fig-fs-three-steps#3	DROP	numerical estimate with units
+fig-fs-halpha-lines#0	KEEP	dipole rule Delta j=0,+-1
+fig-fs-halpha-lines#1	KEEP	line pair separated by lower-level splitting
+fig-fs-halpha-lines#2	DROP	trivial reading of arrow length
+fig-hfs-ladder#0	KEEP	interval rule assigns F values
+fig-hfs-ladder#1	DROP	depends on F from earlier stage
+fig-hfs-ladder#2	DROP	multi-step calculation from earlier F
+fig-br-rb87-full#0	KEEP	stretched states shift exactly linearly
+fig-br-rb87-full#1	KEEP	strong-field slopes give m_J
+fig-br-rb87-full#2	KEEP	clock states m_F=0 have no slope
+fig-br-rb87-full#3	DROP	numerical reading of hyperfine constant
+fig-br-rb87-low#0	DROP	slope calculation for g_F
+fig-br-rb87-low#1	KEEP	negative g_F sets sign of m_F
+fig-br-rb87-low#2	KEEP	only low-field seekers are trapped
+fig-br-rb87-low#3	KEEP	magic field has zero differential slope
+fig-zeeman-line-patterns#0	KEEP	pi line absent along the field
+fig-zeeman-line-patterns#1	KEEP	D2 Zeeman pattern has six components
+fig-zeeman-line-patterns#2	KEEP	figure version restored
+fig-zeeman-line-patterns#3	KEEP	pi light is polarised parallel to B
+fig-stark-n2-fan#0	KEEP	m=+-1 states have no linear Stark shift
+fig-stark-n2-fan#1	DROP	sign bookkeeping of the mixed state
+fig-stark-n2-fan#2	DROP	numerical calculation with units
+fig-stark-lamb-crossover#0	KEEP	figure version restored
+fig-stark-lamb-crossover#1	KEEP	quadratic to linear Stark crossover
+fig-stark-lamb-crossover#2	DROP	numerical estimate with units
+fig-acstark-beam#0	KEEP	figure version restored
+fig-acstark-beam#1	KEEP	blue detuning repels, depth 1/Delta
+fig-acstark-beam#2	DROP	near-duplicate of light shift sign
+fig-acstark-beam#3	DROP	reading beam waist off axis
+fig-lightshift-vs-detuning#0	KEEP	dispersive light shift versus detuning
+fig-lightshift-vs-detuning#1	DROP	trivial Lorentzian recognition
+fig-lightshift-vs-detuning#2	KEEP	far-detuned trap: I/Delta versus I/Delta^2
+fig-rabi-damping#0	DROP	axis reading of Rabi period
+fig-rabi-damping#1	KEEP	damping regimes set by Gamma versus Omega
+fig-rabi-damping#2	DROP	plugging into saturation formula
+fig-rabi-damping#3	KEEP	steady state saturates at one half
+fig-power-broadening#0	DROP	plugging peak height into formula
+fig-power-broadening#1	KEEP	figure version restored
+fig-power-broadening#2	KEEP	peak saturates, width grows as sqrt(intensity)
+fig-polarisability#0	KEEP	Im alpha governs absorption
+fig-polarisability#1	DROP	numerical lifetime estimate
+fig-polarisability#2	KEEP	red detuning attracts to high intensity
+fig-polarisability#3	DROP	duplicate of far-detuned scaling question
+fig-jc-fields#0	KEEP	collapse and revival mark coherent state
+fig-jc-fields#1	KEEP	Rabi frequency scales as sqrt(n+1)
+fig-jc-fields#2	KEEP	vacuum Rabi oscillation is reversible exchange
+fig-jc-fields#3	DROP	formula in question gives answer away
+fig-jc-ladder#0	KEEP	doublet splitting grows as sqrt(n)
+fig-jc-ladder#1	KEEP	vacuum Rabi splitting in transmission
+fig-jc-ladder#2	KEEP	anharmonic ladder gives photon blockade
+fig-e1-arrows#0	KEEP	E1 requires Delta l=+-1
+fig-e1-arrows#1	KEEP	figure version restored
+fig-e1-arrows#2	KEEP	2s is metastable
+fig-emission-patterns#0	KEEP	pi emission pattern is sin^2
+fig-emission-patterns#1	KEEP	sigma pattern and circular light on axis
+fig-emission-patterns#2	KEEP	figure version restored
+fig-doppler-force#0	KEEP	cooling force opposes velocity for red detuning
+fig-doppler-force#1	KEEP	force peaks where Doppler compensates detuning
+fig-doppler-force#2	KEEP	damping is slope at zero velocity
+fig-doppler-force#3	DROP	numerical estimate with units
+fig-mot-levels#0	KEEP	Zeeman shift picks resonant transition
+fig-mot-levels#1	KEEP	figure version restored
+fig-mot-levels#2	KEEP	reversed gradient makes MOT anti-trapping
+fig-tof-expansion#0	KEEP	late expansion slope measures temperature
+fig-tof-expansion#1	DROP	numerical temperature calculation
+fig-tof-expansion#2	DROP	trivial square of stated ratio
+fig-lattice-red-blue#0	KEEP	red detuning traps at intensity maxima
+fig-lattice-red-blue#1	DROP	wavelength estimate with units
+fig-lattice-red-blue#2	KEEP	blue lattice scatters fewer photons
+fig-bec-bimodal#0	KEEP	profile shape orders temperature across BEC
+fig-bec-bimodal#1	KEEP	bimodal profile: thermal wings, condensate peak
+fig-bec-bimodal#2	DROP	numerical condensate fraction calculation
+fig-radial-penetration#0	DROP	near-duplicate of radial node identification
+fig-radial-penetration#1	KEEP	figure version restored
+fig-radial-penetration#2	DROP	near-duplicate of alkali level ordering
+fig-zeff-curves#0	KEEP	screening: Zeff from Z to 1
+fig-zeff-curves#1	KEEP	figure version restored
+fig-zeff-curves#2	KEEP	high-l states are hydrogenic
+fig-alkali-columns#0	KEEP	s levels lie furthest below hydrogen
+fig-alkali-columns#1	DROP	quantum defect calculation
+fig-alkali-columns#2	KEEP	D line is 3p to 3s
+fig-he-levels#0	KEEP	figure version restored
+fig-he-levels#1	KEEP	figure version restored
+fig-he-levels#2	KEEP	exchange integral needs orbital overlap
+fig-he-levels#3	KEEP	2 triplet S helium is metastable
+fig-h2plus-curves#0	KEEP	variational principle identifies exact curve
+fig-h2plus-curves#1	DROP	numerical reading with units
+fig-h2plus-curves#2	DROP	numerical reading with units
+fig-h2plus-curves#3	DROP	depends on excitation from previous stage
+fig-h2-dissociation#0	KEEP	figure version restored
+fig-h2-dissociation#1	KEEP	repulsive triplet sigma_g sigma_u
+fig-h2-dissociation#2	KEEP	CI mixing grows as gap closes
+fig-mo-diagrams#0	KEEP	figure version restored
+fig-mo-diagrams#1	KEEP	unpaired electrons give paramagnetism
+fig-mo-diagrams#2	KEEP	bond order from MO filling
+fig-mo-diagrams#3	KEEP	removing antibonding electron shortens bond
+fig-mo-hetero#0	KEEP	g/u labels need identical atoms
+fig-mo-hetero#1	KEEP	ionic bond sits on lower atom
+fig-mo-hetero#2	KEEP	coupling gain largest for degenerate levels
+fig-morse-levels#0	KEEP	D0 equals De minus zero-point
+fig-morse-levels#1	DROP	numerical wavenumber reading
+fig-morse-levels#2	KEEP	anharmonicity shrinks level spacing
+fig-morse-levels#3	KEEP	isotope changes D0, not De
+fig-rovib-temperature#0	KEEP	line spacing equals 2B
+fig-rovib-temperature#1	KEEP	hotter gas populates higher J
+fig-rovib-temperature#2	DROP	arithmetic power of stated ratio
+fig-franck-condon#0	KEEP	shifted potential picks higher v'
+fig-franck-condon#1	KEEP	identical wells allow only 0-0
+fig-franck-condon#2	KEEP	vertical transition: nuclei frozen
+fig-fc-progression#0	DROP	axis reading of peak spacing
+fig-fc-progression#1	KEEP	figure version restored
+fig-fc-progression#2	KEEP	hot bands appear below 0-0 line
+fig-nuclear-spin-raman#0	KEEP	H2 odd J enhanced 3:1
+fig-nuclear-spin-raman#1	DROP	depends on H2 assignment, elimination
+fig-nuclear-spin-raman#2	KEEP	D2 ratio from nuclear spin states

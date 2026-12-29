@@ -2,82 +2,6 @@ window.QUESTIONS = [
 {
 "id": "L01-001",
 "lec": "L01",
-"type": "estimate",
-"level": 1,
-"q": "What is the de Broglie wavelength $\\lambda_{\\rm dB}=h/(mv)$ of the particle?",
-"choices": [
-"$2\\times10^{-13}$ m (0.2 pm)",
-"$2\\times10^{-11}$ m (20 pm)",
-"$2\\times10^{-9}$ m (2 nm)",
-"$2\\times10^{-7}$ m (200 nm)",
-"$2\\times10^{-5}$ m (20 µm)"
-],
-"answer": 1,
-"why": "$\\lambda_{\\rm dB}\\approx4\\times10^{-7}/(40\\cdot500)=2\\times10^{-11}$ m. Thermal atoms are far smaller than their own size (0.1 nm scale); (C)–(E) would need a much slower particle, (A) a much faster one.",
-"t": "de Broglie wavelength — atoms, molecules and a ball · Estimate $\\lambda_{\\rm dB}$",
-"s": "A particle of mass number $A=40$ (mass $\\approx 40\\,u$) moves with speed $v=500$ m/s. Use $h/u\\approx4\\times10^{-7}\\ \\mathrm{m^2/s}$.",
-"src": "mw-debroglie-scale#0"
-},
-{
-"id": "L01-002",
-"lec": "L01",
-"type": "estimate",
-"level": 1,
-"q": "How slow must the same particle be for its de Broglie wavelength to equal an optical wavelength of 500 nm?",
-"choices": [
-"$v\\approx2$ cm/s",
-"$v\\approx2$ mm/s",
-"$v\\approx2$ m/s",
-"$v\\approx20$ m/s",
-"$v\\approx2$ µm/s"
-],
-"answer": 0,
-"why": "$v=h/(m\\lambda)=4\\times10^{-7}/(40\\cdot5\\times10^{-7})=0.02$ m/s, i.e. cold-atom / BEC speeds. (B) and (E) are too slow by 10 and $10^4$, (C)/(D) forget the factor $A=40$ in the mass.",
-"t": "de Broglie wavelength — atoms, molecules and a ball · Find $v$ for $\\lambda_{\\rm dB}=500$ nm",
-"s": "A particle of mass number $A=40$ (mass $\\approx 40\\,u$) moves with speed $v=500$ m/s. Use $h/u\\approx4\\times10^{-7}\\ \\mathrm{m^2/s}$.",
-"src": "mw-debroglie-scale#1"
-},
-{
-"id": "L01-003",
-"lec": "L01",
-"type": "estimate",
-"level": 1,
-"q": "A 0.15 kg ball thrown at 40 m/s has a de Broglie wavelength of about …",
-"choices": [
-"$10^{-14}$ m (a nucleus)",
-"$10^{-24}$ m",
-"$10^{-10}$ m (an atom)",
-"$10^{-34}$ m",
-"$10^{-4}$ m"
-],
-"answer": 3,
-"why": "$\\lambda=6.6\\times10^{-34}/(0.15\\cdot40)\\approx10^{-34}$ m, about 19 orders of magnitude below a proton radius. No slit can resolve it, so everyday objects behave classically.",
-"t": "de Broglie wavelength — atoms, molecules and a ball · Compare with a macroscopic ball",
-"s": "A particle of mass number $A=40$ (mass $\\approx 40\\,u$) moves with speed $v=500$ m/s. Use $h/u\\approx4\\times10^{-7}\\ \\mathrm{m^2/s}$.",
-"src": "mw-debroglie-scale#2"
-},
-{
-"id": "L01-004",
-"lec": "L01",
-"type": "estimate",
-"level": 1,
-"q": "Why does cooling atoms from 500 m/s to cm/s make matter-wave effects visible?",
-"choices": [
-"$\\lambda_{\\rm dB}\\propto1/v$ grows from the sub-atomic scale to the scale of optical wavelengths",
-"The atomic mass decreases when the atoms are cooled",
-"$\\lambda_{\\rm dB}\\propto v$, so slower atoms have shorter wavelengths",
-"The atoms stop interacting with light",
-"Planck constant $h$ is smaller at low temperature"
-],
-"answer": 0,
-"why": "$\\lambda_{\\rm dB}=h/mv$: 5 orders of magnitude in $v$ give 5 orders in $\\lambda$. (C) has the wrong proportionality, (B) and (E) change constants that do not depend on temperature.",
-"t": "de Broglie wavelength — atoms, molecules and a ball · Why laser cooling matters",
-"s": "A particle of mass number $A=40$ (mass $\\approx 40\\,u$) moves with speed $v=500$ m/s. Use $h/u\\approx4\\times10^{-7}\\ \\mathrm{m^2/s}$.",
-"src": "mw-debroglie-scale#3"
-},
-{
-"id": "L01-005",
-"lec": "L01",
 "type": "calc",
 "level": 1,
 "q": "If each beam has intensity $I_1$, what is the intensity of the standing wave $I(x)$?",
@@ -89,89 +13,13 @@ window.QUESTIONS = [
 "$I(x)=I_1\\cos(k_Lx)$"
 ],
 "answer": 0,
-"why": "Fields add, $E_0\\cos(k_Lx-\\omega t)+E_0\\cos(k_Lx+\\omega t)=2E_0\\cos(k_Lx)\\cos\\omega t$, so the amplitude doubles and the peak intensity is $4I_1$ (the average over $x$ is $2I_1$, option C). (B) has the wrong period, (D) forgets interference.",
+"why": "Fields add, $E_0\\cos(k_Lx-\\omega t)+E_0\\cos(k_Lx+\\omega t)=2E_0\\cos(k_Lx)\\cos\\omega t$, so the amplitude doubles and the peak intensity is $4I_1$ (the average over $x$ is $2I_1$, option D). (B) has the wrong period, (D) forgets interference.",
 "t": "Force of a standing-wave dipole potential · Peak intensity of the lattice",
 "s": "Two counter-propagating, equally polarised beams at $\\lambda_L=1064$ nm (take $\\lambda_L\\approx1\\ \\mu$m) form a standing wave. For\n${}^{39}$K atoms the dipole potential is $V(x)=V_0\\cos^2(k_Lx)$ with depth $\\abs{V_0}=k_B\\times200$ µK.\nUse $k_B\\approx1.4\\times10^{-23}$ J/K and $m\\approx6.5\\times10^{-26}$ kg.",
 "src": "mw-standing-wave-force#0"
 },
 {
-"id": "L01-006",
-"lec": "L01",
-"type": "calc",
-"level": 1,
-"q": "The force is $F=-\\dd V/\\dd x$ with $V=V_0\\cos^2(k_Lx)$. Which expression gives the maximum force?",
-"choices": [
-"$F_{\\max}=\\abs{V_0}k_L/2$",
-"$F_{\\max}=2\\abs{V_0}k_L$",
-"$F_{\\max}=\\abs{V_0}k_L^2$",
-"$F_{\\max}=\\abs{V_0}/k_L$",
-"$F_{\\max}=\\abs{V_0}k_L$"
-],
-"answer": 4,
-"why": "$V=\\frac{V_0}{2}[1+\\cos2k_Lx]$ so $F=V_0k_L\\sin(2k_Lx)$ and $F_{\\max}=\\abs{V_0}k_L$. (A) uses the period $\\lambda_L$ instead of $\\lambda_L/2$, (B) double-counts the factor 2 from $\\cos^2$, (C)/(D) have the wrong dimension.",
-"t": "Force of a standing-wave dipole potential · Choose $F_{\\max}$",
-"s": "Two counter-propagating, equally polarised beams at $\\lambda_L=1064$ nm (take $\\lambda_L\\approx1\\ \\mu$m) form a standing wave. For\n${}^{39}$K atoms the dipole potential is $V(x)=V_0\\cos^2(k_Lx)$ with depth $\\abs{V_0}=k_B\\times200$ µK.\nUse $k_B\\approx1.4\\times10^{-23}$ J/K and $m\\approx6.5\\times10^{-26}$ kg.",
-"src": "mw-standing-wave-force#1"
-},
-{
-"id": "L01-007",
-"lec": "L01",
-"type": "calc",
-"level": 1,
-"q": "What is the order of magnitude of $F_{\\max}$ for $\\abs{V_0}=k_B\\times200\\ \\mu$K and $k_L=2\\pi/\\lambda_L\\approx6\\times10^{6}\\ \\mathrm m^{-1}$?",
-"choices": [
-"$10^{-26}$ N",
-"$10^{-23}$ N",
-"$10^{-20}$ N",
-"$10^{-17}$ N",
-"$10^{-14}$ N"
-],
-"answer": 2,
-"why": "$V_0=1.4\\times10^{-23}\\cdot2\\times10^{-4}\\approx3\\times10^{-27}$ J and times $k_L$ gives $\\approx2\\times10^{-20}$ N. The other options are off by factors of $10^3$ (forgetting $k_L$ gives $10^{-27}$ N, mixing units of K and µK gives larger values).",
-"t": "Force of a standing-wave dipole potential · Estimate $F_{\\max}$",
-"s": "Two counter-propagating, equally polarised beams at $\\lambda_L=1064$ nm (take $\\lambda_L\\approx1\\ \\mu$m) form a standing wave. For\n${}^{39}$K atoms the dipole potential is $V(x)=V_0\\cos^2(k_Lx)$ with depth $\\abs{V_0}=k_B\\times200$ µK.\nUse $k_B\\approx1.4\\times10^{-23}$ J/K and $m\\approx6.5\\times10^{-26}$ kg.",
-"src": "mw-standing-wave-force#2"
-},
-{
-"id": "L01-008",
-"lec": "L01",
-"type": "calc",
-"level": 1,
-"q": "Roughly how large is the maximum acceleration in units of $g\\approx10\\ \\mathrm{m/s^2}$?",
-"choices": [
-"$10^{-2}\\,g$",
-"$10^{2}\\,g$",
-"$10^{4}\\,g$",
-"$10^{7}\\,g$",
-"$10^{10}\\,g$"
-],
-"answer": 2,
-"why": "$a=F/m=2\\times10^{-20}/6.5\\times10^{-26}\\approx3\\times10^{5}\\ \\mathrm{m/s^2}\\approx3\\times10^{4}\\,g$. Gravity is negligible against the light grating; (A)/(B) forget $1/m$ or mix scales, (D)/(E) overestimate by 3 to 6 orders.",
-"t": "Force of a standing-wave dipole potential · Estimate $a_{\\max}/g$",
-"s": "Two counter-propagating, equally polarised beams at $\\lambda_L=1064$ nm (take $\\lambda_L\\approx1\\ \\mu$m) form a standing wave. For\n${}^{39}$K atoms the dipole potential is $V(x)=V_0\\cos^2(k_Lx)$ with depth $\\abs{V_0}=k_B\\times200$ µK.\nUse $k_B\\approx1.4\\times10^{-23}$ J/K and $m\\approx6.5\\times10^{-26}$ kg.",
-"src": "mw-standing-wave-force#3"
-},
-{
-"id": "L01-009",
-"lec": "L01",
-"type": "calc",
-"level": 1,
-"q": "The laser is red-detuned ($\\Delta<0$). Where do the atoms accumulate in the standing wave?",
-"choices": [
-"At the intensity maxima (antinodes)",
-"Uniformly, because the force averages to zero",
-"Only at the walls of the trap",
-"At the intensity minima (nodes)",
-"At the points of maximum force"
-],
-"answer": 0,
-"why": "$V\\propto\\Gamma I/\\Delta$ is negative for $\\Delta<0$, so the antinodes are potential minima. (D) is the blue-detuned case, (B) confuses the zero average force with the local force, (E) is where the force is largest, not where it vanishes.",
-"t": "Force of a standing-wave dipole potential · Where do the atoms sit?",
-"s": "Two counter-propagating, equally polarised beams at $\\lambda_L=1064$ nm (take $\\lambda_L\\approx1\\ \\mu$m) form a standing wave. For\n${}^{39}$K atoms the dipole potential is $V(x)=V_0\\cos^2(k_Lx)$ with depth $\\abs{V_0}=k_B\\times200$ µK.\nUse $k_B\\approx1.4\\times10^{-23}$ J/K and $m\\approx6.5\\times10^{-26}$ kg.",
-"src": "mw-standing-wave-force#4"
-},
-{
-"id": "L01-010",
+"id": "L01-002",
 "lec": "L01",
 "type": "concept",
 "level": 1,
@@ -197,7 +45,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L01-011",
+"id": "L01-003",
 "lec": "L01",
 "type": "concept",
 "level": 1,
@@ -216,7 +64,7 @@ window.QUESTIONS = [
 "src": "mw-sketch-rules#1"
 },
 {
-"id": "L01-012",
+"id": "L01-004",
 "lec": "L01",
 "type": "concept",
 "level": 1,
@@ -235,26 +83,7 @@ window.QUESTIONS = [
 "src": "mw-sketch-rules#2"
 },
 {
-"id": "L01-013",
-"lec": "L01",
-"type": "concept",
-"level": 1,
-"q": "At a finite potential step, which matching conditions must $\\psi$ satisfy?",
-"choices": [
-"Both $\\psi$ and $\\psi'$ continuous",
-"$\\psi'$ continuous, $\\psi$ may jump",
-"$\\psi$ continuous, $\\psi' $ may jump",
-"Neither has to be continuous",
-"$\\psi=0$ on the step"
-],
-"answer": 0,
-"why": "The Schrödinger equation is second order with a finite $V$, so $\\psi$ and $\\psi'$ are both continuous (no kink). A kink is only allowed for a delta potential, and $\\psi=0$ only at an infinitely high wall.",
-"t": "Which wavefunction sketch can be an eigenstate? · Matching at a step",
-"s": "Quiz Q1–Q3 type: judge a wavefunction $\\psi(x)$ for a given potential $V(x)$ and energy $E$. Decide from the rules alone (no calculation).",
-"src": "mw-sketch-rules#3"
-},
-{
-"id": "L01-014",
+"id": "L01-005",
 "lec": "L01",
 "type": "concept",
 "level": 1,
@@ -273,121 +102,7 @@ window.QUESTIONS = [
 "src": "mw-sketch-rules#4"
 },
 {
-"id": "L01-015",
-"lec": "L01",
-"type": "concept",
-"level": 1,
-"q": "In an asymmetric well without parity symmetry, what does the node theorem say about the $n$-th bound state?",
-"choices": [
-"It still has $n$ nodes, but it is neither even nor odd",
-"It has no definite number of nodes",
-"It has $n$ nodes and is either even or odd",
-"It has $n+1$ nodes",
-"The ground state has one node"
-],
-"answer": 0,
-"why": "The node theorem holds for any 1D potential; parity is lost, so (C) fails. In the double well the two lowest states are nearly degenerate, which is why (E) is also wrong (the ground state has no node).",
-"t": "Which wavefunction sketch can be an eigenstate? · Asymmetric well",
-"s": "Quiz Q1–Q3 type: judge a wavefunction $\\psi(x)$ for a given potential $V(x)$ and energy $E$. Decide from the rules alone (no calculation).",
-"src": "mw-sketch-rules#5"
-},
-{
-"id": "L01-016",
-"lec": "L01",
-"type": "lab",
-"level": 1,
-"q": "What is the first-order diffraction angle $\\theta_1=2\\lambda_{\\rm dB}/\\lambda_L$?",
-"choices": [
-"$5\\ \\mu$rad",
-"$50\\ \\mu$rad",
-"$0.5$ mrad",
-"$5$ mrad",
-"$50$ mrad"
-],
-"answer": 2,
-"why": "$\\lambda_{\\rm dB}\\approx4\\times10^{-7}/(87\\cdot20)\\approx2.3\\times10^{-10}$ m, so $\\theta_1\\approx2\\cdot2.3\\times10^{-10}/10^{-6}\\approx0.5$ mrad. (A)/(B) lose a factor of 10 or 100 with the mass, (D)/(E) forget that $\\lambda_{\\rm dB}\\ll\\lambda_L$.",
-"t": "Kapitza–Dirac diffraction in the app · Predict $\\theta_1$",
-"s": "Open the matter-wave-diffraction app. Set source = \"custom\", mean velocity $v_0=20$ m/s, temperature\nslider at $10^{-5}$ K (10 µK), and light wavelength $\\lambda_L\\approx1$ µm. The atom is ${}^{87}$Rb ($h/u\\approx4\\times10^{-7}\\ \\mathrm{m^2/s}$).",
-"src": "mw-diffraction-lab#0"
-},
-{
-"id": "L01-017",
-"lec": "L01",
-"type": "lab",
-"level": 1,
-"q": "You move the pulse-area slider $\\beta$ to about 2.40. What happens?",
-"choices": [
-"Only the zeroth order remains",
-"The zeroth order vanishes and the population sits in orders $\\pm1,\\pm2,\\dots$",
-"Odd orders appear",
-"All orders have equal population",
-"The diffraction angles double"
-],
-"answer": 1,
-"why": "$P_0=J_0^2(\\beta)$ and $J_0$ has its first zero at $\\beta=2.405$. (A) is $\\beta=0$; (C) is spontaneous emission, not the coherent process; (E) confuses populations with angles, which depend on $v$ but not on $\\beta$.",
-"t": "Kapitza–Dirac diffraction in the app · Find the empty zeroth order",
-"s": "Open the matter-wave-diffraction app. Set source = \"custom\", mean velocity $v_0=20$ m/s, temperature\nslider at $10^{-5}$ K (10 µK), and light wavelength $\\lambda_L\\approx1$ µm. The atom is ${}^{87}$Rb ($h/u\\approx4\\times10^{-7}\\ \\mathrm{m^2/s}$).",
-"src": "mw-diffraction-lab#1"
-},
-{
-"id": "L01-018",
-"lec": "L01",
-"type": "lab",
-"level": 1,
-"q": "At $\\beta=1$ (use $J_1(x)\\approx x/2$), what population does each first order carry?",
-"choices": [
-"$1/16$",
-"$1/8$",
-"$1/4$",
-"$1/2$",
-"$1$"
-],
-"answer": 2,
-"why": "$P_1=J_1^2(1)\\approx(\\beta/2)^2=1/4$; the exact value is $0.19$, so the small-$\\beta$ estimate is already 30 % high. (A)/(B) lose factors of 2, (D)/(E) would exceed the total population when counted for both orders $\\pm1$ and the zeroth order.",
-"t": "Kapitza–Dirac diffraction in the app · Population of order $\\pm1$",
-"s": "Open the matter-wave-diffraction app. Set source = \"custom\", mean velocity $v_0=20$ m/s, temperature\nslider at $10^{-5}$ K (10 µK), and light wavelength $\\lambda_L\\approx1$ µm. The atom is ${}^{87}$Rb ($h/u\\approx4\\times10^{-7}\\ \\mathrm{m^2/s}$).",
-"src": "mw-diffraction-lab#2"
-},
-{
-"id": "L01-019",
-"lec": "L01",
-"type": "lab",
-"level": 1,
-"q": "You choose the oven source (300 K). What changes in the far-field pattern?",
-"choices": [
-"The populations $P_n$ change, since they depend on $T$",
-"Nothing, since the angles do not depend on the velocity",
-"The orders disappear since an oven is not coherent",
-"All angles shrink to zero",
-"All angles shrink by about $v_{\\rm oven}/v_0$, and higher orders smear because $\\theta_n\\propto n/v$ with a broad $v$ spread"
-],
-"answer": 4,
-"why": "$P_n=J_n^2(\\beta)$ depends only on $\\beta$ while $\\theta_n=2n\\hbar k_L/(mv)$. A thermal spread $\\sigma_v\\sim\\bar v$ washes out high orders: only a few orders remain visible for a thermal beam. (B) is wrong because $\\theta_n\\propto1/v$.",
-"t": "Kapitza–Dirac diffraction in the app · Switch to the oven source",
-"s": "Open the matter-wave-diffraction app. Set source = \"custom\", mean velocity $v_0=20$ m/s, temperature\nslider at $10^{-5}$ K (10 µK), and light wavelength $\\lambda_L\\approx1$ µm. The atom is ${}^{87}$Rb ($h/u\\approx4\\times10^{-7}\\ \\mathrm{m^2/s}$).",
-"src": "mw-diffraction-lab#3"
-},
-{
-"id": "L01-020",
-"lec": "L01",
-"type": "lab",
-"level": 1,
-"q": "What is the correct first-order angle, with $\\lambda_{\\rm dB}$ the de Broglie wavelength?",
-"choices": [
-"$\\theta_1=\\lambda_{\\rm dB}/\\lambda_L$",
-"$\\theta_1=2\\lambda_{\\rm dB}/\\lambda_L$",
-"$\\theta_1=\\lambda_{\\rm dB}/2\\lambda_L$",
-"$\\theta_1=\\lambda_L/2\\lambda_{\\rm dB}$",
-"$\\theta_1=2\\pi\\lambda_{\\rm dB}/\\lambda_L$"
-],
-"answer": 1,
-"why": "The light grating has period $\\lambda_L/2$, so $\\theta_1=\\lambda_{\\rm dB}/(\\lambda_L/2)$. (A) uses the period $\\lambda_L$ (the typical trap), (C) the wrong direction, (D) inverts the ratio, (E) mixes $k$ and $\\lambda$.",
-"t": "Kapitza–Dirac diffraction in the app · Grating period",
-"s": "Open the matter-wave-diffraction app. Set source = \"custom\", mean velocity $v_0=20$ m/s, temperature\nslider at $10^{-5}$ K (10 µK), and light wavelength $\\lambda_L\\approx1$ µm. The atom is ${}^{87}$Rb ($h/u\\approx4\\times10^{-7}\\ \\mathrm{m^2/s}$).",
-"src": "mw-diffraction-lab#4"
-},
-{
-"id": "L01-021",
+"id": "L01-006",
 "lec": "L01",
 "type": "calc",
 "level": 2,
@@ -406,83 +121,7 @@ window.QUESTIONS = [
 "src": "mw-thermal-coherence#0"
 },
 {
-"id": "L01-022",
-"lec": "L01",
-"type": "calc",
-"level": 2,
-"q": "What is $v_{\\rm rms}=\\sqrt{3k_BT/m}$ for this beam?",
-"choices": [
-"27 m/s",
-"90 m/s",
-"270 m/s",
-"900 m/s",
-"2700 m/s"
-],
-"answer": 2,
-"why": "$3k_BT/m=3\\cdot1.4\\times10^{-23}\\cdot400/2.2\\times10^{-25}\\approx7.6\\times10^{4}$ m²/s², so $v\\approx275$ m/s. (B) is $\\sigma_v\\approx160$ m/s rounded wrongly, (D)/(E) are off by $10^{1}$ and $10^{2}$.",
-"t": "Thermal caesium beam — λ_dB and coherence length · Estimate $v_{\\rm rms}$",
-"s": "An effusive ${}^{133}$Cs oven runs at $T=400$ K. Take the typical velocity of the beam to be $v_{\\rm rms}$.\nUse $k_B\\approx1.4\\times10^{-23}$ J/K, $m\\approx2.2\\times10^{-25}$ kg and $h\\approx6.6\\times10^{-34}$ J s.",
-"src": "mw-thermal-coherence#1"
-},
-{
-"id": "L01-023",
-"lec": "L01",
-"type": "calc",
-"level": 2,
-"q": "What is the de Broglie wavelength at $v_{\\rm rms}\\approx270$ m/s?",
-"choices": [
-"1 pm",
-"10 pm",
-"0.1 nm",
-"1 nm",
-"10 nm"
-],
-"answer": 1,
-"why": "$\\lambda_{\\rm dB}=h/(mv)=6.6\\times10^{-34}/(2.2\\times10^{-25}\\cdot270)\\approx1.1\\times10^{-11}$ m, about 10 pm. (C)–(E) would need a much lighter or slower particle.",
-"t": "Thermal caesium beam — λ_dB and coherence length · Estimate $\\lambda_{\\rm dB}$",
-"s": "An effusive ${}^{133}$Cs oven runs at $T=400$ K. Take the typical velocity of the beam to be $v_{\\rm rms}$.\nUse $k_B\\approx1.4\\times10^{-23}$ J/K, $m\\approx2.2\\times10^{-25}$ kg and $h\\approx6.6\\times10^{-34}$ J s.",
-"src": "mw-thermal-coherence#2"
-},
-{
-"id": "L01-024",
-"lec": "L01",
-"type": "calc",
-"level": 2,
-"q": "Which expression gives $\\ell_c/\\lambda_{\\rm dB}$ in terms of the mean speed $\\bar v$ and the velocity spread $\\sigma_v$?",
-"choices": [
-"$\\ell_c/\\lambda_{\\rm dB}=\\bar v/\\sigma_v$",
-"$\\ell_c/\\lambda_{\\rm dB}=2\\pi\\bar v/\\sigma_v$",
-"$\\ell_c/\\lambda_{\\rm dB}=(\\bar v/\\sigma_v)^2$",
-"$\\ell_c/\\lambda_{\\rm dB}=\\sigma_v/\\bar v$",
-"$\\ell_c/\\lambda_{\\rm dB}=\\sqrt3\\,\\bar v/\\sigma_v$"
-],
-"answer": 0,
-"why": "$\\ell_c=h/(m\\sigma_v)$ and $\\lambda_{\\rm dB}=h/(m\\bar v)$ give the ratio $\\bar v/\\sigma_v$. (D) is its inverse, (B) adds a spurious $2\\pi$, (C) and (E) have wrong powers or factors.",
-"t": "Thermal caesium beam — λ_dB and coherence length · Write $\\ell_c/\\lambda_{\\rm dB}$",
-"s": "An effusive ${}^{133}$Cs oven runs at $T=400$ K. Take the typical velocity of the beam to be $v_{\\rm rms}$.\nUse $k_B\\approx1.4\\times10^{-23}$ J/K, $m\\approx2.2\\times10^{-25}$ kg and $h\\approx6.6\\times10^{-34}$ J s.",
-"src": "mw-thermal-coherence#3"
-},
-{
-"id": "L01-025",
-"lec": "L01",
-"type": "calc",
-"level": 2,
-"q": "For a thermal beam with $\\bar v=v_{\\rm rms}$ and 1D spread $\\sigma_v=\\sqrt{k_BT/m}$, how many wavelengths is the coherence length?",
-"choices": [
-"About $\\sqrt3\\approx1.7$",
-"About 1",
-"About $1/\\sqrt3\\approx0.6$",
-"About 10",
-"About 100"
-],
-"answer": 0,
-"why": "$v_{\\rm rms}/\\sigma_v=\\sqrt3$ for every atom and every $T$: only about two wavelengths are coherent. (C) inverts the ratio, (D)/(E) are typical of velocity-selected or laser-cooled beams, not of an oven.",
-"t": "Thermal caesium beam — λ_dB and coherence length · Ratio for the thermal oven",
-"s": "An effusive ${}^{133}$Cs oven runs at $T=400$ K. Take the typical velocity of the beam to be $v_{\\rm rms}$.\nUse $k_B\\approx1.4\\times10^{-23}$ J/K, $m\\approx2.2\\times10^{-25}$ kg and $h\\approx6.6\\times10^{-34}$ J s.",
-"src": "mw-thermal-coherence#4"
-},
-{
-"id": "L01-026",
+"id": "L01-007",
 "lec": "L01",
 "type": "calc",
 "level": 2,
@@ -501,140 +140,7 @@ window.QUESTIONS = [
 "src": "mw-thermal-coherence#5"
 },
 {
-"id": "L01-027",
-"lec": "L01",
-"type": "debug",
-"level": 2,
-"q": "Which line of the student's calculation is wrong?",
-"choices": [
-"Line (1), the mass",
-"Line (2), the de Broglie wavelength",
-"Line (3), the velocity spread $\\sigma_v=\\sqrt{3k_BT/m}$",
-"Line (4), the coherence length $\\ell_c=h/(m\\sigma_v)$",
-"Line (5), the ratio $\\bar v/\\sigma_v$"
-],
-"answer": 2,
-"why": "The coherence length needs the **1D** standard deviation of the Maxwell–Boltzmann distribution along the beam, $\\sigma_v=\\sqrt{k_BT/m}$. The factor 3 belongs to $\\ev{v^2}$ in three dimensions. Lines (1), (2), (4), (5) are fine.",
-"t": "Debug a coherence-length estimate (slow strontium beam) · Find the wrong line",
-"s": "A ${}^{88}$Sr beam leaves a 2D-MOT with mean velocity $\\bar v=20$ m/s and longitudinal temperature $T=2$ mK.\nA student writes the following five lines.\n(1) $m=88\\times1.66\\times10^{-27}$ kg $=1.46\\times10^{-25}$ kg.\n(2) $\\lambda_{\\rm dB}=h/(m\\bar v)=6.63\\times10^{-34}/(1.46\\times10^{-25}\\cdot20)=2.3\\times10^{-10}$ m.\n(3) $\\sigma_v=\\sqrt{3k_BT/m}=0.75$ m/s.\n(4) $\\ell_c=h/(m\\sigma_v)$.\n(5) $\\ell_c/\\lambda_{\\rm dB}=\\bar v/\\sigma_v$.",
-"src": "mw-coherence-debug#0"
-},
-{
-"id": "L01-028",
-"lec": "L01",
-"type": "debug",
-"level": 2,
-"q": "With the correct $\\sigma_v=\\sqrt{k_BT/m}\\approx0.4$ m/s, what is $\\ell_c=h/(m\\sigma_v)$?",
-"choices": [
-"1 nm",
-"10 nm",
-"100 nm",
-"1 µm",
-"1 mm"
-],
-"answer": 1,
-"why": "$\\ell_c=6.6\\times10^{-34}/(1.46\\times10^{-25}\\cdot0.435)\\approx1.0\\times10^{-8}$ m. (C)–(E) would need a spread 10 to $10^5$ times smaller, (A) a spread 10 times larger.",
-"t": "Debug a coherence-length estimate (slow strontium beam) · Corrected coherence length",
-"s": "A ${}^{88}$Sr beam leaves a 2D-MOT with mean velocity $\\bar v=20$ m/s and longitudinal temperature $T=2$ mK.\nA student writes the following five lines.\n(1) $m=88\\times1.66\\times10^{-27}$ kg $=1.46\\times10^{-25}$ kg.\n(2) $\\lambda_{\\rm dB}=h/(m\\bar v)=6.63\\times10^{-34}/(1.46\\times10^{-25}\\cdot20)=2.3\\times10^{-10}$ m.\n(3) $\\sigma_v=\\sqrt{3k_BT/m}=0.75$ m/s.\n(4) $\\ell_c=h/(m\\sigma_v)$.\n(5) $\\ell_c/\\lambda_{\\rm dB}=\\bar v/\\sigma_v$.",
-"src": "mw-coherence-debug#1"
-},
-{
-"id": "L01-029",
-"lec": "L01",
-"type": "debug",
-"level": 2,
-"q": "How large is $\\ell_c/\\lambda_{\\rm dB}=\\bar v/\\sigma_v$?",
-"choices": [
-"About 50",
-"About 10",
-"About 2, as for a thermal oven",
-"About 500",
-"About 5000"
-],
-"answer": 0,
-"why": "$\\bar v/\\sigma_v=20/0.435\\approx46$, compared with $\\sqrt3$ for a thermal oven. Cold, moving beams are far more coherent. (B) would follow from a wrong $\\sigma_v$ near 2 m/s.",
-"t": "Debug a coherence-length estimate (slow strontium beam) · Number of coherent wavelengths",
-"s": "A ${}^{88}$Sr beam leaves a 2D-MOT with mean velocity $\\bar v=20$ m/s and longitudinal temperature $T=2$ mK.\nA student writes the following five lines.\n(1) $m=88\\times1.66\\times10^{-27}$ kg $=1.46\\times10^{-25}$ kg.\n(2) $\\lambda_{\\rm dB}=h/(m\\bar v)=6.63\\times10^{-34}/(1.46\\times10^{-25}\\cdot20)=2.3\\times10^{-10}$ m.\n(3) $\\sigma_v=\\sqrt{3k_BT/m}=0.75$ m/s.\n(4) $\\ell_c=h/(m\\sigma_v)$.\n(5) $\\ell_c/\\lambda_{\\rm dB}=\\bar v/\\sigma_v$.",
-"src": "mw-coherence-debug#2"
-},
-{
-"id": "L01-030",
-"lec": "L01",
-"type": "calc",
-"level": 2,
-"q": "Which of these is NOT required to describe the beam by a plane wave $\\psi_0\\ee^{\\ii k_my}$?",
-"choices": [
-"Transverse coherence over many grating periods",
-"A narrow longitudinal velocity spread",
-"A beam much wider than $\\lambda_{\\rm dB}$ and well collimated",
-"All atoms see the same grating with the same phase",
-"A beam temperature of exactly $T=0$"
-],
-"answer": 4,
-"why": "Zero temperature is not required; what matters is coherence and a small spread. (A)–(D) all express that every atom sees the same grating phase.",
-"t": "Phase grating and the Raman–Nath condition (sodium) · Plane-wave conditions",
-"s": "A ${}^{23}$Na beam with speed $v=800$ m/s crosses a standing wave at $\\lambda_L=589$ nm. The potential is\nweak, $\\abs V\\ll E=\\frac12mv^2$. Use $h/u\\approx4\\times10^{-7}\\ \\mathrm{m^2/s}$.",
-"src": "mw-raman-nath#0"
-},
-{
-"id": "L01-031",
-"lec": "L01",
-"type": "calc",
-"level": 2,
-"q": "What is the local wave number $k=\\sqrt{2m(E-V)}/\\hbar$ to first order in $V/E$?",
-"choices": [
-"$k\\approx k_m(1-V/2E)$",
-"$k\\approx k_m(1-V/E)$",
-"$k\\approx k_m(1+V/2E)$",
-"$k\\approx k_m(1-V^2/2E^2)$",
-"$k\\approx k_m(1-2V/E)$"
-],
-"answer": 0,
-"why": "$\\sqrt{1-x}\\approx1-x/2$, hence $k-k_m=-V/(\\hbar v)$ and the phase $\\beta=-V\\tau/\\hbar$ with $\\tau=\\Delta y/v$. (C) has the wrong sign, (B)/(E) forget the square root, (D) is second order.",
-"t": "Phase grating and the Raman–Nath condition (sodium) · Expand $k$ for weak $V$",
-"s": "A ${}^{23}$Na beam with speed $v=800$ m/s crosses a standing wave at $\\lambda_L=589$ nm. The potential is\nweak, $\\abs V\\ll E=\\frac12mv^2$. Use $h/u\\approx4\\times10^{-7}\\ \\mathrm{m^2/s}$.",
-"src": "mw-raman-nath#1"
-},
-{
-"id": "L01-032",
-"lec": "L01",
-"type": "calc",
-"level": 2,
-"q": "What is the recoil frequency $E_R/h=h/(2m\\lambda_L^2)$ of Na at 589 nm?",
-"choices": [
-"2.5 Hz",
-"2.5 kHz",
-"25 kHz",
-"250 kHz",
-"25 MHz"
-],
-"answer": 2,
-"why": "$E_R/h=4\\times10^{-7}/(23\\cdot2\\cdot3.5\\times10^{-13})\\approx2.5\\times10^{4}$ Hz. (B)/(D) are off by one decade, (E) is a typical Rabi or Doppler scale, not a recoil.",
-"t": "Phase grating and the Raman–Nath condition (sodium) · Estimate $E_R/h$",
-"s": "A ${}^{23}$Na beam with speed $v=800$ m/s crosses a standing wave at $\\lambda_L=589$ nm. The potential is\nweak, $\\abs V\\ll E=\\frac12mv^2$. Use $h/u\\approx4\\times10^{-7}\\ \\mathrm{m^2/s}$.",
-"src": "mw-raman-nath#2"
-},
-{
-"id": "L01-033",
-"lec": "L01",
-"type": "calc",
-"level": 2,
-"q": "The thin-grating condition is $E_R\\tau/\\hbar\\le0.1$ with $\\tau=\\Delta y/v$. What is the longest allowed $\\Delta y$?",
-"choices": [
-"5 µm",
-"50 µm",
-"0.5 mm",
-"5 mm",
-"5 cm"
-],
-"answer": 2,
-"why": "$\\tau_{\\max}=0.1/(2\\pi\\cdot25\\ \\mathrm{kHz})\\approx0.6$ µs and $\\Delta y=v\\tau_{\\max}=800\\cdot6\\times10^{-7}\\approx0.5$ mm. Dropping the $2\\pi$ gives (D), using $h$ instead of $\\hbar$ gives (E).",
-"t": "Phase grating and the Raman–Nath condition (sodium) · Maximum interaction length",
-"s": "A ${}^{23}$Na beam with speed $v=800$ m/s crosses a standing wave at $\\lambda_L=589$ nm. The potential is\nweak, $\\abs V\\ll E=\\frac12mv^2$. Use $h/u\\approx4\\times10^{-7}\\ \\mathrm{m^2/s}$.",
-"src": "mw-raman-nath#3"
-},
-{
-"id": "L01-034",
+"id": "L01-008",
 "lec": "L01",
 "type": "calc",
 "level": 2,
@@ -653,26 +159,7 @@ window.QUESTIONS = [
 "src": "mw-raman-nath#4"
 },
 {
-"id": "L01-035",
-"lec": "L01",
-"type": "calc",
-"level": 2,
-"q": "To find the far-field peaks of $\\psi_s(x)$, which step comes first?",
-"choices": [
-"Differentiate $\\psi_s$ with respect to $x$",
-"Expand $\\ee^{-\\ii\\beta_0\\cos\\alpha}$ in plane waves with the Jacobi–Anger formula",
-"Set $\\beta_0=1$ and expand to first order",
-"Square $\\psi_s$ to get the density",
-"Fourier-transform the potential $V(x)$ directly"
-],
-"answer": 1,
-"why": "Decompose into plane waves $\\ee^{\\ii n2k_Lx}$ with weights $(-\\ii)^nJ_n(\\beta_0)$ first; the Fraunhofer integral then just picks out each plane wave. (C) only works for small $\\beta_0$, (D) loses the phase, (A)/(E) do not give the diffraction peaks.",
-"t": "From phase grating to Bessel orders · First step of the Fraunhofer calculation",
-"s": "After the thin grating, $\\psi_s(x)=\\psi_0\\ee^{-\\ii\\beta_0}\\ee^{-\\ii\\beta_0\\cos(2k_Lx)}$ with\n$\\beta_0=V_0\\tau/2\\hbar$. Later, use $V_0=k_B\\times100$ µK and $\\hbar/k_B\\approx7.6\\ \\mu\\mathrm K\\cdot\\mu\\mathrm s$.",
-"src": "mw-phase-grating-orders#0"
-},
-{
-"id": "L01-036",
+"id": "L01-009",
 "lec": "L01",
 "type": "calc",
 "level": 2,
@@ -691,45 +178,7 @@ window.QUESTIONS = [
 "src": "mw-phase-grating-orders#1"
 },
 {
-"id": "L01-037",
-"lec": "L01",
-"type": "calc",
-"level": 2,
-"q": "For $\\beta_0\\ll1$, which expression gives $P_{\\pm1}$ and $P_0$ to leading order?",
-"choices": [
-"$P_{\\pm1}\\approx(\\beta_0/2)^2$, $P_0\\approx1-\\beta_0^2/2$",
-"$P_{\\pm1}\\approx\\beta_0/2$, $P_0\\approx1-\\beta_0$",
-"$P_{\\pm1}\\approx\\beta_0^2$, $P_0\\approx1-2\\beta_0^2$",
-"$P_{\\pm1}\\approx\\beta_0^2/2$, $P_0\\approx1-\\beta_0^2/4$",
-"$P_{\\pm1}\\approx(\\beta_0/2)^2$, $P_0\\approx1$"
-],
-"answer": 0,
-"why": "$J_1(x)\\approx x/2$ and $J_0(x)\\approx1-x^2/4$. The two first orders together take $\\beta_0^2/2$, as conservation requires. (B) forgets the square, (D) violates normalisation, (E) ignores the depletion of order 0.",
-"t": "From phase grating to Bessel orders · Write $P_{\\pm1}$ for small $\\beta_0$",
-"s": "After the thin grating, $\\psi_s(x)=\\psi_0\\ee^{-\\ii\\beta_0}\\ee^{-\\ii\\beta_0\\cos(2k_Lx)}$ with\n$\\beta_0=V_0\\tau/2\\hbar$. Later, use $V_0=k_B\\times100$ µK and $\\hbar/k_B\\approx7.6\\ \\mu\\mathrm K\\cdot\\mu\\mathrm s$.",
-"src": "mw-phase-grating-orders#2"
-},
-{
-"id": "L01-038",
-"lec": "L01",
-"type": "calc",
-"level": 2,
-"q": "$J_0(\\beta_0)=0$ first at $\\beta_0=2.4$. What interaction time $\\tau=2\\beta_0\\hbar/V_0$ empties the zeroth order?",
-"choices": [
-"0.04 µs",
-"0.4 µs",
-"4 µs",
-"40 µs",
-"400 µs"
-],
-"answer": 1,
-"why": "$\\tau=2\\cdot2.4\\,\\hbar/V_0=4.8\\cdot7.6/100\\ \\mu\\mathrm s\\approx0.4$ µs. (A) and (C) are one decade off; (D)/(E) come from unit slips (K vs µK).",
-"t": "From phase grating to Bessel orders · Pulse time for empty zeroth order",
-"s": "After the thin grating, $\\psi_s(x)=\\psi_0\\ee^{-\\ii\\beta_0}\\ee^{-\\ii\\beta_0\\cos(2k_Lx)}$ with\n$\\beta_0=V_0\\tau/2\\hbar$. Later, use $V_0=k_B\\times100$ µK and $\\hbar/k_B\\approx7.6\\ \\mu\\mathrm K\\cdot\\mu\\mathrm s$.",
-"src": "mw-phase-grating-orders#3"
-},
-{
-"id": "L01-039",
+"id": "L01-010",
 "lec": "L01",
 "type": "calc",
 "level": 2,
@@ -748,159 +197,7 @@ window.QUESTIONS = [
 "src": "mw-phase-grating-orders#4"
 },
 {
-"id": "L01-040",
-"lec": "L01",
-"type": "exam",
-"level": 3,
-"q": "What is the intensity $I(x)$ of the standing wave?",
-"choices": [
-"$I(x)=4I_1\\cos^2(k_Lx)$",
-"$I(x)=I_1\\cos^2(2k_Lx)$",
-"$I(x)=2I_1$, uniform",
-"$I(x)=2I_1\\cos^2(k_Lx)$",
-"$I(x)=I_1\\cos^2(k_Lx)$"
-],
-"answer": 0,
-"why": "Fields add, so the amplitude doubles and the intensity is four times $I_1$ at the antinodes; the average is $2I_1$ (option C) as energy conservation requires. (D) uses $2I_1$ for the peak, (B) has the wrong period.",
-"t": "Diffraction of a sodium oven beam by a blue-detuned standing wave · Write the standing-wave intensity",
-"s": "A ${}^{23}$Na oven beam ($T=600$ K, typical speed $v_{\\rm rms}$) crosses a standing wave formed by two\ncounter-propagating beams of intensity $I_1=5$ W/cm² each, at $\\lambda_L\\approx589$ nm, blue-detuned by\n$\\Delta/2\\pi=10$ GHz from the D2 line ($\\Gamma/2\\pi\\approx9.8$ MHz, so $\\Gamma/\\Delta\\approx10^{-3}$). The dipole potential is\n$V=\\frac{3\\pi c^2}{2\\omega_0^3}\\frac\\Gamma\\Delta I$ with $\\frac{3\\pi c^2}{2\\omega_0^3}\\approx1.3\\times10^{-29}$ J m²/W.\nThe light field is $\\Delta y=100$ µm thick along the beam. Constants: $k_B\\times1\\,\\mu$K $\\approx1.4\\times10^{-29}$ J,\n$\\hbar/k_B\\approx7.6\\ \\mu\\mathrm K\\cdot\\mu\\mathrm s$, $m\\approx3.8\\times10^{-26}$ kg, $h\\approx6.6\\times10^{-34}$ J s.",
-"src": "mw-exam-sodium-kd#0"
-},
-{
-"id": "L01-041",
-"lec": "L01",
-"type": "exam",
-"level": 3,
-"q": "What is the peak potential $V_0$ at the antinodes, in temperature units? (Remember $1\\ \\mathrm{W/cm^2}=10^4\\ \\mathrm{W/m^2}$.)",
-"choices": [
-"2 µK",
-"20 µK",
-"200 µK",
-"2 mK",
-"20 mK"
-],
-"answer": 2,
-"why": "$V_0\\approx1.3\\times10^{-29}\\cdot10^{-3}\\cdot4\\cdot5\\times10^{4}\\approx2.6\\times10^{-27}$ J, and divided by $1.4\\times10^{-29}$ J/µK gives $\\sim190$ µK. Forgetting the $10^4$ unit conversion gives (A); dropping the factor $\\Gamma/\\Delta$ gives (D)/(E)-sized values.",
-"t": "Diffraction of a sodium oven beam by a blue-detuned standing wave · Estimate $V_0/k_B$",
-"s": "A ${}^{23}$Na oven beam ($T=600$ K, typical speed $v_{\\rm rms}$) crosses a standing wave formed by two\ncounter-propagating beams of intensity $I_1=5$ W/cm² each, at $\\lambda_L\\approx589$ nm, blue-detuned by\n$\\Delta/2\\pi=10$ GHz from the D2 line ($\\Gamma/2\\pi\\approx9.8$ MHz, so $\\Gamma/\\Delta\\approx10^{-3}$). The dipole potential is\n$V=\\frac{3\\pi c^2}{2\\omega_0^3}\\frac\\Gamma\\Delta I$ with $\\frac{3\\pi c^2}{2\\omega_0^3}\\approx1.3\\times10^{-29}$ J m²/W.\nThe light field is $\\Delta y=100$ µm thick along the beam. Constants: $k_B\\times1\\,\\mu$K $\\approx1.4\\times10^{-29}$ J,\n$\\hbar/k_B\\approx7.6\\ \\mu\\mathrm K\\cdot\\mu\\mathrm s$, $m\\approx3.8\\times10^{-26}$ kg, $h\\approx6.6\\times10^{-34}$ J s.",
-"src": "mw-exam-sodium-kd#1"
-},
-{
-"id": "L01-042",
-"lec": "L01",
-"type": "exam",
-"level": 3,
-"q": "Where are the potential minima for the blue-detuned light ($\\Delta>0$)?",
-"choices": [
-"At the intensity minima (nodes), since $\\Delta>0$ makes $V>0$",
-"There are none",
-"At the intensity maxima",
-"At every point, since $V$ is uniform",
-"At the points of maximum force"
-],
-"answer": 0,
-"why": "Blue detuning repels atoms from light, so atoms collect at the nodes. (C) is the red-detuned case; (E) is where the force is largest, not zero.",
-"t": "Diffraction of a sodium oven beam by a blue-detuned standing wave · Decide the sign",
-"s": "A ${}^{23}$Na oven beam ($T=600$ K, typical speed $v_{\\rm rms}$) crosses a standing wave formed by two\ncounter-propagating beams of intensity $I_1=5$ W/cm² each, at $\\lambda_L\\approx589$ nm, blue-detuned by\n$\\Delta/2\\pi=10$ GHz from the D2 line ($\\Gamma/2\\pi\\approx9.8$ MHz, so $\\Gamma/\\Delta\\approx10^{-3}$). The dipole potential is\n$V=\\frac{3\\pi c^2}{2\\omega_0^3}\\frac\\Gamma\\Delta I$ with $\\frac{3\\pi c^2}{2\\omega_0^3}\\approx1.3\\times10^{-29}$ J m²/W.\nThe light field is $\\Delta y=100$ µm thick along the beam. Constants: $k_B\\times1\\,\\mu$K $\\approx1.4\\times10^{-29}$ J,\n$\\hbar/k_B\\approx7.6\\ \\mu\\mathrm K\\cdot\\mu\\mathrm s$, $m\\approx3.8\\times10^{-26}$ kg, $h\\approx6.6\\times10^{-34}$ J s.",
-"src": "mw-exam-sodium-kd#2"
-},
-{
-"id": "L01-043",
-"lec": "L01",
-"type": "exam",
-"level": 3,
-"q": "What is the typical speed $v_{\\rm rms}=\\sqrt{3k_BT/m}$ of the 600 K sodium beam?",
-"choices": [
-"8 m/s",
-"80 m/s",
-"250 m/s",
-"800 m/s",
-"8000 m/s"
-],
-"answer": 3,
-"why": "$3k_BT/m=3\\cdot1.4\\times10^{-23}\\cdot600/3.8\\times10^{-26}\\approx6.6\\times10^{5}$ m²/s², so $v\\approx810$ m/s. (C) would be $\\sigma_v$-like or a lower temperature, (A)/(B)/(E) are decade errors.",
-"t": "Diffraction of a sodium oven beam by a blue-detuned standing wave · Estimate $v_{\\rm rms}$",
-"s": "A ${}^{23}$Na oven beam ($T=600$ K, typical speed $v_{\\rm rms}$) crosses a standing wave formed by two\ncounter-propagating beams of intensity $I_1=5$ W/cm² each, at $\\lambda_L\\approx589$ nm, blue-detuned by\n$\\Delta/2\\pi=10$ GHz from the D2 line ($\\Gamma/2\\pi\\approx9.8$ MHz, so $\\Gamma/\\Delta\\approx10^{-3}$). The dipole potential is\n$V=\\frac{3\\pi c^2}{2\\omega_0^3}\\frac\\Gamma\\Delta I$ with $\\frac{3\\pi c^2}{2\\omega_0^3}\\approx1.3\\times10^{-29}$ J m²/W.\nThe light field is $\\Delta y=100$ µm thick along the beam. Constants: $k_B\\times1\\,\\mu$K $\\approx1.4\\times10^{-29}$ J,\n$\\hbar/k_B\\approx7.6\\ \\mu\\mathrm K\\cdot\\mu\\mathrm s$, $m\\approx3.8\\times10^{-26}$ kg, $h\\approx6.6\\times10^{-34}$ J s.",
-"src": "mw-exam-sodium-kd#3"
-},
-{
-"id": "L01-044",
-"lec": "L01",
-"type": "exam",
-"level": 3,
-"q": "What is the first-order diffraction angle $\\theta_1=2\\lambda_{\\rm dB}/\\lambda_L$ (with $\\lambda_{\\rm dB}\\approx20$ pm)?",
-"choices": [
-"$0.7\\ \\mu$rad",
-"$7\\ \\mu$rad",
-"$70\\ \\mu$rad",
-"$700\\ \\mu$rad",
-"$7$ mrad"
-],
-"answer": 2,
-"why": "$\\theta_1\\approx2\\cdot2\\times10^{-11}/5.9\\times10^{-7}\\approx7\\times10^{-5}$ rad. (A)/(B) lose one or two decades, (D)/(E) forget that $\\lambda_{\\rm dB}\\ll\\lambda_L$.",
-"t": "Diffraction of a sodium oven beam by a blue-detuned standing wave · Estimate $\\theta_1$",
-"s": "A ${}^{23}$Na oven beam ($T=600$ K, typical speed $v_{\\rm rms}$) crosses a standing wave formed by two\ncounter-propagating beams of intensity $I_1=5$ W/cm² each, at $\\lambda_L\\approx589$ nm, blue-detuned by\n$\\Delta/2\\pi=10$ GHz from the D2 line ($\\Gamma/2\\pi\\approx9.8$ MHz, so $\\Gamma/\\Delta\\approx10^{-3}$). The dipole potential is\n$V=\\frac{3\\pi c^2}{2\\omega_0^3}\\frac\\Gamma\\Delta I$ with $\\frac{3\\pi c^2}{2\\omega_0^3}\\approx1.3\\times10^{-29}$ J m²/W.\nThe light field is $\\Delta y=100$ µm thick along the beam. Constants: $k_B\\times1\\,\\mu$K $\\approx1.4\\times10^{-29}$ J,\n$\\hbar/k_B\\approx7.6\\ \\mu\\mathrm K\\cdot\\mu\\mathrm s$, $m\\approx3.8\\times10^{-26}$ kg, $h\\approx6.6\\times10^{-34}$ J s.",
-"src": "mw-exam-sodium-kd#4"
-},
-{
-"id": "L01-045",
-"lec": "L01",
-"type": "exam",
-"level": 3,
-"q": "With $V_0/k_B\\approx200$ µK and $\\tau=\\Delta y/v_{\\rm rms}\\approx0.12$ µs, what is $\\beta_0=V_0\\tau/2\\hbar$?",
-"choices": [
-"0.015",
-"0.15",
-"1.5",
-"15",
-"150"
-],
-"answer": 2,
-"why": "$\\beta_0\\approx200\\cdot0.12/(2\\cdot7.6)\\approx1.6$. The amplitude of the cosine in $V_0\\cos^2=\\frac{V_0}{2}(1+\\cos2k_Lx)$ is $V_0/2$, so the factor 2 belongs in the denominator. Using $V_0\\tau/\\hbar$ would give $\\approx3$ (not offered).",
-"t": "Diffraction of a sodium oven beam by a blue-detuned standing wave · Estimate the pulse area $\\beta_0$",
-"s": "A ${}^{23}$Na oven beam ($T=600$ K, typical speed $v_{\\rm rms}$) crosses a standing wave formed by two\ncounter-propagating beams of intensity $I_1=5$ W/cm² each, at $\\lambda_L\\approx589$ nm, blue-detuned by\n$\\Delta/2\\pi=10$ GHz from the D2 line ($\\Gamma/2\\pi\\approx9.8$ MHz, so $\\Gamma/\\Delta\\approx10^{-3}$). The dipole potential is\n$V=\\frac{3\\pi c^2}{2\\omega_0^3}\\frac\\Gamma\\Delta I$ with $\\frac{3\\pi c^2}{2\\omega_0^3}\\approx1.3\\times10^{-29}$ J m²/W.\nThe light field is $\\Delta y=100$ µm thick along the beam. Constants: $k_B\\times1\\,\\mu$K $\\approx1.4\\times10^{-29}$ J,\n$\\hbar/k_B\\approx7.6\\ \\mu\\mathrm K\\cdot\\mu\\mathrm s$, $m\\approx3.8\\times10^{-26}$ kg, $h\\approx6.6\\times10^{-34}$ J s.",
-"src": "mw-exam-sodium-kd#5"
-},
-{
-"id": "L01-046",
-"lec": "L01",
-"type": "exam",
-"level": 3,
-"q": "What is $E_R\\tau/\\hbar$ with $E_R/h\\approx25$ kHz and $\\tau\\approx0.12$ µs? Is the thin-grating picture valid?",
-"choices": [
-"$\\approx2\\times10^{-3}$, valid",
-"$\\approx2\\times10^{-2}$, valid",
-"$\\approx0.2$, marginal",
-"$\\approx2$, invalid",
-"$\\approx20$, invalid"
-],
-"answer": 1,
-"why": "$E_R\\tau/\\hbar=2\\pi\\cdot25\\times10^{3}\\cdot1.2\\times10^{-7}\\approx2\\times10^{-2}\\ll1$, so the grating is thin. (A) drops the $2\\pi$ and a factor 3, (C)–(E) would come from the wrong $\\tau$ (e.g. $100$ µs instead of $0.1$ µs).",
-"t": "Diffraction of a sodium oven beam by a blue-detuned standing wave · Check Raman–Nath",
-"s": "A ${}^{23}$Na oven beam ($T=600$ K, typical speed $v_{\\rm rms}$) crosses a standing wave formed by two\ncounter-propagating beams of intensity $I_1=5$ W/cm² each, at $\\lambda_L\\approx589$ nm, blue-detuned by\n$\\Delta/2\\pi=10$ GHz from the D2 line ($\\Gamma/2\\pi\\approx9.8$ MHz, so $\\Gamma/\\Delta\\approx10^{-3}$). The dipole potential is\n$V=\\frac{3\\pi c^2}{2\\omega_0^3}\\frac\\Gamma\\Delta I$ with $\\frac{3\\pi c^2}{2\\omega_0^3}\\approx1.3\\times10^{-29}$ J m²/W.\nThe light field is $\\Delta y=100$ µm thick along the beam. Constants: $k_B\\times1\\,\\mu$K $\\approx1.4\\times10^{-29}$ J,\n$\\hbar/k_B\\approx7.6\\ \\mu\\mathrm K\\cdot\\mu\\mathrm s$, $m\\approx3.8\\times10^{-26}$ kg, $h\\approx6.6\\times10^{-34}$ J s.",
-"src": "mw-exam-sodium-kd#6"
-},
-{
-"id": "L01-047",
-"lec": "L01",
-"type": "exam",
-"level": 3,
-"q": "Which features does the far-field pattern have for $\\beta_0\\approx1.5$ and the thermal velocity spread?",
-"choices": [
-"Peaks at $\\theta_n=n\\theta_1$ with heights $J_n^2(\\beta_0)$, symmetric in $n$; high orders are smeared by $\\sigma_v\\sim\\bar v$",
-"A single central peak, because the thermal beam is incoherent",
-"Peaks only at odd orders, with heights $J_n(\\beta_0)$",
-"Equal peak heights for all orders up to $2\\beta_0$",
-"Peaks at fractions of $\\theta_1$ due to the finite thickness $\\Delta y$"
-],
-"answer": 0,
-"why": "$P_n=J_n^2(\\beta_0)$ ($P_0\\approx0.26$, $P_{\\pm1}\\approx0.31$, $P_{\\pm2}\\approx0.05$) with $\\theta_n\\propto n/v$ so only the first one or two orders stay distinguishable. (C) would require spontaneous emission, (B) confuses a broad spread with incoherence.",
-"t": "Diffraction of a sodium oven beam by a blue-detuned standing wave · Far-field pattern",
-"s": "A ${}^{23}$Na oven beam ($T=600$ K, typical speed $v_{\\rm rms}$) crosses a standing wave formed by two\ncounter-propagating beams of intensity $I_1=5$ W/cm² each, at $\\lambda_L\\approx589$ nm, blue-detuned by\n$\\Delta/2\\pi=10$ GHz from the D2 line ($\\Gamma/2\\pi\\approx9.8$ MHz, so $\\Gamma/\\Delta\\approx10^{-3}$). The dipole potential is\n$V=\\frac{3\\pi c^2}{2\\omega_0^3}\\frac\\Gamma\\Delta I$ with $\\frac{3\\pi c^2}{2\\omega_0^3}\\approx1.3\\times10^{-29}$ J m²/W.\nThe light field is $\\Delta y=100$ µm thick along the beam. Constants: $k_B\\times1\\,\\mu$K $\\approx1.4\\times10^{-29}$ J,\n$\\hbar/k_B\\approx7.6\\ \\mu\\mathrm K\\cdot\\mu\\mathrm s$, $m\\approx3.8\\times10^{-26}$ kg, $h\\approx6.6\\times10^{-34}$ J s.",
-"src": "mw-exam-sodium-kd#7"
-},
-{
-"id": "L01-048",
+"id": "L01-011",
 "lec": "L01",
 "type": "quiz",
 "level": 1,
@@ -931,7 +228,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L01-049",
+"id": "L01-012",
 "lec": "L01",
 "type": "quiz",
 "level": 1,
@@ -957,7 +254,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L01-050",
+"id": "L01-013",
 "lec": "L01",
 "type": "quiz",
 "level": 1,
@@ -983,33 +280,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L01-051",
-"lec": "L01",
-"type": "quiz",
-"level": 1,
-"q": "Why does the $E_{(a)}$ eigenfunction have no node?",
-"choices": [
-"Parity forbids nodes in a stepped potential",
-"Exponentially decaying tails cannot be combined with nodes in III",
-"It is the lowest state of the allowed region; nodes increase with energy",
-"Nodes exist only where the potential is constant",
-"A nodeless state has the highest energy of the spectrum"
-],
-"answer": 2,
-"why": "For a 1D bound problem the $k$-th eigenstate (ordered by energy) has $k$ nodes, so the lowest state has none. The tails are only the continuation into forbidden regions; the stepped potential is not symmetric, so parity is not even defined here.",
-"t": "Quiz 1 · Q1 — eigenstate of the lowest energy $E_{(a)}$ · Why is it nodeless?",
-"s": "The figure shows a stepped potential $V(x)$ (thick line; the vertical arrows are infinitely high walls), five regions I–V and three energies.",
-"src": "qz1-q1-matterwave-a#3",
-"fig": [
-{
-"f": "quiz_well_potential.svg",
-"w": 365,
-"h": 261
-}
-]
-},
-{
-"id": "L01-052",
+"id": "L01-014",
 "lec": "L01",
 "type": "quiz",
 "level": 1,
@@ -1040,33 +311,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L01-053",
-"lec": "L01",
-"type": "quiz",
-"level": 1,
-"q": "What distinguishes the $E_{(b)}$ eigenfunction from the $E_{(c)}$ eigenfunction in region II?",
-"choices": [
-"Evanescent (no oscillation) for $E_{(b)}$, oscillating for $E_{(c)}$",
-"Both oscillate, but with different amplitudes",
-"Oscillating for $E_{(b)}$, evanescent for $E_{(c)}$",
-"Both are evanescent, with different decay constants",
-"Only $E_{(c)}$ has $\\psi(a_1)=0$"
-],
-"answer": 0,
-"why": "Region II is allowed only if $E>V_{II}$: true for $E_{(c)}$, false for $E_{(b)}$. Both obey $\\psi(a_1)=0$ at the infinite wall, so that is not the difference.",
-"t": "Quiz 1 · Q2 — eigenstate of the intermediate energy $E_{(b)}$ · $E_{(b)}$ versus $E_{(c)}$ in II",
-"s": "The figure shows a stepped potential $V(x)$ (thick line; the vertical arrows are infinitely high walls), five regions I–V and three energies.",
-"src": "qz1-q2-matterwave-b#1",
-"fig": [
-{
-"f": "quiz_well_potential.svg",
-"w": 365,
-"h": 261
-}
-]
-},
-{
-"id": "L01-054",
+"id": "L01-015",
 "lec": "L01",
 "type": "quiz",
 "level": 1,
@@ -1092,7 +337,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L01-055",
+"id": "L01-016",
 "lec": "L01",
 "type": "quiz",
 "level": 1,
@@ -1118,7 +363,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L01-056",
+"id": "L01-017",
 "lec": "L01",
 "type": "quiz",
 "level": 1,
@@ -1149,7 +394,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L01-057",
+"id": "L01-018",
 "lec": "L01",
 "type": "quiz",
 "level": 1,
@@ -1175,199 +420,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L01-058",
-"lec": "L01",
-"type": "quiz",
-"level": 1,
-"q": "In which region is the amplitude of the $E_{(c)}$ eigenfunction largest?",
-"choices": [
-"In III, where the kinetic energy is largest",
-"In IV, next to the wall",
-"The amplitude is equal everywhere",
-"In none, the wavefunction is zero in the steps",
-"In II, where the kinetic energy is smallest"
-],
-"answer": 4,
-"why": "WKB amplitude $\\propto k^{-1/2}$: larger where the particle is slow, i.e. where $E-V$ is small. That is region II. The amplitude is not constant because $k$ changes; nothing forces zero in the steps.",
-"t": "Quiz 1 · Q3 — eigenstate of the highest energy $E_{(c)}$ · Largest amplitude",
-"s": "The figure shows a stepped potential $V(x)$ (thick line; the vertical arrows are infinitely high walls), five regions I–V and three energies.",
-"src": "qz1-q3-matterwave-c#2",
-"fig": [
-{
-"f": "quiz_well_potential.svg",
-"w": 365,
-"h": 261
-}
-]
-},
-{
-"id": "L01-059",
-"lec": "L01",
-"type": "quiz",
-"level": 1,
-"q": "How do the node numbers of eigenstates of this well at $E_{(a)}<E_{(b)}<E_{(c)}$ compare?",
-"choices": [
-"All three have the same number of nodes",
-"$n_{(b)}$ is the largest because of the evanescent region",
-"$n_{(a)}>n_{(b)}>n_{(c)}$",
-"More nodes at higher energy: $n_{(a)}<n_{(b)}<n_{(c)}$",
-"Only $E_{(c)}$ has nodes, $E_{(a)}$ and $E_{(b)}$ have none"
-],
-"answer": 3,
-"why": "The node count grows with energy in any 1D potential (oscillation theorem): more kinetic energy, shorter wavelength, more zeros. $E_{(b)}$ has nodes in III and IV, so it is not nodeless.",
-"t": "Quiz 1 · Q3 — eigenstate of the highest energy $E_{(c)}$ · Node ordering",
-"s": "The figure shows a stepped potential $V(x)$ (thick line; the vertical arrows are infinitely high walls), five regions I–V and three energies.",
-"src": "qz1-q3-matterwave-c#3",
-"fig": [
-{
-"f": "quiz_well_potential.svg",
-"w": 365,
-"h": 261
-}
-]
-},
-{
-"id": "L01-060",
-"lec": "L01",
-"type": "exam",
-"level": 3,
-"q": "Which potential does an atom see in the standing wave?",
-"choices": [
-"$V(x)=+\\abs{U_0}\\cos^2(k_Lx)$ with $U_0$ computed from $2I_0$, period $\\lambda_L$",
-"$V(x)=-\\abs{U_0}\\cos(2k_Lx)$ with $U_0$ computed from $I_0$, period $\\lambda_L$",
-"$V(x)=-\\abs{U_0}\\cos^2(k_Lx)$ with $U_0$ computed from $4I_0$, period $\\lambda_L/2$; atoms are attracted to the antinodes",
-"$V(x)=-\\abs{U_0}$, uniform, since the beams have a flat-top profile",
-"$V(x)=+\\abs{U_0}\\cos^2(k_Lx)$ with $U_0$ computed from $4I_0$, period $\\lambda_L/2$; atoms are attracted to the nodes"
-],
-"answer": 2,
-"why": "Fields add, $\\mathcal E=2\\mathcal E_0\\cos(k_Lx)\\cos\\omega t$, so $I=4I_0\\cos^2(k_Lx)$ (sum-to-product, A.2); $\\Delta<0$ gives $V<0$ at the maxima. (A), (B) use the wrong intensity or period; (D) forgets the standing-wave modulation; (E) has the sign of the red-detuned light shift wrong.",
-"t": "Diffraction of a slow lithium beam from a red-detuned standing wave · Set up the potential",
-"s": "A collimated, Zeeman-slowed beam of $^7$Li atoms with velocity $v=300$ m/s crosses, at normal incidence, a standing wave\nformed by two counter-propagating beams of intensity $I_0=1$ W/cm² each (same linear polarisation), **red**-detuned by\n$\\abs\\Delta/2\\pi=2$ GHz from the D2 line ($\\lambda_0=671$ nm, $\\Gamma/2\\pi=5.9$ MHz). The light field has a\nflat-top profile of length $d=0.05$ mm along the beam. Use $V=\\frac{3\\pi c^2}{2\\omega_0^3}\\frac\\Gamma\\Delta I$ with\n$\\frac{3\\pi c^2}{2\\omega_0^3}\\approx1.9\\times10^{-29}$ J m²/W, and take $\\lambda_L\\approx\\lambda_0$.\nUseful numbers: $k_B\\approx1.4\\times10^{-23}$ J/K, $\\hbar\\approx1.05\\times10^{-34}$ J s, $\\lambda_{\\rm dB}=h/mv\\approx190$ pm.",
-"src": "ex-standing-wave-lithium#0"
-},
-{
-"id": "L01-061",
-"lec": "L01",
-"type": "exam",
-"level": 3,
-"q": "What is the depth $\\abs{U_0}/k_B$ of the potential?",
-"choices": [
-"$16\\ \\mu$K",
-"$40\\ \\mu$K",
-"$80\\ \\mu$K",
-"$160\\ \\mu$K",
-"$640\\ \\mu$K"
-],
-"answer": 3,
-"why": "$U_0=1.9\\times10^{-29}\\times(5.9\\ \\mathrm{MHz}/2\\ \\mathrm{GHz})\\times4\\times10^4\\ \\mathrm{W/m^2}\\approx1.9\\times10^{-29}\\times2.9\\times10^{-3}\\times4\\times10^4\\approx2.2\\times10^{-27}$ J, i.e. $\\approx160\\ \\mu$K. (B) uses $I_0$, (C) uses $2I_0$ instead of $4I_0$; (E) uses $16I_0$.",
-"t": "Diffraction of a slow lithium beam from a red-detuned standing wave · Depth of the potential",
-"s": "A collimated, Zeeman-slowed beam of $^7$Li atoms with velocity $v=300$ m/s crosses, at normal incidence, a standing wave\nformed by two counter-propagating beams of intensity $I_0=1$ W/cm² each (same linear polarisation), **red**-detuned by\n$\\abs\\Delta/2\\pi=2$ GHz from the D2 line ($\\lambda_0=671$ nm, $\\Gamma/2\\pi=5.9$ MHz). The light field has a\nflat-top profile of length $d=0.05$ mm along the beam. Use $V=\\frac{3\\pi c^2}{2\\omega_0^3}\\frac\\Gamma\\Delta I$ with\n$\\frac{3\\pi c^2}{2\\omega_0^3}\\approx1.9\\times10^{-29}$ J m²/W, and take $\\lambda_L\\approx\\lambda_0$.\nUseful numbers: $k_B\\approx1.4\\times10^{-23}$ J/K, $\\hbar\\approx1.05\\times10^{-34}$ J s, $\\lambda_{\\rm dB}=h/mv\\approx190$ pm.",
-"src": "ex-standing-wave-lithium#1"
-},
-{
-"id": "L01-062",
-"lec": "L01",
-"type": "exam",
-"level": 3,
-"q": "What is the diffraction angle of the first order, $\\theta_1=2\\lambda_{\\rm dB}/\\lambda_L$?",
-"choices": [
-"$0.057$ mrad",
-"$0.28$ mrad",
-"$0.57$ mrad",
-"$1.1$ mrad",
-"$5.7$ mrad"
-],
-"answer": 2,
-"why": "$2\\times0.19\\ \\mathrm{nm}/671\\ \\mathrm{nm}\\approx5.7\\times10^{-4}$ rad. Each order carries $2\\hbar k_L$ (one photon absorbed from one beam, emitted into the other). (B) forgets the factor 2 ($\\hbar k_L$ instead of $2\\hbar k_L$).",
-"t": "Diffraction of a slow lithium beam from a red-detuned standing wave · First-order angle",
-"s": "A collimated, Zeeman-slowed beam of $^7$Li atoms with velocity $v=300$ m/s crosses, at normal incidence, a standing wave\nformed by two counter-propagating beams of intensity $I_0=1$ W/cm² each (same linear polarisation), **red**-detuned by\n$\\abs\\Delta/2\\pi=2$ GHz from the D2 line ($\\lambda_0=671$ nm, $\\Gamma/2\\pi=5.9$ MHz). The light field has a\nflat-top profile of length $d=0.05$ mm along the beam. Use $V=\\frac{3\\pi c^2}{2\\omega_0^3}\\frac\\Gamma\\Delta I$ with\n$\\frac{3\\pi c^2}{2\\omega_0^3}\\approx1.9\\times10^{-29}$ J m²/W, and take $\\lambda_L\\approx\\lambda_0$.\nUseful numbers: $k_B\\approx1.4\\times10^{-23}$ J/K, $\\hbar\\approx1.05\\times10^{-34}$ J s, $\\lambda_{\\rm dB}=h/mv\\approx190$ pm.",
-"src": "ex-standing-wave-lithium#2"
-},
-{
-"id": "L01-063",
-"lec": "L01",
-"type": "exam",
-"level": 3,
-"q": "In the Raman–Nath regime $\\beta(x)=\\frac{\\abs{U_0}\\tau}{2\\hbar}[1+\\cos(2k_Lx)]$ with $\\tau=d/v\\approx1.7\\times10^{-7}$ s. With $\\abs{U_0}/\\hbar\\approx2.1\\times10^{7}\\ \\mathrm s^{-1}$, what is the modulation amplitude $A=\\abs{U_0}\\tau/2\\hbar$?",
-"choices": [
-"$0.18$",
-"$0.9$",
-"$1.8$",
-"$3.6$",
-"$18$"
-],
-"answer": 2,
-"why": "$A=2.1\\times10^7\\times1.7\\times10^{-7}/2\\approx1.8$ rad. (D) forgets the factor $\\frac12$ of the cosine decomposition; the constant part of $\\beta$ is a global phase.",
-"t": "Diffraction of a slow lithium beam from a red-detuned standing wave · Phase amplitude",
-"s": "A collimated, Zeeman-slowed beam of $^7$Li atoms with velocity $v=300$ m/s crosses, at normal incidence, a standing wave\nformed by two counter-propagating beams of intensity $I_0=1$ W/cm² each (same linear polarisation), **red**-detuned by\n$\\abs\\Delta/2\\pi=2$ GHz from the D2 line ($\\lambda_0=671$ nm, $\\Gamma/2\\pi=5.9$ MHz). The light field has a\nflat-top profile of length $d=0.05$ mm along the beam. Use $V=\\frac{3\\pi c^2}{2\\omega_0^3}\\frac\\Gamma\\Delta I$ with\n$\\frac{3\\pi c^2}{2\\omega_0^3}\\approx1.9\\times10^{-29}$ J m²/W, and take $\\lambda_L\\approx\\lambda_0$.\nUseful numbers: $k_B\\approx1.4\\times10^{-23}$ J/K, $\\hbar\\approx1.05\\times10^{-34}$ J s, $\\lambda_{\\rm dB}=h/mv\\approx190$ pm.",
-"src": "ex-standing-wave-lithium#3"
-},
-{
-"id": "L01-064",
-"lec": "L01",
-"type": "exam",
-"level": 3,
-"q": "Which statement about the diffraction pattern is NOT correct?",
-"choices": [
-"Raman–Nath holds, since $E_R\\tau/\\hbar\\ll1$ with $E_R=\\hbar^2k_L^2/2m$",
-"The population of order $n$ is $J_n(A)^2$, symmetric in $\\pm n$",
-"Blue detuning of the same $\\abs\\Delta$ would give a different population pattern",
-"The peaks sit at angles $n\\theta_1$",
-"Only momenta $2n\\hbar k_L$ are populated; the odd multiples $\\hbar k_L$ would need spontaneous emission"
-],
-"answer": 2,
-"why": "The sign of $\\Delta$ only changes the sign of $A$, and $J_{-n}^2=J_n^2$: the same pattern. $E_R/h\\approx63$ kHz and $\\tau\\sim10^{-7}$ s give $E_R\\tau/\\hbar\\lesssim0.08$, so (A) is true; (B)–(D) follow from Jacobi–Anger, $\\ee^{\\ii A\\cos2k_Lx}=\\sum_n\\ii^nJ_n(A)\\ee^{2\\ii nk_Lx}$.",
-"t": "Diffraction of a slow lithium beam from a red-detuned standing wave · Which statement is NOT true?",
-"s": "A collimated, Zeeman-slowed beam of $^7$Li atoms with velocity $v=300$ m/s crosses, at normal incidence, a standing wave\nformed by two counter-propagating beams of intensity $I_0=1$ W/cm² each (same linear polarisation), **red**-detuned by\n$\\abs\\Delta/2\\pi=2$ GHz from the D2 line ($\\lambda_0=671$ nm, $\\Gamma/2\\pi=5.9$ MHz). The light field has a\nflat-top profile of length $d=0.05$ mm along the beam. Use $V=\\frac{3\\pi c^2}{2\\omega_0^3}\\frac\\Gamma\\Delta I$ with\n$\\frac{3\\pi c^2}{2\\omega_0^3}\\approx1.9\\times10^{-29}$ J m²/W, and take $\\lambda_L\\approx\\lambda_0$.\nUseful numbers: $k_B\\approx1.4\\times10^{-23}$ J/K, $\\hbar\\approx1.05\\times10^{-34}$ J s, $\\lambda_{\\rm dB}=h/mv\\approx190$ pm.",
-"src": "ex-standing-wave-lithium#4"
-},
-{
-"id": "L01-065",
-"lec": "L01",
-"type": "exam",
-"level": 3,
-"q": "Which pattern of detected intensity versus angle do you expect if the light imprints the phase factor $\\ee^{\\ii A\\cos2k_Lx}$ with $A\\approx1.8$?",
-"choices": [
-"Pattern 1",
-"Pattern 2",
-"Pattern 3",
-"Pattern 4",
-"Pattern 5"
-],
-"answer": 2,
-"why": "Pattern 3: peaks at $\\theta=n\\theta_1$ with weights $J_n(A)^2$, symmetric, the first orders ($\\approx0.34$) stronger than the zeroth ($\\approx0.12$). 1 is the limit $A\\to0$, 2 puts peaks at $n\\theta_1/2$ with equal heights, 4 is a weak grating ($A\\approx1$), 5 keeps only one order although the phase grating is symmetric.",
-"t": "Diffraction of a slow lithium beam from a red-detuned standing wave · Far-field sketch",
-"s": "A collimated, Zeeman-slowed beam of $^7$Li atoms with velocity $v=300$ m/s crosses, at normal incidence, a standing wave\nformed by two counter-propagating beams of intensity $I_0=1$ W/cm² each (same linear polarisation), **red**-detuned by\n$\\abs\\Delta/2\\pi=2$ GHz from the D2 line ($\\lambda_0=671$ nm, $\\Gamma/2\\pi=5.9$ MHz). The light field has a\nflat-top profile of length $d=0.05$ mm along the beam. Use $V=\\frac{3\\pi c^2}{2\\omega_0^3}\\frac\\Gamma\\Delta I$ with\n$\\frac{3\\pi c^2}{2\\omega_0^3}\\approx1.9\\times10^{-29}$ J m²/W, and take $\\lambda_L\\approx\\lambda_0$.\nUseful numbers: $k_B\\approx1.4\\times10^{-23}$ J/K, $\\hbar\\approx1.05\\times10^{-34}$ J s, $\\lambda_{\\rm dB}=h/mv\\approx190$ pm.",
-"src": "ex-standing-wave-lithium#5",
-"fig": [
-{
-"f": "quiz_farfield_orders.svg",
-"w": 339,
-"h": 473
-}
-]
-},
-{
-"id": "L01-066",
-"lec": "L01",
-"type": "exam",
-"level": 3,
-"q": "What happens to the pattern if the atoms are twice as slow ($v=150$ m/s)?",
-"choices": [
-"$A$ doubles but $\\theta_1$ is unchanged",
-"$A$ doubles and $\\theta_1$ doubles: more orders, spread further apart",
-"$A$ halves and $\\theta_1$ doubles",
-"$A$ and $\\theta_1$ are unchanged, only the width of the peaks changes",
-"$A$ halves and $\\theta_1$ halves"
-],
-"answer": 1,
-"why": "$A\\propto\\tau=d/v$ and $\\theta_1=2\\hbar k_L/mv\\propto1/v$, so both double: higher orders are populated and the pattern is wider. (A) forgets $\\theta_1\\propto\\lambda_{\\rm dB}$. Raman–Nath still holds as long as $E_R\\tau/\\hbar\\ll1$.",
-"t": "Diffraction of a slow lithium beam from a red-detuned standing wave · Slower atoms",
-"s": "A collimated, Zeeman-slowed beam of $^7$Li atoms with velocity $v=300$ m/s crosses, at normal incidence, a standing wave\nformed by two counter-propagating beams of intensity $I_0=1$ W/cm² each (same linear polarisation), **red**-detuned by\n$\\abs\\Delta/2\\pi=2$ GHz from the D2 line ($\\lambda_0=671$ nm, $\\Gamma/2\\pi=5.9$ MHz). The light field has a\nflat-top profile of length $d=0.05$ mm along the beam. Use $V=\\frac{3\\pi c^2}{2\\omega_0^3}\\frac\\Gamma\\Delta I$ with\n$\\frac{3\\pi c^2}{2\\omega_0^3}\\approx1.9\\times10^{-29}$ J m²/W, and take $\\lambda_L\\approx\\lambda_0$.\nUseful numbers: $k_B\\approx1.4\\times10^{-23}$ J/K, $\\hbar\\approx1.05\\times10^{-34}$ J s, $\\lambda_{\\rm dB}=h/mv\\approx190$ pm.",
-"src": "ex-standing-wave-lithium#6"
-},
-{
-"id": "L01-067",
+"id": "L01-019",
 "lec": "L01",
 "type": "concept",
 "level": 2,
@@ -1393,85 +446,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L01-068",
-"lec": "L01",
-"type": "concept",
-"level": 2,
-"q": "What is the reflection probability $R$?",
-"choices": [
-"$0.11$",
-"$0.25$",
-"$0.5$",
-"$0.8$",
-"$0.89$"
-],
-"answer": 1,
-"why": "$|\\psi|_{\\max}/|\\psi|_{\\min}=\\sqrt{2.25/0.25}=3=(1+r)/(1-r)$, so $r=1/2$ and $R=r^2=1/4$. $0.5$ is the amplitude $r$, $0.8$ the fringe contrast of the density.",
-"t": "Read a scattering state at a step · Reflection probability",
-"s": "Particles of energy $E$ meet a potential step at $x=0$: $V=0$ in region L, $V=V_0$ in region R. The figure shows $|\\psi|^2$ of the stationary scattering state.",
-"src": "fig-scatter-density#1",
-"fig": [
-{
-"f": "quiz_scatter_density.svg",
-"w": 338,
-"h": 204
-}
-]
-},
-{
-"id": "L01-069",
-"lec": "L01",
-"type": "concept",
-"level": 2,
-"q": "What is $V_0/E$?",
-"choices": [
-"$-8$",
-"$1/9$",
-"$1/2$",
-"$8/9$",
-"$4/3$"
-],
-"answer": 3,
-"why": "The density is maximal at the step, so $r=(k-k')/(k+k')=+1/2$ and $k'/k=1/3$; hence $1-V_0/E=1/9$. $-8$ (a step down, $k'=3k$) would put a minimum at $x=0$; $4/3$ would give a decaying, not constant, density in R.",
-"t": "Read a scattering state at a step · Height of the step",
-"s": "Particles of energy $E$ meet a potential step at $x=0$: $V=0$ in region L, $V=V_0$ in region R. The figure shows $|\\psi|^2$ of the stationary scattering state.",
-"src": "fig-scatter-density#2",
-"fig": [
-{
-"f": "quiz_scatter_density.svg",
-"w": 338,
-"h": 204
-}
-]
-},
-{
-"id": "L01-070",
-"lec": "L01",
-"type": "concept",
-"level": 2,
-"q": "The incident wave has $|\\psi|^2=1$. What is the transmission probability $T$?",
-"choices": [
-"$2.25$",
-"$1$",
-"$0.75$",
-"$0.25$",
-"$0.44$"
-],
-"answer": 2,
-"why": "$T=1-R=0.75=(k'/k)|t|^2=\\tfrac13\\cdot2.25$. The density $2.25$ is larger than 1 because the transmitted particles are slower; it is not a probability.",
-"t": "Read a scattering state at a step · Transmission probability",
-"s": "Particles of energy $E$ meet a potential step at $x=0$: $V=0$ in region L, $V=V_0$ in region R. The figure shows $|\\psi|^2$ of the stationary scattering state.",
-"src": "fig-scatter-density#3",
-"fig": [
-{
-"f": "quiz_scatter_density.svg",
-"w": 338,
-"h": 204
-}
-]
-},
-{
-"id": "L01-071",
+"id": "L01-020",
 "lec": "L01",
 "type": "concept",
 "level": 2,
@@ -1497,33 +472,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L01-072",
-"lec": "L01",
-"type": "concept",
-"level": 2,
-"q": "At which $E/V_0$ is the third maximum with $T=1$?",
-"choices": [
-"$5.5$",
-"$6.25$",
-"$7.75$",
-"$9$",
-"$12.25$"
-],
-"answer": 2,
-"why": "The figure gives $E_1-V_0=0.75V_0$ and $E_2-V_0=3V_0$: the box law $n^2$. So $E_3=V_0(1+9\\cdot0.75)=7.75V_0$; $9$ would scale $E$ itself.",
-"t": "Transmission resonances of a barrier · Next resonance",
-"s": "Particles of mass $m$ and energy $E$ cross a rectangular barrier of height $V_0$ and width $a$. The figure shows the transmission probability $T(E)$.",
-"src": "fig-transmission-resonances#1",
-"fig": [
-{
-"f": "quiz_transmission.svg",
-"w": 338,
-"h": 213
-}
-]
-},
-{
-"id": "L01-073",
+"id": "L01-021",
 "lec": "L01",
 "type": "concept",
 "level": 2,
@@ -1554,33 +503,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L01-074",
-"lec": "L01",
-"type": "concept",
-"level": 2,
-"q": "For the barrier in the first figure the width is doubled. Where is the first $T=1$ maximum now ($E/V_0$)?",
-"choices": [
-"$1.19$",
-"$0.88$",
-"$1.38$",
-"$2.5$",
-"$4$"
-],
-"answer": 0,
-"why": "$E_1-V_0=\\pi^2\\hbar^2/2ma^2$ scales as $a^{-2}$: $0.75V_0/4\\approx0.19V_0$. $1.38$ scales as $1/a$; $4$ is the second maximum of the old barrier.",
-"t": "Transmission resonances of a barrier · Double the width",
-"s": "Particles of mass $m$ and energy $E$ cross a rectangular barrier of height $V_0$ and width $a$. The figure shows the transmission probability $T(E)$.",
-"src": "fig-transmission-resonances#3",
-"fig": [
-{
-"f": "quiz_transmission.svg",
-"w": 338,
-"h": 213
-}
-]
-},
-{
-"id": "L01-075",
+"id": "L01-022",
 "lec": "L01",
 "type": "concept",
 "level": 2,
@@ -1606,33 +529,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L01-076",
-"lec": "L01",
-"type": "concept",
-"level": 2,
-"q": "In which pattern is $\\beta\\approx2.4$?",
-"choices": [
-"Pattern 1",
-"Pattern 2",
-"Pattern 3",
-"Pattern 4",
-"Patterns 1 and 4"
-],
-"answer": 2,
-"why": "The order $n$ has weight $J_n(\\beta)^2$, and $J_0$ first vanishes at $\\beta\\approx2.4$: pattern 3 has no central peak. Pattern 4 still has a small one.",
-"t": "Matter-wave diffraction patterns · Phase amplitude",
-"s": "An atomic beam crosses a thin standing-wave light grating that imprints the phase $\\beta\\cos(2k_Lx)$. The figure shows the signal on a distant detector for four experimental settings (same atomic species and laser wavelength).",
-"src": "fig-diffraction-beams#1",
-"fig": [
-{
-"f": "quiz_diffraction_panels.svg",
-"w": 339,
-"h": 281
-}
-]
-},
-{
-"id": "L01-077",
+"id": "L01-023",
 "lec": "L01",
 "type": "concept",
 "level": 2,
@@ -1658,71 +555,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L01-078",
-"lec": "L01",
-"type": "concept",
-"level": 2,
-"q": "Which change turns pattern 1 into pattern 3?",
-"choices": [
-"Laser intensity raised by about 1.7",
-"Laser intensity halved",
-"Atom velocity halved",
-"Laser wavelength doubled",
-"Sign of the detuning reversed"
-],
-"answer": 0,
-"why": "The spacing is unchanged, only $\\beta\\propto I/\\Delta$ grows from $1.4$ to $2.4$. Velocity or wavelength would change the spacing; the sign of $\\Delta$ gives the same $J_n^2$.",
-"t": "Matter-wave diffraction patterns · Change one knob",
-"s": "An atomic beam crosses a thin standing-wave light grating that imprints the phase $\\beta\\cos(2k_Lx)$. The figure shows the signal on a distant detector for four experimental settings (same atomic species and laser wavelength).",
-"src": "fig-diffraction-beams#3",
-"fig": [
-{
-"f": "quiz_diffraction_panels.svg",
-"w": 339,
-"h": 281
-}
-]
-},
-{
 "id": "L02-001",
-"lec": "L02",
-"type": "estimate",
-"level": 1,
-"q": "What is the position width $\\sigma_x=\\sqrt{\\hbar/2m\\omega}$ of the atom?",
-"choices": [
-"3 nm",
-"30 nm",
-"300 nm",
-"3 µm",
-"30 µm"
-],
-"answer": 1,
-"why": "$\\sigma_x=\\sqrt{6\\times10^{-8}/(2\\cdot87\\cdot3.1\\times10^{5})}\\approx3.3\\times10^{-8}$ m. Tens of nm is well below the optical wavelength (Lamb–Dicke regime). (C)–(E) forget the square root or use $f$ with a wrong power; (A) drops a factor $\\sqrt{100}$.",
-"t": "Coherent-state width — tweezer atom vs pendulum · Estimate $\\sigma_x$ of the atom",
-"s": "An atom of mass number $A=87$ sits in an optical tweezer with trap frequency $\\omega/2\\pi=50$ kHz and\nis prepared in a coherent state. Use $\\hbar/u\\approx6\\times10^{-8}\\ \\mathrm{m^2/s}$.",
-"src": "ho-coherent-width#0"
-},
-{
-"id": "L02-002",
-"lec": "L02",
-"type": "estimate",
-"level": 1,
-"q": "What is the same quantum width for a 10 g pendulum bob oscillating at 1 Hz in its ground (coherent) state?",
-"choices": [
-"$10^{-37}$ m",
-"$10^{-26}$ m",
-"$10^{-17}$ m",
-"$10^{-8}$ m",
-"$10^{-3}$ m"
-],
-"answer": 2,
-"why": "$\\sqrt{1\\times10^{-34}/(2\\cdot0.01\\cdot6.3)}\\approx3\\times10^{-17}$ m, about 30 times smaller than a proton. (D)/(E) would be visible, (A) forgets the square root.",
-"t": "Coherent-state width — tweezer atom vs pendulum · Estimate $\\sigma_x$ of a pendulum",
-"s": "An atom of mass number $A=87$ sits in an optical tweezer with trap frequency $\\omega/2\\pi=50$ kHz and\nis prepared in a coherent state. Use $\\hbar/u\\approx6\\times10^{-8}\\ \\mathrm{m^2/s}$.",
-"src": "ho-coherent-width#1"
-},
-{
-"id": "L02-003",
 "lec": "L02",
 "type": "estimate",
 "level": 1,
@@ -1741,7 +574,7 @@ window.QUESTIONS = [
 "src": "ho-coherent-width#2"
 },
 {
-"id": "L02-004",
+"id": "L02-002",
 "lec": "L02",
 "type": "estimate",
 "level": 1,
@@ -1760,45 +593,7 @@ window.QUESTIONS = [
 "src": "ho-coherent-width#3"
 },
 {
-"id": "L02-005",
-"lec": "L02",
-"type": "concept",
-"level": 1,
-"q": "A smooth, **asymmetric** 1D well has bound states $\\psi_0,\\psi_1,\\dots$ ordered by energy. How many nodes does the fifth excited state have?",
-"choices": [
-"4",
-"6",
-"It depends on the shape of $V$",
-"5",
-"None, because the well is asymmetric"
-],
-"answer": 3,
-"why": "The node theorem holds for any 1D potential. The fifth excited state is $\\psi_5$, which has 5 nodes; the shape of $V$ only changes where the nodes are. (A)/(B) count from the wrong index, (C) and (E) wrongly require symmetry.",
-"t": "Node theorem and parity without computation · Count the nodes",
-"s": "Quiz Q10–Q12 type. Answer from general theorems only.",
-"src": "ho-nodes-parity#0"
-},
-{
-"id": "L02-006",
-"lec": "L02",
-"type": "concept",
-"level": 1,
-"q": "For the harmonic oscillator, for which $n$ is $\\psi_n(0)\\neq0$?",
-"choices": [
-"Even $n$ only",
-"Odd $n$ only",
-"All $n$",
-"$n=0$ only",
-"No $n$"
-],
-"answer": 0,
-"why": "$\\psi_n$ has parity $(-1)^n$, and odd functions vanish at $x=0$; even ones do not, since $H_{2k}(0)\\neq0$. (B) has the parity reversed.",
-"t": "Node theorem and parity without computation · Use parity at the origin",
-"s": "Quiz Q10–Q12 type. Answer from general theorems only.",
-"src": "ho-nodes-parity#1"
-},
-{
-"id": "L02-007",
+"id": "L02-003",
 "lec": "L02",
 "type": "concept",
 "level": 1,
@@ -1817,7 +612,7 @@ window.QUESTIONS = [
 "src": "ho-nodes-parity#2"
 },
 {
-"id": "L02-008",
+"id": "L02-004",
 "lec": "L02",
 "type": "concept",
 "level": 1,
@@ -1836,121 +631,7 @@ window.QUESTIONS = [
 "src": "ho-nodes-parity#3"
 },
 {
-"id": "L02-009",
-"lec": "L02",
-"type": "debug",
-"level": 1,
-"q": "Which line of the student's calculation is wrong?",
-"choices": [
-"Line (1)",
-"Line (2)",
-"Line (3)",
-"Line (4)",
-"Line (5)"
-],
-"answer": 2,
-"why": "$\\op a\\op a^\\dagger=\\op a^\\dagger\\op a+1$, so the diagonal element is $(n+1)+n=2n+1$. With $2n$ the ground state would have $\\Delta x=0$, violating Heisenberg. Lines (1), (2), (4), (5) are correct.",
-"t": "Ladder operators — moments without integrals · Find the wrong line",
-"s": "Use $x=\\frac{\\ell_0}{\\sqrt2}(\\op a+\\op a^\\dagger)$, $p=\\frac{\\hbar}{\\ii\\sqrt2\\ell_0}(\\op a-\\op a^\\dagger)$,\n$\\op a\\ket n=\\sqrt n\\ket{n-1}$, $\\op a^\\dagger\\ket n=\\sqrt{n+1}\\ket{n+1}$. Later, $n=3$. A student computes $\\Delta x\\,\\Delta p$ in $\\ket n$ in five lines:\n(1) $\\ev{x}_n=\\ev{p}_n=0$, because $\\op a$ and $\\op a^\\dagger$ change $n$ by one.\n(2) $x^2=\\frac{\\ell_0^2}{2}(\\op a^2+\\op a^{\\dagger2}+\\op a\\op a^\\dagger+\\op a^\\dagger\\op a)$; only the last two terms have diagonal elements.\n(3) $\\mel{n}{\\op a\\op a^\\dagger+\\op a^\\dagger\\op a}{n}=2n$.\n(4) $\\ev{p^2}_n=\\frac{\\hbar^2}{2\\ell_0^2}\\mel{n}{\\op a\\op a^\\dagger+\\op a^\\dagger\\op a}{n}$.\n(5) $\\Delta x\\,\\Delta p=\\hbar\\left(n+\\frac12\\right)$.",
-"src": "ho-ladder-moments#0"
-},
-{
-"id": "L02-010",
-"lec": "L02",
-"type": "debug",
-"level": 1,
-"q": "Which expression gives $\\ev{x^2}_n/\\ell_0^2$?",
-"choices": [
-"$n+\\tfrac12$",
-"$2n+1$",
-"$n$",
-"$\\tfrac12(n+\\tfrac12)$",
-"$(n+\\tfrac12)^2$"
-],
-"answer": 0,
-"why": "$\\ev{x^2}=\\frac{\\ell_0^2}{2}(2n+1)$. Virial check: $\\frac12m\\omega^2\\ev{x^2}=\\frac12E_n$. (C) is the wrong ordering of $\\op a,\\op a^\\dagger$ (it loses the zero-point term), (B) forgets the $\\frac12$.",
-"t": "Ladder operators — moments without integrals · Write $\\ev{x^2}_n/\\ell_0^2$",
-"s": "Use $x=\\frac{\\ell_0}{\\sqrt2}(\\op a+\\op a^\\dagger)$, $p=\\frac{\\hbar}{\\ii\\sqrt2\\ell_0}(\\op a-\\op a^\\dagger)$,\n$\\op a\\ket n=\\sqrt n\\ket{n-1}$, $\\op a^\\dagger\\ket n=\\sqrt{n+1}\\ket{n+1}$. Later, $n=3$. A student computes $\\Delta x\\,\\Delta p$ in $\\ket n$ in five lines:\n(1) $\\ev{x}_n=\\ev{p}_n=0$, because $\\op a$ and $\\op a^\\dagger$ change $n$ by one.\n(2) $x^2=\\frac{\\ell_0^2}{2}(\\op a^2+\\op a^{\\dagger2}+\\op a\\op a^\\dagger+\\op a^\\dagger\\op a)$; only the last two terms have diagonal elements.\n(3) $\\mel{n}{\\op a\\op a^\\dagger+\\op a^\\dagger\\op a}{n}=2n$.\n(4) $\\ev{p^2}_n=\\frac{\\hbar^2}{2\\ell_0^2}\\mel{n}{\\op a\\op a^\\dagger+\\op a^\\dagger\\op a}{n}$.\n(5) $\\Delta x\\,\\Delta p=\\hbar\\left(n+\\frac12\\right)$.",
-"src": "ho-ladder-moments#1"
-},
-{
-"id": "L02-011",
-"lec": "L02",
-"type": "debug",
-"level": 1,
-"q": "What is $\\Delta x\\,\\Delta p$ in the state $\\ket{3}$?",
-"choices": [
-"$\\hbar/2$",
-"$3\\hbar/2$",
-"$3\\hbar$",
-"$7\\hbar/2$",
-"$7\\hbar$"
-],
-"answer": 3,
-"why": "$\\ev{x^2}\\ev{p^2}=\\frac{\\hbar^2}{4}(2n+1)^2$, so $\\Delta x\\Delta p=\\hbar(n+\\frac12)=\\frac72\\hbar$. (A) is the ground state, (B) the state $n=1$, (C) forgets the zero-point energy.",
-"t": "Ladder operators — moments without integrals · Uncertainty product for $n=3$",
-"s": "Use $x=\\frac{\\ell_0}{\\sqrt2}(\\op a+\\op a^\\dagger)$, $p=\\frac{\\hbar}{\\ii\\sqrt2\\ell_0}(\\op a-\\op a^\\dagger)$,\n$\\op a\\ket n=\\sqrt n\\ket{n-1}$, $\\op a^\\dagger\\ket n=\\sqrt{n+1}\\ket{n+1}$. Later, $n=3$. A student computes $\\Delta x\\,\\Delta p$ in $\\ket n$ in five lines:\n(1) $\\ev{x}_n=\\ev{p}_n=0$, because $\\op a$ and $\\op a^\\dagger$ change $n$ by one.\n(2) $x^2=\\frac{\\ell_0^2}{2}(\\op a^2+\\op a^{\\dagger2}+\\op a\\op a^\\dagger+\\op a^\\dagger\\op a)$; only the last two terms have diagonal elements.\n(3) $\\mel{n}{\\op a\\op a^\\dagger+\\op a^\\dagger\\op a}{n}=2n$.\n(4) $\\ev{p^2}_n=\\frac{\\hbar^2}{2\\ell_0^2}\\mel{n}{\\op a\\op a^\\dagger+\\op a^\\dagger\\op a}{n}$.\n(5) $\\Delta x\\,\\Delta p=\\hbar\\left(n+\\frac12\\right)$.",
-"src": "ho-ladder-moments#2"
-},
-{
-"id": "L02-012",
-"lec": "L02",
-"type": "debug",
-"level": 1,
-"q": "What is $\\mel{4}{x}{3}/\\ell_0$?",
-"choices": [
-"$1/\\sqrt2$",
-"$1$",
-"$2$",
-"$\\sqrt2$",
-"$2\\sqrt2$"
-],
-"answer": 3,
-"why": "Only $\\op a^\\dagger$ contributes, $\\frac{\\ell_0}{\\sqrt2}\\sqrt{n+1}=\\ell_0\\sqrt{4/2}=\\sqrt2\\,\\ell_0$. (A) forgets the $\\sqrt{n+1}$, (C) forgets the $1/\\sqrt2$ of $x$.",
-"t": "Ladder operators — moments without integrals · Matrix element $\\mel{n+1}{x}{n}$",
-"s": "Use $x=\\frac{\\ell_0}{\\sqrt2}(\\op a+\\op a^\\dagger)$, $p=\\frac{\\hbar}{\\ii\\sqrt2\\ell_0}(\\op a-\\op a^\\dagger)$,\n$\\op a\\ket n=\\sqrt n\\ket{n-1}$, $\\op a^\\dagger\\ket n=\\sqrt{n+1}\\ket{n+1}$. Later, $n=3$. A student computes $\\Delta x\\,\\Delta p$ in $\\ket n$ in five lines:\n(1) $\\ev{x}_n=\\ev{p}_n=0$, because $\\op a$ and $\\op a^\\dagger$ change $n$ by one.\n(2) $x^2=\\frac{\\ell_0^2}{2}(\\op a^2+\\op a^{\\dagger2}+\\op a\\op a^\\dagger+\\op a^\\dagger\\op a)$; only the last two terms have diagonal elements.\n(3) $\\mel{n}{\\op a\\op a^\\dagger+\\op a^\\dagger\\op a}{n}=2n$.\n(4) $\\ev{p^2}_n=\\frac{\\hbar^2}{2\\ell_0^2}\\mel{n}{\\op a\\op a^\\dagger+\\op a^\\dagger\\op a}{n}$.\n(5) $\\Delta x\\,\\Delta p=\\hbar\\left(n+\\frac12\\right)$.",
-"src": "ho-ladder-moments#3"
-},
-{
-"id": "L02-013",
-"lec": "L02",
-"type": "debug",
-"level": 1,
-"q": "For which $m$ is $\\mel{m}{x^3}{n}\\neq0$?",
-"choices": [
-"$m=n\\pm1,\\ n\\pm3$",
-"$m=n,\\ n\\pm2$",
-"$m=n\\pm3$ only",
-"$m=n\\pm1$ only",
-"$m=n\\pm1,\\ n\\pm2,\\ n\\pm3$"
-],
-"answer": 0,
-"why": "Each factor changes $n$ by $\\pm1$; three factors give net changes $\\pm1$ or $\\pm3$, and parity forbids even changes (B, E).",
-"t": "Ladder operators — moments without integrals · Selection rule for $x^3$",
-"s": "Use $x=\\frac{\\ell_0}{\\sqrt2}(\\op a+\\op a^\\dagger)$, $p=\\frac{\\hbar}{\\ii\\sqrt2\\ell_0}(\\op a-\\op a^\\dagger)$,\n$\\op a\\ket n=\\sqrt n\\ket{n-1}$, $\\op a^\\dagger\\ket n=\\sqrt{n+1}\\ket{n+1}$. Later, $n=3$. A student computes $\\Delta x\\,\\Delta p$ in $\\ket n$ in five lines:\n(1) $\\ev{x}_n=\\ev{p}_n=0$, because $\\op a$ and $\\op a^\\dagger$ change $n$ by one.\n(2) $x^2=\\frac{\\ell_0^2}{2}(\\op a^2+\\op a^{\\dagger2}+\\op a\\op a^\\dagger+\\op a^\\dagger\\op a)$; only the last two terms have diagonal elements.\n(3) $\\mel{n}{\\op a\\op a^\\dagger+\\op a^\\dagger\\op a}{n}=2n$.\n(4) $\\ev{p^2}_n=\\frac{\\hbar^2}{2\\ell_0^2}\\mel{n}{\\op a\\op a^\\dagger+\\op a^\\dagger\\op a}{n}$.\n(5) $\\Delta x\\,\\Delta p=\\hbar\\left(n+\\frac12\\right)$.",
-"src": "ho-ladder-moments#4"
-},
-{
-"id": "L02-014",
-"lec": "L02",
-"type": "calc",
-"level": 1,
-"q": "What is the force on the state $\\ket{F,m_F}$ in the weak-field regime?",
-"choices": [
-"$F_x=-g_Fm_F\\mu_BB'$",
-"$F_x=-g_Fm_F\\mu_BB$",
-"$F_x=+g_Fm_F\\mu_BB' $",
-"$F_x=-\\mu_BB'$ for all $m_F$",
-"$F_x=-g_Fm_F\\mu_BB_0$"
-],
-"answer": 0,
-"why": "$E=g_Fm_F\\mu_BB(x)$ and $F=-\\partial_xE=-g_Fm_F\\mu_BB'$. The force is constant in space for a linear gradient. (C) has the wrong sign, (B) and (E) use the field instead of its gradient, (D) ignores the spin state.",
-"t": "Force from a magnetic gradient on Rb F = 1 · Choose the force law",
-"s": "${}^{87}$Rb in $F=1$ ($g_F=-\\frac12$) is exposed to $B(x)=B_0+B'x$ (bias $B_0$ keeps the field along one axis)\nwith $B'=10$ G/cm for $t_1=2$ ms. Use $\\mu_B\\approx9.3\\times10^{-24}$ J/T, $m\\approx1.4\\times10^{-25}$ kg,\n$1\\ \\mathrm{G/cm}=10^{-2}$ T/m, $g\\approx10\\ \\mathrm{m/s^2}$.",
-"src": "ho-sg-kick#0"
-},
-{
-"id": "L02-015",
+"id": "L02-005",
 "lec": "L02",
 "type": "calc",
 "level": 1,
@@ -1969,83 +650,7 @@ window.QUESTIONS = [
 "src": "ho-sg-kick#1"
 },
 {
-"id": "L02-016",
-"lec": "L02",
-"type": "calc",
-"level": 1,
-"q": "What velocity does $m_F=+1$ acquire after the pulse?",
-"choices": [
-"0.06 mm/s",
-"0.6 mm/s",
-"6 mm/s",
-"60 mm/s",
-"600 mm/s"
-],
-"answer": 2,
-"why": "$a=\\frac12\\mu_BB'/m=0.5\\cdot9.3\\times10^{-24}\\cdot0.1/1.4\\times10^{-25}\\approx3.3\\ \\mathrm{m/s^2}$ and $\\Delta v=a\\,t_1\\approx6.6$ mm/s. (A)/(B) mistake G/cm for T/m by a decade or two, (D)/(E) forget the factor $\\frac12$ and the unit conversion.",
-"t": "Force from a magnetic gradient on Rb F = 1 · Estimate the kick velocity",
-"s": "${}^{87}$Rb in $F=1$ ($g_F=-\\frac12$) is exposed to $B(x)=B_0+B'x$ (bias $B_0$ keeps the field along one axis)\nwith $B'=10$ G/cm for $t_1=2$ ms. Use $\\mu_B\\approx9.3\\times10^{-24}$ J/T, $m\\approx1.4\\times10^{-25}$ kg,\n$1\\ \\mathrm{G/cm}=10^{-2}$ T/m, $g\\approx10\\ \\mathrm{m/s^2}$.",
-"src": "ho-sg-kick#2"
-},
-{
-"id": "L02-017",
-"lec": "L02",
-"type": "calc",
-"level": 1,
-"q": "Roughly which gradient holds $\\ket{1,-1}$ against gravity ($\\frac12\\mu_BB'=mg$)?",
-"choices": [
-"3 G/cm",
-"10 G/cm",
-"30 G/cm",
-"100 G/cm",
-"300 G/cm"
-],
-"answer": 2,
-"why": "$B'=2mg/\\mu_B=2\\cdot1.4\\times10^{-25}\\cdot10/9.3\\times10^{-24}\\approx0.3$ T/m $=30$ G/cm, the textbook number for Rb $\\ket{1,-1}$ levitation. Forgetting the factor 2 in $2mg$ gives (B).",
-"t": "Force from a magnetic gradient on Rb F = 1 · Estimate the levitation gradient",
-"s": "${}^{87}$Rb in $F=1$ ($g_F=-\\frac12$) is exposed to $B(x)=B_0+B'x$ (bias $B_0$ keeps the field along one axis)\nwith $B'=10$ G/cm for $t_1=2$ ms. Use $\\mu_B\\approx9.3\\times10^{-24}$ J/T, $m\\approx1.4\\times10^{-25}$ kg,\n$1\\ \\mathrm{G/cm}=10^{-2}$ T/m, $g\\approx10\\ \\mathrm{m/s^2}$.",
-"src": "ho-sg-kick#3"
-},
-{
-"id": "L02-018",
-"lec": "L02",
-"type": "calc",
-"level": 2,
-"q": "Which sequence of ideas leads to the size of the cloud after the time of flight?",
-"choices": [
-"Free expansion first; then the virial theorem for $\\sigma_p$; the sudden switch-off last",
-"Virial theorem gives $\\sigma_p$; the sudden switch-off keeps $\\psi$ as the initial packet; free evolution adds the variances",
-"Equipartition $k_BT$ gives $\\sigma_p$; the cloud expands ballistically with $\\sigma_x\\propto t^2$",
-"The adiabatic theorem keeps the atom in the instantaneous ground state of a trap that vanishes",
-"The uncertainty relation fixes $\\sigma_p$ exactly, so no virial theorem is needed"
-],
-"answer": 1,
-"why": "Sudden approximation first (what is the initial state?), then free dynamics; the virial theorem $\\ev T=\\ev V=\\hbar\\omega/4$ gives $\\sigma_p$ without any integral. (C) uses a thermal width for a single atom, (D) is the slow-ramp case, (A) reverses the logic.",
-"t": "Sudden release and ballistic expansion of a trapped Rb atom · Order the argument",
-"s": "A ${}^{87}$Rb atom is in the ground state of a 1D harmonic trap with $\\omega/2\\pi=500$ Hz. The trap is\nswitched off in a time much shorter than $1/\\omega$, and the atom flies freely for $t=10$ ms.\nUse $\\hbar/u\\approx6\\times10^{-8}\\ \\mathrm{m^2/s}$ and $\\omega\\approx3\\times10^{3}\\ \\mathrm{s^{-1}}$.",
-"src": "ho-virial-release#0"
-},
-{
-"id": "L02-019",
-"lec": "L02",
-"type": "calc",
-"level": 2,
-"q": "What is the velocity width $\\sigma_v=\\sqrt{\\hbar\\omega/2m}$ of the released atom?",
-"choices": [
-"0.01 mm/s",
-"0.1 mm/s",
-"1 mm/s",
-"10 mm/s",
-"100 mm/s"
-],
-"answer": 2,
-"why": "$\\sigma_v^2=\\hbar\\omega/2m=(\\hbar/u)\\,\\omega/(2A)=6\\times10^{-8}\\cdot3\\times10^{3}/174\\approx10^{-6}\\ \\mathrm{m^2/s^2}$, so $\\sigma_v\\approx1$ mm/s. (D)/(E) forget the mass factor, (A)/(B) lose the square root.",
-"t": "Sudden release and ballistic expansion of a trapped Rb atom · Estimate $\\sigma_v=\\sigma_p/m$",
-"s": "A ${}^{87}$Rb atom is in the ground state of a 1D harmonic trap with $\\omega/2\\pi=500$ Hz. The trap is\nswitched off in a time much shorter than $1/\\omega$, and the atom flies freely for $t=10$ ms.\nUse $\\hbar/u\\approx6\\times10^{-8}\\ \\mathrm{m^2/s}$ and $\\omega\\approx3\\times10^{3}\\ \\mathrm{s^{-1}}$.",
-"src": "ho-virial-release#1"
-},
-{
-"id": "L02-020",
+"id": "L02-006",
 "lec": "L02",
 "type": "calc",
 "level": 2,
@@ -2064,45 +669,7 @@ window.QUESTIONS = [
 "src": "ho-virial-release#2"
 },
 {
-"id": "L02-021",
-"lec": "L02",
-"type": "calc",
-"level": 2,
-"q": "What is the rms size after $t=10$ ms of free flight?",
-"choices": [
-"0.1 µm",
-"1 µm",
-"10 µm",
-"100 µm",
-"1 mm"
-],
-"answer": 2,
-"why": "$\\omega t\\approx30\\gg1$, so $\\sigma_x\\approx\\sigma_vt=10^{-3}\\ \\mathrm{m/s}\\cdot10^{-2}\\ \\mathrm s=10$ µm; $\\sigma_0\\approx0.3$ µm is negligible. (A)/(B) are close to the initial size, (D)/(E) are decades too big.",
-"t": "Sudden release and ballistic expansion of a trapped Rb atom · Estimate the cloud size after $t$",
-"s": "A ${}^{87}$Rb atom is in the ground state of a 1D harmonic trap with $\\omega/2\\pi=500$ Hz. The trap is\nswitched off in a time much shorter than $1/\\omega$, and the atom flies freely for $t=10$ ms.\nUse $\\hbar/u\\approx6\\times10^{-8}\\ \\mathrm{m^2/s}$ and $\\omega\\approx3\\times10^{3}\\ \\mathrm{s^{-1}}$.",
-"src": "ho-virial-release#3"
-},
-{
-"id": "L02-022",
-"lec": "L02",
-"type": "calc",
-"level": 2,
-"q": "After roughly which time is $\\sigma_x=10\\,\\sigma_0$?",
-"choices": [
-"0.03 ms",
-"0.3 ms",
-"3 ms",
-"30 ms",
-"300 ms"
-],
-"answer": 2,
-"why": "$1+\\omega^2t^2=100$ gives $t\\approx10/\\omega\\approx3$ ms, independent of the mass. (A)/(B) mix $\\omega$ and $f$, (D)/(E) forget the $2\\pi$ and more.",
-"t": "Sudden release and ballistic expansion of a trapped Rb atom · Time for a tenfold expansion",
-"s": "A ${}^{87}$Rb atom is in the ground state of a 1D harmonic trap with $\\omega/2\\pi=500$ Hz. The trap is\nswitched off in a time much shorter than $1/\\omega$, and the atom flies freely for $t=10$ ms.\nUse $\\hbar/u\\approx6\\times10^{-8}\\ \\mathrm{m^2/s}$ and $\\omega\\approx3\\times10^{3}\\ \\mathrm{s^{-1}}$.",
-"src": "ho-virial-release#4"
-},
-{
-"id": "L02-023",
+"id": "L02-007",
 "lec": "L02",
 "type": "calc",
 "level": 2,
@@ -2121,7 +688,7 @@ window.QUESTIONS = [
 "src": "ho-virial-release#5"
 },
 {
-"id": "L02-024",
+"id": "L02-008",
 "lec": "L02",
 "type": "calc",
 "level": 2,
@@ -2140,64 +707,7 @@ window.QUESTIONS = [
 "src": "ho-sg-resolution#0"
 },
 {
-"id": "L02-025",
-"lec": "L02",
-"type": "calc",
-"level": 2,
-"q": "What is the velocity width $\\sigma_v=\\sqrt{\\hbar\\omega/2m}$ of the sodium atom?",
-"choices": [
-"0.02 mm/s",
-"0.2 mm/s",
-"2 mm/s",
-"20 mm/s",
-"200 mm/s"
-],
-"answer": 2,
-"why": "$\\hbar\\omega=1\\times10^{-34}\\cdot1.9\\times10^{3}\\approx2\\times10^{-31}$ J and $/2m\\approx2.6\\times10^{-6}\\ \\mathrm{m^2/s^2}$, so $\\sigma_v\\approx1.6$ mm/s. (A)/(B) lose the square root, (D)/(E) forget the factor $2\\pi$ or the mass.",
-"t": "Minimum gradient to resolve three sodium clouds · Estimate $\\sigma_v$",
-"s": "${}^{23}$Na in $F=1$ ($g_F=-\\frac12$), equally populating $m_F=-1,0,+1$, starts in the ground state of a 1D trap\nwith $\\omega/2\\pi=300$ Hz. The trap is switched off suddenly, and a gradient $B'$ acts for $t_1=3$ ms.\nThe atoms are imaged after a long time of flight ($t\\gg1/\\omega$). Use $m\\approx3.8\\times10^{-26}$ kg, $\\mu_B\\approx9.3\\times10^{-24}$ J/T,\n$\\hbar\\approx10^{-34}$ J s.",
-"src": "ho-sg-resolution#1"
-},
-{
-"id": "L02-026",
-"lec": "L02",
-"type": "calc",
-"level": 2,
-"q": "Neighbouring clouds differ by $\\Delta m_F=1$, so $\\Delta v=\\abs{g_F}\\mu_BB't_1/m\\ge2\\sigma_v$ (rms convention). What is $B'_{\\min}$?",
-"choices": [
-"0.01 G/cm",
-"0.1 G/cm",
-"1 G/cm",
-"10 G/cm",
-"100 G/cm"
-],
-"answer": 2,
-"why": "$B'=2m\\sigma_v/(\\abs{g_F}\\mu_Bt_1)=2\\cdot3.8\\times10^{-26}\\cdot1.6\\times10^{-3}/(0.5\\cdot9.3\\times10^{-24}\\cdot3\\times10^{-3})\\approx9\\times10^{-3}$ T/m $\\approx0.9$ G/cm. (D)/(E) confuse T/m with G/cm; (A)/(B) lose decades with the mass.",
-"t": "Minimum gradient to resolve three sodium clouds · Estimate $B'_{\\min}$",
-"s": "${}^{23}$Na in $F=1$ ($g_F=-\\frac12$), equally populating $m_F=-1,0,+1$, starts in the ground state of a 1D trap\nwith $\\omega/2\\pi=300$ Hz. The trap is switched off suddenly, and a gradient $B'$ acts for $t_1=3$ ms.\nThe atoms are imaged after a long time of flight ($t\\gg1/\\omega$). Use $m\\approx3.8\\times10^{-26}$ kg, $\\mu_B\\approx9.3\\times10^{-24}$ J/T,\n$\\hbar\\approx10^{-34}$ J s.",
-"src": "ho-sg-resolution#2"
-},
-{
-"id": "L02-027",
-"lec": "L02",
-"type": "calc",
-"level": 2,
-"q": "If \"width\" means FWHM instead of rms, how does $B'_{\\min}$ change?",
-"choices": [
-"It is multiplied by 2.355",
-"It is unchanged",
-"It is multiplied by $\\sqrt2$",
-"It is divided by 2.355",
-"It is multiplied by $2\\pi$"
-],
-"answer": 0,
-"why": "FWHM $=2\\sqrt{2\\ln2}\\,\\sigma=2.355\\,\\sigma$, so the required separation grows by this factor. Always state which width you use.",
-"t": "Minimum gradient to resolve three sodium clouds · Switch the width convention",
-"s": "${}^{23}$Na in $F=1$ ($g_F=-\\frac12$), equally populating $m_F=-1,0,+1$, starts in the ground state of a 1D trap\nwith $\\omega/2\\pi=300$ Hz. The trap is switched off suddenly, and a gradient $B'$ acts for $t_1=3$ ms.\nThe atoms are imaged after a long time of flight ($t\\gg1/\\omega$). Use $m\\approx3.8\\times10^{-26}$ kg, $\\mu_B\\approx9.3\\times10^{-24}$ J/T,\n$\\hbar\\approx10^{-34}$ J s.",
-"src": "ho-sg-resolution#3"
-},
-{
-"id": "L02-028",
+"id": "L02-009",
 "lec": "L02",
 "type": "calc",
 "level": 2,
@@ -2216,216 +726,7 @@ window.QUESTIONS = [
 "src": "ho-sg-resolution#4"
 },
 {
-"id": "L02-029",
-"lec": "L02",
-"type": "lab",
-"level": 1,
-"q": "What velocity width $\\sqrt{\\hbar\\omega/2m}$ do you expect (compare with the readout \"σᵥ = σₚ/m\")?",
-"choices": [
-"0.08 mm/s",
-"0.8 mm/s",
-"8 mm/s",
-"80 mm/s",
-"800 mm/s"
-],
-"answer": 2,
-"why": "$\\hbar\\omega\\approx1.3\\times10^{-30}$ J, divided by $2m=2\\times10^{-26}$ kg gives $6\\times10^{-5}\\ \\mathrm{m^2/s^2}$, so $\\sigma_v\\approx8$ mm/s. A light atom in a stiff trap has a large width.",
-"t": "Sudden release and Stern–Gerlach in the oscillator app · Predict $\\sigma_v$",
-"s": "Open the harmonic-oscillator app, tab \"③ Sudden release & Stern–Gerlach\" (${}^6$Li, $g_F=-1.5$, $m_F=\\pm\\frac12$).\nSet $\\omega/2\\pi=2.0$ kHz, $t_1=0.8$ ms, observation time $t=40$ ms. Use $m\\approx10^{-26}$ kg, $\\hbar\\approx10^{-34}$ J s, $\\mu_B\\approx9.3\\times10^{-24}$ J/T.",
-"src": "ho-release-lab#0"
-},
-{
-"id": "L02-030",
-"lec": "L02",
-"type": "lab",
-"level": 1,
-"q": "The app resolves when separation $\\ge2\\times$FWHM. The separation velocity is $2\\abs{g_Fm_F}\\mu_BB't_1/m=1.5\\,\\mu_BB't_1/m$. Roughly which $B'$ marks the switch?",
-"choices": [
-"0.03 G/cm",
-"0.3 G/cm",
-"3 G/cm",
-"30 G/cm",
-"300 G/cm"
-],
-"answer": 2,
-"why": "$B'=2\\cdot2.355\\,\\sigma_vm/(1.5\\mu_Bt_1)\\approx4.7\\cdot8\\times10^{-3}\\cdot10^{-26}/(1.5\\cdot9.3\\times10^{-24}\\cdot8\\times10^{-4})\\approx0.034$ T/m $\\approx3$ G/cm. The app's threshold at $t=40$ ms is about 1 % higher because the atoms move during the pulse.",
-"t": "Sudden release and Stern–Gerlach in the oscillator app · Predict the threshold $B'$",
-"s": "Open the harmonic-oscillator app, tab \"③ Sudden release & Stern–Gerlach\" (${}^6$Li, $g_F=-1.5$, $m_F=\\pm\\frac12$).\nSet $\\omega/2\\pi=2.0$ kHz, $t_1=0.8$ ms, observation time $t=40$ ms. Use $m\\approx10^{-26}$ kg, $\\hbar\\approx10^{-34}$ J s, $\\mu_B\\approx9.3\\times10^{-24}$ J/T.",
-"src": "ho-release-lab#1"
-},
-{
-"id": "L02-031",
-"lec": "L02",
-"type": "lab",
-"level": 1,
-"q": "You keep $B'$ just above threshold and lower $t$ to 1 ms. What happens?",
-"choices": [
-"Still resolved, the criterion never depends on $t$",
-"Resolved even better",
-"The clouds swap sides",
-"The two clouds merge into one because of tunnelling",
-"Not resolved: the initial size $\\sigma_0$ and the pulse offset still matter at short $t$; the criterion is $t$-independent only for $\\omega t\\gg1$"
-],
-"answer": 4,
-"why": "$\\sigma_x(t)=\\sigma_0\\sqrt{1+\\omega^2t^2}$ and separation $\\approx\\Delta v(t-t_1/2)$. At short $t$ the pulse offset and the initial size still matter.",
-"t": "Sudden release and Stern–Gerlach in the oscillator app · Vary the time of flight",
-"s": "Open the harmonic-oscillator app, tab \"③ Sudden release & Stern–Gerlach\" (${}^6$Li, $g_F=-1.5$, $m_F=\\pm\\frac12$).\nSet $\\omega/2\\pi=2.0$ kHz, $t_1=0.8$ ms, observation time $t=40$ ms. Use $m\\approx10^{-26}$ kg, $\\hbar\\approx10^{-34}$ J s, $\\mu_B\\approx9.3\\times10^{-24}$ J/T.",
-"src": "ho-release-lab#2"
-},
-{
-"id": "L02-032",
-"lec": "L02",
-"type": "lab",
-"level": 1,
-"q": "In tab ② you set $\\abs\\alpha=2$ and squeeze factor $s=1$. What do you see?",
-"choices": [
-"A rigid Gaussian oscillating without changing its width",
-"A packet breathing at $2\\omega$",
-"A packet that spreads",
-"A packet that stays at rest at $x=0$",
-"A packet that splits into two"
-],
-"answer": 0,
-"why": "$s=1$ is the coherent state (width $\\sqrt{\\hbar/2m\\omega}$). Any $s\\neq1$ breathes at $2\\omega$.",
-"t": "Sudden release and Stern–Gerlach in the oscillator app · Watch the coherent tab",
-"s": "Open the harmonic-oscillator app, tab \"③ Sudden release & Stern–Gerlach\" (${}^6$Li, $g_F=-1.5$, $m_F=\\pm\\frac12$).\nSet $\\omega/2\\pi=2.0$ kHz, $t_1=0.8$ ms, observation time $t=40$ ms. Use $m\\approx10^{-26}$ kg, $\\hbar\\approx10^{-34}$ J s, $\\mu_B\\approx9.3\\times10^{-24}$ J/T.",
-"src": "ho-release-lab#3"
-},
-{
-"id": "L02-033",
-"lec": "L02",
-"type": "exam",
-"level": 3,
-"q": "Which chain of results do you need?",
-"choices": [
-"Thermal width $\\sqrt{k_BT/m}$ $\\to$ size; Larmor frequency $\\to$ separation",
-"Energy $E_0=\\hbar\\omega/2$ $\\to$ velocity $\\sqrt{2E_0/m}$ for both clouds",
-"Only the uncertainty relation $\\Delta x\\Delta p\\ge\\hbar/2$",
-"Adiabatic ramp $\\to$ cooling; then image the cloud in the trap",
-"Virial $\\to\\sigma_p$; force $\\to$ kick $\\Delta v$; free expansion $\\to$ separation and size at $t$; compare"
-],
-"answer": 4,
-"why": "Ground-state widths come from the virial theorem, and the kick from $F=-\\partial_x(g_Fm_F\\mu_BB)$. (A) and (B) are thermal or classical, not quantum-ground-state arguments.",
-"t": "Stern–Gerlach separation of a single trapped rubidium atom · Plan the chain",
-"s": "A ${}^{87}$Rb atom in $F=1$ ($g_F=-\\frac12$), in an equal mixture of $m_F=+1$ and $m_F=-1$, is cooled to the ground\nstate of a 1D harmonic trap with $\\omega/2\\pi=200$ Hz ($\\omega\\approx1.3\\times10^{3}\\ \\mathrm{s^{-1}}$). At $t=0$ the trap is switched off suddenly and a gradient\n$B'=40$ G/cm is pulsed for $t_1=100$ µs. Treat the pulse as an instantaneous kick at $t=0$. The atom is\nimaged at $t=10$ ms. Constants: $m\\approx1.4\\times10^{-25}$ kg, $\\hbar\\approx10^{-34}$ J s, $\\mu_B\\approx9.3\\times10^{-24}$ J/T, $1\\ \\mathrm{G/cm}=10^{-2}$ T/m.",
-"src": "ho-exam-rb-sg#0"
-},
-{
-"id": "L02-034",
-"lec": "L02",
-"type": "exam",
-"level": 3,
-"q": "What is the rms velocity spread $\\sigma_v=\\sqrt{\\hbar\\omega/2m}$ after release?",
-"choices": [
-"0.007 mm/s",
-"0.07 mm/s",
-"0.7 mm/s",
-"7 mm/s",
-"70 mm/s"
-],
-"answer": 2,
-"why": "$\\hbar\\omega/2m=10^{-34}\\cdot1.3\\times10^{3}/(2.8\\times10^{-25})\\approx4.6\\times10^{-7}\\ \\mathrm{m^2/s^2}$, so $\\sigma_v\\approx0.7$ mm/s. The corresponding size is $\\sigma_0=\\sigma_v/\\omega\\approx0.5$ µm.",
-"t": "Stern–Gerlach separation of a single trapped rubidium atom · Estimate $\\sigma_v$",
-"s": "A ${}^{87}$Rb atom in $F=1$ ($g_F=-\\frac12$), in an equal mixture of $m_F=+1$ and $m_F=-1$, is cooled to the ground\nstate of a 1D harmonic trap with $\\omega/2\\pi=200$ Hz ($\\omega\\approx1.3\\times10^{3}\\ \\mathrm{s^{-1}}$). At $t=0$ the trap is switched off suddenly and a gradient\n$B'=40$ G/cm is pulsed for $t_1=100$ µs. Treat the pulse as an instantaneous kick at $t=0$. The atom is\nimaged at $t=10$ ms. Constants: $m\\approx1.4\\times10^{-25}$ kg, $\\hbar\\approx10^{-34}$ J s, $\\mu_B\\approx9.3\\times10^{-24}$ J/T, $1\\ \\mathrm{G/cm}=10^{-2}$ T/m.",
-"src": "ho-exam-rb-sg#1"
-},
-{
-"id": "L02-035",
-"lec": "L02",
-"type": "exam",
-"level": 3,
-"q": "What is the difference of the velocities of the $m_F=\\pm1$ clouds after the pulse, $\\Delta v=\\mu_BB't_1/m$ (since $\\abs{g_F}\\abs{\\Delta m_F}=1$)?",
-"choices": [
-"0.03 mm/s",
-"0.3 mm/s",
-"3 mm/s",
-"30 mm/s",
-"300 mm/s"
-],
-"answer": 2,
-"why": "$\\Delta v=9.3\\times10^{-24}\\cdot0.4\\cdot10^{-4}/1.4\\times10^{-25}\\approx2.7\\times10^{-3}$ m/s. Using the kick of a single state would give half of it; forgetting the $10^{-2}$ for G/cm would give (E).",
-"t": "Stern–Gerlach separation of a single trapped rubidium atom · Estimate the relative velocity $\\Delta v$",
-"s": "A ${}^{87}$Rb atom in $F=1$ ($g_F=-\\frac12$), in an equal mixture of $m_F=+1$ and $m_F=-1$, is cooled to the ground\nstate of a 1D harmonic trap with $\\omega/2\\pi=200$ Hz ($\\omega\\approx1.3\\times10^{3}\\ \\mathrm{s^{-1}}$). At $t=0$ the trap is switched off suddenly and a gradient\n$B'=40$ G/cm is pulsed for $t_1=100$ µs. Treat the pulse as an instantaneous kick at $t=0$. The atom is\nimaged at $t=10$ ms. Constants: $m\\approx1.4\\times10^{-25}$ kg, $\\hbar\\approx10^{-34}$ J s, $\\mu_B\\approx9.3\\times10^{-24}$ J/T, $1\\ \\mathrm{G/cm}=10^{-2}$ T/m.",
-"src": "ho-exam-rb-sg#2"
-},
-{
-"id": "L02-036",
-"lec": "L02",
-"type": "exam",
-"level": 3,
-"q": "What is the minimum gradient for resolution at long times (separation $\\ge2\\sigma_v$, rms convention)?",
-"choices": [
-"0.2 G/cm",
-"2 G/cm",
-"20 G/cm",
-"200 G/cm",
-"2000 G/cm"
-],
-"answer": 2,
-"why": "$\\mu_BB't_1/m\\ge2\\sigma_v$ gives $B'_{\\min}=B'\\cdot2\\sigma_v/\\Delta v\\approx40\\cdot1.4/2.7\\approx21$ G/cm, so the given 40 G/cm is about twice the minimum.",
-"t": "Stern–Gerlach separation of a single trapped rubidium atom · Estimate $B'_{\\min}$",
-"s": "A ${}^{87}$Rb atom in $F=1$ ($g_F=-\\frac12$), in an equal mixture of $m_F=+1$ and $m_F=-1$, is cooled to the ground\nstate of a 1D harmonic trap with $\\omega/2\\pi=200$ Hz ($\\omega\\approx1.3\\times10^{3}\\ \\mathrm{s^{-1}}$). At $t=0$ the trap is switched off suddenly and a gradient\n$B'=40$ G/cm is pulsed for $t_1=100$ µs. Treat the pulse as an instantaneous kick at $t=0$. The atom is\nimaged at $t=10$ ms. Constants: $m\\approx1.4\\times10^{-25}$ kg, $\\hbar\\approx10^{-34}$ J s, $\\mu_B\\approx9.3\\times10^{-24}$ J/T, $1\\ \\mathrm{G/cm}=10^{-2}$ T/m.",
-"src": "ho-exam-rb-sg#3"
-},
-{
-"id": "L02-037",
-"lec": "L02",
-"type": "exam",
-"level": 3,
-"q": "What is the distance between the two cloud centres at $t=10$ ms (impulse approximation $\\Delta x=\\Delta v\\,t$)?",
-"choices": [
-"0.3 µm",
-"3 µm",
-"30 µm",
-"300 µm",
-"3 mm"
-],
-"answer": 2,
-"why": "$\\Delta x=2.7\\ \\mathrm{mm/s}\\times10\\ \\mathrm{ms}\\approx27$ µm. (D)/(E) forget $10^{-3}\\cdot10^{-2}$ conversions; (A)/(B) lose decades.",
-"t": "Stern–Gerlach separation of a single trapped rubidium atom · Estimate the separation at 10 ms",
-"s": "A ${}^{87}$Rb atom in $F=1$ ($g_F=-\\frac12$), in an equal mixture of $m_F=+1$ and $m_F=-1$, is cooled to the ground\nstate of a 1D harmonic trap with $\\omega/2\\pi=200$ Hz ($\\omega\\approx1.3\\times10^{3}\\ \\mathrm{s^{-1}}$). At $t=0$ the trap is switched off suddenly and a gradient\n$B'=40$ G/cm is pulsed for $t_1=100$ µs. Treat the pulse as an instantaneous kick at $t=0$. The atom is\nimaged at $t=10$ ms. Constants: $m\\approx1.4\\times10^{-25}$ kg, $\\hbar\\approx10^{-34}$ J s, $\\mu_B\\approx9.3\\times10^{-24}$ J/T, $1\\ \\mathrm{G/cm}=10^{-2}$ T/m.",
-"src": "ho-exam-rb-sg#4"
-},
-{
-"id": "L02-038",
-"lec": "L02",
-"type": "exam",
-"level": 3,
-"q": "What is the rms size $\\sigma_0\\sqrt{1+\\omega^2t^2}$ of each cloud at $t=10$ ms, with $\\sigma_0\\approx0.5$ µm?",
-"choices": [
-"0.07 µm",
-"0.7 µm",
-"7 µm",
-"70 µm",
-"700 µm"
-],
-"answer": 2,
-"why": "Here $\\omega t\\approx13\\gg1$, so $\\sigma_x\\approx\\sigma_vt=0.7\\ \\mathrm{mm/s}\\cdot10\\ \\mathrm{ms}=7$ µm.",
-"t": "Stern–Gerlach separation of a single trapped rubidium atom · Estimate the cloud size at 10 ms",
-"s": "A ${}^{87}$Rb atom in $F=1$ ($g_F=-\\frac12$), in an equal mixture of $m_F=+1$ and $m_F=-1$, is cooled to the ground\nstate of a 1D harmonic trap with $\\omega/2\\pi=200$ Hz ($\\omega\\approx1.3\\times10^{3}\\ \\mathrm{s^{-1}}$). At $t=0$ the trap is switched off suddenly and a gradient\n$B'=40$ G/cm is pulsed for $t_1=100$ µs. Treat the pulse as an instantaneous kick at $t=0$. The atom is\nimaged at $t=10$ ms. Constants: $m\\approx1.4\\times10^{-25}$ kg, $\\hbar\\approx10^{-34}$ J s, $\\mu_B\\approx9.3\\times10^{-24}$ J/T, $1\\ \\mathrm{G/cm}=10^{-2}$ T/m.",
-"src": "ho-exam-rb-sg#5"
-},
-{
-"id": "L02-039",
-"lec": "L02",
-"type": "exam",
-"level": 3,
-"q": "What is the ratio of the separation to the rms size, and is the criterion (ratio $\\ge2$) met?",
-"choices": [
-"About 4, resolved",
-"About 1, not resolved",
-"About 2, marginal",
-"About 0.4, not resolved",
-"About 40, resolved"
-],
-"answer": 0,
-"why": "For $\\omega t\\gg1$ the ratio tends to $\\Delta v/\\sigma_v=2B'/B'_{\\min}\\approx4$. (C) would hold at $B'=B'_{\\min}$.",
-"t": "Stern–Gerlach separation of a single trapped rubidium atom · Resolved or not?",
-"s": "A ${}^{87}$Rb atom in $F=1$ ($g_F=-\\frac12$), in an equal mixture of $m_F=+1$ and $m_F=-1$, is cooled to the ground\nstate of a 1D harmonic trap with $\\omega/2\\pi=200$ Hz ($\\omega\\approx1.3\\times10^{3}\\ \\mathrm{s^{-1}}$). At $t=0$ the trap is switched off suddenly and a gradient\n$B'=40$ G/cm is pulsed for $t_1=100$ µs. Treat the pulse as an instantaneous kick at $t=0$. The atom is\nimaged at $t=10$ ms. Constants: $m\\approx1.4\\times10^{-25}$ kg, $\\hbar\\approx10^{-34}$ J s, $\\mu_B\\approx9.3\\times10^{-24}$ J/T, $1\\ \\mathrm{G/cm}=10^{-2}$ T/m.",
-"src": "ho-exam-rb-sg#6"
-},
-{
-"id": "L02-040",
+"id": "L02-010",
 "lec": "L02",
 "type": "exam",
 "level": 3,
@@ -2451,7 +752,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L02-041",
+"id": "L02-011",
 "lec": "L02",
 "type": "quiz",
 "level": 1,
@@ -2470,64 +771,7 @@ window.QUESTIONS = [
 "src": "qz1-q10-node-structure#0"
 },
 {
-"id": "L02-042",
-"lec": "L02",
-"type": "quiz",
-"level": 1,
-"q": "Which eigenstate of the infinite square well ($n=1,2,3,\\dots$ counted from the ground state $n=1$) has four nodes?",
-"choices": [
-"$n=6$",
-"$n=4$",
-"$n=3$",
-"$n=5$",
-"$n=8$"
-],
-"answer": 3,
-"why": "With $\\psi_n\\propto\\sin(n\\pi x/L)$ the number of interior nodes is $n-1$. In the oscillator the labelling starts at $n=0$ and nodes $=n$: mind the labelling convention.",
-"t": "Quiz 1 · Q10 — node structure of bound states · Infinite well",
-"s": "Bound states of a smooth 1D potential $V(x)$.",
-"src": "qz1-q10-node-structure#1"
-},
-{
-"id": "L02-043",
-"lec": "L02",
-"type": "quiz",
-"level": 1,
-"q": "Which bound state of a smooth 1D potential has no node?",
-"choices": [
-"The lowest-energy state",
-"Every even-parity state",
-"Every state of a symmetric potential",
-"The highest bound state",
-"None: every state has at least one node"
-],
-"answer": 0,
-"why": "The ground state is nodeless and strictly positive (it can be chosen real and positive); that is why it is non-degenerate in 1D. Even states with $n=2,4,\\dots$ have nodes, only not at the origin.",
-"t": "Quiz 1 · Q10 — node structure of bound states · Lowest state",
-"s": "Bound states of a smooth 1D potential $V(x)$.",
-"src": "qz1-q10-node-structure#2"
-},
-{
-"id": "L02-044",
-"lec": "L02",
-"type": "quiz",
-"level": 1,
-"q": "How many nodes does the oscillator state $\\psi_3$ have?",
-"choices": [
-"$2$",
-"$3$",
-"$4$",
-"$1$",
-"$0$"
-],
-"answer": 1,
-"why": "For the oscillator, labelled from $n=0$, $\\psi_n$ has $n$ nodes (Hermite polynomial $H_n$ has $n$ real zeros), so $\\psi_3$ has three: one at $x=0$ and two symmetric ones.",
-"t": "Quiz 1 · Q10 — node structure of bound states · Oscillator count",
-"s": "Bound states of a smooth 1D potential $V(x)$.",
-"src": "qz1-q10-node-structure#3"
-},
-{
-"id": "L02-045",
+"id": "L02-012",
 "lec": "L02",
 "type": "quiz",
 "level": 1,
@@ -2546,64 +790,7 @@ window.QUESTIONS = [
 "src": "qz1-q11-expectation-x#0"
 },
 {
-"id": "L02-046",
-"lec": "L02",
-"type": "quiz",
-"level": 1,
-"q": "What is $\\ev{x^2}$ in $\\psi_n$?",
-"choices": [
-"Zero for odd $n$",
-"Zero for all $n$",
-"Non-zero only for $n=0$",
-"Non-zero for all $n$: $(n+\\frac12)\\ell_0^2$",
-"Equal to $\\ev{x}^2=0$"
-],
-"answer": 3,
-"why": "$x^2\\ge0$ and $|\\psi_n|^2>0$ almost everywhere, so $\\ev{x^2}>0$; explicitly $(n+\\frac12)\\ell_0^2$. $\\ev{x^2}=\\ev x^2$ would mean zero variance, which only holds for position eigenstates.",
-"t": "Quiz 1 · Q11 — $\\ev{x}$ in oscillator eigenstates · $\\ev{x^2}$",
-"s": "1D harmonic oscillator $V=\\frac12m\\omega^2x^2$ with eigenstates $\\psi_n$, $n=0,1,2,\\dots$ (energies $\\hbar\\omega(n+\\frac12)$).",
-"src": "qz1-q11-expectation-x#1"
-},
-{
-"id": "L02-047",
-"lec": "L02",
-"type": "quiz",
-"level": 1,
-"q": "The potential is centred at $x_0$: $V=\\frac12m\\omega^2(x-x_0)^2$. What is $\\ev x$ in its $n$-th eigenstate?",
-"choices": [
-"$0$ for every $n$",
-"$x_0(n+\\frac12)$",
-"$x_0$ for every $n$",
-"$x_0$ for even $n$ and $0$ for odd $n$",
-"$x_0\\sqrt n$"
-],
-"answer": 2,
-"why": "The parity argument now holds about $x_0$: $\\ev{x-x_0}=0$, so $\\ev x=x_0$ for all $n$. The centre does not scale with $n$; only the width of the distribution does.",
-"t": "Quiz 1 · Q11 — $\\ev{x}$ in oscillator eigenstates · Displaced oscillator",
-"s": "1D harmonic oscillator $V=\\frac12m\\omega^2x^2$ with eigenstates $\\psi_n$, $n=0,1,2,\\dots$ (energies $\\hbar\\omega(n+\\frac12)$).",
-"src": "qz1-q11-expectation-x#2"
-},
-{
-"id": "L02-048",
-"lec": "L02",
-"type": "quiz",
-"level": 1,
-"q": "What is $\\ev p$ in $\\psi_n$?",
-"choices": [
-"Nonzero for odd $n$",
-"Zero for all $n$",
-"Nonzero for even $n$",
-"$\\ev p=m\\omega\\ev x\\ne0$",
-"$\\hbar\\sqrt{2n+1}/\\ell_0$"
-],
-"answer": 1,
-"why": "$\\psi_n$ is real (up to a phase), hence $\\ev p=-\\ii\\hbar\\int\\psi\\psi'\\dd x=0$. The value $\\hbar\\sqrt{2n+1}/\\ell_0$ is $\\sqrt{\\ev{p^2}}$, the momentum spread.",
-"t": "Quiz 1 · Q11 — $\\ev{x}$ in oscillator eigenstates · $\\ev p$",
-"s": "1D harmonic oscillator $V=\\frac12m\\omega^2x^2$ with eigenstates $\\psi_n$, $n=0,1,2,\\dots$ (energies $\\hbar\\omega(n+\\frac12)$).",
-"src": "qz1-q11-expectation-x#3"
-},
-{
-"id": "L02-049",
+"id": "L02-013",
 "lec": "L02",
 "type": "quiz",
 "level": 1,
@@ -2622,83 +809,7 @@ window.QUESTIONS = [
 "src": "qz1-q12-probability-at-origin#0"
 },
 {
-"id": "L02-050",
-"lec": "L02",
-"type": "quiz",
-"level": 1,
-"q": "Which property of the Hamiltonian guarantees that the odd eigenstates vanish at $x=0$?",
-"choices": [
-"$\\comm{x}{p}=\\ii\\hbar$",
-"The wavefunction vanishes at $x=\\pm\\infty$",
-"$V(0)=0$",
-"The ground state is nodeless",
-"$V(x)=V(-x)$: eigenstates have definite parity and an odd function vanishes at 0"
-],
-"answer": 4,
-"why": "A symmetric potential commutes with the parity operator, so the non-degenerate eigenstates are even or odd; an odd continuous function must be zero at the origin. Decay at infinity and the commutator give normalisability and uncertainty, not the node.",
-"t": "Quiz 1 · Q12 — probability at $x=0$ · Why parity?",
-"s": "1D harmonic oscillator $V=\\frac12m\\omega^2x^2$ with eigenstates $\\psi_n$, $n=0,1,2,\\dots$ (energies $\\hbar\\omega(n+\\frac12)$).",
-"src": "qz1-q12-probability-at-origin#1"
-},
-{
-"id": "L02-051",
-"lec": "L02",
-"type": "quiz",
-"level": 1,
-"q": "An infinite well occupies $-L/2<x<L/2$ with states labelled $n=1,2,3,\\dots$ from the ground state. Which of these have a non-zero density at $x=0$?",
-"choices": [
-"Odd $n$ (the cosines)",
-"All states",
-"Only $n=1$",
-"Even $n$",
-"None"
-],
-"answer": 0,
-"why": "Centred at the origin the states are $\\cos(n\\pi x/L)$ for odd $n$ (even, nonzero at 0) and $\\sin$ for even $n$ (odd, node at 0). Because the labelling starts at 1 the rule is opposite to the oscillator ($n$ from 0).",
-"t": "Quiz 1 · Q12 — probability at $x=0$ · Well centred at 0",
-"s": "1D harmonic oscillator $V=\\frac12m\\omega^2x^2$ with eigenstates $\\psi_n$, $n=0,1,2,\\dots$ (energies $\\hbar\\omega(n+\\frac12)$).",
-"src": "qz1-q12-probability-at-origin#2"
-},
-{
-"id": "L02-052",
-"lec": "L02",
-"type": "quiz",
-"level": 1,
-"q": "Does the oscillator state $\\psi_6$ have a node at $x=0$?",
-"choices": [
-"Yes: all excited states have a node at the origin",
-"Yes: $n$ nodes always include one at $0$",
-"No: it has no nodes at all",
-"No: it is even ($n=6$) and has three nodes on each side",
-"Yes: it is odd for $n>5$"
-],
-"answer": 3,
-"why": "$\\psi_6$ has six nodes, in $\\pm$ pairs; an even number of nodes means none at the origin. Only odd states have $x=0$ among their nodes.",
-"t": "Quiz 1 · Q12 — probability at $x=0$ · $n=6$ at the origin",
-"s": "1D harmonic oscillator $V=\\frac12m\\omega^2x^2$ with eigenstates $\\psi_n$, $n=0,1,2,\\dots$ (energies $\\hbar\\omega(n+\\frac12)$).",
-"src": "qz1-q12-probability-at-origin#3"
-},
-{
-"id": "L02-053",
-"lec": "L02",
-"type": "exam",
-"level": 3,
-"q": "Which chain of arguments solves the problem?",
-"choices": [
-"Virial theorem for $\\sigma_p$ → impulse $\\Delta p=Ft_1$ per state → compare the peak separation in momentum (mapped to position after a long flight) with the width",
-"Compute the position separation at $t_1$ and compare with the trap size $\\ell_0$",
-"Adiabatic release → the atoms stay in the ground state → separation $\\propto B^{\\prime2}$",
-"Diagonalise the Hamiltonian with gradient and trap together → energy splitting",
-"Use the Fraunhofer pattern of the trap"
-],
-"answer": 0,
-"why": "After a long time of flight $x\\simeq pt/m$, so resolving in position means resolving in momentum. (C) the release is sudden; (B) is the near-field picture at $t_1$, where the clouds still overlap; (D) the trap is off.",
-"t": "Stern–Gerlach separation of released $^{23}$Na atoms · Plan the route",
-"s": "$^{23}$Na atoms in $\\ket{F=2,m_F=\\pm2}$ ($g_F=+\\frac12$; equal populations) are in the ground state of a harmonic trap with\n$\\omega/2\\pi=200$ Hz. At $t=0$ the trap is switched off in $\\ll1/\\omega$. A gradient $B^\\prime>0$ along $x$ (on top of a bias\nfield along $x$) acts from $t=0$ to $t_1=1$ ms; absorption images are taken after a total time of flight\n$t=15$ ms. Criterion for \"resolved\": separation of the two peaks $\\ge2\\times$ their FWHM ($=2.355\\,\\sigma_v t$). Ignore gravity.\nUseful numbers: $m\\approx3.8\\times10^{-26}$ kg, $\\hbar\\approx1.05\\times10^{-34}$ J s, $\\mu_B\\approx9.3\\times10^{-24}$ J/T, $1$ T/m $=100$ G/cm, $2\\pi\\approx6.3$.",
-"src": "ex-stern-gerlach-na#0"
-},
-{
-"id": "L02-054",
+"id": "L02-014",
 "lec": "L02",
 "type": "exam",
 "level": 3,
@@ -2717,83 +828,7 @@ window.QUESTIONS = [
 "src": "ex-stern-gerlach-na#1"
 },
 {
-"id": "L02-055",
-"lec": "L02",
-"type": "exam",
-"level": 3,
-"q": "What is the rms velocity width $\\sigma_v=\\sqrt{\\hbar\\omega/2m}$ of the released cloud?",
-"choices": [
-"$0.13$ mm/s",
-"$0.5$ mm/s",
-"$1.3$ mm/s",
-"$13$ mm/s",
-"$130$ mm/s"
-],
-"answer": 2,
-"why": "$\\hbar\\omega/2m=1.05\\times10^{-34}\\times1.26\\times10^3/7.6\\times10^{-26}\\approx1.7\\times10^{-6}$ m²/s², so $\\sigma_v\\approx1.3\\times10^{-3}$ m/s. (B) forgets the $2\\pi$ in $\\omega=2\\pi\\times200$ Hz; (A), (D), (E) are slips by powers of 10.",
-"t": "Stern–Gerlach separation of released $^{23}$Na atoms · Velocity width",
-"s": "$^{23}$Na atoms in $\\ket{F=2,m_F=\\pm2}$ ($g_F=+\\frac12$; equal populations) are in the ground state of a harmonic trap with\n$\\omega/2\\pi=200$ Hz. At $t=0$ the trap is switched off in $\\ll1/\\omega$. A gradient $B^\\prime>0$ along $x$ (on top of a bias\nfield along $x$) acts from $t=0$ to $t_1=1$ ms; absorption images are taken after a total time of flight\n$t=15$ ms. Criterion for \"resolved\": separation of the two peaks $\\ge2\\times$ their FWHM ($=2.355\\,\\sigma_v t$). Ignore gravity.\nUseful numbers: $m\\approx3.8\\times10^{-26}$ kg, $\\hbar\\approx1.05\\times10^{-34}$ J s, $\\mu_B\\approx9.3\\times10^{-24}$ J/T, $1$ T/m $=100$ G/cm, $2\\pi\\approx6.3$.",
-"src": "ex-stern-gerlach-na#2"
-},
-{
-"id": "L02-056",
-"lec": "L02",
-"type": "exam",
-"level": 3,
-"q": "With $B$ increasing along $+x$, which state is pushed towards $+x$?",
-"choices": [
-"$m_F=+2$, because its moment is larger",
-"$m_F=-2$, since $E=g_Fm_F\\mu_BB=-\\mu_BB$ decreases with $x$",
-"both, since gradients act on the total moment",
-"neither; the force is perpendicular to the gradient",
-"$m_F=+2$, since its energy grows with $B$"
-],
-"answer": 1,
-"why": "$F_x=-g_Fm_F\\mu_BB^\\prime$: for $m_F=+2$ this is $-\\mu_BB^\\prime$ (weak-field seeker, pushed to low field), for $m_F=-2$ it is $+\\mu_BB^\\prime$. (A), (E) have the sign reversed; (C) ignores the opposite signs.",
-"t": "Stern–Gerlach separation of released $^{23}$Na atoms · Directions",
-"s": "$^{23}$Na atoms in $\\ket{F=2,m_F=\\pm2}$ ($g_F=+\\frac12$; equal populations) are in the ground state of a harmonic trap with\n$\\omega/2\\pi=200$ Hz. At $t=0$ the trap is switched off in $\\ll1/\\omega$. A gradient $B^\\prime>0$ along $x$ (on top of a bias\nfield along $x$) acts from $t=0$ to $t_1=1$ ms; absorption images are taken after a total time of flight\n$t=15$ ms. Criterion for \"resolved\": separation of the two peaks $\\ge2\\times$ their FWHM ($=2.355\\,\\sigma_v t$). Ignore gravity.\nUseful numbers: $m\\approx3.8\\times10^{-26}$ kg, $\\hbar\\approx1.05\\times10^{-34}$ J s, $\\mu_B\\approx9.3\\times10^{-24}$ J/T, $1$ T/m $=100$ G/cm, $2\\pi\\approx6.3$.",
-"src": "ex-stern-gerlach-na#3"
-},
-{
-"id": "L02-057",
-"lec": "L02",
-"type": "exam",
-"level": 3,
-"q": "What is the minimum $B^\\prime$ to resolve the two states, $B^\\prime=2.355\\,m\\sigma_v/(\\mu_Bt_1)$ (note $\\abs{g_Fm_F}=1$)?",
-"choices": [
-"$0.12$ G/cm",
-"$1.2$ G/cm",
-"$12$ G/cm",
-"$120$ G/cm",
-"$1200$ G/cm"
-],
-"answer": 1,
-"why": "Separation $2\\Delta v$ with $\\Delta v=\\mu_BB^\\prime t_1/m$ must exceed $2\\times2.355\\sigma_v$: $B^\\prime=2.355\\times3.8\\times10^{-26}\\times1.3\\times10^{-3}/(9.3\\times10^{-24}\\times10^{-3})\\approx1.3\\times10^{-2}$ T/m $=1.3$ G/cm. (A), (C)–(E) are slips by 10 in the T/m–G/cm conversion.",
-"t": "Stern–Gerlach separation of released $^{23}$Na atoms · Minimum gradient",
-"s": "$^{23}$Na atoms in $\\ket{F=2,m_F=\\pm2}$ ($g_F=+\\frac12$; equal populations) are in the ground state of a harmonic trap with\n$\\omega/2\\pi=200$ Hz. At $t=0$ the trap is switched off in $\\ll1/\\omega$. A gradient $B^\\prime>0$ along $x$ (on top of a bias\nfield along $x$) acts from $t=0$ to $t_1=1$ ms; absorption images are taken after a total time of flight\n$t=15$ ms. Criterion for \"resolved\": separation of the two peaks $\\ge2\\times$ their FWHM ($=2.355\\,\\sigma_v t$). Ignore gravity.\nUseful numbers: $m\\approx3.8\\times10^{-26}$ kg, $\\hbar\\approx1.05\\times10^{-34}$ J s, $\\mu_B\\approx9.3\\times10^{-24}$ J/T, $1$ T/m $=100$ G/cm, $2\\pi\\approx6.3$.",
-"src": "ex-stern-gerlach-na#4"
-},
-{
-"id": "L02-058",
-"lec": "L02",
-"type": "exam",
-"level": 3,
-"q": "With $B^\\prime=B^\\prime_{\\min}$ each state has $\\Delta v\\approx3$ mm/s after $t_1$. What is the distance between the two peaks after a total time of flight of 15 ms, $x\\simeq2\\Delta v\\,t$?",
-"choices": [
-"$9\\ \\mu$m",
-"$45\\ \\mu$m",
-"$90\\ \\mu$m",
-"$180\\ \\mu$m",
-"$900\\ \\mu$m"
-],
-"answer": 2,
-"why": "$2\\times3\\times10^{-3}\\ \\mathrm{m/s}\\times15\\times10^{-3}\\ \\mathrm s=9\\times10^{-5}$ m (more exactly $\\Delta v(t-t_1/2)$ for each, giving $89\\ \\mu$m). The initial size $\\sigma_x\\approx1\\ \\mu$m is negligible: far field reached. (B) uses the displacement of one state only; (D) doubles the result.",
-"t": "Stern–Gerlach separation of released $^{23}$Na atoms · Separation in the image",
-"s": "$^{23}$Na atoms in $\\ket{F=2,m_F=\\pm2}$ ($g_F=+\\frac12$; equal populations) are in the ground state of a harmonic trap with\n$\\omega/2\\pi=200$ Hz. At $t=0$ the trap is switched off in $\\ll1/\\omega$. A gradient $B^\\prime>0$ along $x$ (on top of a bias\nfield along $x$) acts from $t=0$ to $t_1=1$ ms; absorption images are taken after a total time of flight\n$t=15$ ms. Criterion for \"resolved\": separation of the two peaks $\\ge2\\times$ their FWHM ($=2.355\\,\\sigma_v t$). Ignore gravity.\nUseful numbers: $m\\approx3.8\\times10^{-26}$ kg, $\\hbar\\approx1.05\\times10^{-34}$ J s, $\\mu_B\\approx9.3\\times10^{-24}$ J/T, $1$ T/m $=100$ G/cm, $2\\pi\\approx6.3$.",
-"src": "ex-stern-gerlach-na#5"
-},
-{
-"id": "L02-059",
+"id": "L02-015",
 "lec": "L02",
 "type": "exam",
 "level": 3,
@@ -2819,7 +854,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L02-060",
+"id": "L02-016",
 "lec": "L02",
 "type": "concept",
 "level": 2,
@@ -2845,111 +880,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L02-061",
-"lec": "L02",
-"type": "concept",
-"level": 2,
-"q": "What are the energy and the parity of $\\psi$?",
-"choices": [
-"$\\tfrac92\\hbar\\omega$, even",
-"$4\\hbar\\omega$, even",
-"$\\tfrac92\\hbar\\omega$, odd",
-"$\\tfrac{11}2\\hbar\\omega$, odd",
-"$5\\hbar\\omega$, even"
-],
-"answer": 0,
-"why": "$n=4$: $E=(n+\\frac12)\\hbar\\omega$ and parity $(-1)^n$ (also seen from $\\psi(0)\\ne0$). $4\\hbar\\omega$ forgets the zero-point energy.",
-"t": "Read an oscillator eigenstate · Energy and parity",
-"s": "The figure shows $|\\psi(x)|^2$ of an energy eigenstate of a harmonic oscillator.",
-"src": "fig-ho-density#1",
-"fig": [
-{
-"f": "quiz_density_bound.svg",
-"w": 338,
-"h": 204
-}
-]
-},
-{
-"id": "L02-062",
-"lec": "L02",
-"type": "concept",
-"level": 2,
-"q": "Where are the classical turning points at this energy, in units of $x_0$?",
-"choices": [
-"$\\pm1$",
-"$\\pm2$",
-"$\\pm9$",
-"$\\pm4.5$",
-"$\\pm3$"
-],
-"answer": 4,
-"why": "$\\frac12m\\omega^2x^2=E$ gives $x/x_0=\\pm\\sqrt{2n+1}=\\pm3$, just outside the outermost maxima; the tails beyond are tunnelling.",
-"t": "Read an oscillator eigenstate · Classical turning points",
-"s": "The figure shows $|\\psi(x)|^2$ of an energy eigenstate of a harmonic oscillator.",
-"src": "fig-ho-density#2",
-"fig": [
-{
-"f": "quiz_density_bound.svg",
-"w": 338,
-"h": 204
-}
-]
-},
-{
-"id": "L02-063",
-"lec": "L02",
-"type": "concept",
-"level": 2,
-"q": "What is $\\ev{x^2}/x_0^2$ for this state?",
-"choices": [
-"$0.5$",
-"$2.25$",
-"$3$",
-"$4.5$",
-"$9$"
-],
-"answer": 3,
-"why": "Virial theorem: $\\ev V=E/2$, so $\\ev{x^2}=(n+\\frac12)x_0^2=4.5x_0^2$. $9$ is the turning point squared.",
-"t": "Read an oscillator eigenstate · Width of the state",
-"s": "The figure shows $|\\psi(x)|^2$ of an energy eigenstate of a harmonic oscillator.",
-"src": "fig-ho-density#3",
-"fig": [
-{
-"f": "quiz_density_bound.svg",
-"w": 338,
-"h": 204
-}
-]
-},
-{
-"id": "L02-064",
-"lec": "L02",
-"type": "concept",
-"level": 2,
-"q": "What is $t_1/\\tau$?",
-"choices": [
-"$1$",
-"$\\sqrt3$",
-"$2$",
-"$3$",
-"$4$"
-],
-"answer": 1,
-"why": "The peak of a normalised Gaussian is $\\propto1/\\sigma$: it has halved, so $\\sigma=2\\sigma_0$ and $1+t_1^2/\\tau^2=4$. $2$ forgets the 1 under the root, $3$ the square root.",
-"t": "A spreading wave packet · Read the time",
-"s": "A free Gaussian wave packet has $\\sigma(t)=\\sigma_0\\sqrt{1+t^2/\\tau^2}$. The figure shows $|\\psi|^2$ at $t=0$ and at $t=t_1$.",
-"src": "fig-wavepacket#0",
-"fig": [
-{
-"f": "quiz_packet.svg",
-"w": 338,
-"h": 204
-}
-]
-},
-{
-"id": "L02-065",
+"id": "L02-017",
 "lec": "L02",
 "type": "concept",
 "level": 2,
@@ -2975,38 +906,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L02-066",
-"lec": "L02",
-"type": "concept",
-"level": 2,
-"q": "Which curve is $|\\psi|^2$ at $t=2t_1$?",
-"choices": [
-"Curve 1",
-"Curve 2",
-"None: the packet has split into two",
-"Curve 4",
-"Curve 3"
-],
-"answer": 4,
-"why": "$\\sigma=\\sigma_0\\sqrt{1+4\\cdot3}=\\sqrt{13}\\,\\sigma_0$ (peak $\\approx0.28$) at the centre $2x_1$: curve 3. Curve 1 did not spread further, 2 spreads far too fast, 4 has not moved.",
-"t": "A spreading wave packet · Predict a later curve",
-"s": "A free Gaussian wave packet has $\\sigma(t)=\\sigma_0\\sqrt{1+t^2/\\tau^2}$. The figure shows $|\\psi|^2$ at $t=0$ and at $t=t_1$.",
-"src": "fig-wavepacket#2",
-"fig": [
-{
-"f": "quiz_packet.svg",
-"w": 338,
-"h": 204
-},
-{
-"f": "quiz_packet_later.svg",
-"w": 338,
-"h": 224
-}
-]
-},
-{
-"id": "L02-067",
+"id": "L02-018",
 "lec": "L02",
 "type": "concept",
 "level": 2,
@@ -3032,7 +932,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L02-068",
+"id": "L02-019",
 "lec": "L02",
 "type": "concept",
 "level": 2,
@@ -3058,7 +958,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L02-069",
+"id": "L02-020",
 "lec": "L02",
 "type": "concept",
 "level": 2,
@@ -3084,7 +984,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L02-070",
+"id": "L02-021",
 "lec": "L02",
 "type": "concept",
 "level": 2,
@@ -3114,139 +1014,6 @@ window.QUESTIONS = [
 "lec": "L03",
 "type": "calc",
 "level": 1,
-"q": "$L_+\\ket{3,1}=c_+\\ket{3,2}$. What is $c_+$?",
-"choices": [
-"$\\sqrt{10}\\,\\hbar$",
-"$\\sqrt8\\,\\hbar$",
-"$\\sqrt6\\,\\hbar$",
-"$\\sqrt{12}\\,\\hbar$",
-"$\\sqrt{14}\\,\\hbar$"
-],
-"answer": 0,
-"why": "$c_+=\\hbar\\sqrt{(\\ell-m)(\\ell+m+1)}=\\hbar\\sqrt{2\\cdot5}=\\sqrt{10}\\hbar$. The factorised form is the fast one: it vanishes for $m=\\ell$. (D) is the lowering coefficient $\\sqrt{4\\cdot3}$, a classic swap.",
-"t": "Ladder-operator coefficients without hesitation · The $L_+$ coefficient",
-"s": "Orbital angular momentum, state $\\ket{\\ell,m}$ with $\\ell=3$ and $m=1$.\nUse $J_\\pm\\ket{j,m}=\\hbar\\sqrt{j(j+1)-m(m\\pm1)}\\,\\ket{j,m\\pm1}$.",
-"src": "am-ladder-coeff#0"
-},
-{
-"id": "L03-002",
-"lec": "L03",
-"type": "calc",
-"level": 1,
-"q": "$L_-\\ket{3,1}=c_-\\ket{3,0}$. What is $c_-$?",
-"choices": [
-"$\\sqrt{10}\\,\\hbar$",
-"$\\sqrt{12}\\,\\hbar$",
-"$\\sqrt8\\,\\hbar$",
-"$\\sqrt6\\,\\hbar$",
-"$\\sqrt{14}\\,\\hbar$"
-],
-"answer": 1,
-"why": "$c_-=\\hbar\\sqrt{(\\ell+m)(\\ell-m+1)}=\\hbar\\sqrt{4\\cdot3}=\\sqrt{12}\\hbar$: lowering uses $m(m-1)$, raising $m(m+1)$. (A) is the raising coefficient.",
-"t": "Ladder-operator coefficients without hesitation · The $L_-$ coefficient",
-"s": "Orbital angular momentum, state $\\ket{\\ell,m}$ with $\\ell=3$ and $m=1$.\nUse $J_\\pm\\ket{j,m}=\\hbar\\sqrt{j(j+1)-m(m\\pm1)}\\,\\ket{j,m\\pm1}$.",
-"src": "am-ladder-coeff#1"
-},
-{
-"id": "L03-003",
-"lec": "L03",
-"type": "calc",
-"level": 1,
-"q": "Which expression gives $c_-(\\ell,m)/\\hbar$ for $L_-\\ket{\\ell,m}$?",
-"choices": [
-"$\\sqrt{(\\ell-m)(\\ell+m+1)}$",
-"$\\sqrt{(\\ell+m)(\\ell-m)}$",
-"$\\sqrt{\\ell(\\ell+1)-m(m+1)}$",
-"$\\sqrt{\\ell(\\ell-1)-m(m-1)}$",
-"$\\sqrt{(\\ell+m)(\\ell-m+1)}$"
-],
-"answer": 4,
-"why": "$\\ell(\\ell+1)-m(m-1)=\\ell^2-m^2+\\ell+m=(\\ell+m)(\\ell-m+1)$. (A) and (C) are the raising coefficient, (B) and (D) miss the $+1$.",
-"t": "Ladder-operator coefficients without hesitation · Write $c_-$ in factorised form",
-"s": "Orbital angular momentum, state $\\ket{\\ell,m}$ with $\\ell=3$ and $m=1$.\nUse $J_\\pm\\ket{j,m}=\\hbar\\sqrt{j(j+1)-m(m\\pm1)}\\,\\ket{j,m\\pm1}$.",
-"src": "am-ladder-coeff#2"
-},
-{
-"id": "L03-004",
-"lec": "L03",
-"type": "calc",
-"level": 1,
-"q": "Which statement about the ladder coefficients is FALSE?",
-"choices": [
-"$L_+\\ket{\\ell,\\ell}=0$ and $L_-\\ket{\\ell,-\\ell}=0$",
-"$c_+$ is largest at the top of the ladder, $m=\\ell$",
-"$c_+(\\ell,m)=c_-(\\ell,m+1)$, so $L_+$ and $L_-$ are Hermitian conjugates",
-"The coefficients are the same for spin and orbital angular momentum with the same $j$",
-"The formula holds for integer and half-integer $j$"
-],
-"answer": 1,
-"why": "$c_\\pm$ is largest in the **middle** of the ladder ($m\\approx0$) and zero at the end. The formula follows from the algebra alone, so it holds for any $j$; (A), (C), (D), (E) are true.",
-"t": "Ladder-operator coefficients without hesitation · Check the ends of the ladder",
-"s": "Orbital angular momentum, state $\\ket{\\ell,m}$ with $\\ell=3$ and $m=1$.\nUse $J_\\pm\\ket{j,m}=\\hbar\\sqrt{j(j+1)-m(m\\pm1)}\\,\\ket{j,m\\pm1}$.",
-"src": "am-ladder-coeff#3"
-},
-{
-"id": "L03-005",
-"lec": "L03",
-"type": "calc",
-"level": 1,
-"q": "What is $\\ev{L_x^2+L_y^2}$ in the state $\\ket{3,1}$, in units of $\\hbar^2$?",
-"choices": [
-"8",
-"10",
-"11",
-"12",
-"13"
-],
-"answer": 2,
-"why": "$\\ev{\\vb L^2-L_z^2}=\\hbar^2[\\ell(\\ell+1)-m^2]=\\hbar^2(12-1)=11\\hbar^2$. (D) forgets $m^2$; (B) is $c_+^2$ alone, i.e. only one of the two ladder terms.",
-"t": "Ladder-operator coefficients without hesitation · Transverse moment in $\\ket{3,1}$",
-"s": "Orbital angular momentum, state $\\ket{\\ell,m}$ with $\\ell=3$ and $m=1$.\nUse $J_\\pm\\ket{j,m}=\\hbar\\sqrt{j(j+1)-m(m\\pm1)}\\,\\ket{j,m\\pm1}$.",
-"src": "am-ladder-coeff#4"
-},
-{
-"id": "L03-006",
-"lec": "L03",
-"type": "calc",
-"level": 1,
-"q": "Which rewriting is the key first step to expand $y/r$ in $Y_{\\ell m}$?",
-"choices": [
-"Write $y/r=\\sin\\theta\\sin\\varphi$ and use Euler, $\\sin\\varphi=(\\ee^{\\ii\\varphi}-\\ee^{-\\ii\\varphi})/2\\ii$",
-"Write $y/r=\\cos\\theta$ and compare with $Y_{10}$",
-"Integrate $y/r$ against all $Y_{\\ell m}$ up to $\\ell=3$",
-"Apply $L_-$ repeatedly to $Y_{11}$",
-"Take $\\sin\\varphi\\approx\\varphi$"
-],
-"answer": 0,
-"why": "Spherical coordinates, then exponentials, then the table of $Y_{1,\\pm1}$. (B) is $z/r$, (C) works but is slow, (D) builds $Y_{1m}$, not $y/r$.",
-"t": "Decompose $y/r$ into $Y_{1m}$ · First step",
-"s": "A particle has the angular wavefunction $\\psi(\\theta,\\varphi)\\propto y/r$. Express it in spherical harmonics, with\n$Y_{1,\\pm1}=\\mp\\sqrt{\\frac3{8\\pi}}\\sin\\theta\\,\\ee^{\\pm\\ii\\varphi}$ and $Y_{10}=\\sqrt{\\frac3{4\\pi}}\\cos\\theta$.",
-"src": "am-decompose-y#0"
-},
-{
-"id": "L03-007",
-"lec": "L03",
-"type": "calc",
-"level": 1,
-"q": "Which expansion of $y/r$ is correct?",
-"choices": [
-"$y/r=\\sqrt{\\frac{2\\pi}3}\\,(Y_{1,-1}-Y_{11})$",
-"$y/r=\\sqrt{\\frac{4\\pi}3}\\,Y_{10}$",
-"$y/r=\\sqrt{\\frac{2\\pi}3}\\,(Y_{11}+Y_{1,-1})$",
-"$y/r=\\ii\\sqrt{\\frac{2\\pi}3}\\,(Y_{11}+Y_{1,-1})$",
-"$y/r=\\ii\\sqrt{\\frac{2\\pi}3}\\,(Y_{11}-Y_{1,-1})$"
-],
-"answer": 3,
-"why": "$\\sin\\theta\\,\\ee^{\\pm\\ii\\varphi}=\\mp\\sqrt{8\\pi/3}\\,Y_{1,\\pm1}$, so $y/r=\\frac1{2\\ii}(-\\sqrt{8\\pi/3}\\,Y_{11}-\\sqrt{8\\pi/3}\\,Y_{1,-1})=\\ii\\sqrt{2\\pi/3}\\,(Y_{11}+Y_{1,-1})$. (A) is $x/r$, (B) is $z/r$, (C) misses the $\\ii$, (E) drops the Condon–Shortley sign.",
-"t": "Decompose $y/r$ into $Y_{1m}$ · Which expansion is correct?",
-"s": "A particle has the angular wavefunction $\\psi(\\theta,\\varphi)\\propto y/r$. Express it in spherical harmonics, with\n$Y_{1,\\pm1}=\\mp\\sqrt{\\frac3{8\\pi}}\\sin\\theta\\,\\ee^{\\pm\\ii\\varphi}$ and $Y_{10}=\\sqrt{\\frac3{4\\pi}}\\cos\\theta$.",
-"src": "am-decompose-y#1"
-},
-{
-"id": "L03-008",
-"lec": "L03",
-"type": "calc",
-"level": 1,
 "q": "What is the probability that a measurement of $L_z$ on $y/r$ gives $+\\hbar$?",
 "choices": [
 "0",
@@ -3262,7 +1029,7 @@ window.QUESTIONS = [
 "src": "am-decompose-y#2"
 },
 {
-"id": "L03-009",
+"id": "L03-002",
 "lec": "L03",
 "type": "calc",
 "level": 1,
@@ -3281,45 +1048,7 @@ window.QUESTIONS = [
 "src": "am-decompose-y#3"
 },
 {
-"id": "L03-010",
-"lec": "L03",
-"type": "lab",
-"level": 1,
-"q": "Going once around the $z$ axis, how many times does the colour wheel repeat for $Y_{32}$?",
-"choices": [
-"0",
-"1",
-"3",
-"2",
-"5"
-],
-"answer": 3,
-"why": "The $\\varphi$ dependence is $\\ee^{\\ii m\\varphi}$, so the phase winds $m=2$ times. (C) counts $\\ell$, (E) counts $\\ell+m$.",
-"t": "Reading $Y_{\\ell m}$ phase pictures · Predict the phase winding",
-"s": "Open the spherical-harmonics app with $\\ell=3$, $m=2$ (complex $Y$, radius $\\abs Y$). The surface colour is\nthe phase of $Y_{\\ell m}$. First predict, then check in the app.",
-"src": "am-ylm-lab#0"
-},
-{
-"id": "L03-011",
-"lec": "L03",
-"type": "lab",
-"level": 1,
-"q": "How many nodal cones/planes in $\\theta$ does $Y_{32}$ have?",
-"choices": [
-"0",
-"2",
-"3",
-"1 (the equatorial plane)",
-"4"
-],
-"answer": 3,
-"why": "$\\ell-\\abs m=1$; indeed $P_3^2(\\cos\\theta)\\propto\\sin^2\\theta\\cos\\theta$ vanishes at $\\theta=\\pi/2$. (B) would be $\\ell-\\abs m$ for $m=1$, (C) is $\\ell$.",
-"t": "Reading $Y_{\\ell m}$ phase pictures · Predict the nodal cones",
-"s": "Open the spherical-harmonics app with $\\ell=3$, $m=2$ (complex $Y$, radius $\\abs Y$). The surface colour is\nthe phase of $Y_{\\ell m}$. First predict, then check in the app.",
-"src": "am-ylm-lab#1"
-},
-{
-"id": "L03-012",
+"id": "L03-003",
 "lec": "L03",
 "type": "lab",
 "level": 1,
@@ -3345,121 +1074,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L03-013",
-"lec": "L03",
-"type": "lab",
-"level": 1,
-"q": "What is the parity of the state with $(\\ell,m)=(3,2)$?",
-"choices": [
-"Even",
-"Odd",
-"Depends on $m$",
-"No definite parity",
-"Depends on the radius"
-],
-"answer": 1,
-"why": "$Y_{\\ell m}(-\\hat{\\vb r})=(-1)^\\ell Y_{\\ell m}(\\hat{\\vb r})$, independent of $m$. (A) uses $(-1)^m$.",
-"t": "Reading $Y_{\\ell m}$ phase pictures · Read the parity",
-"s": "Open the spherical-harmonics app with $\\ell=3$, $m=2$ (complex $Y$, radius $\\abs Y$). The surface colour is\nthe phase of $Y_{\\ell m}$. First predict, then check in the app.",
-"src": "am-ylm-lab#3"
-},
-{
-"id": "L03-014",
-"lec": "L03",
-"type": "lab",
-"level": 1,
-"q": "How many angular nodal surfaces (cones and planes together) does any $Y_{\\ell m}$ have?",
-"choices": [
-"$\\ell$",
-"$\\ell-\\abs m$",
-"$\\abs m$",
-"$\\ell+1$",
-"$2\\ell$"
-],
-"answer": 0,
-"why": "Real orbitals have $\\ell-\\abs m$ nodal cones plus $\\abs m$ nodal planes, in total $\\ell$. (C) and (B) count only one kind.",
-"t": "Reading $Y_{\\ell m}$ phase pictures · Total angular nodes",
-"s": "Open the spherical-harmonics app with $\\ell=3$, $m=2$ (complex $Y$, radius $\\abs Y$). The surface colour is\nthe phase of $Y_{\\ell m}$. First predict, then check in the app.",
-"src": "am-ylm-lab#4"
-},
-{
-"id": "L03-015",
-"lec": "L03",
-"type": "calc",
-"level": 2,
-"q": "How do you get the probabilities fastest?",
-"choices": [
-"Normalise $\\Psi$ in 3D, then compute $\\mel{\\Psi}{\\vb L^2}{\\Psi}$ with the differential operator",
-"Expand $\\ee^{-r^2/w^2}$ in spherical harmonics",
-"Use $P=\\abs{\\ev{\\Psi}}^2$",
-"Diagonalise $L_z$ numerically",
-"Write the angular part as $\\sum c_{\\ell m}Y_{\\ell m}$; the radial factor is common, so $P_{\\ell m}=\\abs{c_{\\ell m}}^2/\\sum\\abs{c}^2$"
-],
-"answer": 4,
-"why": "Every term is $r\\times$(angle), so $\\Psi=r\\ee^{-r^2/w^2}\\times f(\\theta,\\varphi)$ and the radial integral cancels in all ratios. (A) works but is slow.",
-"t": "Measuring $\\vb L^2$ and $L_z$ on a mixed-$\\ell$ state · Choose the route",
-"s": "$\\Psi(\\vb r)=N\\,(x+\\ii y+2\\,z+r)\\,\\ee^{-r^2/w^2}$. (Compared with On-site exercise 2, this state mixes\n$\\ell=0$ and $\\ell=1$.) In units of $\\frac{4\\pi}3$ the angular weights are $\\abs{x+\\ii y}^2\\to2$, $\\abs z^2\\to1$, $\\abs r^2\\to3$.",
-"src": "am-measure-mixed#0"
-},
-{
-"id": "L03-016",
-"lec": "L03",
-"type": "calc",
-"level": 2,
-"q": "What is the probability that $\\vb L^2$ gives 0?",
-"choices": [
-"1/9",
-"2/9",
-"1/3",
-"4/9",
-"2/3"
-],
-"answer": 2,
-"why": "The weights are $2$ ($Y_{11}$), $4$ ($Y_{10}$, coefficient 2), $3$ ($Y_{00}$), total 9, so $P(\\ell=0)=3/9=1/3$. (B) is the weight of the $x+\\ii y$ term alone, (E) is $P(\\ell=1)$.",
-"t": "Measuring $\\vb L^2$ and $L_z$ on a mixed-$\\ell$ state · Probability of $\\ell=0$",
-"s": "$\\Psi(\\vb r)=N\\,(x+\\ii y+2\\,z+r)\\,\\ee^{-r^2/w^2}$. (Compared with On-site exercise 2, this state mixes\n$\\ell=0$ and $\\ell=1$.) In units of $\\frac{4\\pi}3$ the angular weights are $\\abs{x+\\ii y}^2\\to2$, $\\abs z^2\\to1$, $\\abs r^2\\to3$.",
-"src": "am-measure-mixed#1"
-},
-{
-"id": "L03-017",
-"lec": "L03",
-"type": "calc",
-"level": 2,
-"q": "What is the probability that $L_z$ gives 0?",
-"choices": [
-"2/9",
-"1/3",
-"4/9",
-"7/9",
-"8/9"
-],
-"answer": 3,
-"why": "Both $Y_{10}$ and $Y_{00}$ have $m=0$, so add their weights $(4+3)/9=7/9$. (B) counts only $\\ell=0$, (C) only $\\ell=1$, $m=0$.",
-"t": "Measuring $\\vb L^2$ and $L_z$ on a mixed-$\\ell$ state · Probability of $L_z=0$",
-"s": "$\\Psi(\\vb r)=N\\,(x+\\ii y+2\\,z+r)\\,\\ee^{-r^2/w^2}$. (Compared with On-site exercise 2, this state mixes\n$\\ell=0$ and $\\ell=1$.) In units of $\\frac{4\\pi}3$ the angular weights are $\\abs{x+\\ii y}^2\\to2$, $\\abs z^2\\to1$, $\\abs r^2\\to3$.",
-"src": "am-measure-mixed#2"
-},
-{
-"id": "L03-018",
-"lec": "L03",
-"type": "calc",
-"level": 2,
-"q": "What is $\\ev{\\vb L^2}$ in units of $\\hbar^2$?",
-"choices": [
-"2/3",
-"1",
-"4/3",
-"5/3",
-"2"
-],
-"answer": 2,
-"why": "$\\ev{\\vb L^2}=2\\hbar^2P(\\ell=1)+0\\cdot P(\\ell=0)=2\\cdot\\frac{6}{9}\\hbar^2=\\frac43\\hbar^2$. (E) assumes pure $\\ell=1$.",
-"t": "Measuring $\\vb L^2$ and $L_z$ on a mixed-$\\ell$ state · Expectation value of $\\vb L^2$",
-"s": "$\\Psi(\\vb r)=N\\,(x+\\ii y+2\\,z+r)\\,\\ee^{-r^2/w^2}$. (Compared with On-site exercise 2, this state mixes\n$\\ell=0$ and $\\ell=1$.) In units of $\\frac{4\\pi}3$ the angular weights are $\\abs{x+\\ii y}^2\\to2$, $\\abs z^2\\to1$, $\\abs r^2\\to3$.",
-"src": "am-measure-mixed#3"
-},
-{
-"id": "L03-019",
+"id": "L03-004",
 "lec": "L03",
 "type": "calc",
 "level": 2,
@@ -3478,83 +1093,7 @@ window.QUESTIONS = [
 "src": "am-measure-mixed#4"
 },
 {
-"id": "L03-020",
-"lec": "L03",
-"type": "calc",
-"level": 2,
-"q": "Right after that, $\\vb L^2$ is measured. What is the probability of $2\\hbar^2$?",
-"choices": [
-"1/3",
-"1/2",
-"4/9",
-"4/7",
-"3/7"
-],
-"answer": 3,
-"why": "The new state has weights $4$ ($Y_{10}$) and $3$ ($Y_{00}$), so $P(\\ell=1)=4/7$. (C) uses the old normalisation 9, (E) is $P(\\ell=0)$.",
-"t": "Measuring $\\vb L^2$ and $L_z$ on a mixed-$\\ell$ state · Probability of $\\ell=1$ afterwards",
-"s": "$\\Psi(\\vb r)=N\\,(x+\\ii y+2\\,z+r)\\,\\ee^{-r^2/w^2}$. (Compared with On-site exercise 2, this state mixes\n$\\ell=0$ and $\\ell=1$.) In units of $\\frac{4\\pi}3$ the angular weights are $\\abs{x+\\ii y}^2\\to2$, $\\abs z^2\\to1$, $\\abs r^2\\to3$.",
-"src": "am-measure-mixed#5"
-},
-{
-"id": "L03-021",
-"lec": "L03",
-"type": "debug",
-"level": 2,
-"q": "Which line of the student's calculation is wrong?",
-"choices": [
-"Line (1)",
-"Line (2)",
-"Line (3)",
-"Line (4)",
-"Line (5)"
-],
-"answer": 2,
-"why": "Lowering needs $m(m-1)=0$, not $m(m+1)=2$: $L_-\\ket{2,1}=\\hbar\\sqrt6\\,\\ket{2,0}$. The value $2\\hbar$ is the **raising** coefficient (line 2), and line (4) inherits the error from line (3); lines (1), (2), (5) are correct.",
-"t": "Debug a matrix element of $L_x$ · Find the wrong line",
-"s": "A student computes $\\mel{2,0}{L_x}{2,1}$ for orbital angular momentum $\\ell=2$ in five lines:\n(1) $L_x=\\frac12(L_++L_-)$, so only $L_-$ connects $\\ket{2,1}$ to $\\ket{2,0}$.\n(2) $L_+\\ket{2,1}=\\hbar\\sqrt{6-1\\cdot2}\\,\\ket{2,2}=2\\hbar\\ket{2,2}$.\n(3) $L_-\\ket{2,1}=\\hbar\\sqrt{6-1\\cdot2}\\,\\ket{2,0}=2\\hbar\\ket{2,0}$.\n(4) $\\mel{2,0}{L_x}{2,1}=\\frac12\\times2\\hbar=\\hbar$.\n(5) $\\mel{2,2}{L_x}{2,1}=\\frac12\\times2\\hbar=\\hbar$.",
-"src": "am-spot-ladder#0"
-},
-{
-"id": "L03-022",
-"lec": "L03",
-"type": "debug",
-"level": 2,
-"q": "What is $\\mel{2,0}{L_x}{2,1}$?",
-"choices": [
-"$\\hbar/2$",
-"$\\hbar$",
-"$\\sqrt3\\,\\hbar$",
-"$\\dfrac{\\sqrt6}{2}\\hbar$",
-"$\\sqrt6\\,\\hbar$"
-],
-"answer": 3,
-"why": "$\\frac12\\sqrt6\\,\\hbar\\approx1.22\\hbar$. (B) is the student's value, (E) forgets the $\\frac12$ in $L_x$.",
-"t": "Debug a matrix element of $L_x$ · Correct matrix element",
-"s": "A student computes $\\mel{2,0}{L_x}{2,1}$ for orbital angular momentum $\\ell=2$ in five lines:\n(1) $L_x=\\frac12(L_++L_-)$, so only $L_-$ connects $\\ket{2,1}$ to $\\ket{2,0}$.\n(2) $L_+\\ket{2,1}=\\hbar\\sqrt{6-1\\cdot2}\\,\\ket{2,2}=2\\hbar\\ket{2,2}$.\n(3) $L_-\\ket{2,1}=\\hbar\\sqrt{6-1\\cdot2}\\,\\ket{2,0}=2\\hbar\\ket{2,0}$.\n(4) $\\mel{2,0}{L_x}{2,1}=\\frac12\\times2\\hbar=\\hbar$.\n(5) $\\mel{2,2}{L_x}{2,1}=\\frac12\\times2\\hbar=\\hbar$.",
-"src": "am-spot-ladder#1"
-},
-{
-"id": "L03-023",
-"lec": "L03",
-"type": "debug",
-"level": 2,
-"q": "$\\ev{L_x^2}=\\sum_{m'}\\abs{\\mel{2,m'}{L_x}{2,1}}^2$ in $\\ket{2,1}$ equals what, in units of $\\hbar^2$?",
-"choices": [
-"1",
-"3/2",
-"2",
-"5/2",
-"3"
-],
-"answer": 3,
-"why": "$\\abs{\\sqrt6/2}^2+\\abs{2/2}^2=\\frac32+1=\\frac52$, equal to $\\frac12[\\ell(\\ell+1)-m^2]=\\frac12(6-1)$ — the sum rule catches a wrong coefficient immediately (the student's value would give $2$, option C).",
-"t": "Debug a matrix element of $L_x$ · Sum-rule check",
-"s": "A student computes $\\mel{2,0}{L_x}{2,1}$ for orbital angular momentum $\\ell=2$ in five lines:\n(1) $L_x=\\frac12(L_++L_-)$, so only $L_-$ connects $\\ket{2,1}$ to $\\ket{2,0}$.\n(2) $L_+\\ket{2,1}=\\hbar\\sqrt{6-1\\cdot2}\\,\\ket{2,2}=2\\hbar\\ket{2,2}$.\n(3) $L_-\\ket{2,1}=\\hbar\\sqrt{6-1\\cdot2}\\,\\ket{2,0}=2\\hbar\\ket{2,0}$.\n(4) $\\mel{2,0}{L_x}{2,1}=\\frac12\\times2\\hbar=\\hbar$.\n(5) $\\mel{2,2}{L_x}{2,1}=\\frac12\\times2\\hbar=\\hbar$.",
-"src": "am-spot-ladder#2"
-},
-{
-"id": "L03-024",
+"id": "L03-005",
 "lec": "L03",
 "type": "concept",
 "level": 2,
@@ -3573,45 +1112,7 @@ window.QUESTIONS = [
 "src": "am-vector-model#0"
 },
 {
-"id": "L03-025",
-"lec": "L03",
-"type": "concept",
-"level": 2,
-"q": "What is $\\Delta L_x$ in $\\ket{2,2}$ (note $\\ev{L_x}=0$)?",
-"choices": [
-"$\\hbar$",
-"$\\hbar/\\sqrt2$",
-"$\\hbar/2$",
-"$\\sqrt2\\,\\hbar$",
-"$2\\hbar$"
-],
-"answer": 0,
-"why": "$\\ev{L_x^2}=\\frac{\\hbar^2}2(\\ell^2+\\ell-\\ell^2)=\\frac{\\hbar^2\\ell}2=\\hbar^2$ for $\\ell=2$, so $\\Delta L_x=\\hbar$. (E) would be $\\Delta L_z$ if it were not sharp.",
-"t": "How sharp can $\\vb L$ be? Uncertainty and the vector model · $\\Delta L_x$ in the stretched state",
-"s": "State $\\ket{\\ell,m}$ with $\\ell=2$. Use $L_x=\\frac12(L_++L_-)$ and $\\vb L^2=L_x^2+L_y^2+L_z^2$.",
-"src": "am-vector-model#1"
-},
-{
-"id": "L03-026",
-"lec": "L03",
-"type": "concept",
-"level": 2,
-"q": "What is the vector-model angle between $\\vb L$ and the $z$ axis for $m=\\ell=2$?",
-"choices": [
-"0°",
-"15°",
-"35°",
-"55°",
-"90°"
-],
-"answer": 2,
-"why": "$\\cos\\vartheta=m/\\sqrt{\\ell(\\ell+1)}=2/\\sqrt6=0.82$, so $\\vartheta\\approx35°$. The vector can never point exactly along $z$ (A), since $\\abs{\\vb L}=\\sqrt6\\hbar>2\\hbar$.",
-"t": "How sharp can $\\vb L$ be? Uncertainty and the vector model · Smallest angle to $z$",
-"s": "State $\\ket{\\ell,m}$ with $\\ell=2$. Use $L_x=\\frac12(L_++L_-)$ and $\\vb L^2=L_x^2+L_y^2+L_z^2$.",
-"src": "am-vector-model#2"
-},
-{
-"id": "L03-027",
+"id": "L03-006",
 "lec": "L03",
 "type": "concept",
 "level": 2,
@@ -3630,26 +1131,7 @@ window.QUESTIONS = [
 "src": "am-vector-model#3"
 },
 {
-"id": "L03-028",
-"lec": "L03",
-"type": "calc",
-"level": 2,
-"q": "What is the fastest way to get the $L_x$ probabilities?",
-"choices": [
-"Diagonalise the $3\\times3$ matrix of $L_x$ in the $\\ket{1,m}$ basis",
-"Use $P=\\abs{\\ev{L_x}}^2/\\hbar^2$",
-"Compute $\\ev{L_x}$ only",
-"Write $x+\\ii y$ in terms of the $L_x$ eigenfunctions $x$, $y+\\ii z$, $y-\\ii z$",
-"Apply $L_x$ repeatedly until the state repeats"
-],
-"answer": 3,
-"why": "Both (A) and (D) work, but the Cartesian route needs no matrix algebra. The cyclic relabelling $x\\to y\\to z\\to x$ maps $L_z\\to L_x$. (B) is not a valid formula, (C) gives a mean, not probabilities.",
-"t": "Measuring $L_x$ on $\\ket{1,1}$ with Cartesian functions · Choose the route",
-"s": "A particle is in $\\ket{\\ell=1,m=1}$, angular part $\\propto-(x+\\ii y)/r$. We measure $L_x$, then $L_z$.\nHint: for $\\ell=1$, $z/r$ has $L_z=0$; by relabelling the axes, $x/r$ has $L_x=0$ and $(y\\pm\\ii z)/r$ have\n$L_x=\\pm\\hbar$.",
-"src": "am-measure-lx#0"
-},
-{
-"id": "L03-029",
+"id": "L03-007",
 "lec": "L03",
 "type": "calc",
 "level": 2,
@@ -3668,178 +1150,7 @@ window.QUESTIONS = [
 "src": "am-measure-lx#1"
 },
 {
-"id": "L03-030",
-"lec": "L03",
-"type": "calc",
-"level": 2,
-"q": "What is the probability that $L_x$ gives $+\\hbar$?",
-"choices": [
-"1/2",
-"1/3",
-"1/4",
-"1/8",
-"1"
-],
-"answer": 2,
-"why": "Same weights, $\\frac14$ for each of $L_x=\\pm\\hbar$. Matrix check: the $L_x=+\\hbar$ eigenvector is $(\\frac12,\\frac1{\\sqrt2},\\frac12)$, overlap $\\frac12$, squared $\\frac14$.",
-"t": "Measuring $L_x$ on $\\ket{1,1}$ with Cartesian functions · Probability of $L_x=+\\hbar$",
-"s": "A particle is in $\\ket{\\ell=1,m=1}$, angular part $\\propto-(x+\\ii y)/r$. We measure $L_x$, then $L_z$.\nHint: for $\\ell=1$, $z/r$ has $L_z=0$; by relabelling the axes, $x/r$ has $L_x=0$ and $(y\\pm\\ii z)/r$ have\n$L_x=\\pm\\hbar$.",
-"src": "am-measure-lx#2"
-},
-{
-"id": "L03-031",
-"lec": "L03",
-"type": "calc",
-"level": 2,
-"q": "The result is $L_x=0$. Right afterwards the angular wavefunction is proportional to …",
-"choices": [
-"$(x+\\ii y)/r$",
-"$y/r$",
-"$z/r$",
-"$x/r$",
-"$(y+\\ii z)/r$"
-],
-"answer": 3,
-"why": "The eigenvalue $0$ of $L_x$ is non-degenerate within $\\ell=1$, so the projection is onto $x/r$ alone. (E) is the $L_x=+\\hbar$ eigenfunction.",
-"t": "Measuring $L_x$ on $\\ket{1,1}$ with Cartesian functions · State after the measurement",
-"s": "A particle is in $\\ket{\\ell=1,m=1}$, angular part $\\propto-(x+\\ii y)/r$. We measure $L_x$, then $L_z$.\nHint: for $\\ell=1$, $z/r$ has $L_z=0$; by relabelling the axes, $x/r$ has $L_x=0$ and $(y\\pm\\ii z)/r$ have\n$L_x=\\pm\\hbar$.",
-"src": "am-measure-lx#3"
-},
-{
-"id": "L03-032",
-"lec": "L03",
-"type": "calc",
-"level": 2,
-"q": "Now $L_z$ is measured on $x/r$. What is the probability of $+\\hbar$?",
-"choices": [
-"0",
-"1/4",
-"1/3",
-"1/2",
-"1"
-],
-"answer": 3,
-"why": "$x/r=\\sqrt{\\frac{2\\pi}3}(Y_{1,-1}-Y_{11})$ — equal weights. The first measurement erased the certainty $L_z=+\\hbar$ (E).",
-"t": "Measuring $L_x$ on $\\ket{1,1}$ with Cartesian functions · $L_z$ afterwards",
-"s": "A particle is in $\\ket{\\ell=1,m=1}$, angular part $\\propto-(x+\\ii y)/r$. We measure $L_x$, then $L_z$.\nHint: for $\\ell=1$, $z/r$ has $L_z=0$; by relabelling the axes, $x/r$ has $L_x=0$ and $(y\\pm\\ii z)/r$ have\n$L_x=\\pm\\hbar$.",
-"src": "am-measure-lx#4"
-},
-{
-"id": "L03-033",
-"lec": "L03",
-"type": "exam",
-"level": 3,
-"q": "Which rewriting gets you to $Y_{\\ell m}$ fastest?",
-"choices": [
-"Integrate $\\psi$ against all $Y_{\\ell m}$ up to $\\ell=4$ numerically",
-"Note $\\psi$ is even, so it is pure $\\ell=2$",
-"Apply $L_z$ to $\\psi$ and read off the eigenvalue",
-"Expand in $Y_{1m}$, since $\\psi$ is quadratic",
-"$xy=\\frac{r^2}{4\\ii}\\sin^2\\theta\\,(\\ee^{2\\ii\\varphi}-\\ee^{-2\\ii\\varphi})$ and $\\cos^2\\theta=\\frac13+\\frac23\\cdot\\frac{3\\cos^2\\theta-1}2$"
-],
-"answer": 4,
-"why": "Even parity only says $\\ell$ is even ($0$ **or** $2$); $z^2$ contains an $\\ell=0$ part. Splitting $\\cos^2\\theta$ into \"average + $P_2$\" is the key step. (B) misses the $\\ell=0$ part; (D) is wrong since $\\psi$ is even.",
-"t": "A rigid rotor prepared in a Cartesian state · Plan the decomposition",
-"s": "A linear molecule is a rigid rotor, $H=\\vb L^2/2I$. Its orientation wavefunction is\n$\\psi(\\theta,\\varphi)=N\\,(xy+z^2)/r^2$, with $(x,y,z)/r$ the unit vector along the molecular axis.\nUseful: $Y_{2,\\pm2}=\\sqrt{\\frac{15}{32\\pi}}\\sin^2\\theta\\,\\ee^{\\pm2\\ii\\varphi}$,\n$Y_{20}=\\sqrt{\\frac5{16\\pi}}(3\\cos^2\\theta-1)$, $Y_{00}=1/\\sqrt{4\\pi}$. In units of $\\pi/45$ the weights of\n$Y_{2,2},Y_{2,-2},Y_{00},Y_{20}$ in $\\psi$ are $6,6,20,16$ (total 48).",
-"src": "am-exam-rotor#0"
-},
-{
-"id": "L03-034",
-"lec": "L03",
-"type": "exam",
-"level": 3,
-"q": "What is the probability that $\\vb L^2$ gives 0 (energy 0)?",
-"choices": [
-"1/8",
-"1/3",
-"5/12",
-"1/2",
-"7/12"
-],
-"answer": 2,
-"why": "Using the weights $6+6+20+16=48$: $P(\\ell=0)=20/48=5/12$. (E) is $P(\\ell=2)$, (A) and (D) are guesses without the weights, (B) ignores the $Y_{2,\\pm2}$ part.",
-"t": "A rigid rotor prepared in a Cartesian state · Probability of $\\ell=0$",
-"s": "A linear molecule is a rigid rotor, $H=\\vb L^2/2I$. Its orientation wavefunction is\n$\\psi(\\theta,\\varphi)=N\\,(xy+z^2)/r^2$, with $(x,y,z)/r$ the unit vector along the molecular axis.\nUseful: $Y_{2,\\pm2}=\\sqrt{\\frac{15}{32\\pi}}\\sin^2\\theta\\,\\ee^{\\pm2\\ii\\varphi}$,\n$Y_{20}=\\sqrt{\\frac5{16\\pi}}(3\\cos^2\\theta-1)$, $Y_{00}=1/\\sqrt{4\\pi}$. In units of $\\pi/45$ the weights of\n$Y_{2,2},Y_{2,-2},Y_{00},Y_{20}$ in $\\psi$ are $6,6,20,16$ (total 48).",
-"src": "am-exam-rotor#1"
-},
-{
-"id": "L03-035",
-"lec": "L03",
-"type": "exam",
-"level": 3,
-"q": "What is the probability that $L_z$ gives $+2\\hbar$?",
-"choices": [
-"1/12",
-"1/8",
-"1/4",
-"3/4",
-"1/2"
-],
-"answer": 1,
-"why": "$6/48=1/8$; likewise for $-2\\hbar$, hence $P(L_z=0)=3/4$ (D) and $\\ev{L_z}=0$.",
-"t": "A rigid rotor prepared in a Cartesian state · Probability of $L_z=+2\\hbar$",
-"s": "A linear molecule is a rigid rotor, $H=\\vb L^2/2I$. Its orientation wavefunction is\n$\\psi(\\theta,\\varphi)=N\\,(xy+z^2)/r^2$, with $(x,y,z)/r$ the unit vector along the molecular axis.\nUseful: $Y_{2,\\pm2}=\\sqrt{\\frac{15}{32\\pi}}\\sin^2\\theta\\,\\ee^{\\pm2\\ii\\varphi}$,\n$Y_{20}=\\sqrt{\\frac5{16\\pi}}(3\\cos^2\\theta-1)$, $Y_{00}=1/\\sqrt{4\\pi}$. In units of $\\pi/45$ the weights of\n$Y_{2,2},Y_{2,-2},Y_{00},Y_{20}$ in $\\psi$ are $6,6,20,16$ (total 48).",
-"src": "am-exam-rotor#2"
-},
-{
-"id": "L03-036",
-"lec": "L03",
-"type": "exam",
-"level": 3,
-"q": "What is $\\ev{H}$ in units of $\\hbar^2/2I$?",
-"choices": [
-"6",
-"7/2",
-"3",
-"7/12",
-"5/2"
-],
-"answer": 1,
-"why": "$\\ell=2$ has $\\vb L^2=6\\hbar^2$ with probability $7/12$, so $\\ev H=6\\cdot\\frac7{12}=\\frac72$ in units of $\\hbar^2/2I$. (A) assumes pure $\\ell=2$, (D) forgets the energy factor 6.",
-"t": "A rigid rotor prepared in a Cartesian state · Expectation value of $H$",
-"s": "A linear molecule is a rigid rotor, $H=\\vb L^2/2I$. Its orientation wavefunction is\n$\\psi(\\theta,\\varphi)=N\\,(xy+z^2)/r^2$, with $(x,y,z)/r$ the unit vector along the molecular axis.\nUseful: $Y_{2,\\pm2}=\\sqrt{\\frac{15}{32\\pi}}\\sin^2\\theta\\,\\ee^{\\pm2\\ii\\varphi}$,\n$Y_{20}=\\sqrt{\\frac5{16\\pi}}(3\\cos^2\\theta-1)$, $Y_{00}=1/\\sqrt{4\\pi}$. In units of $\\pi/45$ the weights of\n$Y_{2,2},Y_{2,-2},Y_{00},Y_{20}$ in $\\psi$ are $6,6,20,16$ (total 48).",
-"src": "am-exam-rotor#3"
-},
-{
-"id": "L03-037",
-"lec": "L03",
-"type": "exam",
-"level": 3,
-"q": "$L_z$ is measured and gives 0. The state right after is proportional to …",
-"choices": [
-"$Y_{20}$",
-"$Y_{00}$",
-"$xy/r^2$",
-"$\\cos^2\\theta$",
-"$\\sin^2\\theta\\,\\ee^{2\\ii\\varphi}$"
-],
-"answer": 3,
-"why": "Project onto the $m=0$ subspace: remove the $Y_{2,\\pm2}$ part, i.e. the $xy$ term, and keep $z^2/r^2=\\cos^2\\theta$ — still a superposition of $\\ell=0$ and $\\ell=2$. (A) and (B) keep only one $\\ell$ component.",
-"t": "A rigid rotor prepared in a Cartesian state · State after measuring $L_z=0$",
-"s": "A linear molecule is a rigid rotor, $H=\\vb L^2/2I$. Its orientation wavefunction is\n$\\psi(\\theta,\\varphi)=N\\,(xy+z^2)/r^2$, with $(x,y,z)/r$ the unit vector along the molecular axis.\nUseful: $Y_{2,\\pm2}=\\sqrt{\\frac{15}{32\\pi}}\\sin^2\\theta\\,\\ee^{\\pm2\\ii\\varphi}$,\n$Y_{20}=\\sqrt{\\frac5{16\\pi}}(3\\cos^2\\theta-1)$, $Y_{00}=1/\\sqrt{4\\pi}$. In units of $\\pi/45$ the weights of\n$Y_{2,2},Y_{2,-2},Y_{00},Y_{20}$ in $\\psi$ are $6,6,20,16$ (total 48).",
-"src": "am-exam-rotor#4"
-},
-{
-"id": "L03-038",
-"lec": "L03",
-"type": "exam",
-"level": 3,
-"q": "Immediately afterwards $\\vb L^2$ is measured. What is the probability of $6\\hbar^2$?",
-"choices": [
-"1/3",
-"4/9",
-"7/12",
-"5/9",
-"16/48"
-],
-"answer": 1,
-"why": "Weights $20:16$ for $Y_{00}:Y_{20}$, so $16/36=4/9$. (C) is the probability before the $L_z$ measurement.",
-"t": "A rigid rotor prepared in a Cartesian state · Probability of $\\ell=2$ afterwards",
-"s": "A linear molecule is a rigid rotor, $H=\\vb L^2/2I$. Its orientation wavefunction is\n$\\psi(\\theta,\\varphi)=N\\,(xy+z^2)/r^2$, with $(x,y,z)/r$ the unit vector along the molecular axis.\nUseful: $Y_{2,\\pm2}=\\sqrt{\\frac{15}{32\\pi}}\\sin^2\\theta\\,\\ee^{\\pm2\\ii\\varphi}$,\n$Y_{20}=\\sqrt{\\frac5{16\\pi}}(3\\cos^2\\theta-1)$, $Y_{00}=1/\\sqrt{4\\pi}$. In units of $\\pi/45$ the weights of\n$Y_{2,2},Y_{2,-2},Y_{00},Y_{20}$ in $\\psi$ are $6,6,20,16$ (total 48).",
-"src": "am-exam-rotor#5"
-},
-{
-"id": "L03-039",
+"id": "L03-008",
 "lec": "L03",
 "type": "exam",
 "level": 3,
@@ -3858,7 +1169,7 @@ window.QUESTIONS = [
 "src": "am-exam-rotor#6"
 },
 {
-"id": "L03-040",
+"id": "L03-009",
 "lec": "L03",
 "type": "quiz",
 "level": 1,
@@ -3884,59 +1195,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L03-041",
-"lec": "L03",
-"type": "quiz",
-"level": 1,
-"q": "How often is the colour wheel traversed once around $z$ for $Y_{3,-3}$, and in which sense relative to $Y_{3,3}$?",
-"choices": [
-"Three times, in the opposite sense",
-"Three times, in the same sense",
-"Once, in the opposite sense",
-"Six times, in the same sense",
-"Not at all, it is real"
-],
-"answer": 0,
-"why": "$Y_{\\ell m}\\propto\\ee^{\\ii m\\varphi}$: $|m|=3$ windings; the sign of $m$ is the sense of rotation. $|Y_{3,\\pm3}|^2$ are identical, so only the colours distinguish them.",
-"t": "Quiz 1 · Q5 — $Y_{\\ell m}$ picture (iv) · Windings of $Y_{3,-3}$",
-"s": "The figure shows $Y_{\\ell m}(\\theta,\\varphi)$ with $\\ell\\le2$ as surfaces: distance from the origin $=\\abs{Y_{\\ell m}}$, colour $=$ complex phase.",
-"src": "qz1-q5-ylm-torus#1",
-"fig": [
-{
-"f": "quiz_ylm_four.webp",
-"w": 752,
-"h": 684
-}
-]
-},
-{
-"id": "L03-042",
-"lec": "L03",
-"type": "quiz",
-"level": 1,
-"q": "How many nodal cones (excluding the $z$ axis and the planes through it) does $Y_{3,1}$ have in $\\theta$?",
-"choices": [
-"$0$",
-"$1$",
-"$3$",
-"$\\ell-|m|=2$",
-"$4$"
-],
-"answer": 3,
-"why": "The $\\theta$-dependence $P_\\ell^m(\\cos\\theta)$ has $\\ell-|m|$ zeros in $0<\\theta<\\pi$. $\\ell=3$ is the total number of angular nodal surfaces, but $|m|=1$ of them is the $\\varphi$ dependence (nodal planes of the real part), not a cone.",
-"t": "Quiz 1 · Q5 — $Y_{\\ell m}$ picture (iv) · Nodal cones",
-"s": "The figure shows $Y_{\\ell m}(\\theta,\\varphi)$ with $\\ell\\le2$ as surfaces: distance from the origin $=\\abs{Y_{\\ell m}}$, colour $=$ complex phase.",
-"src": "qz1-q5-ylm-torus#2",
-"fig": [
-{
-"f": "quiz_ylm_four.webp",
-"w": 752,
-"h": 684
-}
-]
-},
-{
-"id": "L03-043",
+"id": "L03-010",
 "lec": "L03",
 "type": "quiz",
 "level": 1,
@@ -3962,7 +1221,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L03-044",
+"id": "L03-011",
 "lec": "L03",
 "type": "quiz",
 "level": 1,
@@ -3988,85 +1247,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L03-045",
-"lec": "L03",
-"type": "quiz",
-"level": 1,
-"q": "How many nodal surfaces does $Y_{3,0}$ have?",
-"choices": [
-"None",
-"Three (two cones and the $xy$ plane)",
-"Two",
-"One",
-"Four"
-],
-"answer": 1,
-"why": "For $m=0$ all $\\ell$ angular nodes are cones in $\\theta$: the zeros of $P_3(\\cos\\theta)=\\frac12(5\\cos^3\\theta-3\\cos\\theta)$ are $\\cos\\theta=0,\\pm\\sqrt{3/5}$. In general: $\\ell$ nodal surfaces in total.",
-"t": "Quiz 1 · Q6 — $Y_{\\ell m}$ picture (i) · Nodes of $Y_{3,0}$",
-"s": "The figure shows $Y_{\\ell m}(\\theta,\\varphi)$ with $\\ell\\le2$ as surfaces: distance from the origin $=\\abs{Y_{\\ell m}}$, colour $=$ complex phase.",
-"src": "qz1-q6-ylm-two-lobes-ring#1",
-"fig": [
-{
-"f": "quiz_ylm_four.webp",
-"w": 752,
-"h": 684
-}
-]
-},
-{
-"id": "L03-046",
-"lec": "L03",
-"type": "quiz",
-"level": 1,
-"q": "Which $Y_{\\ell m}$ show only two colours (real up to a global phase) in a phase picture?",
-"choices": [
-"All states with $|m|=\\ell$",
-"All states with even $\\ell$",
-"Only $\\ell=0$",
-"All states with $m=0$",
-"All states with $m>0$"
-],
-"answer": 3,
-"why": "The phase is $\\ee^{\\ii m\\varphi}$: for $m=0$ it is constant and $Y_{\\ell0}\\propto P_\\ell(\\cos\\theta)$ is real, taking only signs $\\pm$. States with $|m|=\\ell$ are the fully wound doughnuts.",
-"t": "Quiz 1 · Q6 — $Y_{\\ell m}$ picture (i) · Only two colours",
-"s": "The figure shows $Y_{\\ell m}(\\theta,\\varphi)$ with $\\ell\\le2$ as surfaces: distance from the origin $=\\abs{Y_{\\ell m}}$, colour $=$ complex phase.",
-"src": "qz1-q6-ylm-two-lobes-ring#2",
-"fig": [
-{
-"f": "quiz_ylm_four.webp",
-"w": 752,
-"h": 684
-}
-]
-},
-{
-"id": "L03-047",
-"lec": "L03",
-"type": "quiz",
-"level": 1,
-"q": "What is the parity of the state in picture i?",
-"choices": [
-"Odd, $(-1)^{\\ell+1}$",
-"Even, $Y(\\pi-\\theta,\\varphi+\\pi)=+Y$",
-"Parity is undefined for $m=0$",
-"Odd, because the ring has the opposite colour",
-"Even only on the $z$ axis"
-],
-"answer": 1,
-"why": "Inversion $\\vb r\\to-\\vb r$ gives $Y_{\\ell m}\\to(-1)^\\ell Y_{\\ell m}$: $\\ell=2$ is even, so the top and bottom lobes have the same sign. An odd state ($\\ell=1$) has lobes of opposite colour.",
-"t": "Quiz 1 · Q6 — $Y_{\\ell m}$ picture (i) · Parity of the picture",
-"s": "The figure shows $Y_{\\ell m}(\\theta,\\varphi)$ with $\\ell\\le2$ as surfaces: distance from the origin $=\\abs{Y_{\\ell m}}$, colour $=$ complex phase.",
-"src": "qz1-q6-ylm-two-lobes-ring#3",
-"fig": [
-{
-"f": "quiz_ylm_four.webp",
-"w": 752,
-"h": 684
-}
-]
-},
-{
-"id": "L03-048",
+"id": "L03-012",
 "lec": "L03",
 "type": "quiz",
 "level": 1,
@@ -4092,85 +1273,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L03-049",
-"lec": "L03",
-"type": "quiz",
-"level": 1,
-"q": "What is $Y_{00}$ if $\\int|Y|^2\\dd\\Omega=1$?",
-"choices": [
-"$1/4\\pi$",
-"$1/\\sqrt{4\\pi}$",
-"$1/\\sqrt{2\\pi}$",
-"$1$",
-"$\\sqrt{4\\pi}$"
-],
-"answer": 1,
-"why": "$\\int\\dd\\Omega=4\\pi$ so $|Y_{00}|^2\\cdot4\\pi=1$, i.e. $|Y_{00}|=1/\\sqrt{4\\pi}$ (not $1/4\\pi$, which would be $|Y|^2$).",
-"t": "Quiz 1 · Q6′ — $Y_{\\ell m}$ picture (ii) · Normalisation",
-"s": "The figure shows $Y_{\\ell m}(\\theta,\\varphi)$ with $\\ell\\le2$ as surfaces: distance from the origin $=\\abs{Y_{\\ell m}}$, colour $=$ complex phase.",
-"src": "qz1-q6b-ylm-sphere#1",
-"fig": [
-{
-"f": "quiz_ylm_four.webp",
-"w": 752,
-"h": 684
-}
-]
-},
-{
-"id": "L03-050",
-"lec": "L03",
-"type": "quiz",
-"level": 1,
-"q": "What is $\\ev{L_x^2+L_y^2}$ in the state of this picture?",
-"choices": [
-"$\\hbar^2/2$",
-"$\\hbar^2$",
-"$2\\hbar^2$",
-"$\\hbar^2/4\\pi$",
-"$0$"
-],
-"answer": 4,
-"why": "$L_x^2+L_y^2=L^2-L_z^2=\\hbar^2[\\ell(\\ell+1)-m^2]=0$ for $\\ell=m=0$: no angular momentum at all.",
-"t": "Quiz 1 · Q6′ — $Y_{\\ell m}$ picture (ii) · Angular momentum",
-"s": "The figure shows $Y_{\\ell m}(\\theta,\\varphi)$ with $\\ell\\le2$ as surfaces: distance from the origin $=\\abs{Y_{\\ell m}}$, colour $=$ complex phase.",
-"src": "qz1-q6b-ylm-sphere#2",
-"fig": [
-{
-"f": "quiz_ylm_four.webp",
-"w": 752,
-"h": 684
-}
-]
-},
-{
-"id": "L03-051",
-"lec": "L03",
-"type": "quiz",
-"level": 1,
-"q": "Which hydrogen eigenstates are spherically symmetric?",
-"choices": [
-"Only the $1s$ state",
-"All states with $m=0$",
-"All states with $\\ell$ even",
-"All states with $n=\\ell+1$",
-"All $\\ell=0$ states, for every $n$"
-],
-"answer": 4,
-"why": "The angular part is $Y_{00}$ for every $ns$ state, only the radial part ($n-1$ nodes) changes. $m=0$ alone gives the $\\varphi$-independent but not $\\theta$-independent lobes.",
-"t": "Quiz 1 · Q6′ — $Y_{\\ell m}$ picture (ii) · Spherical hydrogen states",
-"s": "The figure shows $Y_{\\ell m}(\\theta,\\varphi)$ with $\\ell\\le2$ as surfaces: distance from the origin $=\\abs{Y_{\\ell m}}$, colour $=$ complex phase.",
-"src": "qz1-q6b-ylm-sphere#3",
-"fig": [
-{
-"f": "quiz_ylm_four.webp",
-"w": 752,
-"h": 684
-}
-]
-},
-{
-"id": "L03-052",
+"id": "L03-013",
 "lec": "L03",
 "type": "quiz",
 "level": 1,
@@ -4196,33 +1299,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L03-053",
-"lec": "L03",
-"type": "quiz",
-"level": 1,
-"q": "What are the eigenvalues of $L_z$ and $L^2$ for this state?",
-"choices": [
-"$L_z=0$ and $L^2=0$",
-"$L_z=\\hbar$ and $L^2=2\\hbar^2$",
-"$L_z=0$ and $L^2=2\\hbar^2$",
-"$L_z=0$ and $L^2=\\hbar^2$",
-"$L_z=\\hbar$ and $L^2=\\hbar^2$"
-],
-"answer": 2,
-"why": "$\\ell=1$: $L^2=\\ell(\\ell+1)\\hbar^2=2\\hbar^2$ (not $\\hbar^2$); $m=0$: $L_z=0$. Zero $L_z$ does not mean zero angular momentum.",
-"t": "Quiz 1 · Q6″ — $Y_{\\ell m}$ picture (iii) · $L_z$ and $L^2$",
-"s": "The figure shows $Y_{\\ell m}(\\theta,\\varphi)$ with $\\ell\\le2$ as surfaces: distance from the origin $=\\abs{Y_{\\ell m}}$, colour $=$ complex phase.",
-"src": "qz1-q6c-ylm-two-lobes#1",
-"fig": [
-{
-"f": "quiz_ylm_four.webp",
-"w": 752,
-"h": 684
-}
-]
-},
-{
-"id": "L03-054",
+"id": "L03-014",
 "lec": "L03",
 "type": "quiz",
 "level": 1,
@@ -4248,7 +1325,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L03-055",
+"id": "L03-015",
 "lec": "L03",
 "type": "quiz",
 "level": 1,
@@ -4274,7 +1351,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L03-056",
+"id": "L03-016",
 "lec": "L03",
 "type": "quiz",
 "level": 1,
@@ -4293,64 +1370,7 @@ window.QUESTIONS = [
 "src": "qz1-q13-ladder-lpm#0"
 },
 {
-"id": "L03-057",
-"lec": "L03",
-"type": "quiz",
-"level": 1,
-"q": "What is $L_+\\ket{\\ell,\\ell}$?",
-"choices": [
-"$\\hbar\\sqrt{2\\ell}\\,\\ket{\\ell,\\ell+1}$",
-"$\\hbar\\sqrt{\\ell(\\ell+1)}\\,\\ket{\\ell,\\ell}$",
-"$0$",
-"$\\hbar\\,\\ket{\\ell+1,\\ell}$",
-"A state with $m=\\ell+1$, which is allowed"
-],
-"answer": 2,
-"why": "The coefficient is $\\sqrt{\\ell(\\ell+1)-\\ell(\\ell+1)}=0$: $|m|\\le\\ell$ stops the ladder. $\\ket{\\ell,\\ell+1}$ does not exist.",
-"t": "Quiz 1 · Q13 — ladder operators $L_\\pm$ · Top of the ladder",
-"s": "Eigenstates $\\ket{\\ell,m}$ of $L^2$ and $L_z$; $L_\\pm=L_x\\pm\\ii L_y$.",
-"src": "qz1-q13-ladder-lpm#1"
-},
-{
-"id": "L03-058",
-"lec": "L03",
-"type": "quiz",
-"level": 1,
-"q": "What is $L_-\\ket{1,0}$?",
-"choices": [
-"$\\hbar\\,\\ket{1,-1}$",
-"$\\hbar\\sqrt2\\,\\ket{0,0}$",
-"$2\\hbar\\,\\ket{1,-1}$",
-"$\\hbar\\sqrt2\\,\\ket{1,-1}$",
-"$0$"
-],
-"answer": 3,
-"why": "$\\ell(\\ell+1)-m(m-1)=2-0=2$, so the coefficient is $\\hbar\\sqrt2$ and the state is $\\ket{1,-1}$ ($\\ell$ unchanged). $0$ would be the result for $m=-\\ell$.",
-"t": "Quiz 1 · Q13 — ladder operators $L_\\pm$ · A coefficient",
-"s": "Eigenstates $\\ket{\\ell,m}$ of $L^2$ and $L_z$; $L_\\pm=L_x\\pm\\ii L_y$.",
-"src": "qz1-q13-ladder-lpm#2"
-},
-{
-"id": "L03-059",
-"lec": "L03",
-"type": "quiz",
-"level": 1,
-"q": "Which quantum number does $L_\\pm$ leave unchanged?",
-"choices": [
-"$m$, because $L_z$ commutes with $L_\\pm$",
-"$\\ell$, because $\\comm{L^2}{L_\\pm}=0$",
-"Neither",
-"$\\ell$, because $L_\\pm$ commutes with $L_z$",
-"Both $\\ell$ and $m$"
-],
-"answer": 1,
-"why": "$\\comm{L_z}{L_\\pm}=\\pm\\hbar L_\\pm\\ne0$, which is exactly why $m$ changes; $\\comm{L^2}{L_\\pm}=0$ keeps $\\ell$. Commuting with $L_z$ is irrelevant to $\\ell$.",
-"t": "Quiz 1 · Q13 — ladder operators $L_\\pm$ · What is conserved?",
-"s": "Eigenstates $\\ket{\\ell,m}$ of $L^2$ and $L_z$; $L_\\pm=L_x\\pm\\ii L_y$.",
-"src": "qz1-q13-ladder-lpm#3"
-},
-{
-"id": "L03-060",
+"id": "L03-017",
 "lec": "L03",
 "type": "exam",
 "level": 3,
@@ -4363,89 +1383,13 @@ window.QUESTIONS = [
 "Yes, in proportion to $B^2$"
 ],
 "answer": 3,
-"why": "The force is $\\nabla(\\vb\\mu\\cdot\\vb B)$; neutrality (C) is irrelevant because the atom has a magnetic moment.",
+"why": "The force is $\\nabla(\\vb\\mu\\cdot\\vb B)$; neutrality (B) is irrelevant because the atom has a magnetic moment.",
 "t": "Silver atoms — Stern–Gerlach interferometer and sequential SG · Splitting by a homogeneous field",
 "s": "A beam of Ag atoms ($5s\\,{}^2S_{1/2}$, $g=2$, nuclear spin ignored) is prepared in $\\ket{+x}=(\\ket\\uparrow+\\ket\\downarrow)/\\sqrt2$.\nAn SG magnet along $z$ spatially separates $\\ket\\uparrow$, $\\ket\\downarrow$; the beams are then recombined. In between, the atoms spend $t=0.9\\,\\mu$s in a homogeneous field\n$B=10\\,\\mu$T along $z$ (Larmor frequency $\\omega_L=g\\mu_BB/\\hbar$ with $\\omega_L/2\\pi\\approx28$ GHz/T $\\times B\\approx0.28$ MHz). A final SG along $x$ analyses the output.",
 "src": "pe-exam-sg-interferometer#0"
 },
 {
-"id": "L03-061",
-"lec": "L03",
-"type": "exam",
-"level": 3,
-"q": "If the $\\ket\\downarrow$ beam is blocked, what is the final SG-$x$ output?",
-"choices": [
-"All atoms in $+x$",
-"$50:50$, since $|\\braket{\\pm x}{\\uparrow}|^2=\\frac12$",
-"All atoms in $-x$",
-"No atoms at all",
-"$75:25$ in favour of $+x$"
-],
-"answer": 1,
-"why": "The surviving state $\\ket\\uparrow$ is an equal superposition of $\\ket{\\pm x}$; blocking one arm destroys the coherence.",
-"t": "Silver atoms — Stern–Gerlach interferometer and sequential SG · One arm blocked",
-"s": "A beam of Ag atoms ($5s\\,{}^2S_{1/2}$, $g=2$, nuclear spin ignored) is prepared in $\\ket{+x}=(\\ket\\uparrow+\\ket\\downarrow)/\\sqrt2$.\nAn SG magnet along $z$ spatially separates $\\ket\\uparrow$, $\\ket\\downarrow$; the beams are then recombined. In between, the atoms spend $t=0.9\\,\\mu$s in a homogeneous field\n$B=10\\,\\mu$T along $z$ (Larmor frequency $\\omega_L=g\\mu_BB/\\hbar$ with $\\omega_L/2\\pi\\approx28$ GHz/T $\\times B\\approx0.28$ MHz). A final SG along $x$ analyses the output.",
-"src": "pe-exam-sg-interferometer#1"
-},
-{
-"id": "L03-062",
-"lec": "L03",
-"type": "exam",
-"level": 3,
-"q": "With both arms open, no phase, and perfect recombination, what is found in the SG-$x$?",
-"choices": [
-"All atoms in $-x$",
-"$50:50$, because the SG process measures $S_z$",
-"All atoms in $+x$: the recombined state is again $\\ket{+x}$",
-"Only the atoms of the upper arm",
-"All atoms in $\\ket\\uparrow$"
-],
-"answer": 2,
-"why": "The SG pair acts as a coherent beam splitter and recombiner, so the initial state is restored.",
-"t": "Silver atoms — Stern–Gerlach interferometer and sequential SG · Perfect recombination, $\\varphi=0$",
-"s": "A beam of Ag atoms ($5s\\,{}^2S_{1/2}$, $g=2$, nuclear spin ignored) is prepared in $\\ket{+x}=(\\ket\\uparrow+\\ket\\downarrow)/\\sqrt2$.\nAn SG magnet along $z$ spatially separates $\\ket\\uparrow$, $\\ket\\downarrow$; the beams are then recombined. In between, the atoms spend $t=0.9\\,\\mu$s in a homogeneous field\n$B=10\\,\\mu$T along $z$ (Larmor frequency $\\omega_L=g\\mu_BB/\\hbar$ with $\\omega_L/2\\pi\\approx28$ GHz/T $\\times B\\approx0.28$ MHz). A final SG along $x$ analyses the output.",
-"src": "pe-exam-sg-interferometer#2"
-},
-{
-"id": "L03-063",
-"lec": "L03",
-"type": "exam",
-"level": 3,
-"q": "Does an atom emerging in $\\ket\\uparrow$ from an SG-$z$ have a definite value of $\\sigma_x$?",
-"choices": [
-"No: $\\ket\\uparrow$ is an equal superposition of $\\ket{\\pm x}$",
-"Yes, $\\sigma_x=0$",
-"Yes, but only if $B=0$",
-"Yes, $\\sigma_x=+1$",
-"Yes, $\\sigma_x=-1$"
-],
-"answer": 0,
-"why": "$\\sigma_x$ and $\\sigma_z$ do not commute.",
-"t": "Silver atoms — Stern–Gerlach interferometer and sequential SG · Value of $\\sigma_x$ after SG-$z$",
-"s": "A beam of Ag atoms ($5s\\,{}^2S_{1/2}$, $g=2$, nuclear spin ignored) is prepared in $\\ket{+x}=(\\ket\\uparrow+\\ket\\downarrow)/\\sqrt2$.\nAn SG magnet along $z$ spatially separates $\\ket\\uparrow$, $\\ket\\downarrow$; the beams are then recombined. In between, the atoms spend $t=0.9\\,\\mu$s in a homogeneous field\n$B=10\\,\\mu$T along $z$ (Larmor frequency $\\omega_L=g\\mu_BB/\\hbar$ with $\\omega_L/2\\pi\\approx28$ GHz/T $\\times B\\approx0.28$ MHz). A final SG along $x$ analyses the output.",
-"src": "pe-exam-sg-interferometer#3"
-},
-{
-"id": "L03-064",
-"lec": "L03",
-"type": "exam",
-"level": 3,
-"q": "What is the relative phase $\\varphi=\\omega_Lt$ between the arms after $0.9\\,\\mu$s?",
-"choices": [
-"$\\approx\\pi/8$",
-"$\\approx\\pi/4$",
-"$\\approx\\pi$",
-"$\\approx\\pi/2$",
-"$\\approx2\\pi$"
-],
-"answer": 3,
-"why": "$2\\pi\\times0.28\\,\\mathrm{MHz}\\times0.9\\,\\mu\\mathrm{s}=1.6$ rad. (B) would result with $g=1$.",
-"t": "Silver atoms — Stern–Gerlach interferometer and sequential SG · Relative phase",
-"s": "A beam of Ag atoms ($5s\\,{}^2S_{1/2}$, $g=2$, nuclear spin ignored) is prepared in $\\ket{+x}=(\\ket\\uparrow+\\ket\\downarrow)/\\sqrt2$.\nAn SG magnet along $z$ spatially separates $\\ket\\uparrow$, $\\ket\\downarrow$; the beams are then recombined. In between, the atoms spend $t=0.9\\,\\mu$s in a homogeneous field\n$B=10\\,\\mu$T along $z$ (Larmor frequency $\\omega_L=g\\mu_BB/\\hbar$ with $\\omega_L/2\\pi\\approx28$ GHz/T $\\times B\\approx0.28$ MHz). A final SG along $x$ analyses the output.",
-"src": "pe-exam-sg-interferometer#4"
-},
-{
-"id": "L03-065",
+"id": "L03-018",
 "lec": "L03",
 "type": "exam",
 "level": 3,
@@ -4458,70 +1402,13 @@ window.QUESTIONS = [
 "$\\frac12$, from $\\cos^2(\\varphi/2)$"
 ],
 "answer": 4,
-"why": "$P=\\cos^2(\\pi/4)=\\frac12$. (E) would be the value at $\\varphi=0$, (C) the value at $\\varphi=\\pi$.",
+"why": "$P=\\cos^2(\\pi/4)=\\frac12$. (A) would be the value at $\\varphi=0$, (C) the value at $\\varphi=\\pi$.",
 "t": "Silver atoms — Stern–Gerlach interferometer and sequential SG · Probability of $+x$",
 "s": "A beam of Ag atoms ($5s\\,{}^2S_{1/2}$, $g=2$, nuclear spin ignored) is prepared in $\\ket{+x}=(\\ket\\uparrow+\\ket\\downarrow)/\\sqrt2$.\nAn SG magnet along $z$ spatially separates $\\ket\\uparrow$, $\\ket\\downarrow$; the beams are then recombined. In between, the atoms spend $t=0.9\\,\\mu$s in a homogeneous field\n$B=10\\,\\mu$T along $z$ (Larmor frequency $\\omega_L=g\\mu_BB/\\hbar$ with $\\omega_L/2\\pi\\approx28$ GHz/T $\\times B\\approx0.28$ MHz). A final SG along $x$ analyses the output.",
 "src": "pe-exam-sg-interferometer#5"
 },
 {
-"id": "L03-066",
-"lec": "L03",
-"type": "exam",
-"level": 3,
-"q": "After which time in the field do all atoms exit in $\\ket{-x}$ ($\\varphi=\\pi$)?",
-"choices": [
-"$\\approx0.45\\,\\mu$s",
-"$\\approx1.8\\,\\mu$s",
-"$\\approx3.6\\,\\mu$s",
-"$\\approx0.9\\,\\mu$s",
-"$\\approx18\\,\\mu$s"
-],
-"answer": 1,
-"why": "$t=\\pi/\\omega_L=1/(2\\times0.28\\,\\mathrm{MHz})=1.8\\,\\mu$s, twice the time for $\\varphi=\\pi/2$.",
-"t": "Silver atoms — Stern–Gerlach interferometer and sequential SG · Time for a perfect flip",
-"s": "A beam of Ag atoms ($5s\\,{}^2S_{1/2}$, $g=2$, nuclear spin ignored) is prepared in $\\ket{+x}=(\\ket\\uparrow+\\ket\\downarrow)/\\sqrt2$.\nAn SG magnet along $z$ spatially separates $\\ket\\uparrow$, $\\ket\\downarrow$; the beams are then recombined. In between, the atoms spend $t=0.9\\,\\mu$s in a homogeneous field\n$B=10\\,\\mu$T along $z$ (Larmor frequency $\\omega_L=g\\mu_BB/\\hbar$ with $\\omega_L/2\\pi\\approx28$ GHz/T $\\times B\\approx0.28$ MHz). A final SG along $x$ analyses the output.",
-"src": "pe-exam-sg-interferometer#6"
-},
-{
-"id": "L03-067",
-"lec": "L03",
-"type": "exam",
-"level": 3,
-"q": "Atoms pass SG-$z$ (keep $\\uparrow$), then SG along $\\hat n$ at angle $\\theta$ from $z$ (keep $+n$), then SG-$z$ again. Which expression is the probability of finding $\\downarrow$ at the end?",
-"choices": [
-"$\\frac12\\sin^2\\theta$",
-"$\\frac14\\cos^2\\theta$",
-"$\\frac14\\sin\\theta$",
-"$\\frac14\\sin^2\\theta$",
-"$\\sin^2\\theta$"
-],
-"answer": 3,
-"why": "$|\\braket{+n}{\\uparrow}|^2=\\cos^2\\frac\\theta2$ and $|\\braket{\\downarrow}{+n}|^2=\\sin^2\\frac\\theta2$, product $\\frac14\\sin^2\\theta$.",
-"t": "Silver atoms — Stern–Gerlach interferometer and sequential SG · Sequential SG: formula",
-"s": "A beam of Ag atoms ($5s\\,{}^2S_{1/2}$, $g=2$, nuclear spin ignored) is prepared in $\\ket{+x}=(\\ket\\uparrow+\\ket\\downarrow)/\\sqrt2$.\nAn SG magnet along $z$ spatially separates $\\ket\\uparrow$, $\\ket\\downarrow$; the beams are then recombined. In between, the atoms spend $t=0.9\\,\\mu$s in a homogeneous field\n$B=10\\,\\mu$T along $z$ (Larmor frequency $\\omega_L=g\\mu_BB/\\hbar$ with $\\omega_L/2\\pi\\approx28$ GHz/T $\\times B\\approx0.28$ MHz). A final SG along $x$ analyses the output.",
-"src": "pe-exam-sg-interferometer#7"
-},
-{
-"id": "L03-068",
-"lec": "L03",
-"type": "exam",
-"level": 3,
-"q": "What is that probability for $\\theta=60^\\circ$?",
-"choices": [
-"$\\frac1{16}$",
-"$\\frac3{16}$",
-"$\\frac14$",
-"$\\frac38$",
-"$\\frac18$"
-],
-"answer": 1,
-"why": "$\\frac14\\sin^2 60^\\circ=\\frac14\\cdot\\frac34=\\frac3{16}$; the maximum $\\frac14$ occurs at $90^\\circ$.",
-"t": "Silver atoms — Stern–Gerlach interferometer and sequential SG · Sequential SG: value at $60^\\circ$",
-"s": "A beam of Ag atoms ($5s\\,{}^2S_{1/2}$, $g=2$, nuclear spin ignored) is prepared in $\\ket{+x}=(\\ket\\uparrow+\\ket\\downarrow)/\\sqrt2$.\nAn SG magnet along $z$ spatially separates $\\ket\\uparrow$, $\\ket\\downarrow$; the beams are then recombined. In between, the atoms spend $t=0.9\\,\\mu$s in a homogeneous field\n$B=10\\,\\mu$T along $z$ (Larmor frequency $\\omega_L=g\\mu_BB/\\hbar$ with $\\omega_L/2\\pi\\approx28$ GHz/T $\\times B\\approx0.28$ MHz). A final SG along $x$ analyses the output.",
-"src": "pe-exam-sg-interferometer#8"
-},
-{
-"id": "L03-069",
+"id": "L03-019",
 "lec": "L03",
 "type": "concept",
 "level": 2,
@@ -4547,33 +1434,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L03-070",
-"lec": "L03",
-"type": "concept",
-"level": 2,
-"q": "Which cut has $|m|=\\ell=3$?",
-"choices": [
-"Cut 1",
-"Cut 2",
-"Cut 4",
-"Cut 3",
-"Cuts 2 and 3"
-],
-"answer": 3,
-"why": "$|Y_{33}|^2\\propto\\sin^6\\theta$: no nodal cone, concentrated at the equator (cut 3).",
-"t": "Polar cuts of $|Y_{3m}|^2$ · Find $|m|=3$",
-"s": "The figure shows polar plots of $|Y_{3m}|^2$ in a plane containing the $z$ axis (distance from the origin $=$ value), for $|m|=0,1,2,3$ in some order.",
-"src": "fig-ylm-polar#1",
-"fig": [
-{
-"f": "quiz_polar_cuts.svg",
-"w": 359,
-"h": 374
-}
-]
-},
-{
-"id": "L03-071",
+"id": "L03-020",
 "lec": "L03",
 "type": "concept",
 "level": 2,
@@ -4599,71 +1460,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L03-072",
-"lec": "L03",
-"type": "concept",
-"level": 2,
-"q": "What is $\\ev{L_z^2}$ in the state of cut 4, in units of $\\hbar^2$?",
-"choices": [
-"$0$",
-"$1$",
-"$4$",
-"$9$",
-"$12$"
-],
-"answer": 1,
-"why": "Cut 4 vanishes on the axis and on two cones (it has a lobe at the equator): $\\ell-|m|=2$, so $|m|=1$ and $\\ev{L_z^2}=\\hbar^2$. $12$ is $L^2$.",
-"t": "Polar cuts of $|Y_{3m}|^2$ · Angular momentum component",
-"s": "The figure shows polar plots of $|Y_{3m}|^2$ in a plane containing the $z$ axis (distance from the origin $=$ value), for $|m|=0,1,2,3$ in some order.",
-"src": "fig-ylm-polar#3",
-"fig": [
-{
-"f": "quiz_polar_cuts.svg",
-"w": 359,
-"h": 374
-}
-]
-},
-{
 "id": "L04-001",
-"lec": "L04",
-"type": "calc",
-"level": 1,
-"q": "What is the largest allowed $J$?",
-"choices": [
-"2",
-"3",
-"5",
-"4",
-"7"
-],
-"answer": 3,
-"why": "The stretched state $\\ket{m_\\ell=\\ell,m_s=s}$ has $M=\\ell+s=4$, so $J_{\\max}=4$. (C) would need $s=2$, (B) is $\\ell$ alone.",
-"t": "Allowed $J$ values and state counting · Largest $J$",
-"s": "Couple an orbital angular momentum $\\ell=3$ with a spin $s=1$ to $\\vb J=\\vb L+\\vb S$.",
-"src": "sp-allowed-j#0"
-},
-{
-"id": "L04-002",
-"lec": "L04",
-"type": "calc",
-"level": 1,
-"q": "How many different $J$ values occur?",
-"choices": [
-"1",
-"2",
-"3",
-"4",
-"7"
-],
-"answer": 2,
-"why": "$J=\\abs{\\ell-s},\\dots,\\ell+s$ in integer steps, i.e. $J=2,3,4$, which is $2\\min(\\ell,s)+1=3$ values. (D) counts $2s+2$, (E) is $2\\ell+1$.",
-"t": "Allowed $J$ values and state counting · Number of $J$ values",
-"s": "Couple an orbital angular momentum $\\ell=3$ with a spin $s=1$ to $\\vb J=\\vb L+\\vb S$.",
-"src": "sp-allowed-j#1"
-},
-{
-"id": "L04-003",
 "lec": "L04",
 "type": "calc",
 "level": 1,
@@ -4682,45 +1479,7 @@ window.QUESTIONS = [
 "src": "sp-allowed-j#2"
 },
 {
-"id": "L04-004",
-"lec": "L04",
-"type": "calc",
-"level": 1,
-"q": "For $\\ell=3$ and $s=1$, which $J$ is **not** allowed?",
-"choices": [
-"$J=1$",
-"$J=2$",
-"$J=3$",
-"$J=4$",
-"$J=2$ and $J=4$ are both missing"
-],
-"answer": 0,
-"why": "$J\\in\\{2,3,4\\}$; $J=1$ would violate the triangle rule $\\abs{\\ell-s}\\le J$. The sum $5+7+9=21=7\\times3$ confirms the list.",
-"t": "Allowed $J$ values and state counting · Check a concrete case",
-"s": "Couple an orbital angular momentum $\\ell=3$ with a spin $s=1$ to $\\vb J=\\vb L+\\vb S$.",
-"src": "sp-allowed-j#3"
-},
-{
-"id": "L04-005",
-"lec": "L04",
-"type": "calc",
-"level": 1,
-"q": "Which $J$ values result for one electron with $\\ell=2$ and $s=\\frac12$?",
-"choices": [
-"$\\frac12,\\frac32$",
-"$\\frac12,\\frac32,\\frac52$",
-"$\\frac32,\\frac52,\\frac72$",
-"$\\frac52$ only",
-"$\\frac32,\\frac52$"
-],
-"answer": 4,
-"why": "$J=\\abs{\\ell-s}=\\frac32$ and $\\ell+s=\\frac52$, so two values; count $4+6=10=5\\cdot2$. (A) belongs to $\\ell=1$, (B) and (C) overcount.",
-"t": "Allowed $J$ values and state counting · A $d$ electron",
-"s": "Couple an orbital angular momentum $\\ell=3$ with a spin $s=1$ to $\\vb J=\\vb L+\\vb S$.",
-"src": "sp-allowed-j#4"
-},
-{
-"id": "L04-006",
+"id": "L04-002",
 "lec": "L04",
 "type": "calc",
 "level": 1,
@@ -4739,26 +1498,7 @@ window.QUESTIONS = [
 "src": "sp-ls-trick#0"
 },
 {
-"id": "L04-007",
-"lec": "L04",
-"type": "calc",
-"level": 1,
-"q": "What is the eigenvalue of $\\vb L\\cdot\\vb S$ for $j=\\frac52$, in units of $\\hbar^2$?",
-"choices": [
-"$-3/2$",
-"$-1$",
-"$1/2$",
-"$1$",
-"$3/2$"
-],
-"answer": 3,
-"why": "$\\frac12[\\frac52\\cdot\\frac72-2\\cdot3-\\frac34]=\\frac12[\\frac{35}4-6-\\frac34]=1=\\ell/2$. (A) is the $j=\\frac32$ value, (E) comes from $s^2=\\frac14$ instead of $\\frac34$.",
-"t": "The $\\vb L\\cdot\\vb S$ trick for any $\\ell$ · $\\vb L\\cdot\\vb S$ for $j=\\ell+\\frac12$",
-"s": "One electron with orbital angular momentum $\\ell=2$ and spin $s=\\tfrac12$. Spin–orbit coupling\n$W_{SO}=\\xi\\,\\vb L\\cdot\\vb S$.",
-"src": "sp-ls-trick#1"
-},
-{
-"id": "L04-008",
+"id": "L04-003",
 "lec": "L04",
 "type": "calc",
 "level": 1,
@@ -4777,26 +1517,7 @@ window.QUESTIONS = [
 "src": "sp-ls-trick#2"
 },
 {
-"id": "L04-009",
-"lec": "L04",
-"type": "calc",
-"level": 1,
-"q": "What is $E(j=\\frac52)-E(j=\\frac32)$ for $\\ell=2$, in units of $\\xi\\hbar^2$?",
-"choices": [
-"1",
-"3/2",
-"2",
-"3",
-"5/2"
-],
-"answer": 4,
-"why": "$\\frac\\ell2+\\frac{\\ell+1}2=\\ell+\\frac12=\\frac52$ (Landé interval rule). (D) is $\\ell+1$, (A) is the $j=\\frac52$ shift alone.",
-"t": "The $\\vb L\\cdot\\vb S$ trick for any $\\ell$ · The splitting",
-"s": "One electron with orbital angular momentum $\\ell=2$ and spin $s=\\tfrac12$. Spin–orbit coupling\n$W_{SO}=\\xi\\,\\vb L\\cdot\\vb S$.",
-"src": "sp-ls-trick#3"
-},
-{
-"id": "L04-010",
+"id": "L04-004",
 "lec": "L04",
 "type": "calc",
 "level": 1,
@@ -4815,45 +1536,7 @@ window.QUESTIONS = [
 "src": "sp-ls-trick#4"
 },
 {
-"id": "L04-011",
-"lec": "L04",
-"type": "calc",
-"level": 1,
-"q": "For two spin-1 particles in total spin $S=0$, what is $\\vb S_1\\cdot\\vb S_2$ in units of $\\hbar^2$?",
-"choices": [
-"$-2$",
-"$-1$",
-"$0$",
-"$+1$",
-"$+2$"
-],
-"answer": 0,
-"why": "Same trick, $\\vb S_1\\cdot\\vb S_2=\\frac{\\hbar^2}2[S(S+1)-2-2]=-2\\hbar^2$ for $S=0$. (B) uses $s(s+1)=1$ instead of 2, (C) assumes uncorrelated spins.",
-"t": "The $\\vb L\\cdot\\vb S$ trick for any $\\ell$ · Transfer to two spin-1 atoms",
-"s": "One electron with orbital angular momentum $\\ell=2$ and spin $s=\\tfrac12$. Spin–orbit coupling\n$W_{SO}=\\xi\\,\\vb L\\cdot\\vb S$.",
-"src": "sp-ls-trick#5"
-},
-{
-"id": "L04-012",
-"lec": "L04",
-"type": "concept",
-"level": 1,
-"q": "Which state is antisymmetric under $P_{12}$ (eigenvalue $-1$)?",
-"choices": [
-"$\\ket{\\uparrow\\uparrow}$",
-"$\\frac1{\\sqrt2}(\\ket{\\uparrow\\downarrow}+\\ket{\\downarrow\\uparrow})$",
-"$\\ket{\\uparrow\\downarrow}$",
-"$\\ket{\\downarrow\\downarrow}$",
-"$\\frac1{\\sqrt2}(\\ket{\\uparrow\\downarrow}-\\ket{\\downarrow\\uparrow})$"
-],
-"answer": 4,
-"why": "The triplet ($S=1$, all $M$: A, B, D) is symmetric, the singlet antisymmetric. $\\ket{\\uparrow\\downarrow}$ has no definite exchange symmetry (it is half triplet, half singlet).",
-"t": "Exchange symmetry and the 21 cm line · Antisymmetric state",
-"s": "Two spin-$\\frac12$ particles; exchange operator $P_{12}\\ket{ab}=\\ket{ba}$.",
-"src": "sp-exchange#0"
-},
-{
-"id": "L04-013",
+"id": "L04-005",
 "lec": "L04",
 "type": "concept",
 "level": 1,
@@ -4872,26 +1555,7 @@ window.QUESTIONS = [
 "src": "sp-exchange#1"
 },
 {
-"id": "L04-014",
-"lec": "L04",
-"type": "concept",
-"level": 1,
-"q": "The helium ground state $1s^2$ has both electrons in the same orbital. What is its spin state?",
-"choices": [
-"Triplet",
-"Singlet",
-"Either singlet or triplet",
-"$\\ket{\\uparrow\\uparrow}$",
-"It has no spin state"
-],
-"answer": 1,
-"why": "$\\phi_{1s}(1)\\phi_{1s}(2)$ is symmetric, so the spin part must be the antisymmetric singlet.",
-"t": "Exchange symmetry and the 21 cm line · Apply it to helium",
-"s": "Two spin-$\\frac12$ particles; exchange operator $P_{12}\\ket{ab}=\\ket{ba}$.",
-"src": "sp-exchange#2"
-},
-{
-"id": "L04-015",
+"id": "L04-006",
 "lec": "L04",
 "type": "concept",
 "level": 1,
@@ -4910,330 +1574,7 @@ window.QUESTIONS = [
 "src": "sp-exchange#3"
 },
 {
-"id": "L04-016",
-"lec": "L04",
-"type": "concept",
-"level": 1,
-"q": "With $A/h=1420$ MHz and $c=3\\times10^8$ m/s, what is the wavelength of the $F=1\\to F=0$ transition?",
-"choices": [
-"2 cm",
-"7 cm",
-"21 cm",
-"2 m",
-"21 m"
-],
-"answer": 2,
-"why": "The splitting is exactly $A$, so $\\lambda=c/(A/h)=3\\times10^8/1.42\\times10^9\\approx21$ cm. (A)/(D) are decade slips, (B) uses $3A$.",
-"t": "Exchange symmetry and the 21 cm line · The 21 cm wavelength",
-"s": "Two spin-$\\frac12$ particles; exchange operator $P_{12}\\ket{ab}=\\ket{ba}$.",
-"src": "sp-exchange#4"
-},
-{
-"id": "L04-017",
-"lec": "L04",
-"type": "calc",
-"level": 2,
-"q": "Which is the first step when building $\\ket{1,0}$ from the bottom?",
-"choices": [
-"Identify $\\ket{1,-1}=\\ket{\\downarrow\\downarrow}$, the only product state with $M=-1$",
-"Write the singlet and demand orthogonality",
-"Apply $S_-$ to $\\ket{1,0}$",
-"Diagonalise $\\vb S^2$ in the $M=0$ block",
-"Start from $\\ket{\\uparrow\\downarrow}$"
-],
-"answer": 0,
-"why": "Same algorithm as going down: start at the unique stretched state. (B) comes last, (C) is circular, (D) works but is not the ladder method.",
-"t": "Build the $M=0$ states from the bottom with $S_+$ · Starting point",
-"s": "Two spins $\\frac12$, $\\vb S=\\vb S_1+\\vb S_2$. Construct $\\ket{1,0}$ starting from the **bottom** of the\nladder, $\\ket{1,-1}$, with $S_+=S_{1+}+S_{2+}$ (Sheet 2 goes down from the top).",
-"src": "sp-triplet-order#0"
-},
-{
-"id": "L04-018",
-"lec": "L04",
-"type": "calc",
-"level": 2,
-"q": "What is $S_+\\ket{1,-1}$?",
-"choices": [
-"$\\hbar\\ket{1,0}$",
-"$2\\hbar\\ket{1,0}$",
-"$\\hbar\\ket{1,1}$",
-"$\\sqrt2\\,\\hbar\\ket{1,0}$",
-"$\\sqrt2\\,\\hbar\\ket{1,-1}$"
-],
-"answer": 3,
-"why": "$\\hbar\\sqrt{1\\cdot2-(-1)\\cdot0}=\\sqrt2\\hbar$. (A) forgets the root, (B) uses $m(m+1)$ wrongly, (C) skips a rung.",
-"t": "Build the $M=0$ states from the bottom with $S_+$ · Left-hand side of the ladder step",
-"s": "Two spins $\\frac12$, $\\vb S=\\vb S_1+\\vb S_2$. Construct $\\ket{1,0}$ starting from the **bottom** of the\nladder, $\\ket{1,-1}$, with $S_+=S_{1+}+S_{2+}$ (Sheet 2 goes down from the top).",
-"src": "sp-triplet-order#1"
-},
-{
-"id": "L04-019",
-"lec": "L04",
-"type": "calc",
-"level": 2,
-"q": "Since $(S_{1+}+S_{2+})\\ket{\\downarrow\\downarrow}=\\hbar(\\ket{\\uparrow\\downarrow}+\\ket{\\downarrow\\uparrow})$, what is $\\ket{1,0}$?",
-"choices": [
-"$\\ket{\\uparrow\\downarrow}+\\ket{\\downarrow\\uparrow}$",
-"$\\frac1{\\sqrt2}(\\ket{\\uparrow\\downarrow}-\\ket{\\downarrow\\uparrow})$",
-"$\\frac12(\\ket{\\uparrow\\downarrow}+\\ket{\\downarrow\\uparrow})$",
-"$\\frac1{\\sqrt2}(\\ket{\\uparrow\\downarrow}+\\ket{\\downarrow\\uparrow})$",
-"$\\ket{\\uparrow\\downarrow}$"
-],
-"answer": 3,
-"why": "Divide by the coefficient $\\sqrt2\\hbar$ of the left side, giving the normalised symmetric state. (A) and (C) are not normalised, (B) is the singlet.",
-"t": "Build the $M=0$ states from the bottom with $S_+$ · Right-hand side and result",
-"s": "Two spins $\\frac12$, $\\vb S=\\vb S_1+\\vb S_2$. Construct $\\ket{1,0}$ starting from the **bottom** of the\nladder, $\\ket{1,-1}$, with $S_+=S_{1+}+S_{2+}$ (Sheet 2 goes down from the top).",
-"src": "sp-triplet-order#2"
-},
-{
-"id": "L04-020",
-"lec": "L04",
-"type": "calc",
-"level": 2,
-"q": "Which property does NOT hold for $\\ket{0,0}=\\frac1{\\sqrt2}(\\ket{\\uparrow\\downarrow}-\\ket{\\downarrow\\uparrow})$?",
-"choices": [
-"$S_+\\ket{0,0}=0$ and $S_-\\ket{0,0}=0$",
-"$\\braket{1,0}{0,0}=0$",
-"$S_z\\ket{0,0}=0$",
-"$\\vb S^2\\ket{0,0}=\\hbar^2\\ket{0,0}$",
-"$\\vb S^2\\ket{0,0}=0$"
-],
-"answer": 3,
-"why": "$\\vb S^2\\ket{0,0}=0$, since a state annihilated by both $S_\\pm$ with $M=0$ must have $S=0$. (D) is false: the eigenvalue is $\\hbar^2S(S+1)=0$, not $\\hbar^2$; the other four statements are true.",
-"t": "Build the $M=0$ states from the bottom with $S_+$ · Check the singlet",
-"s": "Two spins $\\frac12$, $\\vb S=\\vb S_1+\\vb S_2$. Construct $\\ket{1,0}$ starting from the **bottom** of the\nladder, $\\ket{1,-1}$, with $S_+=S_{1+}+S_{2+}$ (Sheet 2 goes down from the top).",
-"src": "sp-triplet-order#3"
-},
-{
-"id": "L04-021",
-"lec": "L04",
-"type": "calc",
-"level": 2,
-"q": "For $1\\otimes1$, you lower $\\ket{2,2}=\\ket{1,1}\\ket{1,1}$ once. What is $\\ket{2,1}$?",
-"choices": [
-"$\\ket{1,0}\\ket{1,1}$",
-"$\\frac12(\\ket{1,0}\\ket{1,1}+\\ket{1,1}\\ket{1,0})$",
-"$\\frac1{\\sqrt2}(\\ket{1,0}\\ket{1,1}-\\ket{1,1}\\ket{1,0})$",
-"$\\ket{1,1}\\ket{1,-1}$",
-"$\\frac1{\\sqrt2}(\\ket{1,0}\\ket{1,1}+\\ket{1,1}\\ket{1,0})$"
-],
-"answer": 4,
-"why": "$J_-\\ket{2,2}=\\hbar\\sqrt{6-2}\\ket{2,1}=2\\hbar\\ket{2,1}$ and $(J_{1-}+J_{2-})\\ket{1,1}\\ket{1,1}=\\sqrt2\\hbar(\\ket{1,0}\\ket{1,1}+\\ket{1,1}\\ket{1,0})$, so the coefficient is $\\sqrt2/2=1/\\sqrt2$. (B) is not normalised, (C) is the $J=1$ state.",
-"t": "Build the $M=0$ states from the bottom with $S_+$ · Transfer to two spin-1 particles",
-"s": "Two spins $\\frac12$, $\\vb S=\\vb S_1+\\vb S_2$. Construct $\\ket{1,0}$ starting from the **bottom** of the\nladder, $\\ket{1,-1}$, with $S_+=S_{1+}+S_{2+}$ (Sheet 2 goes down from the top).",
-"src": "sp-triplet-order#4"
-},
-{
-"id": "L04-022",
-"lec": "L04",
-"type": "debug",
-"level": 2,
-"q": "Which line of the student's calculation is wrong?",
-"choices": [
-"Line (1)",
-"Line (2)",
-"Line (3)",
-"Line (4)",
-"Line (5)"
-],
-"answer": 1,
-"why": "Spin 2 is **down**: $S_{2z}\\ket\\downarrow=-\\frac\\hbar2\\ket\\downarrow$, so the term is $-\\frac12\\hbar^2$. Correct total: $\\vb S^2\\ket{\\uparrow\\downarrow}=\\hbar^2(\\ket{\\uparrow\\downarrow}+\\ket{\\downarrow\\uparrow})$. Line (5) only inherits the error.",
-"t": "Debug $\\vb S^2$ acting on $\\ket{\\uparrow\\downarrow}$ · Find the wrong line",
-"s": "A student evaluates $\\vb S^2\\ket{\\uparrow\\downarrow}$ with\n$\\vb S^2=\\vb S_1^2+\\vb S_2^2+2S_{1z}S_{2z}+S_{1+}S_{2-}+S_{1-}S_{2+}$ in five lines:\n(1) $(\\vb S_1^2+\\vb S_2^2)\\ket{\\uparrow\\downarrow}=\\frac32\\hbar^2\\ket{\\uparrow\\downarrow}$.\n(2) $2S_{1z}S_{2z}\\ket{\\uparrow\\downarrow}=2\\cdot\\frac\\hbar2\\cdot\\frac\\hbar2\\ket{\\uparrow\\downarrow}=+\\frac12\\hbar^2\\ket{\\uparrow\\downarrow}$.\n(3) $S_{1+}S_{2-}\\ket{\\uparrow\\downarrow}=0$, because $S_{1+}\\ket\\uparrow=0$.\n(4) $S_{1-}S_{2+}\\ket{\\uparrow\\downarrow}=\\hbar^2\\ket{\\downarrow\\uparrow}$.\n(5) Total: $\\vb S^2\\ket{\\uparrow\\downarrow}=\\hbar^2(2\\ket{\\uparrow\\downarrow}+\\ket{\\downarrow\\uparrow})$.",
-"src": "sp-spot-s2#0"
-},
-{
-"id": "L04-023",
-"lec": "L04",
-"type": "debug",
-"level": 2,
-"q": "What is $\\mel{\\uparrow\\downarrow}{\\vb S^2}{\\uparrow\\downarrow}$ in units of $\\hbar^2$?",
-"choices": [
-"0",
-"1/2",
-"1",
-"3/2",
-"2"
-],
-"answer": 2,
-"why": "It is the coefficient of $\\ket{\\uparrow\\downarrow}$ in the corrected result, $\\frac32-\\frac12=1$. (E) is the student's value.",
-"t": "Debug $\\vb S^2$ acting on $\\ket{\\uparrow\\downarrow}$ · Diagonal element",
-"s": "A student evaluates $\\vb S^2\\ket{\\uparrow\\downarrow}$ with\n$\\vb S^2=\\vb S_1^2+\\vb S_2^2+2S_{1z}S_{2z}+S_{1+}S_{2-}+S_{1-}S_{2+}$ in five lines:\n(1) $(\\vb S_1^2+\\vb S_2^2)\\ket{\\uparrow\\downarrow}=\\frac32\\hbar^2\\ket{\\uparrow\\downarrow}$.\n(2) $2S_{1z}S_{2z}\\ket{\\uparrow\\downarrow}=2\\cdot\\frac\\hbar2\\cdot\\frac\\hbar2\\ket{\\uparrow\\downarrow}=+\\frac12\\hbar^2\\ket{\\uparrow\\downarrow}$.\n(3) $S_{1+}S_{2-}\\ket{\\uparrow\\downarrow}=0$, because $S_{1+}\\ket\\uparrow=0$.\n(4) $S_{1-}S_{2+}\\ket{\\uparrow\\downarrow}=\\hbar^2\\ket{\\downarrow\\uparrow}$.\n(5) Total: $\\vb S^2\\ket{\\uparrow\\downarrow}=\\hbar^2(2\\ket{\\uparrow\\downarrow}+\\ket{\\downarrow\\uparrow})$.",
-"src": "sp-spot-s2#1"
-},
-{
-"id": "L04-024",
-"lec": "L04",
-"type": "debug",
-"level": 2,
-"q": "What is the probability that a measurement of $\\vb S^2$ on $\\ket{\\uparrow\\downarrow}$ gives $2\\hbar^2$?",
-"choices": [
-"0",
-"1/4",
-"1/2",
-"3/4",
-"1"
-],
-"answer": 2,
-"why": "$\\ket{\\uparrow\\downarrow}=\\frac1{\\sqrt2}(\\ket{1,0}+\\ket{0,0})$; consistency check $\\frac12\\cdot2\\hbar^2+\\frac12\\cdot0=\\hbar^2$.",
-"t": "Debug $\\vb S^2$ acting on $\\ket{\\uparrow\\downarrow}$ · Probability of $S=1$",
-"s": "A student evaluates $\\vb S^2\\ket{\\uparrow\\downarrow}$ with\n$\\vb S^2=\\vb S_1^2+\\vb S_2^2+2S_{1z}S_{2z}+S_{1+}S_{2-}+S_{1-}S_{2+}$ in five lines:\n(1) $(\\vb S_1^2+\\vb S_2^2)\\ket{\\uparrow\\downarrow}=\\frac32\\hbar^2\\ket{\\uparrow\\downarrow}$.\n(2) $2S_{1z}S_{2z}\\ket{\\uparrow\\downarrow}=2\\cdot\\frac\\hbar2\\cdot\\frac\\hbar2\\ket{\\uparrow\\downarrow}=+\\frac12\\hbar^2\\ket{\\uparrow\\downarrow}$.\n(3) $S_{1+}S_{2-}\\ket{\\uparrow\\downarrow}=0$, because $S_{1+}\\ket\\uparrow=0$.\n(4) $S_{1-}S_{2+}\\ket{\\uparrow\\downarrow}=\\hbar^2\\ket{\\downarrow\\uparrow}$.\n(5) Total: $\\vb S^2\\ket{\\uparrow\\downarrow}=\\hbar^2(2\\ket{\\uparrow\\downarrow}+\\ket{\\downarrow\\uparrow})$.",
-"src": "sp-spot-s2#2"
-},
-{
-"id": "L04-025",
-"lec": "L04",
-"type": "debug",
-"level": 2,
-"q": "Is $\\ket{\\uparrow\\downarrow}$ an eigenstate of $\\vb S^2$?",
-"choices": [
-"Yes, with eigenvalue $2\\hbar^2$",
-"Yes, with eigenvalue $\\hbar^2$",
-"Yes, with eigenvalue $0$",
-"No, it is an equal superposition of $S=1$ and $S=0$",
-"No, it is a superposition of $M=\\pm1$"
-],
-"answer": 3,
-"why": "$\\vb S^2\\ket{\\uparrow\\downarrow}=\\hbar^2(\\ket{\\uparrow\\downarrow}+\\ket{\\downarrow\\uparrow})$ is not proportional to $\\ket{\\uparrow\\downarrow}$. (B) confuses the mean with an eigenvalue.",
-"t": "Debug $\\vb S^2$ acting on $\\ket{\\uparrow\\downarrow}$ · Eigenstate or not?",
-"s": "A student evaluates $\\vb S^2\\ket{\\uparrow\\downarrow}$ with\n$\\vb S^2=\\vb S_1^2+\\vb S_2^2+2S_{1z}S_{2z}+S_{1+}S_{2-}+S_{1-}S_{2+}$ in five lines:\n(1) $(\\vb S_1^2+\\vb S_2^2)\\ket{\\uparrow\\downarrow}=\\frac32\\hbar^2\\ket{\\uparrow\\downarrow}$.\n(2) $2S_{1z}S_{2z}\\ket{\\uparrow\\downarrow}=2\\cdot\\frac\\hbar2\\cdot\\frac\\hbar2\\ket{\\uparrow\\downarrow}=+\\frac12\\hbar^2\\ket{\\uparrow\\downarrow}$.\n(3) $S_{1+}S_{2-}\\ket{\\uparrow\\downarrow}=0$, because $S_{1+}\\ket\\uparrow=0$.\n(4) $S_{1-}S_{2+}\\ket{\\uparrow\\downarrow}=\\hbar^2\\ket{\\downarrow\\uparrow}$.\n(5) Total: $\\vb S^2\\ket{\\uparrow\\downarrow}=\\hbar^2(2\\ket{\\uparrow\\downarrow}+\\ket{\\downarrow\\uparrow})$.",
-"src": "sp-spot-s2#3"
-},
-{
-"id": "L04-026",
-"lec": "L04",
-"type": "lab",
-"level": 2,
-"q": "Which pair of product states $\\ket{m_\\ell,m_s}$ can appear in $\\ket{j,m_j=\\tfrac32}$?",
-"choices": [
-"$\\ket{2,\\uparrow}$ and $\\ket{1,\\downarrow}$",
-"$\\ket{2,\\uparrow}$ and $\\ket{2,\\downarrow}$",
-"$\\ket{0,\\uparrow}$ and $\\ket{2,\\downarrow}$",
-"$\\ket{1,\\uparrow}$ and $\\ket{1,\\downarrow}$",
-"$\\ket{1,\\uparrow}$ and $\\ket{2,\\downarrow}$"
-],
-"answer": 4,
-"why": "Only $m_\\ell+m_s=\\frac32$ contributes: $1+\\frac12$ and $2-\\frac12$. (A) has $M=\\frac52$ and $\\frac12$.",
-"t": "Coupled states of a $d$ electron · Select the product states",
-"s": "One electron with $\\ell=2$, $s=\\frac12$. Product states $\\ket{m_\\ell,m_s}$. Open the Clebsch–Gordan app with\n$j_1=2$, $j_2=\\frac12$ (button \"2⊗½\") and check each answer in the $M=\\frac32$ block.",
-"src": "sp-coupled-d-lab#0"
-},
-{
-"id": "L04-027",
-"lec": "L04",
-"type": "lab",
-"level": 2,
-"q": "What is the weight $\\abs{\\braket{1,\\uparrow}{\\tfrac52,\\tfrac32}}^2$?",
-"choices": [
-"1/5",
-"2/5",
-"1/2",
-"3/5",
-"4/5"
-],
-"answer": 4,
-"why": "Lower the stretched state: $J_-\\ket{\\frac52,\\frac52}=\\sqrt5\\hbar\\ket{\\frac52,\\frac32}$ and $(L_-+S_-)\\ket{2,\\uparrow}=2\\hbar\\ket{1,\\uparrow}+\\hbar\\ket{2,\\downarrow}$, so $\\ket{\\frac52,\\frac32}=\\frac2{\\sqrt5}\\ket{1,\\uparrow}+\\frac1{\\sqrt5}\\ket{2,\\downarrow}$. (A) is the weight of the other product state.",
-"t": "Coupled states of a $d$ electron · A CG coefficient squared",
-"s": "One electron with $\\ell=2$, $s=\\frac12$. Product states $\\ket{m_\\ell,m_s}$. Open the Clebsch–Gordan app with\n$j_1=2$, $j_2=\\frac12$ (button \"2⊗½\") and check each answer in the $M=\\frac32$ block.",
-"src": "sp-coupled-d-lab#1"
-},
-{
-"id": "L04-028",
-"lec": "L04",
-"type": "lab",
-"level": 2,
-"q": "In the Condon–Shortley convention, what is $\\ket{\\tfrac32,\\tfrac32}$?",
-"choices": [
-"$\\frac1{\\sqrt5}\\ket{1,\\uparrow}-\\frac2{\\sqrt5}\\ket{2,\\downarrow}$",
-"$\\frac2{\\sqrt5}\\ket{1,\\uparrow}-\\frac1{\\sqrt5}\\ket{2,\\downarrow}$",
-"$\\frac2{\\sqrt5}\\ket{1,\\uparrow}+\\frac1{\\sqrt5}\\ket{2,\\downarrow}$",
-"$\\frac1{\\sqrt5}\\ket{1,\\uparrow}+\\frac2{\\sqrt5}\\ket{2,\\downarrow}$",
-"$-\\frac1{\\sqrt5}\\ket{1,\\uparrow}+\\frac2{\\sqrt5}\\ket{2,\\downarrow}$"
-],
-"answer": 4,
-"why": "Orthogonal to $\\ket{\\frac52,\\frac32}$, and the coefficient with $m_1=j_1$ (here $\\ket{2,\\downarrow}$) is positive. (C) is the $j=\\frac52$ state, (A) has the wrong overall sign.",
-"t": "Coupled states of a $d$ electron · Fix the sign of the orthogonal state",
-"s": "One electron with $\\ell=2$, $s=\\frac12$. Product states $\\ket{m_\\ell,m_s}$. Open the Clebsch–Gordan app with\n$j_1=2$, $j_2=\\frac12$ (button \"2⊗½\") and check each answer in the $M=\\frac32$ block.",
-"src": "sp-coupled-d-lab#2"
-},
-{
-"id": "L04-029",
-"lec": "L04",
-"type": "lab",
-"level": 2,
-"q": "In $\\ket{\\tfrac32,\\tfrac32}$, what is the probability that $S_z$ gives $+\\hbar/2$?",
-"choices": [
-"1/5",
-"1/2",
-"2/5",
-"3/5",
-"4/5"
-],
-"answer": 0,
-"why": "It is the weight of $\\ket{1,\\uparrow}$, $1/5$. (E) is the weight of $\\ket{2,\\downarrow}$.",
-"t": "Coupled states of a $d$ electron · Probability of $S_z=+\\hbar/2$",
-"s": "One electron with $\\ell=2$, $s=\\frac12$. Product states $\\ket{m_\\ell,m_s}$. Open the Clebsch–Gordan app with\n$j_1=2$, $j_2=\\frac12$ (button \"2⊗½\") and check each answer in the $M=\\frac32$ block.",
-"src": "sp-coupled-d-lab#3"
-},
-{
-"id": "L04-030",
-"lec": "L04",
-"type": "lab",
-"level": 2,
-"q": "What is $\\ev{L_z}$ in $\\ket{\\tfrac32,\\tfrac32}$, in units of $\\hbar$?",
-"choices": [
-"$3/2$",
-"$1$",
-"$9/5$",
-"$7/5$",
-"$2$"
-],
-"answer": 2,
-"why": "$1\\cdot\\frac15+2\\cdot\\frac45=\\frac95$; check $\\ev{L_z}+\\ev{S_z}=\\frac95-\\frac3{10}=\\frac32=m_j$. (A) is $m_j$ itself, (B) is $m_j-\\frac12$ as if the state were a product state.",
-"t": "Coupled states of a $d$ electron · Expectation of $L_z$",
-"s": "One electron with $\\ell=2$, $s=\\frac12$. Product states $\\ket{m_\\ell,m_s}$. Open the Clebsch–Gordan app with\n$j_1=2$, $j_2=\\frac12$ (button \"2⊗½\") and check each answer in the $M=\\frac32$ block.",
-"src": "sp-coupled-d-lab#4"
-},
-{
-"id": "L04-031",
-"lec": "L04",
-"type": "exam",
-"level": 3,
-"q": "Which basis makes the time evolution trivial?",
-"choices": [
-"Coupled basis $\\ket{S,M}$, since $\\vb S_1\\cdot\\vb S_2=\\frac12(\\vb S^2-\\vb S_1^2-\\vb S_2^2)$ is diagonal there",
-"The $x$ basis of each spin",
-"Product basis, since the initial state is a product state",
-"The basis of $L_z$ eigenstates",
-"No basis helps; $H$ must be exponentiated numerically"
-],
-"answer": 0,
-"why": "Expand the initial state in eigenstates of $H$, attach phases $\\ee^{-\\ii Et/\\hbar}$, transform back.",
-"t": "Exchange coupling of two electron spins — a SWAP gate · Choose the basis",
-"s": "Two electron spins in neighbouring quantum dots interact via $H=\\frac{A}{\\hbar^2}\\vb S_1\\cdot\\vb S_2$ with\n$A/h=10$ MHz. At $t=0$ the spins are prepared in $\\ket{\\uparrow\\downarrow}$.",
-"src": "sp-exam-swap#0"
-},
-{
-"id": "L04-032",
-"lec": "L04",
-"type": "exam",
-"level": 3,
-"q": "What is the energy of the singlet in units of $A$?",
-"choices": [
-"$+1/4$",
-"$-1/4$",
-"$0$",
-"$-3/4$",
-"$+3/4$"
-],
-"answer": 3,
-"why": "$\\vb S_1\\cdot\\vb S_2=\\frac{\\hbar^2}2(0-\\frac34-\\frac34)=-\\frac34\\hbar^2$; the triplet has $+\\frac14\\hbar^2$ (A).",
-"t": "Exchange coupling of two electron spins — a SWAP gate · Singlet energy",
-"s": "Two electron spins in neighbouring quantum dots interact via $H=\\frac{A}{\\hbar^2}\\vb S_1\\cdot\\vb S_2$ with\n$A/h=10$ MHz. At $t=0$ the spins are prepared in $\\ket{\\uparrow\\downarrow}$.",
-"src": "sp-exam-swap#1"
-},
-{
-"id": "L04-033",
+"id": "L04-007",
 "lec": "L04",
 "type": "exam",
 "level": 3,
@@ -5252,7 +1593,7 @@ window.QUESTIONS = [
 "src": "sp-exam-swap#2"
 },
 {
-"id": "L04-034",
+"id": "L04-008",
 "lec": "L04",
 "type": "exam",
 "level": 3,
@@ -5271,26 +1612,7 @@ window.QUESTIONS = [
 "src": "sp-exam-swap#3"
 },
 {
-"id": "L04-035",
-"lec": "L04",
-"type": "exam",
-"level": 3,
-"q": "After what time is the state first $\\ket{\\downarrow\\uparrow}$ (up to a global phase)?",
-"choices": [
-"5 ns",
-"50 ns",
-"500 ns",
-"5 µs",
-"50 µs"
-],
-"answer": 1,
-"why": "$At/\\hbar=\\pi$ gives $t=\\pi\\hbar/A=1/(2A/h)=1/(2\\cdot10^7)=50$ ns. (A) is a decade too small, (C)–(E) come from using $\\hbar$ instead of $h$ or from unit slips.",
-"t": "Exchange coupling of two electron spins — a SWAP gate · The SWAP time",
-"s": "Two electron spins in neighbouring quantum dots interact via $H=\\frac{A}{\\hbar^2}\\vb S_1\\cdot\\vb S_2$ with\n$A/h=10$ MHz. At $t=0$ the spins are prepared in $\\ket{\\uparrow\\downarrow}$.",
-"src": "sp-exam-swap#4"
-},
-{
-"id": "L04-036",
+"id": "L04-009",
 "lec": "L04",
 "type": "exam",
 "level": 3,
@@ -5309,26 +1631,7 @@ window.QUESTIONS = [
 "src": "sp-exam-swap#5"
 },
 {
-"id": "L04-037",
-"lec": "L04",
-"type": "exam",
-"level": 3,
-"q": "What is the state at half the SWAP time (relative phase $\\pi/2$ between triplet and singlet)?",
-"choices": [
-"$\\ket{\\uparrow\\downarrow}$ again",
-"$\\ket{\\downarrow\\uparrow}$",
-"A mixture of $\\ket{\\uparrow\\downarrow}$ and $\\ket{\\downarrow\\uparrow}$",
-"The product state $\\ket{\\uparrow\\uparrow}$",
-"An entangled state, $\\frac1{\\sqrt2}(\\ket{1,0}+\\ii\\ket{0,0})$, the $\\sqrt{\\rm SWAP}$ gate"
-],
-"answer": 4,
-"why": "At $At/\\hbar=\\pi$ the singlet has flipped sign and the state is $P_{12}\\ket{\\uparrow\\downarrow}=\\ket{\\downarrow\\uparrow}$ (B); at half the time it is $\\propto\\frac{1+\\ii}2\\ket{\\uparrow\\downarrow}+\\frac{1-\\ii}2\\ket{\\downarrow\\uparrow}$ — the entangling $\\sqrt{\\rm SWAP}$. (C) is a mixed state, but the evolution is unitary.",
-"t": "Exchange coupling of two electron spins — a SWAP gate · Half the SWAP time",
-"s": "Two electron spins in neighbouring quantum dots interact via $H=\\frac{A}{\\hbar^2}\\vb S_1\\cdot\\vb S_2$ with\n$A/h=10$ MHz. At $t=0$ the spins are prepared in $\\ket{\\uparrow\\downarrow}$.",
-"src": "sp-exam-swap#6"
-},
-{
-"id": "L04-038",
+"id": "L04-010",
 "lec": "L04",
 "type": "quiz",
 "level": 1,
@@ -5347,45 +1650,7 @@ window.QUESTIONS = [
 "src": "qz1-q14-allowed-j#0"
 },
 {
-"id": "L04-039",
-"lec": "L04",
-"type": "quiz",
-"level": 1,
-"q": "Which $j$ are allowed for $\\ell=1$, $s=\\frac12$?",
-"choices": [
-"$j=\\frac12$ only",
-"$j=\\frac32$ only",
-"$j=1$ and $2$",
-"$j=\\frac12,\\frac32,\\frac52$",
-"$j=\\frac12$ and $\\frac32$"
-],
-"answer": 4,
-"why": "$|1-\\frac12|=\\frac12$ to $1+\\frac12=\\frac32$: the $^2P_{1/2}$ and $^2P_{3/2}$ doublet. Check: $3\\times2=6=2+4$.",
-"t": "Quiz 1 · Q14 — allowed $j$ · A $p$ electron",
-"s": "Coupling of angular momenta, $\\vb J=\\vb L+\\vb S$.",
-"src": "qz1-q14-allowed-j#1"
-},
-{
-"id": "L04-040",
-"lec": "L04",
-"type": "quiz",
-"level": 1,
-"q": "How many states $\\ket{\\ell,m_\\ell}\\ket{s,m_s}$ are there for $\\ell=2$, $s=\\frac12$?",
-"choices": [
-"$5$",
-"$6$",
-"$12$",
-"$8$",
-"$10$"
-],
-"answer": 4,
-"why": "$(2\\ell+1)(2s+1)=5\\times2=10$, and this equals the sum $(2\\cdot\\frac32+1)+(2\\cdot\\frac52+1)=4+6$ over the allowed $j$.",
-"t": "Quiz 1 · Q14 — allowed $j$ · Counting states",
-"s": "Coupling of angular momenta, $\\vb J=\\vb L+\\vb S$.",
-"src": "qz1-q14-allowed-j#2"
-},
-{
-"id": "L04-041",
+"id": "L04-011",
 "lec": "L04",
 "type": "quiz",
 "level": 1,
@@ -5404,7 +1669,7 @@ window.QUESTIONS = [
 "src": "qz1-q14-allowed-j#3"
 },
 {
-"id": "L04-042",
+"id": "L04-012",
 "lec": "L04",
 "type": "quiz",
 "level": 1,
@@ -5423,7 +1688,7 @@ window.QUESTIONS = [
 "src": "qz1-q15-exchange-symmetry#0"
 },
 {
-"id": "L04-043",
+"id": "L04-013",
 "lec": "L04",
 "type": "quiz",
 "level": 1,
@@ -5442,64 +1707,7 @@ window.QUESTIONS = [
 "src": "qz1-q15-exchange-symmetry#1"
 },
 {
-"id": "L04-044",
-"lec": "L04",
-"type": "quiz",
-"level": 1,
-"q": "How does $\\ket{\\uparrow\\uparrow}$ behave under exchange of the two particles?",
-"choices": [
-"Antisymmetric: it is the singlet",
-"It changes sign for $M=1$",
-"Symmetric, but it is not a coupled state",
-"Neither: it is not an eigenstate of exchange",
-"Symmetric: it is the triplet state $M=+1$"
-],
-"answer": 4,
-"why": "Swapping labels leaves $\\ket{\\uparrow\\uparrow}$ unchanged, and it is the coupled state $\\ket{S=1,M=1}$. The singlet has $M=0$ only.",
-"t": "Quiz 1 · Q15 — exchange symmetry of two spins · $\\ket{\\uparrow\\uparrow}$",
-"s": "Two spin-$\\frac12$ particles coupled to total spin $S$.",
-"src": "qz1-q15-exchange-symmetry#2"
-},
-{
-"id": "L04-045",
-"lec": "L04",
-"type": "quiz",
-"level": 1,
-"q": "How do $\\ket{1,0}$ and $\\ket{0,0}$ transform under exchange?",
-"choices": [
-"Both antisymmetric",
-"Both symmetric",
-"$\\ket{1,0}$ symmetric, $\\ket{0,0}$ antisymmetric",
-"$\\ket{1,0}$ antisymmetric, $\\ket{0,0}$ symmetric",
-"Both change sign for $M=0$"
-],
-"answer": 2,
-"why": "The $M=0$ combinations are $(\\ket{\\uparrow\\downarrow}\\pm\\ket{\\downarrow\\uparrow})/\\sqrt2$: plus = triplet (symmetric), minus = singlet (antisymmetric). Same $M$, different $S$.",
-"t": "Quiz 1 · Q15 — exchange symmetry of two spins · $M=0$ states",
-"s": "Two spin-$\\frac12$ particles coupled to total spin $S$.",
-"src": "qz1-q15-exchange-symmetry#3"
-},
-{
-"id": "L04-046",
-"lec": "L04",
-"type": "exam",
-"level": 3,
-"q": "Is $\\ket{\\uparrow\\downarrow}$ an eigenstate of $S^A_zS^B_z$, and with which eigenvalue?",
-"choices": [
-"Yes, with $+\\hbar^2/4$",
-"Yes, with $-\\hbar^2/4$",
-"No, it is mapped onto $\\ket{\\downarrow\\uparrow}$",
-"Yes, with $0$",
-"Yes, with $-\\hbar^2/2$"
-],
-"answer": 1,
-"why": "Each $S_z$ acts on its own spin: $(+\\hbar/2)(-\\hbar/2)=-\\hbar^2/4$. (B) describes $\\vb S^A\\cdot\\vb S^B$, not $S_z^AS_z^B$.",
-"t": "Dipolar coupling of two spin-½ — $\\vb S^A\\cdot\\vb S^B$ and $s_z^As_z^B$ from $S^2$ and $S_z^2$ · $S^A_zS^B_z$ on a product state",
-"s": "Two electron spins couple through $H=\\frac{J_h}{\\hbar^2}\\big(\\vb S^A\\cdot\\vb S^B-3S^A_zS^B_z\\big)$ with $J_h=h\\times6$ MHz (secular dipole–dipole form).\n$\\vb S=\\vb S^A+\\vb S^B$; triplet $\\ket{\\uparrow\\uparrow},\\ket{T_0}=(\\ket{\\uparrow\\downarrow}+\\ket{\\downarrow\\uparrow})/\\sqrt2,\\ket{\\downarrow\\downarrow}$, singlet $\\ket S=(\\ket{\\uparrow\\downarrow}-\\ket{\\downarrow\\uparrow})/\\sqrt2$.",
-"src": "pe-exam-spin-spin#0"
-},
-{
-"id": "L04-047",
+"id": "L04-014",
 "lec": "L04",
 "type": "exam",
 "level": 3,
@@ -5512,146 +1720,13 @@ window.QUESTIONS = [
 "It is an eigenstate with eigenvalue $-\\hbar^2/4$"
 ],
 "answer": 3,
-"why": "$\\vb S^A\\cdot\\vb S^B$ does commute with $S_z$ (D), but only the coupled basis diagonalises it.",
+"why": "$\\vb S^A\\cdot\\vb S^B$ does commute with $S_z$ (C), but only the coupled basis diagonalises it.",
 "t": "Dipolar coupling of two spin-½ — $\\vb S^A\\cdot\\vb S^B$ and $s_z^As_z^B$ from $S^2$ and $S_z^2$ · $\\vb S^A\\cdot\\vb S^B$ on a product state",
 "s": "Two electron spins couple through $H=\\frac{J_h}{\\hbar^2}\\big(\\vb S^A\\cdot\\vb S^B-3S^A_zS^B_z\\big)$ with $J_h=h\\times6$ MHz (secular dipole–dipole form).\n$\\vb S=\\vb S^A+\\vb S^B$; triplet $\\ket{\\uparrow\\uparrow},\\ket{T_0}=(\\ket{\\uparrow\\downarrow}+\\ket{\\downarrow\\uparrow})/\\sqrt2,\\ket{\\downarrow\\downarrow}$, singlet $\\ket S=(\\ket{\\uparrow\\downarrow}-\\ket{\\downarrow\\uparrow})/\\sqrt2$.",
 "src": "pe-exam-spin-spin#1"
 },
 {
-"id": "L04-048",
-"lec": "L04",
-"type": "exam",
-"level": 3,
-"q": "From $\\vb S^A\\cdot\\vb S^B=\\frac12(S^2-S_A^2-S_B^2)$, what are its eigenvalues on the triplet and the singlet in units of $\\hbar^2$?",
-"choices": [
-"$-\\frac14$ and $+\\frac34$",
-"$+\\frac14$ and $-\\frac34$",
-"$+\\frac12$ and $-\\frac12$",
-"$+1$ and $0$",
-"$+\\frac34$ and $-\\frac14$"
-],
-"answer": 1,
-"why": "$\\frac12[S(S+1)-\\frac32]$: $S=1$ gives $\\frac12(2-\\frac32)=\\frac14$, $S=0$ gives $-\\frac34$. (B) has the signs swapped; (D) forgets the $-\\frac32$ partially.",
-"t": "Dipolar coupling of two spin-½ — $\\vb S^A\\cdot\\vb S^B$ and $s_z^As_z^B$ from $S^2$ and $S_z^2$ · Eigenvalues of $\\vb S^A\\cdot\\vb S^B$",
-"s": "Two electron spins couple through $H=\\frac{J_h}{\\hbar^2}\\big(\\vb S^A\\cdot\\vb S^B-3S^A_zS^B_z\\big)$ with $J_h=h\\times6$ MHz (secular dipole–dipole form).\n$\\vb S=\\vb S^A+\\vb S^B$; triplet $\\ket{\\uparrow\\uparrow},\\ket{T_0}=(\\ket{\\uparrow\\downarrow}+\\ket{\\downarrow\\uparrow})/\\sqrt2,\\ket{\\downarrow\\downarrow}$, singlet $\\ket S=(\\ket{\\uparrow\\downarrow}-\\ket{\\downarrow\\uparrow})/\\sqrt2$.",
-"src": "pe-exam-spin-spin#2"
-},
-{
-"id": "L04-049",
-"lec": "L04",
-"type": "exam",
-"level": 3,
-"q": "Using $S_z^AS_z^B=\\frac12(S_z^2-S_{Az}^2-S_{Bz}^2)$, what is its eigenvalue on $\\ket{T_0}$ in units of $\\hbar^2$?",
-"choices": [
-"$-\\frac14$",
-"$0$",
-"$-\\frac12$",
-"$+\\frac12$",
-"$+\\frac14$"
-],
-"answer": 0,
-"why": "$S_z=0$ and $S_{Az}^2=S_{Bz}^2=\\hbar^2/4$ give $\\frac12(0-\\frac12)=-\\frac14$; on $\\ket{\\uparrow\\uparrow}$ it is $+\\frac14$.",
-"t": "Dipolar coupling of two spin-½ — $\\vb S^A\\cdot\\vb S^B$ and $s_z^As_z^B$ from $S^2$ and $S_z^2$ · $S_z^AS_z^B$ from $S_z^2$",
-"s": "Two electron spins couple through $H=\\frac{J_h}{\\hbar^2}\\big(\\vb S^A\\cdot\\vb S^B-3S^A_zS^B_z\\big)$ with $J_h=h\\times6$ MHz (secular dipole–dipole form).\n$\\vb S=\\vb S^A+\\vb S^B$; triplet $\\ket{\\uparrow\\uparrow},\\ket{T_0}=(\\ket{\\uparrow\\downarrow}+\\ket{\\downarrow\\uparrow})/\\sqrt2,\\ket{\\downarrow\\downarrow}$, singlet $\\ket S=(\\ket{\\uparrow\\downarrow}-\\ket{\\downarrow\\uparrow})/\\sqrt2$.",
-"src": "pe-exam-spin-spin#3"
-},
-{
-"id": "L04-050",
-"lec": "L04",
-"type": "exam",
-"level": 3,
-"q": "What is $E(\\ket{\\uparrow\\uparrow})/h$ with $J_h/h=6$ MHz?",
-"choices": [
-"$+3$ MHz",
-"$-6$ MHz",
-"$-3$ MHz",
-"$+6$ MHz",
-"$0$"
-],
-"answer": 2,
-"why": "$\\frac14-3\\cdot\\frac14=-\\frac12$ times $6$ MHz. (B) has no factor $\\frac12$; (A) the wrong sign.",
-"t": "Dipolar coupling of two spin-½ — $\\vb S^A\\cdot\\vb S^B$ and $s_z^As_z^B$ from $S^2$ and $S_z^2$ · Energy of $\\ket{\\uparrow\\uparrow}$",
-"s": "Two electron spins couple through $H=\\frac{J_h}{\\hbar^2}\\big(\\vb S^A\\cdot\\vb S^B-3S^A_zS^B_z\\big)$ with $J_h=h\\times6$ MHz (secular dipole–dipole form).\n$\\vb S=\\vb S^A+\\vb S^B$; triplet $\\ket{\\uparrow\\uparrow},\\ket{T_0}=(\\ket{\\uparrow\\downarrow}+\\ket{\\downarrow\\uparrow})/\\sqrt2,\\ket{\\downarrow\\downarrow}$, singlet $\\ket S=(\\ket{\\uparrow\\downarrow}-\\ket{\\downarrow\\uparrow})/\\sqrt2$.",
-"src": "pe-exam-spin-spin#4"
-},
-{
-"id": "L04-051",
-"lec": "L04",
-"type": "exam",
-"level": 3,
-"q": "What is $E(\\ket{T_0})/h$?",
-"choices": [
-"$+6$ MHz",
-"$+3$ MHz",
-"$-3$ MHz",
-"$+12$ MHz",
-"$0$"
-],
-"answer": 0,
-"why": "$\\frac14-3(-\\frac14)=1$, times $6$ MHz. The singlet gives $-\\frac34+\\frac34=0$ and the trace is $-\\frac12-\\frac12+1+0=0$, a quick check.",
-"t": "Dipolar coupling of two spin-½ — $\\vb S^A\\cdot\\vb S^B$ and $s_z^As_z^B$ from $S^2$ and $S_z^2$ · Energy of $\\ket{T_0}$",
-"s": "Two electron spins couple through $H=\\frac{J_h}{\\hbar^2}\\big(\\vb S^A\\cdot\\vb S^B-3S^A_zS^B_z\\big)$ with $J_h=h\\times6$ MHz (secular dipole–dipole form).\n$\\vb S=\\vb S^A+\\vb S^B$; triplet $\\ket{\\uparrow\\uparrow},\\ket{T_0}=(\\ket{\\uparrow\\downarrow}+\\ket{\\downarrow\\uparrow})/\\sqrt2,\\ket{\\downarrow\\downarrow}$, singlet $\\ket S=(\\ket{\\uparrow\\downarrow}-\\ket{\\downarrow\\uparrow})/\\sqrt2$.",
-"src": "pe-exam-spin-spin#5"
-},
-{
-"id": "L04-052",
-"lec": "L04",
-"type": "exam",
-"level": 3,
-"q": "What is the frequency of the transition $\\ket{\\uparrow\\uparrow}\\leftrightarrow\\ket{T_0}$?",
-"choices": [
-"$3$ MHz",
-"$6$ MHz",
-"$12$ MHz",
-"$9$ MHz",
-"$18$ MHz"
-],
-"answer": 3,
-"why": "$6-(-3)=9$ MHz $=\\frac32J_h/h$. (B) forgets the lower level shift.",
-"t": "Dipolar coupling of two spin-½ — $\\vb S^A\\cdot\\vb S^B$ and $s_z^As_z^B$ from $S^2$ and $S_z^2$ · A microwave transition",
-"s": "Two electron spins couple through $H=\\frac{J_h}{\\hbar^2}\\big(\\vb S^A\\cdot\\vb S^B-3S^A_zS^B_z\\big)$ with $J_h=h\\times6$ MHz (secular dipole–dipole form).\n$\\vb S=\\vb S^A+\\vb S^B$; triplet $\\ket{\\uparrow\\uparrow},\\ket{T_0}=(\\ket{\\uparrow\\downarrow}+\\ket{\\downarrow\\uparrow})/\\sqrt2,\\ket{\\downarrow\\downarrow}$, singlet $\\ket S=(\\ket{\\uparrow\\downarrow}-\\ket{\\downarrow\\uparrow})/\\sqrt2$.",
-"src": "pe-exam-spin-spin#6"
-},
-{
-"id": "L04-053",
-"lec": "L04",
-"type": "exam",
-"level": 3,
-"q": "Which states are eigenstates of $H$?",
-"choices": [
-"$\\ket{\\uparrow\\downarrow},\\ket{\\downarrow\\uparrow}$ only",
-"Only $\\ket S$",
-"No product state and no triplet/singlet state is an eigenstate",
-"$\\ket{\\uparrow\\uparrow},\\ket{\\downarrow\\downarrow},\\ket{\\uparrow\\downarrow},\\ket{\\downarrow\\uparrow}$",
-"$\\ket{\\uparrow\\uparrow},\\ket{\\downarrow\\downarrow},\\ket{T_0},\\ket S$: $H$ commutes with $S^2$ and $S_z$"
-],
-"answer": 4,
-"why": "$H$ is a function of $S^2$ and $S_z^2$, so the coupled basis diagonalises it. (A) and (C) ignore the flip-flop term.",
-"t": "Dipolar coupling of two spin-½ — $\\vb S^A\\cdot\\vb S^B$ and $s_z^As_z^B$ from $S^2$ and $S_z^2$ · Eigenbasis of $H$",
-"s": "Two electron spins couple through $H=\\frac{J_h}{\\hbar^2}\\big(\\vb S^A\\cdot\\vb S^B-3S^A_zS^B_z\\big)$ with $J_h=h\\times6$ MHz (secular dipole–dipole form).\n$\\vb S=\\vb S^A+\\vb S^B$; triplet $\\ket{\\uparrow\\uparrow},\\ket{T_0}=(\\ket{\\uparrow\\downarrow}+\\ket{\\downarrow\\uparrow})/\\sqrt2,\\ket{\\downarrow\\downarrow}$, singlet $\\ket S=(\\ket{\\uparrow\\downarrow}-\\ket{\\downarrow\\uparrow})/\\sqrt2$.",
-"src": "pe-exam-spin-spin#7"
-},
-{
-"id": "L04-054",
-"lec": "L04",
-"type": "calc",
-"level": 2,
-"q": "Four steps: (a) start from $\\ket{3/2,3/2}=\\ket{1;\\uparrow}$; (b) apply $J_-=L_-+S_-$ to get $\\sqrt3\\hbar\\ket{3/2,1/2}=\\hbar(\\sqrt2\\ket{0;\\uparrow}+\\ket{1;\\downarrow})$; (c) divide by $\\sqrt3\\hbar$; (d) take the orthogonal combination with positive $\\ket{1;\\downarrow}$ for $\\ket{1/2,1/2}$. Which order is correct?",
-"choices": [
-"(b) $\\to$ (a) $\\to$ (c) $\\to$ (d)",
-"(a) $\\to$ (c) $\\to$ (b) $\\to$ (d)",
-"(a) $\\to$ (b) $\\to$ (d) $\\to$ (c)",
-"(d) $\\to$ (a) $\\to$ (b) $\\to$ (c)",
-"(a) $\\to$ (b) $\\to$ (c) $\\to$ (d)"
-],
-"answer": 4,
-"why": "Lowering needs the stretched state first; normalisation follows the lowering; the doublet follows from orthogonality to the quartet state.",
-"t": "Clebsch–Gordan coefficients of $1\\otimes\\frac12$ from lowering and orthogonality · Route to the coupled states",
-"s": "Couple an orbital angular momentum $l=1$ with a spin $\\frac12$. Write $\\ket{m_l;m_s}$ for product states, $\\ket{J,M}$ for coupled states, and use the Condon–Shortley convention.",
-"src": "pe-cg-j1-half#0"
-},
-{
-"id": "L04-055",
+"id": "L04-015",
 "lec": "L04",
 "type": "calc",
 "level": 2,
@@ -5670,83 +1745,7 @@ window.QUESTIONS = [
 "src": "pe-cg-j1-half#1"
 },
 {
-"id": "L04-056",
-"lec": "L04",
-"type": "calc",
-"level": 2,
-"q": "In $\\ket{1/2,1/2}$, what is the probability of measuring $S_z=+\\hbar/2$?",
-"choices": [
-"$\\frac23$",
-"$\\frac12$",
-"$\\frac13$",
-"$1$",
-"$\\frac14$"
-],
-"answer": 2,
-"why": "$\\ket{1/2,1/2}=\\sqrt{2/3}\\ket{1;\\downarrow}-\\sqrt{1/3}\\ket{0;\\uparrow}$; only the second term has spin up. (A) is the spin-down probability.",
-"t": "Clebsch–Gordan coefficients of $1\\otimes\\frac12$ from lowering and orthogonality · Spin-up probability in $\\ket{1/2,1/2}$",
-"s": "Couple an orbital angular momentum $l=1$ with a spin $\\frac12$. Write $\\ket{m_l;m_s}$ for product states, $\\ket{J,M}$ for coupled states, and use the Condon–Shortley convention.",
-"src": "pe-cg-j1-half#2"
-},
-{
-"id": "L04-057",
-"lec": "L04",
-"type": "calc",
-"level": 2,
-"q": "What is $\\ev{\\vb L\\cdot\\vb S}$ for $J=\\frac32$, in units of $\\hbar^2$?",
-"choices": [
-"$+\\frac32$",
-"$-1$",
-"$+1$",
-"$+\\frac34$",
-"$+\\frac12$"
-],
-"answer": 4,
-"why": "$\\frac12(J^2-L^2-S^2)=\\frac12(\\frac{15}4-2-\\frac34)=\\frac12$. (B) is the $J=\\frac12$ value with the wrong sign.",
-"t": "Clebsch–Gordan coefficients of $1\\otimes\\frac12$ from lowering and orthogonality · $\\ev{\\vb L\\cdot\\vb S}$ for $J=\\frac32$",
-"s": "Couple an orbital angular momentum $l=1$ with a spin $\\frac12$. Write $\\ket{m_l;m_s}$ for product states, $\\ket{J,M}$ for coupled states, and use the Condon–Shortley convention.",
-"src": "pe-cg-j1-half#3"
-},
-{
-"id": "L04-058",
-"lec": "L04",
-"type": "calc",
-"level": 2,
-"q": "What is $\\ev{\\vb L\\cdot\\vb S}$ for $J=\\frac12$, in units of $\\hbar^2$?",
-"choices": [
-"$-1$",
-"$+\\frac12$",
-"$-\\frac12$",
-"$-\\frac14$",
-"$-2$"
-],
-"answer": 0,
-"why": "$\\frac12(\\frac34-2-\\frac34)=-1$; check: $4\\times\\frac12+2\\times(-1)=0$, the trace of $\\vb L\\cdot\\vb S$.",
-"t": "Clebsch–Gordan coefficients of $1\\otimes\\frac12$ from lowering and orthogonality · $\\ev{\\vb L\\cdot\\vb S}$ for $J=\\frac12$",
-"s": "Couple an orbital angular momentum $l=1$ with a spin $\\frac12$. Write $\\ket{m_l;m_s}$ for product states, $\\ket{J,M}$ for coupled states, and use the Condon–Shortley convention.",
-"src": "pe-cg-j1-half#4"
-},
-{
-"id": "L04-059",
-"lec": "L04",
-"type": "calc",
-"level": 2,
-"q": "With the convention that the coefficient with $m_{j_1}=j_1$ is positive, what is the sign of the $\\ket{1;\\downarrow}$ coefficient in $\\ket{1/2,1/2}$?",
-"choices": [
-"Negative",
-"Both coefficients positive",
-"Positive; orthogonality then makes the $\\ket{0;\\uparrow}$ coefficient negative",
-"Not fixed by any convention",
-"Positive, but the $\\ket{0;\\uparrow}$ coefficient is positive as well"
-],
-"answer": 2,
-"why": "$\\ket{1;\\downarrow}$ has $m_l=j_1=1$ and must be positive; orthogonality to $\\ket{3/2,1/2}$ forces the other sign.",
-"t": "Clebsch–Gordan coefficients of $1\\otimes\\frac12$ from lowering and orthogonality · Phase convention",
-"s": "Couple an orbital angular momentum $l=1$ with a spin $\\frac12$. Write $\\ket{m_l;m_s}$ for product states, $\\ket{J,M}$ for coupled states, and use the Condon–Shortley convention.",
-"src": "pe-cg-j1-half#5"
-},
-{
-"id": "L04-060",
+"id": "L04-016",
 "lec": "L04",
 "type": "concept",
 "level": 2,
@@ -5772,7 +1771,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L04-061",
+"id": "L04-017",
 "lec": "L04",
 "type": "concept",
 "level": 2,
@@ -5798,7 +1797,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L04-062",
+"id": "L04-018",
 "lec": "L04",
 "type": "concept",
 "level": 2,
@@ -5824,7 +1823,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L04-063",
+"id": "L04-019",
 "lec": "L04",
 "type": "concept",
 "level": 2,
@@ -5850,7 +1849,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L04-064",
+"id": "L04-020",
 "lec": "L04",
 "type": "concept",
 "level": 2,
@@ -5876,59 +1875,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L04-065",
-"lec": "L04",
-"type": "concept",
-"level": 2,
-"q": "How many states does the coupled system have?",
-"choices": [
-"$6$",
-"$9$",
-"$18$",
-"$15$",
-"$12$"
-],
-"answer": 4,
-"why": "$6+4+2=12=(2j_1+1)(2j_2+1)=4\\cdot3$.",
-"t": "Read a multiplet diagram · Dimension",
-"s": "Two angular momenta $j_1$ and $j_2$ are coupled. The figure shows all resulting states $\\ket{J,M}$, one bar each, grouped by $J$.",
-"src": "fig-coupling-multiplets#1",
-"fig": [
-{
-"f": "quiz_multiplets.svg",
-"w": 338,
-"h": 252
-}
-]
-},
-{
-"id": "L04-066",
-"lec": "L04",
-"type": "concept",
-"level": 2,
-"q": "How many product states $\\ket{m_1,m_2}$ have $m_1+m_2=+\\frac32$?",
-"choices": [
-"$1$",
-"$2$",
-"$3$",
-"$4$",
-"$6$"
-],
-"answer": 1,
-"why": "Count the bars in the row $M=\\frac32$: two ($J_1$ and $J_2$). The basis change keeps the number of states at each $M$.",
-"t": "Read a multiplet diagram · Product states at fixed M",
-"s": "Two angular momenta $j_1$ and $j_2$ are coupled. The figure shows all resulting states $\\ket{J,M}$, one bar each, grouped by $J$.",
-"src": "fig-coupling-multiplets#2",
-"fig": [
-{
-"f": "quiz_multiplets.svg",
-"w": 338,
-"h": 252
-}
-]
-},
-{
-"id": "L04-067",
+"id": "L04-021",
 "lec": "L04",
 "type": "concept",
 "level": 2,
@@ -5956,177 +1903,6 @@ window.QUESTIONS = [
 {
 "id": "L05-001",
 "lec": "L05",
-"type": "calc",
-"level": 1,
-"q": "What is the fastest way to obtain $P_e(t)$ for a constant $H$?",
-"choices": [
-"Write $H=\\frac\\hbar2\\,\\Omega_{\\rm eff}\\,\\hat{\\vb n}\\cdot\\vb\\sigma$ and use $\\ee^{-\\ii\\theta\\hat{\\vb n}\\cdot\\vb\\sigma/2}=\\cos\\frac\\theta2-\\ii\\hat{\\vb n}\\cdot\\vb\\sigma\\sin\\frac\\theta2$",
-"Time-dependent perturbation theory to first order in $\\Omega$",
-"Solve the coupled ODEs for $c_g(t)$, $c_e(t)$ with an ansatz $\\ee^{\\lambda t}$",
-"Diagonalise $H$ numerically and sum over the eigenstates",
-"Use the rotating-wave approximation a second time"
-],
-"answer": 0,
-"why": "The Pauli identity gives $U(t)$ in one line and $\\mel{e}{U}{g}$ is then read off. The ODE route (C) works but is slower; first-order perturbation theory (B) holds only for $\\Omega t\\ll1$ or $\\Delta\\gg\\Omega$; (D) is not analytic; (E) changes nothing, $H$ is already in the RWA.",
-"t": "The detuned Rabi formula — derive, then use · Choose the route",
-"s": "A two-level atom starts in $\\ket g$ and is driven with Rabi frequency $\\Omega$ and detuning $\\Delta$,\n$H=\\frac\\hbar2\\begin{pmatrix}\\Delta&\\Omega\\\\\\Omega&-\\Delta\\end{pmatrix}$ (real $\\Omega$).\nNumbers for the last two questions: $\\Omega/2\\pi=3$ MHz and $\\Delta/2\\pi=4$ MHz.",
-"src": "tl-rabi-formula#0"
-},
-{
-"id": "L05-002",
-"lec": "L05",
-"type": "calc",
-"level": 1,
-"q": "Which expression gives the excited-state population $P_e(t)$ for the atom starting in $\\ket g$?",
-"choices": [
-"$\\dfrac{\\Omega^2}{\\Omega^2+\\Delta^2}\\sin^2\\dfrac{\\sqrt{\\Omega^2+\\Delta^2}\\,t}{2}$",
-"$\\dfrac{\\Omega^2}{\\Omega^2+\\Delta^2}\\sin^2\\!\\big(\\sqrt{\\Omega^2+\\Delta^2}\\,t\\big)$",
-"$\\dfrac{\\Delta^2}{\\Omega^2+\\Delta^2}\\sin^2\\dfrac{\\sqrt{\\Omega^2+\\Delta^2}\\,t}{2}$",
-"$\\dfrac{\\Omega}{\\sqrt{\\Omega^2+\\Delta^2}}\\sin^2\\dfrac{\\sqrt{\\Omega^2+\\Delta^2}\\,t}{2}$",
-"$\\dfrac{\\Omega^2}{\\Omega^2+\\Delta^2}\\sin^2\\dfrac{\\Omega t}{2}$"
-],
-"answer": 0,
-"why": "$\\hat{\\vb n}=(\\Omega,0,\\Delta)/\\Omega_{\\rm eff}$ and $\\mel e{\\hat{\\vb n}\\cdot\\vb\\sigma}g=\\Omega/\\Omega_{\\rm eff}$, so $\\abs{c_e}^2=\\frac{\\Omega^2}{\\Omega_{\\rm eff}^2}\\sin^2\\frac{\\Omega_{\\rm eff}t}2$. (B) has the wrong angle (a $\\pi$ pulse would not invert at $\\Omega_{\\rm eff}t=\\pi$); (C) swaps $\\Omega\\leftrightarrow\\Delta$; (D) forgets the square on the amplitude; (E) ignores the detuning in the frequency.",
-"t": "The detuned Rabi formula — derive, then use · Which expression is $P_e(t)$?",
-"s": "A two-level atom starts in $\\ket g$ and is driven with Rabi frequency $\\Omega$ and detuning $\\Delta$,\n$H=\\frac\\hbar2\\begin{pmatrix}\\Delta&\\Omega\\\\\\Omega&-\\Delta\\end{pmatrix}$ (real $\\Omega$).\nNumbers for the last two questions: $\\Omega/2\\pi=3$ MHz and $\\Delta/2\\pi=4$ MHz.",
-"src": "tl-rabi-formula#1"
-},
-{
-"id": "L05-003",
-"lec": "L05",
-"type": "calc",
-"level": 1,
-"q": "For $\\abs\\Delta\\gg\\Omega$, what does the population oscillation look like?",
-"choices": [
-"Slow and large, amplitude close to 1",
-"Fast, at $\\approx\\abs\\Delta$, and small, amplitude $\\Omega^2/\\Delta^2$",
-"Fast, at $\\approx\\abs\\Delta$, but still reaching full inversion",
-"Slow, at $\\Omega$, and small, amplitude $\\Omega/\\Delta$",
-"It stops completely, $P_e=0$ for all $t$"
-],
-"answer": 1,
-"why": "$\\Omega_{\\rm eff}\\approx\\abs\\Delta$ makes it fast and the amplitude $\\Omega^2/(\\Omega^2+\\Delta^2)\\approx\\Omega^2/\\Delta^2$ makes it small. (A) is the opposite limit; (C) forgets the amplitude; (D) mixes up the frequency and the power; (E) is only the $\\Omega\\to0$ limit.",
-"t": "The detuned Rabi formula — derive, then use · Check the large-detuning limit",
-"s": "A two-level atom starts in $\\ket g$ and is driven with Rabi frequency $\\Omega$ and detuning $\\Delta$,\n$H=\\frac\\hbar2\\begin{pmatrix}\\Delta&\\Omega\\\\\\Omega&-\\Delta\\end{pmatrix}$ (real $\\Omega$).\nNumbers for the last two questions: $\\Omega/2\\pi=3$ MHz and $\\Delta/2\\pi=4$ MHz.",
-"src": "tl-rabi-formula#2"
-},
-{
-"id": "L05-004",
-"lec": "L05",
-"type": "calc",
-"level": 1,
-"q": "For $\\Omega/2\\pi=3$ MHz and $\\Delta/2\\pi=4$ MHz, what is the maximum excited-state population?",
-"choices": [
-"$\\approx0.64$",
-"$\\approx0.36$",
-"$\\approx0.6$",
-"$\\approx0.75$",
-"$\\approx1$"
-],
-"answer": 1,
-"why": "$P_{\\max}=\\Omega^2/(\\Omega^2+\\Delta^2)=9/25=0.36$; the $2\\pi$'s cancel in the ratio. (A) is $\\Delta^2/(\\Omega^2+\\Delta^2)$; (C) forgets the square; (D) is a guess from the ratio $3/4$; (E) holds only on resonance.",
-"t": "The detuned Rabi formula — derive, then use · Estimate the maximum $P_e$",
-"s": "A two-level atom starts in $\\ket g$ and is driven with Rabi frequency $\\Omega$ and detuning $\\Delta$,\n$H=\\frac\\hbar2\\begin{pmatrix}\\Delta&\\Omega\\\\\\Omega&-\\Delta\\end{pmatrix}$ (real $\\Omega$).\nNumbers for the last two questions: $\\Omega/2\\pi=3$ MHz and $\\Delta/2\\pi=4$ MHz.",
-"src": "tl-rabi-formula#3"
-},
-{
-"id": "L05-005",
-"lec": "L05",
-"type": "calc",
-"level": 1,
-"q": "For the same numbers, what is the period of the population oscillation?",
-"choices": [
-"0.1 µs",
-"0.4 µs",
-"0.2 µs",
-"0.33 µs",
-"1.2 µs"
-],
-"answer": 2,
-"why": "$T=2\\pi/\\Omega_{\\rm eff}=1/\\sqrt{3^2+4^2}\\ {\\rm MHz}^{-1}=1/5$ µs $=0.2$ µs. (A) is half of it ($\\pi/\\Omega_{\\rm eff}$); (D) uses the bare $\\Omega/2\\pi=3$ MHz; (B) and (E) have an extra factor 2 or $2\\pi$.",
-"t": "The detuned Rabi formula — derive, then use · Estimate the oscillation period",
-"s": "A two-level atom starts in $\\ket g$ and is driven with Rabi frequency $\\Omega$ and detuning $\\Delta$,\n$H=\\frac\\hbar2\\begin{pmatrix}\\Delta&\\Omega\\\\\\Omega&-\\Delta\\end{pmatrix}$ (real $\\Omega$).\nNumbers for the last two questions: $\\Omega/2\\pi=3$ MHz and $\\Delta/2\\pi=4$ MHz.",
-"src": "tl-rabi-formula#4"
-},
-{
-"id": "L05-006",
-"lec": "L05",
-"type": "calc",
-"level": 1,
-"q": "For $\\abs\\Delta\\gg\\Omega$, which expansion do you use?",
-"choices": [
-"$\\sqrt{1+x}\\approx1+\\frac x2$ with $x=\\Delta^2/\\Omega^2$",
-"$\\ee^x\\approx1+x$ with $x=\\Omega/\\Delta$",
-"$\\sin x\\approx x$ with $x=\\Omega/\\Delta$",
-"$\\sqrt{1+x}\\approx1+x$ with $x=\\Omega/\\Delta$",
-"$\\sqrt{1+x}\\approx1+\\frac x2$ with $x=\\Omega^2/\\Delta^2$, after pulling $\\abs\\Delta$ out of the root"
-],
-"answer": 4,
-"why": "Always factor out the **large** quantity so that $x\\ll1$ (Appendix A.3). (A) expands in a parameter that is large; (B), (D), (C) use the wrong function or the wrong power of $\\Omega/\\Delta$.",
-"t": "Eigenenergies in the two limits (Taylor expansion) · Choose the small parameter",
-"s": "$E_\\pm=\\pm\\frac\\hbar2\\sqrt{\\Omega^2+\\Delta^2}$ (we drop the offset). Expand in both limits.",
-"src": "tl-eigen-limits#0"
-},
-{
-"id": "L05-007",
-"lec": "L05",
-"type": "calc",
-"level": 1,
-"q": "Which expression is $E_+$ to first non-trivial order for $\\Delta\\gg\\Omega$?",
-"choices": [
-"$\\dfrac\\hbar2\\Big(\\Delta+\\dfrac{\\Omega^2}{2\\Delta}\\Big)$",
-"$\\dfrac\\hbar2\\Big(\\Delta+\\dfrac{\\Omega^2}{\\Delta}\\Big)$",
-"$\\dfrac\\hbar2\\Big(\\Delta+\\dfrac{\\Omega}{2}\\Big)$",
-"$\\dfrac\\hbar2\\Big(\\Delta+\\dfrac{\\Omega^2}{4\\Delta}\\Big)$",
-"$\\dfrac\\hbar2\\Big(\\Omega+\\dfrac{\\Delta^2}{2\\Omega}\\Big)$"
-],
-"answer": 0,
-"why": "$\\frac\\hbar2\\Delta\\sqrt{1+\\Omega^2/\\Delta^2}\\approx\\frac\\hbar2\\Delta(1+\\frac{\\Omega^2}{2\\Delta^2})$; the shift $\\hbar\\Omega^2/4\\Delta$ is the light shift (Chapter 11). (B) and (D) have the wrong factor in the Taylor coefficient; (C) is linear in $\\Omega$; (E) is the other limit.",
-"t": "Eigenenergies in the two limits (Taylor expansion) · $E_+$ for $\\abs\\Delta\\gg\\Omega$",
-"s": "$E_\\pm=\\pm\\frac\\hbar2\\sqrt{\\Omega^2+\\Delta^2}$ (we drop the offset). Expand in both limits.",
-"src": "tl-eigen-limits#1"
-},
-{
-"id": "L05-008",
-"lec": "L05",
-"type": "calc",
-"level": 1,
-"q": "Which expression is $E_+$ to first non-trivial order for $\\abs\\Delta\\ll\\Omega$?",
-"choices": [
-"$\\dfrac\\hbar2\\Big(\\Omega+\\dfrac{\\Delta^2}{2\\Omega}\\Big)$",
-"$\\dfrac\\hbar2\\Big(\\Omega+\\dfrac{\\Delta}{2}\\Big)$",
-"$\\dfrac\\hbar2\\Big(\\Omega+\\dfrac{\\Delta^2}{\\Omega}\\Big)$",
-"$\\dfrac\\hbar2\\Big(\\Delta+\\dfrac{\\Omega^2}{2\\Delta}\\Big)$",
-"$\\dfrac\\hbar2\\Big(\\Omega-\\dfrac{\\Delta^2}{2\\Omega}\\Big)$"
-],
-"answer": 0,
-"why": "Now factor out $\\Omega$. Near the crossing the levels are **parabolic** in $\\Delta$ with a gap $\\hbar\\Omega$. (B) has a linear term that cannot appear ($E$ is even in $\\Delta$); (C) has a factor 2 error; (D) is the other limit; (E) has the wrong sign (the upper level curves upwards).",
-"t": "Eigenenergies in the two limits (Taylor expansion) · $E_+$ for $\\abs\\Delta\\ll\\Omega$",
-"s": "$E_\\pm=\\pm\\frac\\hbar2\\sqrt{\\Omega^2+\\Delta^2}$ (we drop the offset). Expand in both limits.",
-"src": "tl-eigen-limits#2"
-},
-{
-"id": "L05-009",
-"lec": "L05",
-"type": "calc",
-"level": 1,
-"q": "What does the small-$\\Delta$ result mean for the level diagram $E_\\pm(\\Delta)$?",
-"choices": [
-"The levels cross at $\\Delta=0$",
-"The levels repel; minimum gap $\\hbar\\Omega/2$ at $\\Delta=0$",
-"The gap vanishes at $\\Delta=0$ and grows as $\\Delta^2$",
-"The levels repel; minimum gap $\\hbar\\Omega$ at $\\Delta=0$, asymptotes $\\pm\\hbar\\Delta/2$",
-"The levels stay parallel, split by $\\hbar\\Delta$"
-],
-"answer": 3,
-"why": "It is an avoided crossing; the asymptotes are the uncoupled (diabatic) energies $\\pm\\hbar\\Delta/2$. (A) and (C) describe a true crossing (no coupling); (B) has a factor-2 error in the gap; (E) ignores the coupling.",
-"t": "Eigenenergies in the two limits (Taylor expansion) · Interpret the level diagram",
-"s": "$E_\\pm=\\pm\\frac\\hbar2\\sqrt{\\Omega^2+\\Delta^2}$ (we drop the offset). Expand in both limits.",
-"src": "tl-eigen-limits#3"
-},
-{
-"id": "L05-010",
-"lec": "L05",
 "type": "estimate",
 "level": 1,
 "q": "Which single dimensionless number decides whether the sweep is adiabatic?",
@@ -6144,45 +1920,7 @@ window.QUESTIONS = [
 "src": "tl-lz-estimate#0"
 },
 {
-"id": "L05-011",
-"lec": "L05",
-"type": "estimate",
-"level": 1,
-"q": "What is the value of $\\pi\\Omega^2/2\\abs{\\dot\\Delta}=\\pi^2f_\\Omega^2/\\dot f_\\Delta$ for these numbers?",
-"choices": [
-"$\\approx0.16$",
-"$\\approx6$",
-"$\\approx0.01$",
-"$\\approx40$",
-"$\\approx1$"
-],
-"answer": 4,
-"why": "$\\pi^2\\cdot(10^5)^2/10^{11}\\approx10\\cdot10^{10}/10^{11}=1$. Mixing $\\Omega$ in rad/s with $\\dot\\Delta$ in Hz/s (or the reverse) gives $2\\pi$ errors, i.e. (A) or (B) or (D).",
-"t": "Landau–Zener — adiabatic or not? · Estimate the exponent",
-"s": "A radio-frequency sweep takes $\\Delta/2\\pi$ linearly from $-2$ MHz to $+2$ MHz in $40$ µs, i.e. $\\dot\\Delta/2\\pi=10^{11}$ Hz/s.\nThe coupling is $\\Omega/2\\pi=100$ kHz. The atom starts in the lower adiabatic state. Use $\\pi^2\\approx10$.",
-"src": "tl-lz-estimate#1"
-},
-{
-"id": "L05-012",
-"lec": "L05",
-"type": "estimate",
-"level": 1,
-"q": "What is the probability to remain in the diabatic state (i.e. not transferred)?",
-"choices": [
-"$\\approx0.9$",
-"$\\approx0.04$",
-"$\\approx0.5$",
-"$\\approx0.37$",
-"$\\approx10^{-3}$"
-],
-"answer": 3,
-"why": "$P_{\\rm dia}=\\ee^{-1}\\approx0.37$, so about 63 % of the atoms follow the adiabatic state. (A) would need an exponent of 0.1; (B) one of 3; (E) one of 7.",
-"t": "Landau–Zener — adiabatic or not? · Estimate $P_{\\rm dia}$",
-"s": "A radio-frequency sweep takes $\\Delta/2\\pi$ linearly from $-2$ MHz to $+2$ MHz in $40$ µs, i.e. $\\dot\\Delta/2\\pi=10^{11}$ Hz/s.\nThe coupling is $\\Omega/2\\pi=100$ kHz. The atom starts in the lower adiabatic state. Use $\\pi^2\\approx10$.",
-"src": "tl-lz-estimate#2"
-},
-{
-"id": "L05-013",
+"id": "L05-002",
 "lec": "L05",
 "type": "estimate",
 "level": 1,
@@ -6201,26 +1939,7 @@ window.QUESTIONS = [
 "src": "tl-lz-estimate#3"
 },
 {
-"id": "L05-014",
-"lec": "L05",
-"type": "calc",
-"level": 2,
-"q": "Five steps of the derivation are listed in random order: (1) evaluate at the worst point, $\\abs\\beta\\ll\\Omega^2$; (2) differentiate, $\\dot\\theta=-\\Omega\\dot\\Delta/(\\Omega^2+\\Delta^2)$; (3) write the mixing angle $\\tan\\theta=\\Omega/\\Delta$ and the gap $\\hbar\\Omega_{\\rm eff}$; (4) state the adiabatic condition $\\abs{\\dot\\theta}\\ll\\Omega_{\\rm eff}$; (5) note that $\\abs{\\dot\\theta}/\\Omega_{\\rm eff}=\\Omega\\abs\\beta/(\\Omega^2+\\Delta^2)^{3/2}$ is largest at $\\Delta=0$. Which order is correct?",
-"choices": [
-"3, 4, 2, 5, 1",
-"3, 2, 4, 5, 1",
-"4, 3, 2, 1, 5",
-"3, 4, 5, 2, 1",
-"2, 3, 4, 5, 1"
-],
-"answer": 0,
-"why": "Mixing angle and gap first, then the general condition, then differentiate, find the worst point (minimum gap) and evaluate there. (B) states the condition after differentiating; (C) and (E) start without defining $\\theta$; (D) looks for the maximum before the ratio is known.",
-"t": "Where is the adiabatic condition hardest to satisfy? · Which sequence is correct?",
-"s": "Constant $\\Omega$, linear sweep $\\Delta(t)=\\beta t$. Derive the condition on $\\beta$ for adiabatic following\n(Sheet 3, part 1d, but in general symbols).",
-"src": "tl-adiabatic-route#0"
-},
-{
-"id": "L05-015",
+"id": "L05-003",
 "lec": "L05",
 "type": "calc",
 "level": 2,
@@ -6239,45 +1958,7 @@ window.QUESTIONS = [
 "src": "tl-adiabatic-route#1"
 },
 {
-"id": "L05-016",
-"lec": "L05",
-"type": "calc",
-"level": 2,
-"q": "Which condition on the sweep rate $\\abs\\beta$ follows (up to a factor of order 1)?",
-"choices": [
-"$\\abs\\beta\\ll\\Omega$",
-"$\\abs\\beta\\ll\\Omega^2$",
-"$\\abs\\beta\\ll\\Omega^3$",
-"$\\abs\\beta\\ll\\Omega^{3/2}$",
-"$\\abs\\beta\\ll1/\\Omega$"
-],
-"answer": 1,
-"why": "At $\\Delta=0$, $\\Omega\\abs\\beta/\\Omega^3\\ll1$ gives $\\abs\\beta\\ll\\Omega^2$ (the lecture's convention gives $\\ll2\\Omega^2$; the scaling is convention independent). The others have wrong dimensions — $\\beta$ is a frequency squared.",
-"t": "Where is the adiabatic condition hardest to satisfy? · Which bound on $\\abs\\beta$?",
-"s": "Constant $\\Omega$, linear sweep $\\Delta(t)=\\beta t$. Derive the condition on $\\beta$ for adiabatic following\n(Sheet 3, part 1d, but in general symbols).",
-"src": "tl-adiabatic-route#2"
-},
-{
-"id": "L05-017",
-"lec": "L05",
-"type": "calc",
-"level": 2,
-"q": "For $\\abs{\\dot\\Delta}=\\Omega^2$, what is the diabatic probability $P_{\\rm dia}=\\ee^{-\\pi\\Omega^2/2\\abs{\\dot\\Delta}}$?",
-"choices": [
-"$\\approx0.2$",
-"$\\approx0.04$",
-"$\\approx0.9$",
-"$\\approx0.37$",
-"$\\approx10^{-3}$"
-],
-"answer": 0,
-"why": "$\\ee^{-\\pi/2}\\approx0.2$ — not yet adiabatic. \"$\\ll$\" in practice means a factor 5–10 slower. (D) is $\\ee^{-1}$, (B) is $\\ee^{-\\pi}$.",
-"t": "Where is the adiabatic condition hardest to satisfy? · Compare with Landau–Zener",
-"s": "Constant $\\Omega$, linear sweep $\\Delta(t)=\\beta t$. Derive the condition on $\\beta$ for adiabatic following\n(Sheet 3, part 1d, but in general symbols).",
-"src": "tl-adiabatic-route#3"
-},
-{
-"id": "L05-018",
+"id": "L05-004",
 "lec": "L05",
 "type": "calc",
 "level": 2,
@@ -6296,64 +1977,7 @@ window.QUESTIONS = [
 "src": "tl-hadamard#0"
 },
 {
-"id": "L05-019",
-"lec": "L05",
-"type": "calc",
-"level": 2,
-"q": "Which detuning puts the rotation axis at $45°$ between $x$ and $z$?",
-"choices": [
-"$\\Delta=0$",
-"$\\Delta=\\Omega/\\sqrt2$",
-"$\\Delta=2\\Omega$",
-"$\\Delta=\\Omega$",
-"$\\Delta=\\Omega/2$"
-],
-"answer": 3,
-"why": "$\\hat{\\vb n}\\propto(\\Omega,0,\\Delta)$ is at $45°$ only for equal components. (A) is the $x$ axis (no $z$ component); (B), (D), (E) tilt it by $35°$, $27°$ or $63°$ instead of $45°$ — compare the components of $(\\Omega,0,\\Delta)$.",
-"t": "Synthesising a Hadamard gate · Choose the detuning",
-"s": "With $H=\\frac\\hbar2(\\Omega\\sigma_x+\\Delta\\sigma_z)$ (plus an offset), you can choose $\\Omega$, $\\Delta$ and $t$.\nThe maximum Rabi frequency is $\\Omega/2\\pi=1$ MHz. Use $\\sqrt2\\approx1.4$.",
-"src": "tl-hadamard#1"
-},
-{
-"id": "L05-020",
-"lec": "L05",
-"type": "calc",
-"level": 2,
-"q": "How long is the shortest pulse that realises the Hadamard gate with $\\Omega/2\\pi=1$ MHz?",
-"choices": [
-"$\\approx0.25$ µs",
-"$\\approx0.7$ µs",
-"$\\approx0.5$ µs",
-"$\\approx1.0$ µs",
-"$\\approx0.35$ µs"
-],
-"answer": 4,
-"why": "$\\Omega_{\\rm eff}t=\\pi$ with $\\Omega_{\\rm eff}=\\sqrt2\\,\\Omega$, so $t=1/(2\\sqrt2 f)\\approx0.35$ µs. (C) uses $\\Omega t=\\pi$ (forgetting the detuning); (A) $=1/4f$; (B) $=1/\\sqrt2 f$ confuses $\\pi$ with $2\\pi$; (D) is a full period.",
-"t": "Synthesising a Hadamard gate · Estimate the pulse duration",
-"s": "With $H=\\frac\\hbar2(\\Omega\\sigma_x+\\Delta\\sigma_z)$ (plus an offset), you can choose $\\Omega$, $\\Delta$ and $t$.\nThe maximum Rabi frequency is $\\Omega/2\\pi=1$ MHz. Use $\\sqrt2\\approx1.4$.",
-"src": "tl-hadamard#2"
-},
-{
-"id": "L05-021",
-"lec": "L05",
-"type": "debug",
-"level": 2,
-"q": "Line 1: $\\ket{00}$, no atom is coupled → phase $+1$. Line 2: $\\ket{01}$, the target makes a full $2\\pi$ cycle $\\ket1\\to\\ket r\\to\\ket1$ → phase $-1$. Line 3: $\\ket{10}$, the control goes $\\ket1\\to\\ket r$ and back ($\\pi+\\pi$) → phase $-1$. Line 4: $\\ket{11}$, the control sits in $\\ket r$, the target pulse is blocked, but the target still picks up its own $-1$ → total $+1$. Which line is wrong?",
-"choices": [
-"Line 1",
-"Line 2",
-"Line 3",
-"Line 4",
-"The error is in the pulse sequence, not in the table"
-],
-"answer": 3,
-"why": "Blockade makes the target's $2\\pi$ pulse **off resonance**, so it does nothing; only the control's $-1$ remains and $\\ket{11}\\to-\\ket{11}$. The table is $\\mathrm{diag}(1,-1,-1,-1)$. Lines 1–3 are right.",
-"t": "Debug a CZ phase table · Which line is wrong?",
-"s": "Rydberg CZ sequence: $\\pi$ pulse on the control ($\\ket1\\leftrightarrow\\ket r$), $2\\pi$ pulse on the target,\n$\\pi$ pulse on the control. A student lists the phases acquired by each input state.",
-"src": "tl-cz-debug#0"
-},
-{
-"id": "L05-022",
+"id": "L05-005",
 "lec": "L05",
 "type": "debug",
 "level": 2,
@@ -6372,26 +1996,7 @@ window.QUESTIONS = [
 "src": "tl-cz-debug#1"
 },
 {
-"id": "L05-023",
-"lec": "L05",
-"type": "debug",
-"level": 2,
-"q": "How is $\\mathrm{diag}(1,-1,-1,-1)$ related to $\\mathrm{CZ}=\\mathrm{diag}(1,1,1,-1)$?",
-"choices": [
-"Equal up to a global phase",
-"Not related",
-"Equal up to a Hadamard on the target",
-"Equal up to a SWAP",
-"Equal up to single-qubit $Z$ gates on both qubits"
-],
-"answer": 4,
-"why": "$(Z\\otimes Z)\\,\\mathrm{diag}(1,1,1,-1)=\\mathrm{diag}(1,-1,-1,-1)$. A global phase would multiply **all** entries (A); SWAP and Hadamard do not act on diagonal gates this way.",
-"t": "Debug a CZ phase table · Relate to the standard CZ",
-"s": "Rydberg CZ sequence: $\\pi$ pulse on the control ($\\ket1\\leftrightarrow\\ket r$), $2\\pi$ pulse on the target,\n$\\pi$ pulse on the control. A student lists the phases acquired by each input state.",
-"src": "tl-cz-debug#2"
-},
-{
-"id": "L05-024",
+"id": "L05-006",
 "lec": "L05",
 "type": "lab",
 "level": 1,
@@ -6410,45 +2015,7 @@ window.QUESTIONS = [
 "src": "tl-ramsey-lab#0"
 },
 {
-"id": "L05-025",
-"lec": "L05",
-"type": "lab",
-"level": 1,
-"q": "By how much must $\\Delta/2\\pi$ change to go from one Ramsey fringe maximum to the next?",
-"choices": [
-"50 Hz",
-"250 Hz",
-"1 kHz",
-"500 Hz",
-"2 kHz"
-],
-"answer": 3,
-"why": "$P_e=\\cos^2(\\Delta T/2)$ repeats when $\\Delta T$ changes by $2\\pi$, i.e. $\\delta f=1/T=500$ Hz. (B) and (C) are $1/2T$ and $2/T$.",
-"t": "Ramsey fringes in the Bloch-sphere app · Estimate the fringe spacing",
-"s": "Open the Bloch-sphere app in Ramsey mode. Two $\\pi/2$ pulses are separated by a free evolution time\n$T=2$ ms. Watch the Bloch vector during the dark time and vary $\\Delta$.",
-"src": "tl-ramsey-lab#1"
-},
-{
-"id": "L05-026",
-"lec": "L05",
-"type": "lab",
-"level": 1,
-"q": "Why are Ramsey fringes better for a clock than a single long Rabi pulse of the same duration?",
-"choices": [
-"They are narrower by a factor 10",
-"They need no laser",
-"They are immune to the quantum projection noise",
-"Same width $\\sim1/T$, but less power broadening and insensitive to the pulse area",
-"The atoms do not decohere during the dark time"
-],
-"answer": 3,
-"why": "Linewidth $\\sim1/T$ in both cases, but the dark period makes the result independent of the intensity (no power broadening, no light shift during the interrogation). (A) and (C) are false; (B) the laser is needed for the pulses; (E) decoherence still acts.",
-"t": "Ramsey fringes in the Bloch-sphere app · Compare with Rabi",
-"s": "Open the Bloch-sphere app in Ramsey mode. Two $\\pi/2$ pulses are separated by a free evolution time\n$T=2$ ms. Watch the Bloch vector during the dark time and vary $\\Delta$.",
-"src": "tl-ramsey-lab#2"
-},
-{
-"id": "L05-027",
+"id": "L05-007",
 "lec": "L05",
 "type": "calc",
 "level": 1,
@@ -6474,45 +2041,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L05-028",
-"lec": "L05",
-"type": "calc",
-"level": 1,
-"q": "What is the polar angle of the axis from the north pole?",
-"choices": [
-"$15°$",
-"$45°$",
-"$60°$",
-"$75°$",
-"$30°$"
-],
-"answer": 4,
-"why": "$\\tan\\theta_n=\\Omega/\\Delta=1/\\sqrt3$, so $\\theta_n=30°$. (C) is the angle from the $x$ axis, i.e. the swapped-roles mistake; $45°$ would be $\\Delta=\\Omega$ (the Hadamard axis).",
-"t": "Read the rotation axis off the Hamiltonian · Polar angle of the axis",
-"s": "$H=\\frac\\hbar2(\\Omega\\sigma_x+\\Delta\\sigma_z)$ with real $\\Omega$ and $\\Delta=\\sqrt3\\,\\Omega$. The qubit starts in $\\ket0$\n(north pole). Sketch questions are answered by the axis and the cone, so find those numbers first.",
-"src": "tl-axis-from-h#1"
-},
-{
-"id": "L05-029",
-"lec": "L05",
-"type": "calc",
-"level": 1,
-"q": "What is the maximum population in $\\ket1$ reached on the trajectory?",
-"choices": [
-"$3/4$",
-"$1/2$",
-"$1/4$",
-"$1$",
-"$1/3$"
-],
-"answer": 2,
-"why": "The trajectory is a cone of half-angle $30°$ around the axis, reaching polar angle $60°$; $P_1=\\sin^2 30°=\\Omega^2/(\\Omega^2+\\Delta^2)=1/4$ — the Rabi amplitude. (A) is $\\Delta^2/\\Omega_{\\rm eff}^2$; (D) is the resonant value.",
-"t": "Read the rotation axis off the Hamiltonian · Largest population in $\\ket1$",
-"s": "$H=\\frac\\hbar2(\\Omega\\sigma_x+\\Delta\\sigma_z)$ with real $\\Omega$ and $\\Delta=\\sqrt3\\,\\Omega$. The qubit starts in $\\ket0$\n(north pole). Sketch questions are answered by the axis and the cone, so find those numbers first.",
-"src": "tl-axis-from-h#2"
-},
-{
-"id": "L05-030",
+"id": "L05-008",
 "lec": "L05",
 "type": "calc",
 "level": 1,
@@ -6531,26 +2060,7 @@ window.QUESTIONS = [
 "src": "tl-axis-from-h#3"
 },
 {
-"id": "L05-031",
-"lec": "L05",
-"type": "concept",
-"level": 1,
-"q": "Four sketch steps: (1) mark the start point (south pole), $45°$ from the axis; (2) read $\\vb\\Omega_{\\rm vec}=(\\Omega,0,-\\Omega)$ and draw the axis $(\\hat x-\\hat z)/\\sqrt2$; (3) add the direction (right-hand rule $\\dot{\\vb u}=\\vb\\Omega_{\\rm vec}\\times\\vb u$) and the period $2\\pi/(\\sqrt2\\,\\Omega)$; (4) draw the cone/circle through the start point. In which order do you do them?",
-"choices": [
-"1, 2, 3, 4",
-"2, 1, 4, 3",
-"2, 3, 1, 4",
-"4, 2, 1, 3",
-"2, 4, 1, 3"
-],
-"answer": 1,
-"why": "Axis first, then the start point and the cone through it, then direction and speed — the same four steps for every pulse. Direction and period (3) need the circle; the circle (4) needs the axis and the start point.",
-"t": "Sketch a detuned pulse step by step · Which sequence is correct?",
-"s": "Sketch the Bloch-sphere trajectory of $\\ket1$ (south pole) under $H=\\frac\\hbar2(\\Omega\\sigma_x-\\Omega\\sigma_z)$, i.e. $\\Delta=-\\Omega$.",
-"src": "tl-trajectory-order#0"
-},
-{
-"id": "L05-032",
+"id": "L05-009",
 "lec": "L05",
 "type": "concept",
 "level": 1,
@@ -6576,235 +2086,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L05-033",
-"lec": "L05",
-"type": "concept",
-"level": 1,
-"q": "How long does the half rotation take?",
-"choices": [
-"$\\pi/\\Omega$",
-"$\\pi/(2\\Omega)$",
-"$\\sqrt2\\,\\pi/\\Omega$",
-"$2\\pi/\\Omega$",
-"$\\pi/(\\sqrt2\\,\\Omega)$"
-],
-"answer": 4,
-"why": "The rotation speed is $\\Omega_{\\rm eff}=\\sqrt2\\,\\Omega$, so a $\\pi$ rotation takes $\\pi/(\\sqrt2\\Omega)$. (A) uses the bare $\\Omega$; (C) multiplies instead of dividing by $\\sqrt2$.",
-"t": "Sketch a detuned pulse step by step · Time to the far point",
-"s": "Sketch the Bloch-sphere trajectory of $\\ket1$ (south pole) under $H=\\frac\\hbar2(\\Omega\\sigma_x-\\Omega\\sigma_z)$, i.e. $\\Delta=-\\Omega$.",
-"src": "tl-trajectory-order#2"
-},
-{
-"id": "L05-034",
-"lec": "L05",
-"type": "calc",
-"level": 2,
-"q": "Which detuning makes a single square pulse act as a Hadamard gate (up to a global phase)?",
-"choices": [
-"$\\Delta=0$",
-"$\\Delta=\\sqrt2\\,\\Omega$",
-"$\\Delta=\\Omega/2$",
-"$\\Delta=\\Omega$",
-"$\\Delta=2\\Omega$"
-],
-"answer": 3,
-"why": "Hadamard $=(\\sigma_x+\\sigma_z)/\\sqrt2$ is a $\\pi$ rotation about the $45°$ axis, which needs $\\Delta=\\Omega$. (A) gives the axis $x$ (a NOT-type gate); (B), (C), (E) tilt the axis by $35°$, $27°$ or $63°$ from $x$ instead of $45°$.",
-"t": "Hadamard from a detuned pulse — how long? · Choose the detuning",
-"s": "A microwave drives a qubit with Rabi frequency $\\Omega/2\\pi=2$ MHz. You may set the detuning freely. Use $\\sqrt2\\approx1.4$.",
-"src": "tl-hadamard-pulse-time#0"
-},
-{
-"id": "L05-035",
-"lec": "L05",
-"type": "calc",
-"level": 2,
-"q": "Which expression gives the duration $t_H$ of this pulse?",
-"choices": [
-"$t_H=\\dfrac\\pi\\Omega$",
-"$t_H=\\dfrac{\\pi}{2\\Omega}$",
-"$t_H=\\dfrac{2\\pi}{\\sqrt2\\,\\Omega}$",
-"$t_H=\\dfrac{\\sqrt2\\,\\pi}{\\Omega}$",
-"$t_H=\\dfrac{\\pi}{\\sqrt2\\,\\Omega}$"
-],
-"answer": 4,
-"why": "The rotation angle is $\\Omega_Rt$ with $\\Omega_R=\\sqrt{\\Omega^2+\\Delta^2}=\\sqrt2\\,\\Omega$ and we need $\\pi$. (A) forgets the detuning; (B) is the $\\pi/2$ pulse; (D) multiplies instead of divides; (C) is a $2\\pi$ rotation.",
-"t": "Hadamard from a detuned pulse — how long? · Which expression is $t_H$?",
-"s": "A microwave drives a qubit with Rabi frequency $\\Omega/2\\pi=2$ MHz. You may set the detuning freely. Use $\\sqrt2\\approx1.4$.",
-"src": "tl-hadamard-pulse-time#1"
-},
-{
-"id": "L05-036",
-"lec": "L05",
-"type": "calc",
-"level": 2,
-"q": "How long is the pulse for $\\Omega/2\\pi=2$ MHz?",
-"choices": [
-"$\\approx0.09$ µs",
-"$\\approx0.25$ µs",
-"$\\approx0.5$ µs",
-"$\\approx0.18$ µs",
-"$\\approx1.4$ µs"
-],
-"answer": 3,
-"why": "$t_H=1/(2\\sqrt2 f)=1/(5.6\\ {\\rm MHz})\\approx0.18$ µs. (B) is $\\Omega t=\\pi$ ($1/4f$, no detuning); (A) is half of the right value; (C) and (E) are off by clear factors.",
-"t": "Hadamard from a detuned pulse — how long? · Estimate $t_H$",
-"s": "A microwave drives a qubit with Rabi frequency $\\Omega/2\\pi=2$ MHz. You may set the detuning freely. Use $\\sqrt2\\approx1.4$.",
-"src": "tl-hadamard-pulse-time#2"
-},
-{
-"id": "L05-037",
-"lec": "L05",
-"type": "calc",
-"level": 2,
-"q": "A student checks the gate. Line 1: $U(t_H)=\\ee^{\\ii\\Delta t_H/2}R_{(\\hat x+\\hat z)/\\sqrt2}(\\pi)$. Line 2: $R_{\\hat n}(\\pi)=-\\ii\\,\\hat n\\cdot\\vb\\sigma=-\\ii(\\sigma_x+\\sigma_z)/\\sqrt2$. Line 3: the prefactor $\\ee^{\\ii\\Delta t_H/2}$ changes the populations, so the gate is not a Hadamard. Line 4: hence $U(t_H)=(\\text{phase})\\times H_{\\rm Had}$. Which line is wrong?",
-"choices": [
-"Line 1",
-"Line 2",
-"Line 4",
-"Line 3",
-"The error is in the pulse duration, not in the lines"
-],
-"answer": 3,
-"why": "An overall factor multiplies every amplitude equally — a global phase, invisible in any measurement; so Line 3 is wrong and Line 4 is correct. Lines 1–2 are standard.",
-"t": "Hadamard from a detuned pulse — how long? · Which line is wrong?",
-"s": "A microwave drives a qubit with Rabi frequency $\\Omega/2\\pi=2$ MHz. You may set the detuning freely. Use $\\sqrt2\\approx1.4$.",
-"src": "tl-hadamard-pulse-time#3"
-},
-{
-"id": "L05-038",
-"lec": "L05",
-"type": "estimate",
-"level": 2,
-"q": "To leading order, how does the Bloch vector of $\\ket+$ move?",
-"choices": [
-"It precesses along the equator, $+\\hat x\\to+\\hat y$, at rate $\\Delta$",
-"It stays at $+\\hat x$",
-"Along a meridian towards the south pole",
-"It precesses along the equator, $+\\hat x\\to-\\hat y$, at rate $\\Omega$",
-"It tilts slowly towards $+\\hat z$"
-],
-"answer": 0,
-"why": "The axis is $\\approx\\hat z$ and $\\hat z\\times\\hat x=+\\hat y$. (C) and (E) would need a strong $x$ component of the axis; (B) neglects $\\Delta$; (D) has the wrong rate and sign.",
-"t": "A T gate from a far-detuned pulse · Predict the motion",
-"s": "Rabi frequency $\\Omega/2\\pi=1$ MHz, detuning $\\Delta/2\\pi=50$ MHz ($\\Delta\\gg\\Omega$). The start state is $\\ket+$.",
-"src": "tl-t-gate-far-detuned#0"
-},
-{
-"id": "L05-039",
-"lec": "L05",
-"type": "estimate",
-"level": 2,
-"q": "After what time does $\\ket+$ acquire the relative phase $\\pi/4$ of a T gate?",
-"choices": [
-"$\\approx10$ ns",
-"$\\approx20$ ns",
-"$\\approx125$ ns",
-"$\\approx0.25$ ns",
-"$\\approx2.5$ ns"
-],
-"answer": 4,
-"why": "$\\Delta t=\\pi/4$, so $t=1/(8\\,\\Delta/2\\pi)=1/(400\\ {\\rm MHz})=2.5$ ns. (A) uses $\\Delta t=\\pi$ (4 times too long); (B) corresponds to $\\Delta t=2\\pi$; (C) uses $\\Omega$ instead of $\\Delta$; (D) is a factor 10 too short.",
-"t": "A T gate from a far-detuned pulse · Estimate $t_T$",
-"s": "Rabi frequency $\\Omega/2\\pi=1$ MHz, detuning $\\Delta/2\\pi=50$ MHz ($\\Delta\\gg\\Omega$). The start state is $\\ket+$.",
-"src": "tl-t-gate-far-detuned#1"
-},
-{
-"id": "L05-040",
-"lec": "L05",
-"type": "estimate",
-"level": 2,
-"q": "What is the tilt of the rotation axis away from $\\hat z$, which sets the size of the gate error?",
-"choices": [
-"$\\approx0.5$ rad",
-"$\\approx0.2$ rad",
-"$\\approx2\\times10^{-3}$ rad",
-"$\\approx0.02$ rad",
-"$\\approx1$ rad"
-],
-"answer": 3,
-"why": "$\\tan\\theta_n=\\Omega/\\Delta=1/50=0.02$; the population error is of order $(\\Omega/\\Delta)^2\\approx4\\times10^{-4}$. (E) is the resonant limit.",
-"t": "A T gate from a far-detuned pulse · Estimate the error",
-"s": "Rabi frequency $\\Omega/2\\pi=1$ MHz, detuning $\\Delta/2\\pi=50$ MHz ($\\Delta\\gg\\Omega$). The start state is $\\ket+$.",
-"src": "tl-t-gate-far-detuned#2"
-},
-{
-"id": "L05-041",
-"lec": "L05",
-"type": "exam",
-"level": 3,
-"q": "Writing $H=\\frac\\hbar2(\\Omega\\sigma_x+\\Delta\\sigma_z)$, what are $\\Omega$ and $\\Delta$?",
-"choices": [
-"$\\Omega=\\mu_BB_x/\\hbar$, $\\Delta=\\mu_BB_z/\\hbar$",
-"$\\Omega=g\\mu_BB_x/2\\hbar$, $\\Delta=0$",
-"$\\Omega=2\\mu_BB_x/\\hbar$, $\\Delta=\\mu_BB_z/\\hbar$",
-"$\\Omega=\\mu_BB_x/2\\hbar$, $\\Delta=\\mu_BB_z/2\\hbar$",
-"$\\Omega=2\\mu_BB_x/\\hbar$, $\\Delta=2\\mu_BB_z/\\hbar$"
-],
-"answer": 4,
-"why": "Compare $\\mu_BB_x\\sigma_x$ with $\\frac\\hbar2\\Omega\\sigma_x$ and likewise for $z$: both carry the same factor $2\\mu_B/\\hbar$. (A) and (D) drop or halve the factor 2; (C) treats $x$ and $z$ differently; (B) has no detuning.",
-"t": "Adiabatic rapid passage of an electron spin · Map onto the standard model",
-"s": "An electron spin ($g=2$) sits in a field $\\vb B=B_x\\hat x+B_z(t)\\hat z$ with constant $B_x=10$ mG;\n$B_z$ is swept linearly from $-1$ G to $+1$ G at the rate $\\dot B_z=1$ G/ms. Initially the spin is in the ground state of the field\n$B_z=-1$ G. Hamiltonian: $H=\\mu_B\\,\\vb B\\cdot\\vb\\sigma$. Use $2\\mu_B/h\\approx2.8$ MHz/G and $\\pi^2\\approx10$.",
-"src": "tl-exam-spin-arp#0"
-},
-{
-"id": "L05-042",
-"lec": "L05",
-"type": "exam",
-"level": 3,
-"q": "What is the minimum splitting of the two levels, as a frequency $\\Delta E_{\\min}/h$?",
-"choices": [
-"$\\approx2.8$ kHz",
-"$\\approx14$ kHz",
-"$\\approx280$ kHz",
-"$\\approx28$ kHz",
-"$\\approx2.8$ MHz"
-],
-"answer": 3,
-"why": "The gap at $B_z=0$ is $\\hbar\\Omega=2\\mu_BB_x$, so $\\Delta E_{\\min}/h=2.8\\ {\\rm MHz/G}\\times0.01\\ {\\rm G}=28$ kHz. (B) is the factor-2 trap ($\\mu_BB_x$ instead of $2\\mu_BB_x$).",
-"t": "Adiabatic rapid passage of an electron spin · Estimate the minimum gap",
-"s": "An electron spin ($g=2$) sits in a field $\\vb B=B_x\\hat x+B_z(t)\\hat z$ with constant $B_x=10$ mG;\n$B_z$ is swept linearly from $-1$ G to $+1$ G at the rate $\\dot B_z=1$ G/ms. Initially the spin is in the ground state of the field\n$B_z=-1$ G. Hamiltonian: $H=\\mu_B\\,\\vb B\\cdot\\vb\\sigma$. Use $2\\mu_B/h\\approx2.8$ MHz/G and $\\pi^2\\approx10$.",
-"src": "tl-exam-spin-arp#1"
-},
-{
-"id": "L05-043",
-"lec": "L05",
-"type": "exam",
-"level": 3,
-"q": "With $\\Omega/2\\pi=28$ kHz and $\\dot\\Delta/2\\pi=2.8\\times10^{9}$ Hz/s, what is the probability $P_{\\rm dia}=\\exp(-\\pi\\Omega^2/2\\dot\\Delta)$ of failing to follow the field?",
-"choices": [
-"$\\approx0.9$",
-"$\\approx0.4$",
-"$\\approx0.003$",
-"$\\approx10^{-5}$",
-"$\\approx0.06$"
-],
-"answer": 4,
-"why": "Exponent $=\\pi^2f_\\Omega^2/\\dot f_\\Delta\\approx10\\cdot(28\\times10^3)^2/(2.8\\times10^9)\\approx2.8$, so $P_{\\rm dia}\\approx\\ee^{-2.8}\\approx0.06$. (D) and (C) would need exponents of 6–11 (a $2\\pi$ error upwards); (A) and (B) need exponents below 1.",
-"t": "Adiabatic rapid passage of an electron spin · Estimate $P_{\\rm dia}$",
-"s": "An electron spin ($g=2$) sits in a field $\\vb B=B_x\\hat x+B_z(t)\\hat z$ with constant $B_x=10$ mG;\n$B_z$ is swept linearly from $-1$ G to $+1$ G at the rate $\\dot B_z=1$ G/ms. Initially the spin is in the ground state of the field\n$B_z=-1$ G. Hamiltonian: $H=\\mu_B\\,\\vb B\\cdot\\vb\\sigma$. Use $2\\mu_B/h\\approx2.8$ MHz/G and $\\pi^2\\approx10$.",
-"src": "tl-exam-spin-arp#2"
-},
-{
-"id": "L05-044",
-"lec": "L05",
-"type": "exam",
-"level": 3,
-"q": "For a slow sweep, in which direction does the spin point at the end?",
-"choices": [
-"Along $-\\hat z$ — it followed the field and is flipped",
-"Along $\\hat x$",
-"Along $+\\hat z$, as at the start",
-"Along $-\\hat x$",
-"It points in a random direction"
-],
-"answer": 0,
-"why": "For $H=\\mu_B\\vb B\\cdot\\vb\\sigma$ the ground state has $\\ev{\\vb\\sigma}$ anti-parallel to $\\vb B$. At the start $\\vb B\\parallel-\\hat z$ so $\\ev{\\vb\\sigma}\\parallel+\\hat z$; adiabatic following keeps it anti-parallel, so at the end it points along $-\\hat z$. (C) is the diabatic (fast) result; (B),(D) only occur at the crossing.",
-"t": "Adiabatic rapid passage of an electron spin · Final state",
-"s": "An electron spin ($g=2$) sits in a field $\\vb B=B_x\\hat x+B_z(t)\\hat z$ with constant $B_x=10$ mG;\n$B_z$ is swept linearly from $-1$ G to $+1$ G at the rate $\\dot B_z=1$ G/ms. Initially the spin is in the ground state of the field\n$B_z=-1$ G. Hamiltonian: $H=\\mu_B\\,\\vb B\\cdot\\vb\\sigma$. Use $2\\mu_B/h\\approx2.8$ MHz/G and $\\pi^2\\approx10$.",
-"src": "tl-exam-spin-arp#3"
-},
-{
-"id": "L05-045",
+"id": "L05-010",
 "lec": "L05",
 "type": "exam",
 "level": 3,
@@ -6830,7 +2112,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L05-046",
+"id": "L05-011",
 "lec": "L05",
 "type": "calc",
 "level": 1,
@@ -6849,45 +2131,7 @@ window.QUESTIONS = [
 "src": "hy-quantum-numbers#0"
 },
 {
-"id": "L05-047",
-"lec": "L05",
-"type": "calc",
-"level": 1,
-"q": "What is the energy of the state?",
-"choices": [
-"$-3.4$ eV",
-"$-1.5$ eV",
-"$-0.85$ eV",
-"$-0.54$ eV",
-"$-0.21$ eV"
-],
-"answer": 2,
-"why": "$E_n=-13.6\\ {\\rm eV}/n^2=-13.6/16=-0.85$ eV; it depends on $n$ only, not separately on $n'$ and $\\ell$. (B) and (D) are $n=3$ and $n=5$; (A) is $n=2$.",
-"t": "From node count to energy and degeneracy · Estimate the energy",
-"s": "A hydrogen eigenstate has $n'=1$ radial node and orbital angular momentum $\\ell=2$\n(non-relativistic, no spin). Use $\\mathrm{Ry}\\approx13.6$ eV.",
-"src": "hy-quantum-numbers#1"
-},
-{
-"id": "L05-048",
-"lec": "L05",
-"type": "calc",
-"level": 1,
-"q": "How many orthogonal states (without spin) share this energy?",
-"choices": [
-"5",
-"9",
-"25",
-"32",
-"16"
-],
-"answer": 4,
-"why": "$\\sum_{\\ell'=0}^{n-1}(2\\ell'+1)=n^2=16$. (A) is only the $2\\ell+1$ states of this $\\ell$; (B) and (C) are $n=3,5$; (D) includes spin, $2n^2$.",
-"t": "From node count to energy and degeneracy · Count the degenerate states",
-"s": "A hydrogen eigenstate has $n'=1$ radial node and orbital angular momentum $\\ell=2$\n(non-relativistic, no spin). Use $\\mathrm{Ry}\\approx13.6$ eV.",
-"src": "hy-quantum-numbers#2"
-},
-{
-"id": "L05-049",
+"id": "L05-012",
 "lec": "L05",
 "type": "calc",
 "level": 1,
@@ -6906,26 +2150,7 @@ window.QUESTIONS = [
 "src": "hy-quantum-numbers#3"
 },
 {
-"id": "L05-050",
-"lec": "L05",
-"type": "calc",
-"level": 1,
-"q": "What is $c$ in atomic units?",
-"choices": [
-"$1$",
-"$\\alpha\\approx1/137$",
-"$2\\pi$",
-"$1/\\alpha\\approx137$",
-"$\\alpha^2$"
-],
-"answer": 3,
-"why": "The atomic unit of velocity is $\\alpha c$ (the 1s electron speed), so $c=1/\\alpha\\approx137$ a.u. (B) is the speed of the 1s electron in units of $c$.",
-"t": "Working in atomic units · Speed of light",
-"s": "Atomic units: $\\hbar=m_e=e=4\\pi\\epsilon_0=1$. Hydrogen-like ion with $Z=2$, level $n=3$.\nUse $\\alpha\\approx1/137$, $E_h\\approx27$ eV, $a_0\\approx0.53$ Å, $\\hbar\\approx6.6\\times10^{-16}$ eV s.",
-"src": "hy-atomic-units#0"
-},
-{
-"id": "L05-051",
+"id": "L05-013",
 "lec": "L05",
 "type": "calc",
 "level": 1,
@@ -6944,64 +2169,7 @@ window.QUESTIONS = [
 "src": "hy-atomic-units#1"
 },
 {
-"id": "L05-052",
-"lec": "L05",
-"type": "calc",
-"level": 1,
-"q": "What is the energy of the $n=3$ level for $Z=2$?",
-"choices": [
-"$-1.5$ eV",
-"$-12$ eV",
-"$-3$ eV",
-"$-24$ eV",
-"$-6$ eV"
-],
-"answer": 4,
-"why": "$-Z^2\\cdot13.6/n^2=-4\\cdot13.6/9\\approx-6$ eV. (B) uses $E_h$ without the $\\frac12$ (factor 2 too large); (C) has an extra factor 2 (Hartree formula with Ry); (A) forgets $Z^2$ (that is hydrogen, $-1.5$ eV); (D) is a factor 4 off.",
-"t": "Working in atomic units · Estimate $E_n$ in eV",
-"s": "Atomic units: $\\hbar=m_e=e=4\\pi\\epsilon_0=1$. Hydrogen-like ion with $Z=2$, level $n=3$.\nUse $\\alpha\\approx1/137$, $E_h\\approx27$ eV, $a_0\\approx0.53$ Å, $\\hbar\\approx6.6\\times10^{-16}$ eV s.",
-"src": "hy-atomic-units#2"
-},
-{
-"id": "L05-053",
-"lec": "L05",
-"type": "calc",
-"level": 1,
-"q": "What is the order of magnitude of the atomic unit of time $\\hbar/E_h$?",
-"choices": [
-"$10^{-19}$ s",
-"$10^{-18}$ s",
-"$10^{-16}$ s",
-"$10^{-15}$ s",
-"$10^{-17}$ s"
-],
-"answer": 4,
-"why": "$6.6\\times10^{-16}\\ {\\rm eV\\,s}/27\\ {\\rm eV}\\approx2.4\\times10^{-17}$ s; the 1s orbital period is $2\\pi$ of these, about 150 as. (A)–(D) are off by one to two powers of ten.",
-"t": "Working in atomic units · Atomic unit of time",
-"s": "Atomic units: $\\hbar=m_e=e=4\\pi\\epsilon_0=1$. Hydrogen-like ion with $Z=2$, level $n=3$.\nUse $\\alpha\\approx1/137$, $E_h\\approx27$ eV, $a_0\\approx0.53$ Å, $\\hbar\\approx6.6\\times10^{-16}$ eV s.",
-"src": "hy-atomic-units#3"
-},
-{
-"id": "L05-054",
-"lec": "L05",
-"type": "calc",
-"level": 1,
-"q": "What is the order of magnitude of the atomic unit of electric field $E_h/(ea_0)$?",
-"choices": [
-"$5\\times10^{7}$ V/m",
-"$5\\times10^{9}$ V/m",
-"$5\\times10^{11}$ V/m",
-"$5\\times10^{13}$ V/m",
-"$5\\times10^{15}$ V/m"
-],
-"answer": 2,
-"why": "$27\\ {\\rm V}/0.53\\ \\text{Å}=27/(0.53\\times10^{-10})\\ {\\rm V/m}\\approx5\\times10^{11}$ V/m. Lab fields are tiny by comparison, so the Stark effect is perturbative. The other options are off by powers of 100.",
-"t": "Working in atomic units · Atomic unit of electric field",
-"s": "Atomic units: $\\hbar=m_e=e=4\\pi\\epsilon_0=1$. Hydrogen-like ion with $Z=2$, level $n=3$.\nUse $\\alpha\\approx1/137$, $E_h\\approx27$ eV, $a_0\\approx0.53$ Å, $\\hbar\\approx6.6\\times10^{-16}$ eV s.",
-"src": "hy-atomic-units#4"
-},
-{
-"id": "L05-055",
+"id": "L05-014",
 "lec": "L05",
 "type": "calc",
 "level": 1,
@@ -7020,64 +2188,7 @@ window.QUESTIONS = [
 "src": "hy-atomic-units#5"
 },
 {
-"id": "L05-056",
-"lec": "L05",
-"type": "calc",
-"level": 1,
-"q": "Steps: (1) multiply by $r^k$, integrand $\\frac1{24}r^{4+k}\\ee^{-r}$; (2) use $\\int_0^\\infty x^m\\ee^{-x}\\dd x=m!$, so $\\ev{r^k}=(4+k)!/24$; (3) radial probability density $P(r)=r^2R_{21}^2=\\frac1{24}r^4\\ee^{-r}$; (4) substitute $x=r$ ($=Zr$) to bring the integral to the form $\\int x^m\\ee^{-x}$. In which order do you do them?",
-"choices": [
-"1, 3, 4, 2",
-"3, 1, 4, 2",
-"3, 4, 1, 2",
-"3, 1, 2, 4",
-"4, 3, 1, 2"
-],
-"answer": 1,
-"why": "Density with the $r^2$ first, then the weight $r^k$, then the substitution, then the factorial and the result. (A) multiplies by $r^k$ before the density exists; (C) substitutes before the integrand is written; (D) uses the factorial before the substitution.",
-"t": "Radial integrals of the 2p state with $\\int x^k\\ee^{-x}=k!$ · Which sequence is correct?",
-"s": "Hydrogen ($Z=1$), atomic units: $R_{21}(r)=\\frac1{\\sqrt3}\\left(\\frac 12\\right)^{3/2}r\\,\\ee^{-r/2}$.\nCompute $\\ev{r^k}_{2p}$ in units of $a_0^k$.",
-"src": "hy-radial-order#0"
-},
-{
-"id": "L05-057",
-"lec": "L05",
-"type": "calc",
-"level": 1,
-"q": "What is $\\ev r$ in the $2p$ state, in units of $a_0$?",
-"choices": [
-"$2$",
-"$4$",
-"$5$",
-"$6$",
-"$10$"
-],
-"answer": 2,
-"why": "$k=1$, $5!/24=5$. Check against $\\frac{a_0}{2Z}[3n^2-\\ell(\\ell+1)]=\\frac12(12-2)=5$ ✓. (B) is $r_{\\max}$ (the most probable radius), (A) the 1s-like guess $n^2/2$.",
-"t": "Radial integrals of the 2p state with $\\int x^k\\ee^{-x}=k!$ · Mean radius",
-"s": "Hydrogen ($Z=1$), atomic units: $R_{21}(r)=\\frac1{\\sqrt3}\\left(\\frac 12\\right)^{3/2}r\\,\\ee^{-r/2}$.\nCompute $\\ev{r^k}_{2p}$ in units of $a_0^k$.",
-"src": "hy-radial-order#1"
-},
-{
-"id": "L05-058",
-"lec": "L05",
-"type": "calc",
-"level": 1,
-"q": "What is the spread $\\Delta r=\\sqrt{\\ev{r^2}-\\ev r^2}$ of the $2p$ state, in units of $a_0$? (Use $\\ev{r^2}=6!/24=30$.)",
-"choices": [
-"$0.5$",
-"$2.2$",
-"$5$",
-"$1$",
-"$5.5$"
-],
-"answer": 1,
-"why": "$\\Delta r=\\sqrt{30-25}=\\sqrt5\\approx2.2$. (C) is $\\ev r$, (E) is $\\sqrt{\\ev{r^2}}$ (forgetting to subtract $\\ev r^2$).",
-"t": "Radial integrals of the 2p state with $\\int x^k\\ee^{-x}=k!$ · Radial spread",
-"s": "Hydrogen ($Z=1$), atomic units: $R_{21}(r)=\\frac1{\\sqrt3}\\left(\\frac 12\\right)^{3/2}r\\,\\ee^{-r/2}$.\nCompute $\\ev{r^k}_{2p}$ in units of $a_0^k$.",
-"src": "hy-radial-order#2"
-},
-{
-"id": "L05-059",
+"id": "L05-015",
 "lec": "L05",
 "type": "calc",
 "level": 1,
@@ -7096,26 +2207,7 @@ window.QUESTIONS = [
 "src": "hy-radial-order#3"
 },
 {
-"id": "L05-060",
-"lec": "L05",
-"type": "debug",
-"level": 2,
-"q": "Line 1: $R_{21}(r)\\propto r\\,\\ee^{-r/2a_0}$. Line 2: probability per unit length, $P(r)\\propto\\abs{R_{21}}^2\\propto r^2\\ee^{-r/a_0}$. Line 3: $P'(r)=0\\Rightarrow\\frac2r=\\frac1{a_0}$. Line 4: $r_{\\max}=2a_0$. Which line is wrong?",
-"choices": [
-"Line 1",
-"Line 2",
-"Line 3",
-"Line 4",
-"The error is in the question, not in the lines"
-],
-"answer": 1,
-"why": "The probability per unit length is $r^2\\abs{R}^2$ (shell volume $4\\pi r^2\\dd r$, angular part normalised), so $P\\propto r^4\\ee^{-r/a_0}$. Lines 3–4 then follow the wrong line consistently, so they are not the origin of the error.",
-"t": "Debug the most probable radius · Which line is wrong?",
-"s": "A student finds the most probable electron–nucleus distance in the 2p state of hydrogen\nwith $R_{21}\\propto r\\,\\ee^{-r/2a_0}$.",
-"src": "hy-spot-rmax#0"
-},
-{
-"id": "L05-061",
+"id": "L05-016",
 "lec": "L05",
 "type": "debug",
 "level": 2,
@@ -7134,26 +2226,7 @@ window.QUESTIONS = [
 "src": "hy-spot-rmax#1"
 },
 {
-"id": "L05-062",
-"lec": "L05",
-"type": "debug",
-"level": 2,
-"q": "What is the most probable radius of the $3d$ state, in units of $a_0$? ($R_{32}\\propto r^2\\ee^{-r/3a_0}$)",
-"choices": [
-"$3$",
-"$6$",
-"$12$",
-"$9$",
-"$18$"
-],
-"answer": 3,
-"why": "$P\\propto r^2(r^2)^2\\ee^{-2r/3a_0}=r^6\\ee^{-2r/3a_0}$, maximum at $6/r=2/3a_0$, $r=9a_0=n^2a_0$. (B) forgets the $r^2$ Jacobian.",
-"t": "Debug the most probable radius · Transfer to 3d",
-"s": "A student finds the most probable electron–nucleus distance in the 2p state of hydrogen\nwith $R_{21}\\propto r\\,\\ee^{-r/2a_0}$.",
-"src": "hy-spot-rmax#2"
-},
-{
-"id": "L05-063",
+"id": "L05-017",
 "lec": "L05",
 "type": "debug",
 "level": 2,
@@ -7172,178 +2245,7 @@ window.QUESTIONS = [
 "src": "hy-spot-rmax#3"
 },
 {
-"id": "L05-064",
-"lec": "L05",
-"type": "concept",
-"level": 2,
-"q": "Which of these states has a non-zero probability density (per unit volume) at the nucleus?",
-"choices": [
-"$2p$",
-"$3p$",
-"$3d$",
-"$4f$",
-"$3s$"
-],
-"answer": 4,
-"why": "$R_{n\\ell}(0)\\ne0$ only for $\\ell=0$; every $\\ell\\ge1$ state vanishes like $r^\\ell$.",
-"t": "Density at the nucleus and the Darwin shift · Density at the nucleus",
-"s": "Hydrogen ($Z=1$). Use $R_{n\\ell}\\propto r^\\ell$ for $r\\to0$, $Y_{00}=1/\\sqrt{4\\pi}$, $\\alpha\\approx1/137$ and $E_h\\approx27$ eV.",
-"src": "hy-density-nucleus#0"
-},
-{
-"id": "L05-065",
-"lec": "L05",
-"type": "concept",
-"level": 2,
-"q": "What can be said about the radial probability per unit length $P(r)=r^2R^2$ at $r=0$?",
-"choices": [
-"It is non-zero for s states only",
-"It is non-zero for all states",
-"It is zero for $\\ell\\ge1$ only",
-"It diverges for s states",
-"It is zero for every state, because of the factor $r^2$"
-],
-"answer": 4,
-"why": "The factor $r^2$ kills it for every state (quiz question 4, second part). (A) confuses it with the density per volume $\\abs\\psi^2$.",
-"t": "Density at the nucleus and the Darwin shift · Probability per unit length",
-"s": "Hydrogen ($Z=1$). Use $R_{n\\ell}\\propto r^\\ell$ for $r\\to0$, $Y_{00}=1/\\sqrt{4\\pi}$, $\\alpha\\approx1/137$ and $E_h\\approx27$ eV.",
-"src": "hy-density-nucleus#1"
-},
-{
-"id": "L05-066",
-"lec": "L05",
-"type": "concept",
-"level": 2,
-"q": "What is $\\abs{\\psi_{3s}(0)}^2$ in units of $a_0^{-3}$?",
-"choices": [
-"$1/\\pi$",
-"$1/(3\\pi)$",
-"$1/(9\\pi)$",
-"$1/(27\\pi)$",
-"$1/(81\\pi)$"
-],
-"answer": 3,
-"why": "$\\abs{\\psi_{n00}(0)}^2=\\frac{Z^3}{\\pi n^3a_0^3}$; it scales as $n^{-3}$, like all \"contact\" effects. (A) is $n=1$; (B) and (C) have the wrong power of $n$.",
-"t": "Density at the nucleus and the Darwin shift · Density of the 3s state",
-"s": "Hydrogen ($Z=1$). Use $R_{n\\ell}\\propto r^\\ell$ for $r\\to0$, $Y_{00}=1/\\sqrt{4\\pi}$, $\\alpha\\approx1/137$ and $E_h\\approx27$ eV.",
-"src": "hy-density-nucleus#2"
-},
-{
-"id": "L05-067",
-"lec": "L05",
-"type": "concept",
-"level": 2,
-"q": "In atomic units $W_D=\\frac{\\pi Z}{2c^2}\\delta^{(3)}(\\vb r)$. What is the first-order Darwin shift of the $3s$ level?",
-"choices": [
-"$\\approx0.3$ µeV",
-"$\\approx3$ µeV",
-"$\\approx270$ µeV",
-"$\\approx27$ µeV",
-"$\\approx2.7$ meV"
-],
-"answer": 3,
-"why": "$\\Delta E_D=\\frac{\\pi}{2c^2}\\cdot\\frac{1}{\\pi n^3}=\\frac{\\alpha^2}{2\\cdot27}E_h=\\frac{27\\ {\\rm eV}}{54\\cdot1.9\\times10^4}\\approx2.7\\times10^{-5}$ eV $=27$ µeV — positive, and zero for all $\\ell\\ge1$. The other options are off by factors of 10 or 100.",
-"t": "Density at the nucleus and the Darwin shift · Estimate the Darwin shift",
-"s": "Hydrogen ($Z=1$). Use $R_{n\\ell}\\propto r^\\ell$ for $r\\to0$, $Y_{00}=1/\\sqrt{4\\pi}$, $\\alpha\\approx1/137$ and $E_h\\approx27$ eV.",
-"src": "hy-density-nucleus#3"
-},
-{
-"id": "L05-068",
-"lec": "L05",
-"type": "calc",
-"level": 2,
-"q": "How do you evaluate $\\ev{W_{\\rm mv}}_{1s}$ fastest?",
-"choices": [
-"Apply $\\nabla^4$ to $\\ee^{-Zr}$",
-"Second-order perturbation theory",
-"Diagonalise $W_{\\rm mv}$ in the $n=1,2,3$ subspace",
-"Expand the Dirac equation to order $\\alpha^4$ and read off the term",
-"Use $\\ev{(H_0-V)^2}=E^2-2E\\ev V+\\ev{V^2}$, so only $\\ev{1/r}$ and $\\ev{1/r^2}$ are needed"
-],
-"answer": 4,
-"why": "$H_0$ acting on its eigenstate gives $E$; $\\nabla^4$ of $\\ee^{-Zr}$ produces a $\\delta$-function contribution that is easy to miss (A). (B) is not needed (first order suffices); (D) is circular; (C) is not exact.",
-"t": "Relativistic mass correction of the 1s level · Choose the route",
-"s": "Hydrogen-like ion, $Z=2$, 1s state $R_{10}=2Z^{3/2}\\ee^{-Zr}$ (atomic units). In atomic units\n$W_{\\rm mv}=-\\frac{p^4}{8c^2}=-\\frac1{2c^2}(H_0-V)^2$ with $V=-Z/r$. Use $\\alpha^2E_h\\approx1.5$ meV.",
-"src": "hy-mass-velocity-1s#0"
-},
-{
-"id": "L05-069",
-"lec": "L05",
-"type": "calc",
-"level": 2,
-"q": "What is $\\ev{1/r}_{1s}$ for $Z=2$, in atomic units?",
-"choices": [
-"$1/2$",
-"$1$",
-"$4$",
-"$2$",
-"$8$"
-],
-"answer": 3,
-"why": "$4Z^3\\int_0^\\infty r\\,\\ee^{-2Zr}\\dd r=4Z^3\\cdot\\frac{1!}{(2Z)^2}=Z=2$. (C) and (E) have the wrong power of $Z$.",
-"t": "Relativistic mass correction of the 1s level · $\\ev{1/r}$ in the 1s state",
-"s": "Hydrogen-like ion, $Z=2$, 1s state $R_{10}=2Z^{3/2}\\ee^{-Zr}$ (atomic units). In atomic units\n$W_{\\rm mv}=-\\frac{p^4}{8c^2}=-\\frac1{2c^2}(H_0-V)^2$ with $V=-Z/r$. Use $\\alpha^2E_h\\approx1.5$ meV.",
-"src": "hy-mass-velocity-1s#1"
-},
-{
-"id": "L05-070",
-"lec": "L05",
-"type": "calc",
-"level": 2,
-"q": "What is $\\ev{1/r^2}_{1s}$ for $Z=2$, in atomic units?",
-"choices": [
-"$2$",
-"$4$",
-"$16$",
-"$8$",
-"$1$"
-],
-"answer": 3,
-"why": "$4Z^3\\int_0^\\infty\\ee^{-2Zr}\\dd r=4Z^3\\cdot\\frac{0!}{2Z}=2Z^2=8$. (B) is $Z^2$ (forgetting the 2); (C) is $Z^4$; (A) is $Z$.",
-"t": "Relativistic mass correction of the 1s level · $\\ev{1/r^2}$ in the 1s state",
-"s": "Hydrogen-like ion, $Z=2$, 1s state $R_{10}=2Z^{3/2}\\ee^{-Zr}$ (atomic units). In atomic units\n$W_{\\rm mv}=-\\frac{p^4}{8c^2}=-\\frac1{2c^2}(H_0-V)^2$ with $V=-Z/r$. Use $\\alpha^2E_h\\approx1.5$ meV.",
-"src": "hy-mass-velocity-1s#2"
-},
-{
-"id": "L05-071",
-"lec": "L05",
-"type": "calc",
-"level": 2,
-"q": "What is $\\ev{W_{\\rm mv}}_{1s}$ for $Z=2$ in units of $\\alpha^2E_h$ (the coefficient of $1/c^2$ in atomic units)?",
-"choices": [
-"$-10$",
-"$-5$",
-"$+10$",
-"$-2.5$",
-"$-20$"
-],
-"answer": 0,
-"why": "$E=-\\frac{Z^2}2$: $E^2=\\frac{Z^4}4$, $-2E\\ev V=-2(-\\frac{Z^2}2)(-Z^2)=-Z^4$, $\\ev{V^2}=2Z^4$. Sum $\\frac54Z^4$, times $-\\frac1{2c^2}$: $-\\frac{5Z^4}{8}=-10$ for $Z=2$. (D) is $Z^2$ instead of $Z^4$; (C) has the wrong sign; (B), (E) are factors 2.",
-"t": "Relativistic mass correction of the 1s level · $\\ev{W_{\\rm mv}}$ in units of $\\alpha^2E_h$",
-"s": "Hydrogen-like ion, $Z=2$, 1s state $R_{10}=2Z^{3/2}\\ee^{-Zr}$ (atomic units). In atomic units\n$W_{\\rm mv}=-\\frac{p^4}{8c^2}=-\\frac1{2c^2}(H_0-V)^2$ with $V=-Z/r$. Use $\\alpha^2E_h\\approx1.5$ meV.",
-"src": "hy-mass-velocity-1s#3"
-},
-{
-"id": "L05-072",
-"lec": "L05",
-"type": "calc",
-"level": 2,
-"q": "What is the shift in meV?",
-"choices": [
-"$-0.15$ meV",
-"$-1.5$ meV",
-"$-150$ meV",
-"$-15$ meV",
-"$-1.5$ eV"
-],
-"answer": 3,
-"why": "$-10\\times\\alpha^2E_h=-10\\times1.5$ meV $=-15$ meV. The other options are off by powers of ten.",
-"t": "Relativistic mass correction of the 1s level · $\\ev{W_{\\rm mv}}$ in meV",
-"s": "Hydrogen-like ion, $Z=2$, 1s state $R_{10}=2Z^{3/2}\\ee^{-Zr}$ (atomic units). In atomic units\n$W_{\\rm mv}=-\\frac{p^4}{8c^2}=-\\frac1{2c^2}(H_0-V)^2$ with $V=-Z/r$. Use $\\alpha^2E_h\\approx1.5$ meV.",
-"src": "hy-mass-velocity-1s#4"
-},
-{
-"id": "L05-073",
+"id": "L05-018",
 "lec": "L05",
 "type": "calc",
 "level": 2,
@@ -7356,13 +2258,13 @@ window.QUESTIONS = [
 "Negative and independent of $Z$"
 ],
 "answer": 0,
-"why": "$-\\frac{Z^4}{8c^2}(8-3)=-\\frac{5Z^4}{8c^2}$ ✓ — the correction is $(Z\\alpha)^2$ times the binding energy $\\propto Z^2$. The minus sign in $W_{\\rm mv}$ makes it negative although $p^4\\ge0$ (A, D); (B), (E) have the wrong $Z$-scaling.",
+"why": "$-\\frac{Z^4}{8c^2}(8-3)=-\\frac{5Z^4}{8c^2}$ ✓ — the correction is $(Z\\alpha)^2$ times the binding energy $\\propto Z^2$. The minus sign in $W_{\\rm mv}$ makes it negative although $p^4\\ge0$ (C, D); (B), (E) have the wrong $Z$-scaling.",
 "t": "Relativistic mass correction of the 1s level · Check sign and scaling",
 "s": "Hydrogen-like ion, $Z=2$, 1s state $R_{10}=2Z^{3/2}\\ee^{-Zr}$ (atomic units). In atomic units\n$W_{\\rm mv}=-\\frac{p^4}{8c^2}=-\\frac1{2c^2}(H_0-V)^2$ with $V=-Z/r$. Use $\\alpha^2E_h\\approx1.5$ meV.",
 "src": "hy-mass-velocity-1s#5"
 },
 {
-"id": "L05-074",
+"id": "L05-019",
 "lec": "L05",
 "type": "exam",
 "level": 3,
@@ -7381,121 +2283,7 @@ window.QUESTIONS = [
 "src": "hy-exam-3d-fine#0"
 },
 {
-"id": "L05-075",
-"lec": "L05",
-"type": "exam",
-"level": 3,
-"q": "Which fine-structure levels arise from $3d$, with how many states each?",
-"choices": [
-"$3d_{3/2}$ (3 states) and $3d_{5/2}$ (5 states)",
-"$3d_{1/2}$ (2), $3d_{3/2}$ (4), $3d_{5/2}$ (6)",
-"$3d_{3/2}$ (4 states) and $3d_{5/2}$ (6 states)",
-"$3d_{3/2}$ (2 states) and $3d_{5/2}$ (8 states)",
-"A single level with 10 states"
-],
-"answer": 2,
-"why": "$j=\\ell\\pm\\frac12$ gives $\\frac32,\\frac52$; $4+6=10=5\\times2$ ✓. (A) forgets the factor $2j+1$; (B) has $j=\\frac12$, impossible for $\\ell=2$.",
-"t": "Fine-structure splitting of the 3d level · List the levels",
-"s": "Hydrogen, level $3d$. Atomic units:\n$R_{32}=\\frac{4}{81\\sqrt{30}}\\,r^2\\ee^{-r/3}$ and $W_{SO}=\\frac{1}{2c^2r^3}\\vb L\\cdot\\vb S$.\nFind the spin–orbit splitting between the two fine-structure levels. Use $\\alpha^2E_h\\approx1.5$ meV and $h\\approx4.1\\times10^{-15}$ eV s.",
-"src": "hy-exam-3d-fine#1"
-},
-{
-"id": "L05-076",
-"lec": "L05",
-"type": "exam",
-"level": 3,
-"q": "What is $\\ev{r^{-3}}$ for $3d$ in hydrogen, in units of $a_0^{-3}$? (Use $\\frac{1}{n^3\\ell(\\ell+\\frac12)(\\ell+1)}$.)",
-"choices": [
-"$1/30$",
-"$1/81$",
-"$1/135$",
-"$1/810$",
-"$1/405$"
-],
-"answer": 4,
-"why": "$n^3\\ell(\\ell+\\frac12)(\\ell+1)=27\\cdot2\\cdot\\frac52\\cdot3=405$. Direct check: $P(r)\\propto r^6\\ee^{-2r/3}$, $\\int r^3\\ee^{-2r/3}\\dd r=3!\\,(3/2)^4$. (D) is $\\frac12\\ev{r^{-3}}$, i.e. it already includes the $\\frac12$ of $W_{SO}$; (A)–(C) drop factors from the product $n^3\\ell(\\ell+\\frac12)(\\ell+1)$.",
-"t": "Fine-structure splitting of the 3d level · $\\ev{r^{-3}}_{3d}$",
-"s": "Hydrogen, level $3d$. Atomic units:\n$R_{32}=\\frac{4}{81\\sqrt{30}}\\,r^2\\ee^{-r/3}$ and $W_{SO}=\\frac{1}{2c^2r^3}\\vb L\\cdot\\vb S$.\nFind the spin–orbit splitting between the two fine-structure levels. Use $\\alpha^2E_h\\approx1.5$ meV and $h\\approx4.1\\times10^{-15}$ eV s.",
-"src": "hy-exam-3d-fine#2"
-},
-{
-"id": "L05-077",
-"lec": "L05",
-"type": "exam",
-"level": 3,
-"q": "What is the eigenvalue of $\\vb L\\cdot\\vb S$ in $3d_{3/2}$, in units of $\\hbar^2$?",
-"choices": [
-"$+1$",
-"$-1$",
-"$+\\frac32$",
-"$-\\frac32$",
-"$-2$"
-],
-"answer": 3,
-"why": "$\\frac12[j(j+1)-\\ell(\\ell+1)-s(s+1)]=\\frac12[\\frac{15}4-6-\\frac34]=-\\frac32$; for $j=\\frac52$ it is $\\frac12[\\frac{35}4-6-\\frac34]=+1$. (A) is the $j=\\frac52$ value.",
-"t": "Fine-structure splitting of the 3d level · $\\ev{\\vb L\\cdot\\vb S}$ for $j=\\frac32$",
-"s": "Hydrogen, level $3d$. Atomic units:\n$R_{32}=\\frac{4}{81\\sqrt{30}}\\,r^2\\ee^{-r/3}$ and $W_{SO}=\\frac{1}{2c^2r^3}\\vb L\\cdot\\vb S$.\nFind the spin–orbit splitting between the two fine-structure levels. Use $\\alpha^2E_h\\approx1.5$ meV and $h\\approx4.1\\times10^{-15}$ eV s.",
-"src": "hy-exam-3d-fine#3"
-},
-{
-"id": "L05-078",
-"lec": "L05",
-"type": "exam",
-"level": 3,
-"q": "What is the splitting $[E(3d_{5/2})-E(3d_{3/2})]/h$ for hydrogen?",
-"choices": [
-"$\\approx10$ MHz",
-"$\\approx100$ GHz",
-"$\\approx1$ THz",
-"$\\approx10$ GHz",
-"$\\approx1$ GHz"
-],
-"answer": 4,
-"why": "$\\xi_{3d}=\\frac{1}{2c^2}\\ev{r^{-3}}=\\frac{\\alpha^2}{810}E_h$; splitting $\\xi(1+\\frac32)=\\frac{\\alpha^2}{324}E_h\\approx\\frac{1.5\\ {\\rm meV}}{324}\\approx4.6\\ \\mu$eV, i.e. $4.6\\times10^{-6}/4.1\\times10^{-15}\\approx1.1$ GHz — agrees with the Dirac formula $\\frac{\\alpha^2}{12n^3}E_h$.",
-"t": "Fine-structure splitting of the 3d level · Estimate the splitting",
-"s": "Hydrogen, level $3d$. Atomic units:\n$R_{32}=\\frac{4}{81\\sqrt{30}}\\,r^2\\ee^{-r/3}$ and $W_{SO}=\\frac{1}{2c^2r^3}\\vb L\\cdot\\vb S$.\nFind the spin–orbit splitting between the two fine-structure levels. Use $\\alpha^2E_h\\approx1.5$ meV and $h\\approx4.1\\times10^{-15}$ eV s.",
-"src": "hy-exam-3d-fine#4"
-},
-{
-"id": "L05-079",
-"lec": "L05",
-"type": "exam",
-"level": 3,
-"q": "What is the degeneracy-weighted mean spin–orbit shift of $3d$?",
-"choices": [
-"$-\\xi$, because $j=\\frac32$ is lower",
-"It is zero: $6\\cdot(+1)+4\\cdot(-\\frac32)=0$",
-"$+\\xi$, because $j=\\frac52$ has more states",
-"Zero only if Darwin is included",
-"It is zero only for $Z=1$"
-],
-"answer": 1,
-"why": "$\\tr(\\vb L\\cdot\\vb S)=0$ in the product basis, so the weighted shifts cancel: $6-6=0$. (A), (C) forget the weights; (D), (E) invent conditions.",
-"t": "Fine-structure splitting of the 3d level · Centre of gravity",
-"s": "Hydrogen, level $3d$. Atomic units:\n$R_{32}=\\frac{4}{81\\sqrt{30}}\\,r^2\\ee^{-r/3}$ and $W_{SO}=\\frac{1}{2c^2r^3}\\vb L\\cdot\\vb S$.\nFind the spin–orbit splitting between the two fine-structure levels. Use $\\alpha^2E_h\\approx1.5$ meV and $h\\approx4.1\\times10^{-15}$ eV s.",
-"src": "hy-exam-3d-fine#5"
-},
-{
-"id": "L05-080",
-"lec": "L05",
-"type": "exam",
-"level": 3,
-"q": "Which description of the $n=3$ fine-structure levels (with all three corrections, Dirac formula depending on $j$ only) is correct?",
-"choices": [
-"Nine levels: $3s,3p,3d$ split into $2\\ell+1$ components each",
-"All of $n=3$ stays degenerate",
-"$3s_{1/2}=3p_{1/2}$ lowest, then $3p_{3/2}=3d_{3/2}$, then $3d_{5/2}$ highest; all lie below the Bohr level",
-"$3d_{5/2}$ lowest, $3s_{1/2}$ highest",
-"$3s$, $3p$, $3d$ keep separate energies, split only by $j$ inside $3p$ and $3d$"
-],
-"answer": 2,
-"why": "$E_{nj}=-\\frac{Z^2}{2n^2}\\big[1+\\frac{(Z\\alpha)^2}{n^2}(\\frac n{j+1/2}-\\frac34)\\big]$ depends on $n,j$ only, so levels with equal $j$ coincide; the order follows increasing $j$. (D) is reversed; (E) misses the $s_{1/2}$–$p_{1/2}$ degeneracy.",
-"t": "Fine-structure splitting of the 3d level · Which term scheme is correct?",
-"s": "Hydrogen, level $3d$. Atomic units:\n$R_{32}=\\frac{4}{81\\sqrt{30}}\\,r^2\\ee^{-r/3}$ and $W_{SO}=\\frac{1}{2c^2r^3}\\vb L\\cdot\\vb S$.\nFind the spin–orbit splitting between the two fine-structure levels. Use $\\alpha^2E_h\\approx1.5$ meV and $h\\approx4.1\\times10^{-15}$ eV s.",
-"src": "hy-exam-3d-fine#6"
-},
-{
-"id": "L05-081",
+"id": "L05-020",
 "lec": "L05",
 "type": "quiz",
 "level": 1,
@@ -7514,7 +2302,7 @@ window.QUESTIONS = [
 "src": "qz1-q7-rabi-formula#0"
 },
 {
-"id": "L05-082",
+"id": "L05-021",
 "lec": "L05",
 "type": "quiz",
 "level": 1,
@@ -7533,45 +2321,7 @@ window.QUESTIONS = [
 "src": "qz1-q7-rabi-formula#1"
 },
 {
-"id": "L05-083",
-"lec": "L05",
-"type": "quiz",
-"level": 1,
-"q": "What is the maximum of $P_e$ for $\\Delta=\\Omega$?",
-"choices": [
-"$1$",
-"$1/4$",
-"$1/\\sqrt2$",
-"$0$",
-"$1/2$"
-],
-"answer": 4,
-"why": "$P_e^{\\max}=\\Omega^2/(\\Omega^2+\\Delta^2)=1/2$. $1/4$ would need $\\Delta^2=3\\Omega^2$; $1/\\sqrt2$ is the amplitude, not the probability.",
-"t": "Quiz 1 · Q7 — Rabi formula by limits · Maximum for $\\Delta=\\Omega$",
-"s": "A two-level atom ($\\ket g,\\ket e$) with $H=\\frac\\hbar2\\begin{pmatrix}\\Delta&\\Omega\\\\\\Omega&-\\Delta\\end{pmatrix}$, $\\Omega\\in\\mathbb R$, $\\Omega_{\\rm eff}=\\sqrt{\\Omega^2+\\Delta^2}$, starting in $\\ket g$ at $t=0$.",
-"src": "qz1-q7-rabi-formula#2"
-},
-{
-"id": "L05-084",
-"lec": "L05",
-"type": "quiz",
-"level": 1,
-"q": "What is the oscillation angular frequency of $P_e$ for $\\Delta=\\Omega$?",
-"choices": [
-"$2\\Omega$",
-"$\\sqrt2\\,\\Omega$",
-"$\\Omega/\\sqrt2$",
-"$\\Omega$",
-"$\\Omega/2$"
-],
-"answer": 1,
-"why": "$\\Omega_{\\rm eff}=\\sqrt{\\Omega^2+\\Omega^2}=\\sqrt2\\Omega$. The generalised Rabi frequency is always larger than $\\Omega$; $2\\Omega$ would be the algebraic sum $\\Omega+\\Delta$ (wrong for a quadrature sum).",
-"t": "Quiz 1 · Q7 — Rabi formula by limits · Rabi frequency for $\\Delta=\\Omega$",
-"s": "A two-level atom ($\\ket g,\\ket e$) with $H=\\frac\\hbar2\\begin{pmatrix}\\Delta&\\Omega\\\\\\Omega&-\\Delta\\end{pmatrix}$, $\\Omega\\in\\mathbb R$, $\\Omega_{\\rm eff}=\\sqrt{\\Omega^2+\\Delta^2}$, starting in $\\ket g$ at $t=0$.",
-"src": "qz1-q7-rabi-formula#3"
-},
-{
-"id": "L05-085",
+"id": "L05-022",
 "lec": "L05",
 "type": "quiz",
 "level": 1,
@@ -7590,45 +2340,7 @@ window.QUESTIONS = [
 "src": "qz1-q8-large-detuning#0"
 },
 {
-"id": "L05-086",
-"lec": "L05",
-"type": "quiz",
-"level": 1,
-"q": "What is the amplitude of $P_e$ for $\\Delta=3\\Omega$?",
-"choices": [
-"$1/3$",
-"$1/9$",
-"$1/4$",
-"$3/4$",
-"$1/10$"
-],
-"answer": 4,
-"why": "$\\Omega^2/(\\Omega^2+9\\Omega^2)=1/10$. $1/9$ forgets the $\\Omega^2$ in the denominator; $1/3$ is the amplitude ratio $\\Omega/\\Delta$ without squaring.",
-"t": "Quiz 1 · Q8 — large detuning · Amplitude for $\\Delta=3\\Omega$",
-"s": "A two-level atom ($\\ket g,\\ket e$) with $H=\\frac\\hbar2\\begin{pmatrix}\\Delta&\\Omega\\\\\\Omega&-\\Delta\\end{pmatrix}$, $\\Omega\\in\\mathbb R$, $\\Omega_{\\rm eff}=\\sqrt{\\Omega^2+\\Delta^2}$, starting in $\\ket g$ at $t=0$.",
-"src": "qz1-q8-large-detuning#1"
-},
-{
-"id": "L05-087",
-"lec": "L05",
-"type": "quiz",
-"level": 1,
-"q": "To leading order, what is the oscillation frequency of $P_e$ for $\\Delta\\gg\\Omega$?",
-"choices": [
-"$\\Omega$",
-"$\\Omega^2/\\Delta$",
-"$|\\Delta|-\\Omega$",
-"$|\\Delta|$",
-"$0$"
-],
-"answer": 3,
-"why": "$\\Omega_{\\rm eff}=|\\Delta|\\sqrt{1+\\Omega^2/\\Delta^2}\\approx|\\Delta|+\\Omega^2/2|\\Delta|$. The slow rate $\\Omega^2/\\Delta$ is the light-shift energy scale, not a population oscillation.",
-"t": "Quiz 1 · Q8 — large detuning · Frequency for $\\Delta\\gg\\Omega$",
-"s": "A two-level atom ($\\ket g,\\ket e$) with $H=\\frac\\hbar2\\begin{pmatrix}\\Delta&\\Omega\\\\\\Omega&-\\Delta\\end{pmatrix}$, $\\Omega\\in\\mathbb R$, $\\Omega_{\\rm eff}=\\sqrt{\\Omega^2+\\Delta^2}$, starting in $\\ket g$ at $t=0$.",
-"src": "qz1-q8-large-detuning#2"
-},
-{
-"id": "L05-088",
+"id": "L05-023",
 "lec": "L05",
 "type": "quiz",
 "level": 1,
@@ -7647,7 +2359,7 @@ window.QUESTIONS = [
 "src": "qz1-q8-large-detuning#3"
 },
 {
-"id": "L05-089",
+"id": "L05-024",
 "lec": "L05",
 "type": "quiz",
 "level": 1,
@@ -7673,7 +2385,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L05-090",
+"id": "L05-025",
 "lec": "L05",
 "type": "quiz",
 "level": 1,
@@ -7699,7 +2411,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L05-091",
+"id": "L05-026",
 "lec": "L05",
 "type": "quiz",
 "level": 1,
@@ -7725,7 +2437,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L05-092",
+"id": "L05-027",
 "lec": "L05",
 "type": "quiz",
 "level": 1,
@@ -7751,45 +2463,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L05-093",
-"lec": "L05",
-"type": "exam",
-"level": 3,
-"q": "With this Hamiltonian and $\\Delta<0$ (red detuning), where does the uncoupled state $\\ket g$ lie relative to $\\ket e$?",
-"choices": [
-"Below $\\ket e$ by $\\hbar|\\Delta|$: $E_g=\\hbar\\Delta/2<0$, $E_e=-\\hbar\\Delta/2>0$",
-"Degenerate with $\\ket e$ until the coupling $\\Omega$ is switched on",
-"Above $\\ket e$ by $\\hbar|\\Delta|$, because a red-detuned laser raises the ground state",
-"Below $\\ket e$ by $\\hbar\\Omega$, the splitting being set by the coupling",
-"Below $\\ket e$ by $\\hbar|\\Delta|/2$, with the levels at $\\pm\\hbar\\Delta/4$"
-],
-"answer": 0,
-"why": "The diagonal entries are $\\pm\\hbar\\Delta/2$ and $\\ket g$ sits at $+\\hbar\\Delta/2<0$, so the gap is $\\hbar|\\Delta|$. (C) has the wrong sign convention; (A) mistakes the gap for the coupling; (D) forgets that $H$ carries $\\hbar/2$ already on each level.",
-"t": "Two-level atom in a red-detuned beam — convention, light shift, trap depth · Bare level order for $\\Delta<0$",
-"s": "In the rotating frame and in the basis $(\\ket g,\\ket e)$ a two-level atom is described by\n$H=\\frac\\hbar2\\begin{pmatrix}\\Delta&\\Omega\\\\\\Omega&-\\Delta\\end{pmatrix}$ with $\\Delta=\\omega_L-\\omega_0$ and real $\\Omega>0$.\nThe laser is red detuned, $\\Delta/2\\pi=-40$ MHz, and $\\Omega/2\\pi=4$ MHz (all energies below are $E/h$).\nUse $h\\times1\\,\\mathrm{MHz}/k_B\\approx48\\,\\mu$K.",
-"src": "pe-exam-light-shift#0"
-},
-{
-"id": "L05-094",
-"lec": "L05",
-"type": "exam",
-"level": 3,
-"q": "At fixed $\\Omega$, how do the amplitude and the frequency of the Rabi oscillation of $P_e(t)$ change when $|\\Delta|$ is increased?",
-"choices": [
-"The amplitude increases, the frequency stays at $\\Omega$",
-"Both amplitude and frequency decrease",
-"The amplitude $\\Omega^2/(\\Omega^2+\\Delta^2)$ decreases, the frequency $\\sqrt{\\Omega^2+\\Delta^2}$ increases",
-"Both increase, because the atom is driven harder off resonance",
-"The amplitude stays 1, only the frequency increases"
-],
-"answer": 2,
-"why": "$P_e=\\frac{\\Omega^2}{\\Omega_{\\rm eff}^2}\\sin^2\\frac{\\Omega_{\\rm eff}t}{2}$: the amplitude falls like $\\Omega^2/\\Delta^2$ while $\\Omega_{\\rm eff}$ grows. (B) and (E) keep the resonant frequency or amplitude; (C) and (A) get one of the two trends wrong.",
-"t": "Two-level atom in a red-detuned beam — convention, light shift, trap depth · Rabi oscillation versus $|\\Delta|$",
-"s": "In the rotating frame and in the basis $(\\ket g,\\ket e)$ a two-level atom is described by\n$H=\\frac\\hbar2\\begin{pmatrix}\\Delta&\\Omega\\\\\\Omega&-\\Delta\\end{pmatrix}$ with $\\Delta=\\omega_L-\\omega_0$ and real $\\Omega>0$.\nThe laser is red detuned, $\\Delta/2\\pi=-40$ MHz, and $\\Omega/2\\pi=4$ MHz (all energies below are $E/h$).\nUse $h\\times1\\,\\mathrm{MHz}/k_B\\approx48\\,\\mu$K.",
-"src": "pe-exam-light-shift#1"
-},
-{
-"id": "L05-095",
+"id": "L05-028",
 "lec": "L05",
 "type": "exam",
 "level": 3,
@@ -7808,26 +2482,7 @@ window.QUESTIONS = [
 "src": "pe-exam-light-shift#2"
 },
 {
-"id": "L05-096",
-"lec": "L05",
-"type": "exam",
-"level": 3,
-"q": "The eigenenergy of the branch connected to $\\ket g$ is $-\\frac\\hbar2\\sqrt{\\Delta^2+\\Omega^2}$, the bare level is $-\\hbar|\\Delta|/2$. What is the shift in units of $h$?",
-"choices": [
-"$\\approx+0.1$ MHz",
-"$\\approx-2$ MHz",
-"$\\approx-20$ MHz",
-"$\\approx-0.1$ MHz",
-"$\\approx-0.01$ MHz"
-],
-"answer": 3,
-"why": "$\\sqrt{40^2+4^2}\\approx40.2$, so the shift is $-\\frac12(40.2-40)=-0.1$ MHz: level repulsion pushes the lower branch down. (B) has the wrong sign; (C) is $-\\Omega/2$; (E) is $-|\\Delta|/2$; (D) is a factor 10 too small.",
-"t": "Two-level atom in a red-detuned beam — convention, light shift, trap depth · Exact shift of the $\\ket g$ branch",
-"s": "In the rotating frame and in the basis $(\\ket g,\\ket e)$ a two-level atom is described by\n$H=\\frac\\hbar2\\begin{pmatrix}\\Delta&\\Omega\\\\\\Omega&-\\Delta\\end{pmatrix}$ with $\\Delta=\\omega_L-\\omega_0$ and real $\\Omega>0$.\nThe laser is red detuned, $\\Delta/2\\pi=-40$ MHz, and $\\Omega/2\\pi=4$ MHz (all energies below are $E/h$).\nUse $h\\times1\\,\\mathrm{MHz}/k_B\\approx48\\,\\mu$K.",
-"src": "pe-exam-light-shift#3"
-},
-{
-"id": "L05-097",
+"id": "L05-029",
 "lec": "L05",
 "type": "exam",
 "level": 3,
@@ -7840,70 +2495,13 @@ window.QUESTIONS = [
 "$\\dfrac{\\Omega^2}{4\\Delta}$"
 ],
 "answer": 4,
-"why": "$E^{(2)}=|\\bra eV\\ket g|^2/(E_g-E_e)=(\\hbar\\Omega/2)^2/(\\hbar\\Delta)$. (A) and (E) lose factors 4 and 2 from the off-diagonal element $\\hbar\\Omega/2$; (D) has the wrong sign (for $\\Delta<0$ the shift must be negative); (B) has the wrong power.",
+"why": "$E^{(2)}=|\\bra eV\\ket g|^2/(E_g-E_e)=(\\hbar\\Omega/2)^2/(\\hbar\\Delta)$. (A) and (C) lose factors 4 and 2 from the off-diagonal element $\\hbar\\Omega/2$; (D) has the wrong sign (for $\\Delta<0$ the shift must be negative); (B) has the wrong power.",
 "t": "Two-level atom in a red-detuned beam — convention, light shift, trap depth · Second-order light-shift formula",
 "s": "In the rotating frame and in the basis $(\\ket g,\\ket e)$ a two-level atom is described by\n$H=\\frac\\hbar2\\begin{pmatrix}\\Delta&\\Omega\\\\\\Omega&-\\Delta\\end{pmatrix}$ with $\\Delta=\\omega_L-\\omega_0$ and real $\\Omega>0$.\nThe laser is red detuned, $\\Delta/2\\pi=-40$ MHz, and $\\Omega/2\\pi=4$ MHz (all energies below are $E/h$).\nUse $h\\times1\\,\\mathrm{MHz}/k_B\\approx48\\,\\mu$K.",
 "src": "pe-exam-light-shift#4"
 },
 {
-"id": "L05-098",
-"lec": "L05",
-"type": "exam",
-"level": 3,
-"q": "For $\\Omega/|\\Delta|=0.1$, what is the relative deviation of $E^{(2)}$ from the exact shift?",
-"choices": [
-"About $2.5\\,\\%$, i.e. $\\frac14(\\Omega/\\Delta)$",
-"About $0.25\\,\\%$, i.e. $\\frac14(\\Omega/\\Delta)^2$",
-"About $0.025\\,\\%$, i.e. $\\frac14(\\Omega/\\Delta)^3$",
-"About $25\\,\\%$, i.e. $\\frac14$",
-"About $10\\,\\%$, i.e. $\\Omega/|\\Delta|$"
-],
-"answer": 1,
-"why": "The next term of $\\sqrt{1+x}$ gives a relative correction $\\frac14(\\Omega/\\Delta)^2=0.25\\,\\%$ (here $0.1$ vs $0.0998$ MHz). The other options assume the wrong power of $\\Omega/\\Delta$.",
-"t": "Two-level atom in a red-detuned beam — convention, light shift, trap depth · Accuracy of second order",
-"s": "In the rotating frame and in the basis $(\\ket g,\\ket e)$ a two-level atom is described by\n$H=\\frac\\hbar2\\begin{pmatrix}\\Delta&\\Omega\\\\\\Omega&-\\Delta\\end{pmatrix}$ with $\\Delta=\\omega_L-\\omega_0$ and real $\\Omega>0$.\nThe laser is red detuned, $\\Delta/2\\pi=-40$ MHz, and $\\Omega/2\\pi=4$ MHz (all energies below are $E/h$).\nUse $h\\times1\\,\\mathrm{MHz}/k_B\\approx48\\,\\mu$K.",
-"src": "pe-exam-light-shift#5"
-},
-{
-"id": "L05-099",
-"lec": "L05",
-"type": "exam",
-"level": 3,
-"q": "The potential at the intensity maximum is lowered by $|E_g^{(2)}|$ (since $\\Omega^2\\propto I$). What is the depth $U/k_B$?",
-"choices": [
-"$\\approx0.5\\,\\mu$K",
-"$\\approx500\\,\\mu$K",
-"$\\approx50\\,\\mu$K",
-"$\\approx5\\,\\mu$K",
-"$\\approx5$ mK"
-],
-"answer": 3,
-"why": "$0.1$ MHz $\\times48\\,\\mu$K/MHz $=4.8\\,\\mu$K. The other options are powers of ten off (e.g. (C) would result from using $\\Omega^2/\\Delta$ without the 4 and then a slip in $h/k_B$).",
-"t": "Two-level atom in a red-detuned beam — convention, light shift, trap depth · Trap depth in µK",
-"s": "In the rotating frame and in the basis $(\\ket g,\\ket e)$ a two-level atom is described by\n$H=\\frac\\hbar2\\begin{pmatrix}\\Delta&\\Omega\\\\\\Omega&-\\Delta\\end{pmatrix}$ with $\\Delta=\\omega_L-\\omega_0$ and real $\\Omega>0$.\nThe laser is red detuned, $\\Delta/2\\pi=-40$ MHz, and $\\Omega/2\\pi=4$ MHz (all energies below are $E/h$).\nUse $h\\times1\\,\\mathrm{MHz}/k_B\\approx48\\,\\mu$K.",
-"src": "pe-exam-light-shift#6"
-},
-{
-"id": "L05-100",
-"lec": "L05",
-"type": "exam",
-"level": 3,
-"q": "How must $\\Delta$ be chosen to trap atoms in the focus of a laser beam?",
-"choices": [
-"$\\Delta>0$ (blue): the shift is positive at the intensity maximum and attracts the atoms",
-"$\\Delta<0$ (red) with $\\Omega\\ll|\\Delta|$: $E_g^{(2)}<0$ is deepest where the intensity is largest",
-"$\\Delta=0$, where the shift is largest",
-"Either sign, since the shift is $\\propto\\Omega^2$ and always negative",
-"$\\Delta<0$, but with $\\Omega\\gg|\\Delta|$ so that the shift is maximal"
-],
-"answer": 1,
-"why": "Blue detuning gives $E_g^{(2)}>0$ and pushes atoms to the intensity minimum; on resonance perturbation theory fails and scattering dominates; the sign of the shift is the sign of $\\Delta$; for $\\Omega\\gg|\\Delta|$ the shift saturates at $\\pm\\hbar\\Omega/2$ with heavy scattering.",
-"t": "Two-level atom in a red-detuned beam — convention, light shift, trap depth · Sign of the detuning for trapping",
-"s": "In the rotating frame and in the basis $(\\ket g,\\ket e)$ a two-level atom is described by\n$H=\\frac\\hbar2\\begin{pmatrix}\\Delta&\\Omega\\\\\\Omega&-\\Delta\\end{pmatrix}$ with $\\Delta=\\omega_L-\\omega_0$ and real $\\Omega>0$.\nThe laser is red detuned, $\\Delta/2\\pi=-40$ MHz, and $\\Omega/2\\pi=4$ MHz (all energies below are $E/h$).\nUse $h\\times1\\,\\mathrm{MHz}/k_B\\approx48\\,\\mu$K.",
-"src": "pe-exam-light-shift#7"
-},
-{
-"id": "L05-101",
+"id": "L05-030",
 "lec": "L05",
 "type": "exam",
 "level": 3,
@@ -7916,13 +2514,13 @@ window.QUESTIONS = [
 "$4$ times smaller, $3.4$ eV"
 ],
 "answer": 2,
-"why": "$E\\propto\\mu$ and $\\mu=m_e/2$. (C) forgets the mass dependence; (E) uses $\\mu^2$.",
+"why": "$E\\propto\\mu$ and $\\mu=m_e/2$. (B) forgets the mass dependence; (E) uses $\\mu^2$.",
 "t": "Exotic and highly charged hydrogen-like atoms — scaling of energies and radii · Positronium binding energy",
 "s": "Hydrogen-like systems follow from the Bohr model by replacing $m_e\\to$ reduced mass and $e^2\\to Ze^2$.\nUse $\\mathrm{Ry}\\approx13.6$ eV, $hc\\approx1240$ eV nm, $a_0\\approx5.3\\times10^4$ fm, $m_\\mu\\approx207\\,m_e$, $m_p\\approx1836\\,m_e$\n(so the $\\mu^-p$ reduced mass is $\\approx186\\,m_e$). Neglect relativistic and QED corrections.",
 "src": "pe-exam-exotic-atoms#0"
 },
 {
-"id": "L05-102",
+"id": "L05-031",
 "lec": "L05",
 "type": "exam",
 "level": 3,
@@ -7941,166 +2539,7 @@ window.QUESTIONS = [
 "src": "pe-exam-exotic-atoms#1"
 },
 {
-"id": "L05-103",
-"lec": "L05",
-"type": "exam",
-"level": 3,
-"q": "How does the $n=2$ energy of He$^+$ compare with the hydrogen ground state (reduced mass neglected)?",
-"choices": [
-"Four times deeper",
-"Twice as deep",
-"Half as deep",
-"Equal: $-Z^2\\mathrm{Ry}/n^2=-4\\mathrm{Ry}/4=-\\mathrm{Ry}$",
-"Four times shallower"
-],
-"answer": 3,
-"why": "The factor $Z^2=4$ is compensated by $n^2=4$. (A) forgets $n^2$; (E) has $Z^2$ in the denominator.",
-"t": "Exotic and highly charged hydrogen-like atoms — scaling of energies and radii · $\\mathrm{He}^+$, $n=2$ energy",
-"s": "Hydrogen-like systems follow from the Bohr model by replacing $m_e\\to$ reduced mass and $e^2\\to Ze^2$.\nUse $\\mathrm{Ry}\\approx13.6$ eV, $hc\\approx1240$ eV nm, $a_0\\approx5.3\\times10^4$ fm, $m_\\mu\\approx207\\,m_e$, $m_p\\approx1836\\,m_e$\n(so the $\\mu^-p$ reduced mass is $\\approx186\\,m_e$). Neglect relativistic and QED corrections.",
-"src": "pe-exam-exotic-atoms#2"
-},
-{
-"id": "L05-104",
-"lec": "L05",
-"type": "exam",
-"level": 3,
-"q": "How does the non-relativistic Lyman-$\\alpha$ energy $\\frac34Z^2\\mathrm{Ry}$ of a hydrogen-like ion scale with $Z$?",
-"choices": [
-"As $Z$",
-"As $Z^2$",
-"As $Z^4$",
-"As $1/Z^2$",
-"As $Z^3$"
-],
-"answer": 1,
-"why": "The Bohr levels are $-Z^2\\mathrm{Ry}/n^2$. $Z^4$ is the scaling of the fine-structure splitting (a different quantity).",
-"t": "Exotic and highly charged hydrogen-like atoms — scaling of energies and radii · Ly-$\\alpha$ scaling with $Z$",
-"s": "Hydrogen-like systems follow from the Bohr model by replacing $m_e\\to$ reduced mass and $e^2\\to Ze^2$.\nUse $\\mathrm{Ry}\\approx13.6$ eV, $hc\\approx1240$ eV nm, $a_0\\approx5.3\\times10^4$ fm, $m_\\mu\\approx207\\,m_e$, $m_p\\approx1836\\,m_e$\n(so the $\\mu^-p$ reduced mass is $\\approx186\\,m_e$). Neglect relativistic and QED corrections.",
-"src": "pe-exam-exotic-atoms#3"
-},
-{
-"id": "L05-105",
-"lec": "L05",
-"type": "exam",
-"level": 3,
-"q": "What is the $1s$ binding energy of muonic hydrogen?",
-"choices": [
-"$\\approx25$ eV",
-"$\\approx250$ eV",
-"$\\approx2.5$ MeV",
-"$\\approx25$ keV",
-"$\\approx2.5$ keV"
-],
-"answer": 4,
-"why": "$186\\times13.6$ eV $=2.5$ keV. (C) would result from using $m_\\mu\\cdot m_p$ products or $\\mu^2$; (A)/(B) are decade slips.",
-"t": "Exotic and highly charged hydrogen-like atoms — scaling of energies and radii · Muonic hydrogen binding energy",
-"s": "Hydrogen-like systems follow from the Bohr model by replacing $m_e\\to$ reduced mass and $e^2\\to Ze^2$.\nUse $\\mathrm{Ry}\\approx13.6$ eV, $hc\\approx1240$ eV nm, $a_0\\approx5.3\\times10^4$ fm, $m_\\mu\\approx207\\,m_e$, $m_p\\approx1836\\,m_e$\n(so the $\\mu^-p$ reduced mass is $\\approx186\\,m_e$). Neglect relativistic and QED corrections.",
-"src": "pe-exam-exotic-atoms#4"
-},
-{
-"id": "L05-106",
-"lec": "L05",
-"type": "exam",
-"level": 3,
-"q": "What is the Bohr radius $a_\\mu$ of muonic hydrogen?",
-"choices": [
-"$\\approx2.9$ fm",
-"$\\approx29$ fm",
-"$\\approx285$ fm",
-"$\\approx53\\,000$ fm",
-"$\\approx2850$ fm"
-],
-"answer": 2,
-"why": "$5.3\\times10^4\\,\\mathrm{fm}/186=285$ fm, comparable to the proton size, hence the sensitivity of the muonic Lamb shift. (C) is the hydrogen value.",
-"t": "Exotic and highly charged hydrogen-like atoms — scaling of energies and radii · Bohr radius of muonic hydrogen",
-"s": "Hydrogen-like systems follow from the Bohr model by replacing $m_e\\to$ reduced mass and $e^2\\to Ze^2$.\nUse $\\mathrm{Ry}\\approx13.6$ eV, $hc\\approx1240$ eV nm, $a_0\\approx5.3\\times10^4$ fm, $m_\\mu\\approx207\\,m_e$, $m_p\\approx1836\\,m_e$\n(so the $\\mu^-p$ reduced mass is $\\approx186\\,m_e$). Neglect relativistic and QED corrections.",
-"src": "pe-exam-exotic-atoms#5"
-},
-{
-"id": "L05-107",
-"lec": "L05",
-"type": "exam",
-"level": 3,
-"q": "What is the wavelength of the $2\\to1$ line of positronium?",
-"choices": [
-"$\\approx972$ nm",
-"$\\approx61$ nm",
-"$\\approx122$ nm",
-"$\\approx486$ nm",
-"$\\approx243$ nm"
-],
-"answer": 4,
-"why": "$E=\\frac34\\cdot\\frac12\\cdot13.6=5.1$ eV, $\\lambda=1240/5.1=243$ nm: twice the hydrogen wavelength ($122$ nm, option B).",
-"t": "Exotic and highly charged hydrogen-like atoms — scaling of energies and radii · Ly-$\\alpha$ of positronium",
-"s": "Hydrogen-like systems follow from the Bohr model by replacing $m_e\\to$ reduced mass and $e^2\\to Ze^2$.\nUse $\\mathrm{Ry}\\approx13.6$ eV, $hc\\approx1240$ eV nm, $a_0\\approx5.3\\times10^4$ fm, $m_\\mu\\approx207\\,m_e$, $m_p\\approx1836\\,m_e$\n(so the $\\mu^-p$ reduced mass is $\\approx186\\,m_e$). Neglect relativistic and QED corrections.",
-"src": "pe-exam-exotic-atoms#6"
-},
-{
-"id": "L05-108",
-"lec": "L05",
-"type": "exam",
-"level": 3,
-"q": "What is the Lyman-$\\alpha$ energy of a hydrogen-like ion with $Z=40$?",
-"choices": [
-"$\\approx16$ keV",
-"$\\approx1.6$ keV",
-"$\\approx0.4$ keV",
-"$\\approx160$ keV",
-"$\\approx0.65$ keV"
-],
-"answer": 0,
-"why": "$10.2\\,\\mathrm{eV}\\times1600=16.3$ keV. (D) is a decade slip; (E) would be $10.2\\times Z=0.4$ keV (linear scaling) – wrong power.",
-"t": "Exotic and highly charged hydrogen-like atoms — scaling of energies and radii · Ly-$\\alpha$ of a heavy ion",
-"s": "Hydrogen-like systems follow from the Bohr model by replacing $m_e\\to$ reduced mass and $e^2\\to Ze^2$.\nUse $\\mathrm{Ry}\\approx13.6$ eV, $hc\\approx1240$ eV nm, $a_0\\approx5.3\\times10^4$ fm, $m_\\mu\\approx207\\,m_e$, $m_p\\approx1836\\,m_e$\n(so the $\\mu^-p$ reduced mass is $\\approx186\\,m_e$). Neglect relativistic and QED corrections.",
-"src": "pe-exam-exotic-atoms#7"
-},
-{
-"id": "L05-109",
-"lec": "L05",
-"type": "exam",
-"level": 3,
-"q": "A hydrogen-like ion has a Lyman-$\\alpha$ energy four times that of the $Z=40$ ion. What is its $Z$?",
-"choices": [
-"$160$",
-"$56$",
-"$100$",
-"$80$",
-"$120$"
-],
-"answer": 3,
-"why": "$E\\propto Z^2$, so a factor 4 in energy is a factor 2 in $Z$. (A) assumes $E\\propto Z$.",
-"t": "Exotic and highly charged hydrogen-like atoms — scaling of energies and radii · Inverse scaling",
-"s": "Hydrogen-like systems follow from the Bohr model by replacing $m_e\\to$ reduced mass and $e^2\\to Ze^2$.\nUse $\\mathrm{Ry}\\approx13.6$ eV, $hc\\approx1240$ eV nm, $a_0\\approx5.3\\times10^4$ fm, $m_\\mu\\approx207\\,m_e$, $m_p\\approx1836\\,m_e$\n(so the $\\mu^-p$ reduced mass is $\\approx186\\,m_e$). Neglect relativistic and QED corrections.",
-"src": "pe-exam-exotic-atoms#8"
-},
-{
-"id": "L05-110",
-"lec": "L05",
-"type": "concept",
-"level": 2,
-"q": "What is $\\Omega/2\\pi$?",
-"choices": [
-"$0.5$ MHz",
-"$1$ MHz",
-"$2$ MHz",
-"$3.14$ MHz",
-"$4$ MHz"
-],
-"answer": 1,
-"why": "The curve reaching $P_e=1$ is resonant; its period $2\\pi/\\Omega$ is $1$ µs, so $\\Omega/2\\pi=1$ MHz. $2$ MHz takes the time of the first maximum as the period.",
-"t": "Read Rabi oscillations · Rabi frequency",
-"s": "A two-level atom starts in $\\ket g$ and is driven with the same Rabi frequency $\\Omega$ at three different detunings $\\Delta$. The figure shows $P_e(t)$.",
-"src": "fig-rabi-traces#0",
-"fig": [
-{
-"f": "quiz_rabi_traces.svg",
-"w": 338,
-"h": 233
-}
-]
-},
-{
-"id": "L05-111",
+"id": "L05-032",
 "lec": "L05",
 "type": "concept",
 "level": 2,
@@ -8126,7 +2565,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L05-112",
+"id": "L05-033",
 "lec": "L05",
 "type": "concept",
 "level": 2,
@@ -8152,33 +2591,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L05-113",
-"lec": "L05",
-"type": "concept",
-"level": 2,
-"q": "For curve 3 the Rabi frequency is doubled at the same $\\Delta$. What is the new maximum of $P_e$?",
-"choices": [
-"$0.8$",
-"$0.5$",
-"$0.67$",
-"$0.9$",
-"$1$"
-],
-"answer": 0,
-"why": "$\\Omega^2/(\\Omega^2+\\Delta^2)=4/(4+1)=0.8$: power broadening. Full transfer needs $\\Delta=0$.",
-"t": "Read Rabi oscillations · Change the power",
-"s": "A two-level atom starts in $\\ket g$ and is driven with the same Rabi frequency $\\Omega$ at three different detunings $\\Delta$. The figure shows $P_e(t)$.",
-"src": "fig-rabi-traces#3",
-"fig": [
-{
-"f": "quiz_rabi_traces.svg",
-"w": 338,
-"h": 233
-}
-]
-},
-{
-"id": "L05-114",
+"id": "L05-034",
 "lec": "L05",
 "type": "concept",
 "level": 2,
@@ -8204,7 +2617,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L05-115",
+"id": "L05-035",
 "lec": "L05",
 "type": "concept",
 "level": 2,
@@ -8230,7 +2643,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L05-116",
+"id": "L05-036",
 "lec": "L05",
 "type": "concept",
 "level": 2,
@@ -8256,33 +2669,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L05-117",
-"lec": "L05",
-"type": "concept",
-"level": 2,
-"q": "With $\\Delta=0$ and the system in $\\ket b$, after what time is it first completely in $\\ket a$?",
-"choices": [
-"$0.125$ µs",
-"$0.5$ µs",
-"$1$ µs",
-"$0.25$ µs",
-"$2$ µs"
-],
-"answer": 3,
-"why": "The population oscillates at the gap frequency $2$ MHz, period $0.5$ µs; full transfer after half a period.",
-"t": "Read an avoided crossing · Sudden switch",
-"s": "Two coupled states $\\ket a,\\ket b$: $H=\\frac\\hbar2(\\Delta\\sigma_z+\\Omega\\sigma_x)$. The figure shows the eigenenergies (solid) and the uncoupled energies (dashed).",
-"src": "fig-avoided-crossing#3",
-"fig": [
-{
-"f": "quiz_avoided_crossing.svg",
-"w": 338,
-"h": 271
-}
-]
-},
-{
-"id": "L05-118",
+"id": "L05-037",
 "lec": "L05",
 "type": "concept",
 "level": 2,
@@ -8308,7 +2695,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L05-119",
+"id": "L05-038",
 "lec": "L05",
 "type": "concept",
 "level": 2,
@@ -8334,33 +2721,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L05-120",
-"lec": "L05",
-"type": "concept",
-"level": 2,
-"q": "Which coupling produces path 2 ($\\Delta=0$, $\\Omega_0>0$)?",
-"choices": [
-"$\\Omega=\\Omega_0$",
-"$\\Omega=+\\ii\\Omega_0$",
-"$\\Omega=\\Omega_0$ with a negative pulse time",
-"$\\Omega=-\\ii\\Omega_0$",
-"$\\Omega=-\\Omega_0$"
-],
-"answer": 3,
-"why": "Path 2 starts towards $+x$: rotation about $+y$. $H=\\frac\\hbar2({\\rm Re}\\,\\Omega\\,\\sigma_x-{\\rm Im}\\,\\Omega\\,\\sigma_y)$, so $\\Omega=-\\ii\\Omega_0$. Real couplings rotate about $\\pm x$.",
-"t": "Identify pulses on the Bloch sphere · Phase of the coupling",
-"s": "Four pulses start in $\\ket g$, with $H=\\frac\\hbar2\\begin{pmatrix}\\Delta&\\Omega\\\\\\Omega^*&-\\Delta\\end{pmatrix}$. The figure shows the paths of the Bloch vector; arrows give the direction.",
-"src": "fig-bloch-paths#2",
-"fig": [
-{
-"f": "quiz_bloch_paths.svg",
-"w": 280,
-"h": 267
-}
-]
-},
-{
-"id": "L05-121",
+"id": "L05-039",
 "lec": "L05",
 "type": "concept",
 "level": 2,
@@ -8386,7 +2747,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L05-122",
+"id": "L05-040",
 "lec": "L05",
 "type": "concept",
 "level": 2,
@@ -8412,59 +2773,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L05-123",
-"lec": "L05",
-"type": "concept",
-"level": 2,
-"q": "Which state is shown in panel 3?",
-"choices": [
-"$3p$",
-"$3s$",
-"$2s$",
-"$2p$",
-"$1s$"
-],
-"answer": 2,
-"why": "One node, so $n-\\ell=2$: $2s$ or $3p$. The small extent (outer maximum near $5a_0$) and the steeper inner peak give $2s$; $3p$ reaches out to about $12a_0$.",
-"t": "Read hydrogen radial densities · Identify by nodes and size",
-"s": "The figure shows the radial probability densities $r^2R_{n\\ell}^2$ of four hydrogen states.",
-"src": "fig-radial-densities#1",
-"fig": [
-{
-"f": "quiz_radial_densities.svg",
-"w": 338,
-"h": 396
-}
-]
-},
-{
-"id": "L05-124",
-"lec": "L05",
-"type": "concept",
-"level": 2,
-"q": "Which state is shown in panel 1?",
-"choices": [
-"$3s$",
-"$3d$",
-"$4p$",
-"$2s$",
-"$3p$"
-],
-"answer": 4,
-"why": "One radial node and the size of an $n=3$ orbital: $3p$. $3s$ has two nodes, $3d$ none, $4p$ two.",
-"t": "Read hydrogen radial densities · Identify panel 1",
-"s": "The figure shows the radial probability densities $r^2R_{n\\ell}^2$ of four hydrogen states.",
-"src": "fig-radial-densities#2",
-"fig": [
-{
-"f": "quiz_radial_densities.svg",
-"w": 338,
-"h": 396
-}
-]
-},
-{
-"id": "L05-125",
+"id": "L05-041",
 "lec": "L05",
 "type": "concept",
 "level": 2,
@@ -8494,63 +2803,6 @@ window.QUESTIONS = [
 "lec": "L06",
 "type": "calc",
 "level": 1,
-"q": "What is the fastest way to get $E_n^{(1)}=\\mel nWn$?",
-"choices": [
-"Write $x^2$ with ladder operators and keep only the terms $aa^\\dagger+a^\\dagger a$",
-"Integrate $x^2$ against the Hermite functions $\\abs{\\psi_n(x)}^2$",
-"Second-order perturbation theory, since $W$ is quadratic",
-"Note $W=\\epsilon V$ and use the virial theorem, $\\ev V_n=\\frac12E_n$",
-"Diagonalise $H_0+W$ in the basis of $H_0$ numerically"
-],
-"answer": 3,
-"why": "All of the first three work, but (D) is one line: for the oscillator $\\ev T=\\ev V=\\frac12E_n$, so $\\ev W=\\epsilon\\ev V=\\frac\\epsilon2\\hbar\\omega(n+\\frac12)$. (A) is the safe fallback (Chapter 2); (B) is slower; (C) is not needed for the first-order shift; (E) is not analytic.",
-"t": "First-order shift from a stiffer trap · Choose the route",
-"s": "An atom sits in a harmonic trap $H_0=\\frac{p^2}{2m}+\\frac12m\\omega^2x^2$ with $\\omega/2\\pi=1$ kHz.\nAn extra laser beam makes the trap slightly stiffer: $W=\\frac12m\\,\\epsilon\\,\\omega^2x^2$ with\n$\\epsilon=4\\,\\%$. Treat $W$ as a perturbation.",
-"src": "pt-first-order-stiffness#0"
-},
-{
-"id": "L06-002",
-"lec": "L06",
-"type": "calc",
-"level": 1,
-"q": "Which expression gives the first-order shift $E_n^{(1)}$ of level $n$?",
-"choices": [
-"$\\epsilon\\,\\hbar\\omega\\big(n+\\tfrac12\\big)$",
-"$\\dfrac\\epsilon2\\,\\hbar\\omega\\big(n+\\tfrac12\\big)$",
-"$\\dfrac\\epsilon2\\,\\hbar\\omega\\,n$",
-"$\\dfrac\\epsilon4\\,\\hbar\\omega\\big(n+\\tfrac12\\big)$",
-"$\\dfrac{\\epsilon^2}{2}\\,\\hbar\\omega\\big(n+\\tfrac12\\big)$"
-],
-"answer": 1,
-"why": "$\\ev{x^2}_n=\\frac{\\hbar}{m\\omega}(n+\\frac12)$, so $\\frac12m\\epsilon\\omega^2\\ev{x^2}_n=\\frac\\epsilon2\\hbar\\omega(n+\\frac12)$. (A) forgets the $\\frac12$; (C) forgets the zero-point energy; (D) uses $\\hbar/2m\\omega$; (E) is second order.",
-"t": "First-order shift from a stiffer trap · Which expression is $E_n^{(1)}$?",
-"s": "An atom sits in a harmonic trap $H_0=\\frac{p^2}{2m}+\\frac12m\\omega^2x^2$ with $\\omega/2\\pi=1$ kHz.\nAn extra laser beam makes the trap slightly stiffer: $W=\\frac12m\\,\\epsilon\\,\\omega^2x^2$ with\n$\\epsilon=4\\,\\%$. Treat $W$ as a perturbation.",
-"src": "pt-first-order-stiffness#1"
-},
-{
-"id": "L06-003",
-"lec": "L06",
-"type": "calc",
-"level": 1,
-"q": "What is the first-order shift of the ground state, as a frequency $\\Delta E/h$?",
-"choices": [
-"$\\approx1$ Hz",
-"$\\approx20$ Hz",
-"$\\approx40$ Hz",
-"$\\approx10$ Hz",
-"$\\approx400$ Hz"
-],
-"answer": 3,
-"why": "$\\frac\\epsilon2\\cdot\\frac12 hf=\\epsilon f/4=0.04\\times1000/4=10$ Hz — no $\\hbar$ needed if you stay in frequency units. (B) forgets the zero-point $\\frac12$; (C) is $\\epsilon f$; (E) is $\\epsilon f$ in the wrong unit.",
-"t": "First-order shift from a stiffer trap · Estimate the ground-state shift",
-"s": "An atom sits in a harmonic trap $H_0=\\frac{p^2}{2m}+\\frac12m\\omega^2x^2$ with $\\omega/2\\pi=1$ kHz.\nAn extra laser beam makes the trap slightly stiffer: $W=\\frac12m\\,\\epsilon\\,\\omega^2x^2$ with\n$\\epsilon=4\\,\\%$. Treat $W$ as a perturbation.",
-"src": "pt-first-order-stiffness#2"
-},
-{
-"id": "L06-004",
-"lec": "L06",
-"type": "calc",
-"level": 1,
 "q": "Exactly, $\\omega'=\\omega\\sqrt{1+\\epsilon}\\approx\\omega(1+\\frac\\epsilon2-\\frac{\\epsilon^2}8)$ and $E_0=\\frac12\\hbar\\omega'$. Which statement is correct?",
 "choices": [
 "The first-order result agrees with the linear term of the exact expansion; the second-order correction to the ground state is negative",
@@ -8566,83 +2818,7 @@ window.QUESTIONS = [
 "src": "pt-first-order-stiffness#3"
 },
 {
-"id": "L06-005",
-"lec": "L06",
-"type": "calc",
-"level": 1,
-"q": "The diagonal elements vanish. At which order does $E_1$ first change?",
-"choices": [
-"Second order, $E_1^{(2)}=\\abs{W_{21}}^2/(E_1-E_2)$",
-"It does not change at any order",
-"First order, $E_1^{(1)}=\\mel1W1$",
-"Third order only",
-"Second order, $E_1^{(2)}=\\abs{W_{21}}/(E_1-E_2)$"
-],
-"answer": 0,
-"why": "$E^{(1)}=W_{11}=0$, so the first shift is second order (quiz Q16). The first-order **state** correction is not zero: $\\ket{1^{(1)}}=\\frac{W_{21}}{E_1-E_2}\\ket2$. (B) is false for a coupled pair; (E) forgets the square of the matrix element.",
-"t": "Second order — level repulsion and its sign · Which order is needed?",
-"s": "Two levels $\\ket1$, $\\ket2$ with $E_2-E_1=h\\times10$ GHz are coupled by $W$ with $\\mel2W1=h\\times1$ GHz and\n$\\mel1W1=\\mel2W2=0$.",
-"src": "pt-level-repulsion#0"
-},
-{
-"id": "L06-006",
-"lec": "L06",
-"type": "calc",
-"level": 1,
-"q": "What is the second-order shift of the lower level?",
-"choices": [
-"$-1$ GHz",
-"$+0.1$ GHz",
-"$-0.01$ GHz",
-"$-0.2$ GHz",
-"$-0.1$ GHz"
-],
-"answer": 4,
-"why": "$-\\abs{W_{21}}^2/(E_2-E_1)=-1^2/10=-0.1$ GHz. (A) is the unsquared $\\abs{W_{21}}$; (B) has the wrong sign (the lower level is pushed down); (C) has the wrong power; (D) is a factor 2 off.",
-"t": "Second order — level repulsion and its sign · Estimate $E_1^{(2)}/h$",
-"s": "Two levels $\\ket1$, $\\ket2$ with $E_2-E_1=h\\times10$ GHz are coupled by $W$ with $\\mel2W1=h\\times1$ GHz and\n$\\mel1W1=\\mel2W2=0$.",
-"src": "pt-level-repulsion#1"
-},
-{
-"id": "L06-007",
-"lec": "L06",
-"type": "calc",
-"level": 1,
-"q": "Diagonalising the $2\\times2$ matrix gives the exact shift $\\frac D2-\\sqrt{\\frac{D^2}4+V^2}$ with $D=10$, $V=1$ (GHz). How does it compare with $-0.1$ GHz?",
-"choices": [
-"Equal within about 1 %, since the next correction is of relative order $(V/D)^2$",
-"It differs by about 50 %",
-"It differs by a factor 2",
-"It is positive",
-"It is exactly zero"
-],
-"answer": 0,
-"why": "$\\sqrt{25+1}\\approx5.1$, so the exact shift is $\\approx-0.099$ GHz. Second-order PT is accurate to relative order $(V/D)^2=1\\%$. (B), (C) assume $V\\sim D$; (D) and (E) contradict level repulsion.",
-"t": "Second order — level repulsion and its sign · Compare with the exact shift",
-"s": "Two levels $\\ket1$, $\\ket2$ with $E_2-E_1=h\\times10$ GHz are coupled by $W$ with $\\mel2W1=h\\times1$ GHz and\n$\\mel1W1=\\mel2W2=0$.",
-"src": "pt-level-repulsion#2"
-},
-{
-"id": "L06-008",
-"lec": "L06",
-"type": "calc",
-"level": 1,
-"q": "A student applies second-order PT to the ground state $\\ket0$ of a many-level system. Line 1: $E_0^{(2)}=\\sum_{k\\ne0}\\abs{W_{k0}}^2/(E_0-E_k)$. Line 2: all $E_k>E_0$, so every denominator is negative. Line 3: numerators are positive, so $E_0^{(2)}\\le0$. Line 4: a level $k$ far away contributes more because its denominator is larger. Which line is wrong?",
-"choices": [
-"Line 1",
-"Line 2",
-"Line 3",
-"Line 4",
-"Lines 2 and 3 together"
-],
-"answer": 3,
-"why": "A large denominator makes the contribution **smaller**; nearby levels dominate. Lines 1–3 are correct.",
-"t": "Second order — level repulsion and its sign · Which line is wrong?",
-"s": "Two levels $\\ket1$, $\\ket2$ with $E_2-E_1=h\\times10$ GHz are coupled by $W$ with $\\mel2W1=h\\times1$ GHz and\n$\\mel1W1=\\mel2W2=0$.",
-"src": "pt-level-repulsion#3"
-},
-{
-"id": "L06-009",
+"id": "L06-002",
 "lec": "L06",
 "type": "calc",
 "level": 1,
@@ -8661,7 +2837,7 @@ window.QUESTIONS = [
 "src": "pt-level-repulsion#4"
 },
 {
-"id": "L06-010",
+"id": "L06-003",
 "lec": "L06",
 "type": "concept",
 "level": 1,
@@ -8680,26 +2856,7 @@ window.QUESTIONS = [
 "src": "pt-parity-selection#0"
 },
 {
-"id": "L06-011",
-"lec": "L06",
-"type": "concept",
-"level": 1,
-"q": "For $W=\\lambda x^4$, which states $\\ket k$ are coupled to $\\ket n$?",
-"choices": [
-"$k=n\\pm1$, $n\\pm3$",
-"$k=n$, $n\\pm2$, $n\\pm4$",
-"only $k=n$",
-"$k=n\\pm2$ only",
-"$k=n\\pm4$ only"
-],
-"answer": 1,
-"why": "Even operator ⇒ same parity; $(a+a^\\dagger)^4$ changes $n$ by $0,\\pm2,\\pm4$. Here $E_n^{(1)}\\ne0$. (A) is the odd case; (C), (D), (E) drop allowed terms.",
-"t": "Which matrix elements vanish? (parity and rotations) · Oscillator with $W=\\lambda x^4$",
-"s": "Before computing anything, decide by symmetry which perturbation-theory terms can be non-zero.\n$\\ket n$: oscillator eigenstates (parity $(-1)^n$); $\\ket{n\\ell m}$: hydrogen (parity $(-1)^\\ell$).",
-"src": "pt-parity-selection#1"
-},
-{
-"id": "L06-012",
+"id": "L06-004",
 "lec": "L06",
 "type": "concept",
 "level": 1,
@@ -8718,7 +2875,7 @@ window.QUESTIONS = [
 "src": "pt-parity-selection#2"
 },
 {
-"id": "L06-013",
+"id": "L06-005",
 "lec": "L06",
 "type": "concept",
 "level": 1,
@@ -8737,159 +2894,7 @@ window.QUESTIONS = [
 "src": "pt-parity-selection#3"
 },
 {
-"id": "L06-014",
-"lec": "L06",
-"type": "calc",
-"level": 2,
-"q": "Steps of degenerate PT, in random order: (1) read off the eigenvectors — the good zeroth-order states; (2) notice that $E^{(0)}$ is degenerate; (3) diagonalise the remaining block, the eigenvalues are the first-order shifts; (4) restrict to the degenerate subspace and write $W_{ij}=\\mel iWj$; (5) use selection rules to see which $W_{ij}$ vanish (parity, $\\Delta m=0$). Which order is correct?",
-"choices": [
-"2, 5, 4, 3, 1",
-"2, 4, 5, 3, 1",
-"4, 2, 5, 3, 1",
-"2, 4, 3, 5, 1",
-"5, 2, 4, 3, 1"
-],
-"answer": 1,
-"why": "The good states are not chosen in advance; they come out of the diagonalisation (or from a commuting operator). First notice the degeneracy, then write the matrix, then simplify it with symmetry, then diagonalise. (A) applies selection rules before the matrix exists; (D) diagonalises before simplifying.",
-"t": "Degenerate perturbation theory — find the good basis · Which sequence is correct?",
-"s": "Hydrogen $n=2$ (fine structure neglected, 4 orbital states $2s,2p_0,2p_{\\pm1}$) in a static field\n$\\mathcal E=1$ kV/cm along $z$: $W=e\\mathcal Ez$. Given $\\mel{2s}{z}{2p_0}=-3a_0$ and $ea_0\\mathcal E/h\\approx1.3$ GHz.",
-"src": "pt-degenerate-good-basis#0"
-},
-{
-"id": "L06-015",
-"lec": "L06",
-"type": "calc",
-"level": 2,
-"q": "The $4\\times4$ matrix of $W$ in $\\{2s,2p_0,2p_{+1},2p_{-1}\\}$ has non-zero entries …",
-"choices": [
-"only $\\mel{2s}W{2p_0}$ and its conjugate",
-"between $2s$ and all three $2p$ states",
-"on the diagonal only",
-"between all pairs of $2p$ states",
-"everywhere"
-],
-"answer": 0,
-"why": "Diagonal elements vanish by parity; $z$ has $\\Delta m=0$. So a $2\\times2$ block plus two zeros. (C) would mean no Stark effect at first order; (B) violates $\\Delta m=0$; (D) violates parity.",
-"t": "Degenerate perturbation theory — find the good basis · Shape of the matrix",
-"s": "Hydrogen $n=2$ (fine structure neglected, 4 orbital states $2s,2p_0,2p_{\\pm1}$) in a static field\n$\\mathcal E=1$ kV/cm along $z$: $W=e\\mathcal Ez$. Given $\\mel{2s}{z}{2p_0}=-3a_0$ and $ea_0\\mathcal E/h\\approx1.3$ GHz.",
-"src": "pt-degenerate-good-basis#1"
-},
-{
-"id": "L06-016",
-"lec": "L06",
-"type": "calc",
-"level": 2,
-"q": "What is the splitting between the highest and lowest Stark level, as a frequency?",
-"choices": [
-"$\\approx1.3$ GHz",
-"$\\approx4$ GHz",
-"$\\approx16$ GHz",
-"$\\approx8$ GHz",
-"$\\approx80$ GHz"
-],
-"answer": 3,
-"why": "$\\Delta E=\\pm3ea_0\\mathcal E$ — **linear** in $\\mathcal E$; the total splitting is $6ea_0\\mathcal E\\approx6\\times1.3\\approx8$ GHz. (B) is $3ea_0\\mathcal E$ (one side only); (C) a factor 2 too large; (A) is the bare unit.",
-"t": "Degenerate perturbation theory — find the good basis · Estimate the splitting",
-"s": "Hydrogen $n=2$ (fine structure neglected, 4 orbital states $2s,2p_0,2p_{\\pm1}$) in a static field\n$\\mathcal E=1$ kV/cm along $z$: $W=e\\mathcal Ez$. Given $\\mel{2s}{z}{2p_0}=-3a_0$ and $ea_0\\mathcal E/h\\approx1.3$ GHz.",
-"src": "pt-degenerate-good-basis#2"
-},
-{
-"id": "L06-017",
-"lec": "L06",
-"type": "calc",
-"level": 2,
-"q": "A student treats spin–orbit coupling $\\xi\\,\\vb L\\cdot\\vb S$ in $2p$. Line 1: the 6 states $\\ket{m_\\ell,m_s}$ are degenerate, so degenerate PT is needed. Line 2: $\\vb L\\cdot\\vb S=L_zS_z+\\frac12(L_+S_-+L_-S_+)$ has off-diagonal elements in $\\ket{m_\\ell,m_s}$. Line 3: so the shifts are the diagonal elements $\\xi\\hbar^2m_\\ell m_s$. Line 4: in $\\ket{j,m_j}$ it is diagonal, since $\\vb L\\cdot\\vb S=\\frac12(\\vb J^2-\\vb L^2-\\vb S^2)$. Which line is wrong?",
-"choices": [
-"Line 1",
-"Line 2",
-"Line 4",
-"Line 3",
-"Lines 1 and 4 together"
-],
-"answer": 3,
-"why": "Diagonal elements of a non-diagonal matrix are not its eigenvalues. Correct shifts are $\\frac{\\xi\\hbar^2}2$ ($j=\\frac32$) and $-\\xi\\hbar^2$ ($j=\\frac12$).",
-"t": "Degenerate perturbation theory — find the good basis · Which line is wrong?",
-"s": "Hydrogen $n=2$ (fine structure neglected, 4 orbital states $2s,2p_0,2p_{\\pm1}$) in a static field\n$\\mathcal E=1$ kV/cm along $z$: $W=e\\mathcal Ez$. Given $\\mel{2s}{z}{2p_0}=-3a_0$ and $ea_0\\mathcal E/h\\approx1.3$ GHz.",
-"src": "pt-degenerate-good-basis#3"
-},
-{
-"id": "L06-018",
-"lec": "L06",
-"type": "calc",
-"level": 2,
-"q": "Which energy functional do you minimise for a nucleus of charge $Z$?",
-"choices": [
-"$E(\\beta)=\\frac32\\beta+2Z\\sqrt{2\\beta/\\pi}$",
-"$E(\\beta)=\\frac32\\beta-2\\sqrt{2\\beta/\\pi}/Z$",
-"$E(\\beta)=\\frac32\\beta-2Z^2\\sqrt{2\\beta/\\pi}$",
-"$E(\\beta)=3\\beta-2Z\\sqrt{2\\beta/\\pi}$",
-"$E(\\beta)=\\frac32\\beta-2Z\\sqrt{2\\beta/\\pi}$"
-],
-"answer": 4,
-"why": "$V=-Z/r$ in atomic units, so $\\ev V=-Z\\ev{1/r}$. (A) has the wrong sign (repulsive); (B), (C) the wrong power of $Z$; (D) doubles the kinetic energy.",
-"t": "Variational bound with a Gaussian (hydrogen-like ion) · Set up $E(\\beta)$",
-"s": "Hydrogen-like ion with charge $Z=2$, atomic units. Trial function $\\psi_\\beta\\propto\\ee^{-\\beta r^2}$, for which\n$\\ev T=\\frac32\\beta$ and $\\ev{1/r}=2\\sqrt{2\\beta/\\pi}$. Use $\\pi\\approx3$ for estimates.",
-"src": "pt-variational-gaussian#0"
-},
-{
-"id": "L06-019",
-"lec": "L06",
-"type": "calc",
-"level": 2,
-"q": "Which expression is the optimal $\\beta_{\\min}$?",
-"choices": [
-"$\\dfrac{8Z^2}{9\\pi}$",
-"$\\dfrac{4Z^2}{3\\pi}$",
-"$\\dfrac{8Z}{9\\pi}$",
-"$\\dfrac{16Z^2}{9\\pi}$",
-"$\\dfrac{2Z^2}{3\\pi}$"
-],
-"answer": 0,
-"why": "$dE/d\\beta=0$ gives $\\frac32=Z\\sqrt{2/\\pi}\\,\\beta^{-1/2}$, so $\\sqrt\\beta=\\frac{2Z}3\\sqrt{2/\\pi}$ and $\\beta=\\frac{8Z^2}{9\\pi}$. (C) has the wrong power of $Z$ (lengths scale as $1/Z$, so $\\beta\\propto Z^2$); (B) is the energy, not $\\beta$.",
-"t": "Variational bound with a Gaussian (hydrogen-like ion) · Optimal $\\beta$",
-"s": "Hydrogen-like ion with charge $Z=2$, atomic units. Trial function $\\psi_\\beta\\propto\\ee^{-\\beta r^2}$, for which\n$\\ev T=\\frac32\\beta$ and $\\ev{1/r}=2\\sqrt{2\\beta/\\pi}$. Use $\\pi\\approx3$ for estimates.",
-"src": "pt-variational-gaussian#1"
-},
-{
-"id": "L06-020",
-"lec": "L06",
-"type": "calc",
-"level": 2,
-"q": "What is the variational ground-state energy for $Z=2$, in Hartree? (Exact: $-Z^2/2=-2$.)",
-"choices": [
-"$-2.3$",
-"$-2.0$",
-"$-1.7$",
-"$-1.0$",
-"$-4.0$"
-],
-"answer": 2,
-"why": "$E_{\\min}=\\frac{4Z^2}{3\\pi}-\\frac{8Z^2}{3\\pi}=-\\frac{4Z^2}{3\\pi}=-\\frac{16}{9.4}\\approx-1.7$ Hartree, i.e. $0.85\\times$ exact. (A) lies below the exact energy, which a variational bound can never do; (B) would be exact.",
-"t": "Variational bound with a Gaussian (hydrogen-like ion) · Estimate the bound",
-"s": "Hydrogen-like ion with charge $Z=2$, atomic units. Trial function $\\psi_\\beta\\propto\\ee^{-\\beta r^2}$, for which\n$\\ev T=\\frac32\\beta$ and $\\ev{1/r}=2\\sqrt{2\\beta/\\pi}$. Use $\\pi\\approx3$ for estimates.",
-"src": "pt-variational-gaussian#2"
-},
-{
-"id": "L06-021",
-"lec": "L06",
-"type": "calc",
-"level": 2,
-"q": "Which statement about the result is correct?",
-"choices": [
-"It is an upper bound for every $Z$, and the ratio to the exact energy is independent of $Z$ (only lengths rescale)",
-"The ratio to the exact energy, $8/3\\pi\\approx0.85$, grows with $Z$",
-"It lies below the exact energy for large $Z$",
-"A trial function $\\ee^{-\\beta r}$ cannot be better than the Gaussian",
-"No trial function can give an energy below $-Z^2/2$ unless it is normalised wrongly"
-],
-"answer": 0,
-"why": "$\\mel\\psi H\\psi\\ge E_0$ for any $\\psi$. $Z$ only rescales lengths, so the ratio is fixed. (D) is false: $\\ee^{-Zr}$ is the exact ground state and beats the Gaussian; (E) is true but does not say anything about the given result; (C) and (B) violate the variational principle or the scaling.",
-"t": "Variational bound with a Gaussian (hydrogen-like ion) · Interpret",
-"s": "Hydrogen-like ion with charge $Z=2$, atomic units. Trial function $\\psi_\\beta\\propto\\ee^{-\\beta r^2}$, for which\n$\\ev T=\\frac32\\beta$ and $\\ev{1/r}=2\\sqrt{2\\beta/\\pi}$. Use $\\pi\\approx3$ for estimates.",
-"src": "pt-variational-gaussian#3"
-},
-{
-"id": "L06-022",
+"id": "L06-006",
 "lec": "L06",
 "type": "estimate",
 "level": 2,
@@ -8908,45 +2913,7 @@ window.QUESTIONS = [
 "src": "pt-sudden-beta-decay#0"
 },
 {
-"id": "L06-023",
-"lec": "L06",
-"type": "estimate",
-"level": 2,
-"q": "With $\\psi_{1s}^{(Z)}=\\sqrt{Z^3/\\pi}\\,\\ee^{-Zr}$, which expression is the survival probability $P=\\abs{\\braket{1s_{Z'}}{1s_Z}}^2$ in the new $1s$ state?",
-"choices": [
-"$\\dfrac{4ZZ'}{(Z+Z')^2}$",
-"$\\Big(\\dfrac{4ZZ'}{(Z+Z')^2}\\Big)^{3}$",
-"$\\Big(\\dfrac{4ZZ'}{(Z+Z')^2}\\Big)^{2}$",
-"$\\Big(\\dfrac{Z}{Z'}\\Big)^{3}$",
-"$\\Big(\\dfrac{2ZZ'}{(Z+Z')^2}\\Big)^{3}$"
-],
-"answer": 1,
-"why": "The amplitude is $\\frac{(ZZ')^{3/2}}\\pi\\,4\\pi\\int_0^\\infty r^2\\ee^{-(Z+Z')r}\\dd r=\\frac{8(ZZ')^{3/2}}{(Z+Z')^3}$; square it. (A) and (C) have the wrong power (it is a 3D overlap); (D) ignores the radial overlap; (E) has a wrong numerical factor (it must equal 1 for $Z'=Z$).",
-"t": "Sudden change of the nuclear charge · Which expression is $P$?",
-"s": "A tritium atom (hydrogen-like, $Z=1$) is in its $1s$ state. The nucleus undergoes $\\beta^-$ decay,\n$Z\\to Z+1=2$; the emitted electron (kinetic energy $\\sim10$ keV) leaves in $\\sim10^{-18}$ s.",
-"src": "pt-sudden-beta-decay#1"
-},
-{
-"id": "L06-024",
-"lec": "L06",
-"type": "estimate",
-"level": 2,
-"q": "What is the probability that the daughter ion He$^+$ is found in its $1s$ ground state?",
-"choices": [
-"$\\approx0.7$",
-"$\\approx0.5$",
-"$\\approx0.95$",
-"$\\approx0.3$",
-"$\\approx0.1$"
-],
-"answer": 0,
-"why": "$(8/9)^3=512/729\\approx0.70$. It approaches 1 for large $Z$ (relative change smaller). (B), (D), (E) correspond to far larger changes of the charge.",
-"t": "Sudden change of the nuclear charge · Estimate $P$ for $Z=1\\to2$",
-"s": "A tritium atom (hydrogen-like, $Z=1$) is in its $1s$ state. The nucleus undergoes $\\beta^-$ decay,\n$Z\\to Z+1=2$; the emitted electron (kinetic energy $\\sim10$ keV) leaves in $\\sim10^{-18}$ s.",
-"src": "pt-sudden-beta-decay#2"
-},
-{
-"id": "L06-025",
+"id": "L06-007",
 "lec": "L06",
 "type": "estimate",
 "level": 2,
@@ -8959,89 +2926,13 @@ window.QUESTIONS = [
 "In $2s$, $3s$, … and the continuum ($s$ states only)"
 ],
 "answer": 4,
-"why": "The perturbation is spherically symmetric, so only $\\ell=0$, $m=0$ states have non-zero overlap — including the $ns$ with $n\\ge3$ and the continuum (E is too restrictive).",
+"why": "The perturbation is spherically symmetric, so only $\\ell=0$, $m=0$ states have non-zero overlap — including the $ns$ with $n\\ge3$ and the continuum (C is too restrictive).",
 "t": "Sudden change of the nuclear charge · Where does the rest go?",
 "s": "A tritium atom (hydrogen-like, $Z=1$) is in its $1s$ state. The nucleus undergoes $\\beta^-$ decay,\n$Z\\to Z+1=2$; the emitted electron (kinetic energy $\\sim10$ keV) leaves in $\\sim10^{-18}$ s.",
 "src": "pt-sudden-beta-decay#3"
 },
 {
-"id": "L06-026",
-"lec": "L06",
-"type": "exam",
-"level": 3,
-"q": "Why does first-order perturbation theory give no energy shift?",
-"choices": [
-"Because $x$ is odd and every $\\ket n$ has definite parity, so $\\mel nxn=0$",
-"Because the ion is charged",
-"Because $W$ is small",
-"Because the trap is symmetric, $W$ averages to zero over a period",
-"Because $x$ couples only $n\\pm2$"
-],
-"answer": 0,
-"why": "Parity selection rule. $x\\propto a+a^\\dagger$ couples only $n\\pm1$ (E is wrong). (C) and (B) give no reason for a vanishing diagonal element; (D) is a classical argument that does not apply to a static field.",
-"t": "Trapped ion in a static field — perturbation theory meets the exact answer · Which order?",
-"s": "A $^{40}$Ca$^+$ ion (charge $+e$, $m\\approx6.6\\times10^{-26}$ kg) is held in a harmonic trap with $\\omega/2\\pi=1$ MHz along $x$\n($\\omega\\approx6\\times10^6$ s$^{-1}$, $\\omega^2\\approx4\\times10^{13}$ s$^{-2}$). A stray static field $\\mathcal E=1$ V/m points along $x$: $W=-e\\mathcal Ex$.\nUse $e\\approx1.6\\times10^{-19}$ C and $h\\approx6.6\\times10^{-34}$ J s.",
-"src": "pt-exam-charged-oscillator#0"
-},
-{
-"id": "L06-027",
-"lec": "L06",
-"type": "exam",
-"level": 3,
-"q": "Which expression gives the second-order shift of level $n$ for the charge $q$ and field $\\mathcal E$?",
-"choices": [
-"$-\\dfrac{q^2\\mathcal E^2}{m\\omega^2}$",
-"$-\\dfrac{q^2\\mathcal E^2}{2m\\omega}$",
-"$-\\dfrac{q^2\\mathcal E^2}{2m\\omega^2}\\big(n+\\tfrac12\\big)$",
-"$+\\dfrac{q^2\\mathcal E^2}{2m\\omega^2}$",
-"$-\\dfrac{q^2\\mathcal E^2}{2m\\omega^2}$"
-],
-"answer": 4,
-"why": "$\\abs{\\mel{n+1}Wn}^2=\\frac{q^2\\mathcal E^2\\ell_0^2}2(n+1)$ and $\\abs{\\mel{n-1}Wn}^2=\\frac{q^2\\mathcal E^2\\ell_0^2}2n$ with denominators $\\mp\\hbar\\omega$, giving $\\frac{q^2\\mathcal E^2\\ell_0^2}{2\\hbar\\omega}(n-n-1)=-\\frac{q^2\\mathcal E^2}{2m\\omega^2}$, independent of $n$. (C) keeps an $n$-dependence that cancels; (D) has the wrong sign; (A), (B) have wrong factors/powers.",
-"t": "Trapped ion in a static field — perturbation theory meets the exact answer · Which expression is $E_n^{(2)}$?",
-"s": "A $^{40}$Ca$^+$ ion (charge $+e$, $m\\approx6.6\\times10^{-26}$ kg) is held in a harmonic trap with $\\omega/2\\pi=1$ MHz along $x$\n($\\omega\\approx6\\times10^6$ s$^{-1}$, $\\omega^2\\approx4\\times10^{13}$ s$^{-2}$). A stray static field $\\mathcal E=1$ V/m points along $x$: $W=-e\\mathcal Ex$.\nUse $e\\approx1.6\\times10^{-19}$ C and $h\\approx6.6\\times10^{-34}$ J s.",
-"src": "pt-exam-charged-oscillator#1"
-},
-{
-"id": "L06-028",
-"lec": "L06",
-"type": "exam",
-"level": 3,
-"q": "What is the shift of the trap centre $x_0=e\\mathcal E/m\\omega^2$?",
-"choices": [
-"$\\approx0.6$ nm",
-"$\\approx6$ nm",
-"$\\approx600$ nm",
-"$\\approx60$ nm",
-"$\\approx6$ µm"
-],
-"answer": 3,
-"why": "$x_0=1.6\\times10^{-19}/(6.6\\times10^{-26}\\cdot4\\times10^{13})=1.6\\times10^{-19}/2.6\\times10^{-12}\\approx6\\times10^{-8}$ m $=60$ nm. The completing-the-square form $\\frac12m\\omega^2(x-x_0)^2-\\frac12m\\omega^2x_0^2$ shows the shift.",
-"t": "Trapped ion in a static field — perturbation theory meets the exact answer · Estimate the displacement",
-"s": "A $^{40}$Ca$^+$ ion (charge $+e$, $m\\approx6.6\\times10^{-26}$ kg) is held in a harmonic trap with $\\omega/2\\pi=1$ MHz along $x$\n($\\omega\\approx6\\times10^6$ s$^{-1}$, $\\omega^2\\approx4\\times10^{13}$ s$^{-2}$). A stray static field $\\mathcal E=1$ V/m points along $x$: $W=-e\\mathcal Ex$.\nUse $e\\approx1.6\\times10^{-19}$ C and $h\\approx6.6\\times10^{-34}$ J s.",
-"src": "pt-exam-charged-oscillator#2"
-},
-{
-"id": "L06-029",
-"lec": "L06",
-"type": "exam",
-"level": 3,
-"q": "What is $\\abs{E^{(2)}}/h$, using $\\abs{E^{(2)}}=\\frac12e\\mathcal Ex_0$?",
-"choices": [
-"$\\approx70$ kHz",
-"$\\approx700$ kHz",
-"$\\approx700$ MHz",
-"$\\approx70$ MHz",
-"$\\approx7$ MHz"
-],
-"answer": 4,
-"why": "$\\frac12\\cdot1.6\\times10^{-19}\\cdot1\\cdot6\\times10^{-8}\\ {\\rm J}\\approx5\\times10^{-27}$ J; divided by $h\\approx6.6\\times10^{-34}$ gives $\\approx7$ MHz. Second order is **exact** here (the exact spectrum is just shifted down).",
-"t": "Trapped ion in a static field — perturbation theory meets the exact answer · Estimate the energy shift",
-"s": "A $^{40}$Ca$^+$ ion (charge $+e$, $m\\approx6.6\\times10^{-26}$ kg) is held in a harmonic trap with $\\omega/2\\pi=1$ MHz along $x$\n($\\omega\\approx6\\times10^6$ s$^{-1}$, $\\omega^2\\approx4\\times10^{13}$ s$^{-2}$). A stray static field $\\mathcal E=1$ V/m points along $x$: $W=-e\\mathcal Ex$.\nUse $e\\approx1.6\\times10^{-19}$ C and $h\\approx6.6\\times10^{-34}$ J s.",
-"src": "pt-exam-charged-oscillator#3"
-},
-{
-"id": "L06-030",
+"id": "L06-008",
 "lec": "L06",
 "type": "exam",
 "level": 3,
@@ -9060,7 +2951,7 @@ window.QUESTIONS = [
 "src": "pt-exam-charged-oscillator#4"
 },
 {
-"id": "L06-031",
+"id": "L06-009",
 "lec": "L06",
 "type": "exam",
 "level": 3,
@@ -9086,7 +2977,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L06-032",
+"id": "L06-010",
 "lec": "L06",
 "type": "quiz",
 "level": 1,
@@ -9105,7 +2996,7 @@ window.QUESTIONS = [
 "src": "qz1-q4-density-at-nucleus#0"
 },
 {
-"id": "L06-033",
+"id": "L06-011",
 "lec": "L06",
 "type": "quiz",
 "level": 1,
@@ -9124,7 +3015,7 @@ window.QUESTIONS = [
 "src": "qz1-q4-density-at-nucleus#1"
 },
 {
-"id": "L06-034",
+"id": "L06-012",
 "lec": "L06",
 "type": "quiz",
 "level": 1,
@@ -9143,7 +3034,7 @@ window.QUESTIONS = [
 "src": "qz1-q4-density-at-nucleus#2"
 },
 {
-"id": "L06-035",
+"id": "L06-013",
 "lec": "L06",
 "type": "quiz",
 "level": 1,
@@ -9162,7 +3053,7 @@ window.QUESTIONS = [
 "src": "qz1-q4-density-at-nucleus#3"
 },
 {
-"id": "L06-036",
+"id": "L06-014",
 "lec": "L06",
 "type": "quiz",
 "level": 1,
@@ -9181,7 +3072,7 @@ window.QUESTIONS = [
 "src": "qz1-q16-pt-vanishing-first-order#0"
 },
 {
-"id": "L06-037",
+"id": "L06-015",
 "lec": "L06",
 "type": "quiz",
 "level": 1,
@@ -9200,45 +3091,7 @@ window.QUESTIONS = [
 "src": "qz1-q16-pt-vanishing-first-order#1"
 },
 {
-"id": "L06-038",
-"lec": "L06",
-"type": "quiz",
-"level": 1,
-"q": "A perturbation couples only $\\ket1$ and $\\ket2$ with $V_{12}=V$, $V_{11}=V_{22}=0$, $E_1<E_2$. What is the second-order shift of $\\ket1$?",
-"choices": [
-"$+|V|^2/(E_2-E_1)$",
-"$-|V|^2/(E_2-E_1)$",
-"$0$",
-"$-|V|^2/(E_2-E_1)^2$",
-"$-|V|/(E_2-E_1)$"
-],
-"answer": 1,
-"why": "$E_1^{(2)}=|V_{21}|^2/(E_1-E_2)<0$: level repulsion pushes the lower level down. The exact two-level result $E_1-\\sqrt{(\\Delta E/2)^2+|V|^2}+\\Delta E/2$ expands to the same for $|V|\\ll\\Delta E$.",
-"t": "Quiz 1 · Q16 — first-order perturbation theory · Two-level check",
-"s": "Non-degenerate perturbation theory, $H=H_0+V$, with $\\mel nVn=0$ for the state $\\ket n$.",
-"src": "qz1-q16-pt-vanishing-first-order#2"
-},
-{
-"id": "L06-039",
-"lec": "L06",
-"type": "quiz",
-"level": 1,
-"q": "The perturbation $\\lambda x$ is added to the harmonic oscillator. What is the second-order energy shift of any level $n$?",
-"choices": [
-"$-\\lambda^2/(2m\\omega^2)$, the same for all $n$",
-"$-\\lambda^2/(m\\omega^2)$",
-"$+\\lambda^2/(2m\\omega^2)$",
-"$0$, since $\\mel nxn=0$",
-"$-(n+\\frac12)\\lambda^2/(m\\omega^2)$"
-],
-"answer": 0,
-"why": "First order vanishes, second order does not: the exact shift from completing the square is $-\\lambda^2/2m\\omega^2$, independent of $n$ (the $n/\\hbar\\omega$ and $-(n+1)/\\hbar\\omega$ contributions combine). A positive sign would contradict level repulsion/variational lowering.",
-"t": "Quiz 1 · Q16 — first-order perturbation theory · Linear perturbation of the oscillator",
-"s": "Non-degenerate perturbation theory, $H=H_0+V$, with $\\mel nVn=0$ for the state $\\ket n$.",
-"src": "qz1-q16-pt-vanishing-first-order#3"
-},
-{
-"id": "L06-040",
+"id": "L06-016",
 "lec": "L06",
 "type": "quiz",
 "level": 1,
@@ -9257,7 +3110,7 @@ window.QUESTIONS = [
 "src": "qz1-q17-hydrogen-energy#0"
 },
 {
-"id": "L06-041",
+"id": "L06-017",
 "lec": "L06",
 "type": "quiz",
 "level": 1,
@@ -9276,7 +3129,7 @@ window.QUESTIONS = [
 "src": "qz1-q17-hydrogen-energy#1"
 },
 {
-"id": "L06-042",
+"id": "L06-018",
 "lec": "L06",
 "type": "quiz",
 "level": 1,
@@ -9295,45 +3148,7 @@ window.QUESTIONS = [
 "src": "qz1-q17-hydrogen-energy#2"
 },
 {
-"id": "L06-043",
-"lec": "L06",
-"type": "quiz",
-"level": 1,
-"q": "Which $(n',\\ell)$ has the same energy as $(n'=1,\\ell=1)$?",
-"choices": [
-"$(1,2)$",
-"$(1,0)$",
-"$(2,1)$",
-"$(n',\\ell)=(0,2)$",
-"$(3,0)$"
-],
-"answer": 3,
-"why": "$n=n'+\\ell+1$: $(1,1)\\to n=3$ and $(0,2)\\to3$. The others give $n=4,4,2,4$.",
-"t": "Quiz 1 · Q17 — hydrogen energy depends on $n$ only · Same $n$",
-"s": "Non-relativistic hydrogen, $n=n'+\\ell+1$ with $n'$ the radial quantum number.",
-"src": "qz1-q17-hydrogen-energy#3"
-},
-{
-"id": "L06-044",
-"lec": "L06",
-"type": "exam",
-"level": 3,
-"q": "What is $E_0^{(1)}$?",
-"choices": [
-"Zero: $\\bra0V\\ket0=0$ because $V$ has no diagonal elements",
-"$\\sqrt2\\,v$",
-"$v$",
-"$-2v^2/\\Delta$",
-"$2v$"
-],
-"answer": 0,
-"why": "First order is the expectation value of $V$, here a diagonal element. (A) is the second-order result; (B) is the coupling to $\\ket B$.",
-"t": "A bright and a dark state — perturbation theory on a 3×3 matrix · First-order shift of $\\ket0$",
-"s": "In the basis $(\\ket0,\\ket b,\\ket c)$: $H_0=\\mathrm{diag}(0,\\Delta,\\Delta)$ with $\\Delta=4$ and\n$V=v\\begin{pmatrix}0&1&1\\\\1&0&0\\\\1&0&0\\end{pmatrix}$, $v=\\frac12$ (energies in one common unit). $V$ is treated as the perturbation.",
-"src": "pe-exam-pt-3x3#0"
-},
-{
-"id": "L06-045",
+"id": "L06-019",
 "lec": "L06",
 "type": "exam",
 "level": 3,
@@ -9352,7 +3167,7 @@ window.QUESTIONS = [
 "src": "pe-exam-pt-3x3#1"
 },
 {
-"id": "L06-046",
+"id": "L06-020",
 "lec": "L06",
 "type": "exam",
 "level": 3,
@@ -9371,197 +3186,7 @@ window.QUESTIONS = [
 "src": "pe-exam-pt-3x3#2"
 },
 {
-"id": "L06-047",
-"lec": "L06",
-"type": "exam",
-"level": 3,
-"q": "What is $E_0^{(2)}=\\sum_k|V_{k0}|^2/(E_0-E_k)$ for $v=\\frac12$, $\\Delta=4$?",
-"choices": [
-"$-\\frac1{16}$",
-"$-\\frac18$",
-"$-\\frac14$",
-"$+\\frac18$",
-"$-\\frac12$"
-],
-"answer": 1,
-"why": "$-2v^2/\\Delta=-2\\cdot\\frac14/4$: $\\ket b$ and $\\ket c$ contribute $-v^2/\\Delta$ each. (A) counts only one of them; (B) drops the denominator 4 once more; (D) has the wrong sign.",
-"t": "A bright and a dark state — perturbation theory on a 3×3 matrix · Second-order energy of $\\ket0$",
-"s": "In the basis $(\\ket0,\\ket b,\\ket c)$: $H_0=\\mathrm{diag}(0,\\Delta,\\Delta)$ with $\\Delta=4$ and\n$V=v\\begin{pmatrix}0&1&1\\\\1&0&0\\\\1&0&0\\end{pmatrix}$, $v=\\frac12$ (energies in one common unit). $V$ is treated as the perturbation.",
-"src": "pe-exam-pt-3x3#3"
-},
-{
-"id": "L06-048",
-"lec": "L06",
-"type": "exam",
-"level": 3,
-"q": "Diagonalising the $\\{\\ket0,\\ket B\\}$ block, which expression is the lowest eigenvalue?",
-"choices": [
-"$-\\sqrt{\\Delta^2+2v^2}$",
-"$\\dfrac\\Delta2-\\sqrt{\\dfrac{\\Delta^2}4+v^2}$",
-"$\\dfrac\\Delta2-\\sqrt{\\dfrac{\\Delta^2}4+2v^2}$",
-"$\\dfrac\\Delta2-\\sqrt{\\Delta^2+2v^2}$",
-"$\\dfrac\\Delta2-\\sqrt{\\dfrac{\\Delta^2}4+4v^2}$"
-],
-"answer": 2,
-"why": "The block is $\\begin{pmatrix}0&\\sqrt2v\\\\\\sqrt2v&\\Delta\\end{pmatrix}$, so the discriminant has $(\\sqrt2v)^2=2v^2$. (C) uses $v$ instead of $\\sqrt2v$; (E) uses $2v$.",
-"t": "A bright and a dark state — perturbation theory on a 3×3 matrix · Exact lowest eigenvalue",
-"s": "In the basis $(\\ket0,\\ket b,\\ket c)$: $H_0=\\mathrm{diag}(0,\\Delta,\\Delta)$ with $\\Delta=4$ and\n$V=v\\begin{pmatrix}0&1&1\\\\1&0&0\\\\1&0&0\\end{pmatrix}$, $v=\\frac12$ (energies in one common unit). $V$ is treated as the perturbation.",
-"src": "pe-exam-pt-3x3#4"
-},
-{
-"id": "L06-049",
-"lec": "L06",
-"type": "exam",
-"level": 3,
-"q": "What is the relative deviation of $E_0^{(2)}$ from the exact energy for $v=\\frac12$, $\\Delta=4$?",
-"choices": [
-"About $3\\,\\%$, i.e. $2v^2/\\Delta^2$",
-"About $30\\,\\%$",
-"About $0.03\\,\\%$",
-"About $0.3\\,\\%$",
-"About $12\\,\\%$"
-],
-"answer": 0,
-"why": "Exact $=2-\\sqrt{4.5}=-0.1213$ vs $-0.125$; the next term is $+4v^4/\\Delta^3$, of relative size $2v^2/\\Delta^2=0.03$. The other options are decade slips or use $v/\\Delta$.",
-"t": "A bright and a dark state — perturbation theory on a 3×3 matrix · Quality of second order",
-"s": "In the basis $(\\ket0,\\ket b,\\ket c)$: $H_0=\\mathrm{diag}(0,\\Delta,\\Delta)$ with $\\Delta=4$ and\n$V=v\\begin{pmatrix}0&1&1\\\\1&0&0\\\\1&0&0\\end{pmatrix}$, $v=\\frac12$ (energies in one common unit). $V$ is treated as the perturbation.",
-"src": "pe-exam-pt-3x3#5"
-},
-{
-"id": "L06-050",
-"lec": "L06",
-"type": "exam",
-"level": 3,
-"q": "What is the coefficient of $\\ket B$ in the first-order state $\\ket{\\psi_0^{(1)}}=\\sum_k\\frac{V_{k0}}{E_0-E_k}\\ket k$?",
-"choices": [
-"$+\\sqrt2\\,v/\\Delta$",
-"$-v/\\Delta$",
-"$-2v/\\Delta$",
-"$-\\sqrt2\\,v/\\Delta$",
-"$-\\sqrt2\\,v^2/\\Delta$"
-],
-"answer": 3,
-"why": "$\\bra BV\\ket0/(E_0-E_B)=\\sqrt2v/(0-\\Delta)$: negative, because the denominator is $E_0-E_B$. (A) has $E_B-E_0$; (B) forgets $\\sqrt2$; (E) squares $v$.",
-"t": "A bright and a dark state — perturbation theory on a 3×3 matrix · First-order state",
-"s": "In the basis $(\\ket0,\\ket b,\\ket c)$: $H_0=\\mathrm{diag}(0,\\Delta,\\Delta)$ with $\\Delta=4$ and\n$V=v\\begin{pmatrix}0&1&1\\\\1&0&0\\\\1&0&0\\end{pmatrix}$, $v=\\frac12$ (energies in one common unit). $V$ is treated as the perturbation.",
-"src": "pe-exam-pt-3x3#6"
-},
-{
-"id": "L06-051",
-"lec": "L06",
-"type": "exam",
-"level": 3,
-"q": "What is the exact energy of $\\ket D=(\\ket b-\\ket c)/\\sqrt2$ to all orders?",
-"choices": [
-"$\\Delta-2v^2/\\Delta$",
-"$\\Delta+\\sqrt2v$",
-"$\\Delta+2v^2/\\Delta$",
-"$\\Delta+v^2/\\Delta$",
-"$\\Delta$, unshifted, since $V\\ket D=0$"
-],
-"answer": 4,
-"why": "$H\\ket D=\\Delta\\ket D$ exactly. The bright partner is pushed up to $\\frac\\Delta2+\\sqrt{\\frac{\\Delta^2}4+2v^2}\\approx\\Delta+2v^2/\\Delta$, so (E) describes $\\ket B$, not $\\ket D$.",
-"t": "A bright and a dark state — perturbation theory on a 3×3 matrix · The dark state",
-"s": "In the basis $(\\ket0,\\ket b,\\ket c)$: $H_0=\\mathrm{diag}(0,\\Delta,\\Delta)$ with $\\Delta=4$ and\n$V=v\\begin{pmatrix}0&1&1\\\\1&0&0\\\\1&0&0\\end{pmatrix}$, $v=\\frac12$ (energies in one common unit). $V$ is treated as the perturbation.",
-"src": "pe-exam-pt-3x3#7"
-},
-{
-"id": "L06-052",
-"lec": "L06",
-"type": "debug",
-"level": 2,
-"q": "Which numbered line of the worked solution contains the error?",
-"choices": [
-"Line 1",
-"Line 2",
-"Line 4",
-"Line 3",
-"Line 5"
-],
-"answer": 3,
-"why": "Line 3 uses $E_2-E_1$ in the denominator; the unperturbed level $n$ must stay on the left, $E_n-E_k$. Lines 1, 2, 4 and 5 are correct ($\\sqrt{7.25}=2.69$, so $2.5-2.69=-0.193$).",
-"t": "Spot the error in a first-order state correction · Find the wrong line",
-"s": "Two levels $E_1=0$, $E_2=\\Delta=5$ with $V=w(\\ket1\\bra2+\\ket2\\bra1)$, $w=1$. A worked perturbation-theory solution for the lower level reads:\n\n1. $E_1^{(1)}=\\bra1V\\ket1=0$, since $V$ has no diagonal elements.\n2. $E_1^{(2)}=\\dfrac{|V_{21}|^2}{E_1-E_2}=-\\dfrac{w^2}{\\Delta}=-0.20$.\n3. $\\ket{\\psi_1^{(1)}}=\\dfrac{V_{21}}{E_2-E_1}\\ket2=+\\dfrac w\\Delta\\ket2=+0.2\\ket2$.\n4. The exact lower eigenvalue $\\frac\\Delta2-\\sqrt{\\frac{\\Delta^2}4+w^2}=-0.193$ agrees with $E_1^{(2)}$ to about 4 %.\n5. The upper level is pushed up by about $+w^2/\\Delta=+0.20$ (level repulsion).",
-"src": "pe-spot-state-correction#0"
-},
-{
-"id": "L06-053",
-"lec": "L06",
-"type": "debug",
-"level": 2,
-"q": "What is the correct coefficient of $\\ket2$ in $\\ket{\\psi_1^{(1)}}$?",
-"choices": [
-"$+0.2$",
-"$-0.2$",
-"$-1$",
-"$-0.04$",
-"$+5$"
-],
-"answer": 1,
-"why": "$V_{21}/(E_1-E_2)=1/(0-5)=-0.2$. (A) is the faulty line; (C) is $(w/\\Delta)^2$, a second-order magnitude; (E) inverts the ratio.",
-"t": "Spot the error in a first-order state correction · Corrected coefficient",
-"s": "Two levels $E_1=0$, $E_2=\\Delta=5$ with $V=w(\\ket1\\bra2+\\ket2\\bra1)$, $w=1$. A worked perturbation-theory solution for the lower level reads:\n\n1. $E_1^{(1)}=\\bra1V\\ket1=0$, since $V$ has no diagonal elements.\n2. $E_1^{(2)}=\\dfrac{|V_{21}|^2}{E_1-E_2}=-\\dfrac{w^2}{\\Delta}=-0.20$.\n3. $\\ket{\\psi_1^{(1)}}=\\dfrac{V_{21}}{E_2-E_1}\\ket2=+\\dfrac w\\Delta\\ket2=+0.2\\ket2$.\n4. The exact lower eigenvalue $\\frac\\Delta2-\\sqrt{\\frac{\\Delta^2}4+w^2}=-0.193$ agrees with $E_1^{(2)}$ to about 4 %.\n5. The upper level is pushed up by about $+w^2/\\Delta=+0.20$ (level repulsion).",
-"src": "pe-spot-state-correction#1"
-},
-{
-"id": "L06-054",
-"lec": "L06",
-"type": "debug",
-"level": 2,
-"q": "Which is the correct first-order state correction for level $n$?",
-"choices": [
-"$\\sum_{k\\ne n}\\dfrac{V_{kn}}{E_k-E_n}\\ket k$",
-"$\\sum_{k\\ne n}\\dfrac{V_{kn}}{E_n-E_k}\\ket k$",
-"$\\sum_{k\\ne n}\\dfrac{|V_{kn}|^2}{E_n-E_k}\\ket k$",
-"$\\sum_{k}\\dfrac{V_{kn}}{E_n-E_k}\\ket k$",
-"$\\sum_{k\\ne n}\\dfrac{V_{nk}}{E_n+E_k}\\ket k$"
-],
-"answer": 1,
-"why": "The unperturbed level stays on the left. (A) is the squared (energy) form; (C) includes $k=n$ and divides by zero.",
-"t": "Spot the error in a first-order state correction · The general rule",
-"s": "Two levels $E_1=0$, $E_2=\\Delta=5$ with $V=w(\\ket1\\bra2+\\ket2\\bra1)$, $w=1$. A worked perturbation-theory solution for the lower level reads:\n\n1. $E_1^{(1)}=\\bra1V\\ket1=0$, since $V$ has no diagonal elements.\n2. $E_1^{(2)}=\\dfrac{|V_{21}|^2}{E_1-E_2}=-\\dfrac{w^2}{\\Delta}=-0.20$.\n3. $\\ket{\\psi_1^{(1)}}=\\dfrac{V_{21}}{E_2-E_1}\\ket2=+\\dfrac w\\Delta\\ket2=+0.2\\ket2$.\n4. The exact lower eigenvalue $\\frac\\Delta2-\\sqrt{\\frac{\\Delta^2}4+w^2}=-0.193$ agrees with $E_1^{(2)}$ to about 4 %.\n5. The upper level is pushed up by about $+w^2/\\Delta=+0.20$ (level repulsion).",
-"src": "pe-spot-state-correction#2"
-},
-{
-"id": "L06-055",
-"lec": "L06",
-"type": "debug",
-"level": 2,
-"q": "What is the relative error of $E_1^{(2)}=-0.20$ against the exact $-0.193$?",
-"choices": [
-"About $4\\,\\%$, i.e. $(w/\\Delta)^2$",
-"About $20\\,\\%$",
-"About $40\\,\\%$",
-"About $0.04\\,\\%$",
-"About $0.4\\,\\%$"
-],
-"answer": 0,
-"why": "The next term is $+w^4/\\Delta^3$, relative size $w^2/\\Delta^2=0.04$. (C) is $w/\\Delta$.",
-"t": "Spot the error in a first-order state correction · Accuracy of $E_1^{(2)}$",
-"s": "Two levels $E_1=0$, $E_2=\\Delta=5$ with $V=w(\\ket1\\bra2+\\ket2\\bra1)$, $w=1$. A worked perturbation-theory solution for the lower level reads:\n\n1. $E_1^{(1)}=\\bra1V\\ket1=0$, since $V$ has no diagonal elements.\n2. $E_1^{(2)}=\\dfrac{|V_{21}|^2}{E_1-E_2}=-\\dfrac{w^2}{\\Delta}=-0.20$.\n3. $\\ket{\\psi_1^{(1)}}=\\dfrac{V_{21}}{E_2-E_1}\\ket2=+\\dfrac w\\Delta\\ket2=+0.2\\ket2$.\n4. The exact lower eigenvalue $\\frac\\Delta2-\\sqrt{\\frac{\\Delta^2}4+w^2}=-0.193$ agrees with $E_1^{(2)}$ to about 4 %.\n5. The upper level is pushed up by about $+w^2/\\Delta=+0.20$ (level repulsion).",
-"src": "pe-spot-state-correction#3"
-},
-{
-"id": "L06-056",
-"lec": "L06",
-"type": "debug",
-"level": 2,
-"q": "What happens to the upper level $E_2$ at second order?",
-"choices": [
-"It is pushed down by $0.2$",
-"It stays unshifted",
-"It is pushed up by $+2w^2/\\Delta=0.4$",
-"It is pushed up by $+w/\\Delta=0.2$ only for $w<0$",
-"It is pushed up by $+w^2/\\Delta=+0.2$, the mirror image of the lower level"
-],
-"answer": 4,
-"why": "Trace conservation: the shifts of the two levels are equal and opposite, $\\pm w^2/\\Delta$.",
-"t": "Spot the error in a first-order state correction · Level repulsion",
-"s": "Two levels $E_1=0$, $E_2=\\Delta=5$ with $V=w(\\ket1\\bra2+\\ket2\\bra1)$, $w=1$. A worked perturbation-theory solution for the lower level reads:\n\n1. $E_1^{(1)}=\\bra1V\\ket1=0$, since $V$ has no diagonal elements.\n2. $E_1^{(2)}=\\dfrac{|V_{21}|^2}{E_1-E_2}=-\\dfrac{w^2}{\\Delta}=-0.20$.\n3. $\\ket{\\psi_1^{(1)}}=\\dfrac{V_{21}}{E_2-E_1}\\ket2=+\\dfrac w\\Delta\\ket2=+0.2\\ket2$.\n4. The exact lower eigenvalue $\\frac\\Delta2-\\sqrt{\\frac{\\Delta^2}4+w^2}=-0.193$ agrees with $E_1^{(2)}$ to about 4 %.\n5. The upper level is pushed up by about $+w^2/\\Delta=+0.20$ (level repulsion).",
-"src": "pe-spot-state-correction#4"
-},
-{
-"id": "L06-057",
+"id": "L06-021",
 "lec": "L06",
 "type": "concept",
 "level": 2,
@@ -9587,33 +3212,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L06-058",
-"lec": "L06",
-"type": "concept",
-"level": 2,
-"q": "Which panel belongs to an energy level different from that of the other three?",
-"choices": [
-"Panel i",
-"Panel ii",
-"Panel iii",
-"Panel iv",
-"Panels i and iii"
-],
-"answer": 1,
-"why": "Panel ii is confined to about half the radius and has one node: $2s$, $E_2$. The others reach to about $20a_0$ and are $3p$, $3d$, $3s$, all degenerate at $E_3$. The node number alone does not fix $n$.",
-"t": "Hydrogen radial densities · Odd energy out",
-"s": "Radial probability densities $r^2R_{n\\ell}^2$ of four hydrogen states (each panel on its own vertical scale).",
-"src": "fig-h-radial-states#1",
-"fig": [
-{
-"f": "quiz_h_radial_four.svg",
-"w": 343,
-"h": 439
-}
-]
-},
-{
-"id": "L06-059",
+"id": "L06-022",
 "lec": "L06",
 "type": "concept",
 "level": 2,
@@ -9639,7 +3238,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L06-060",
+"id": "L06-023",
 "lec": "L06",
 "type": "concept",
 "level": 2,
@@ -9665,33 +3264,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L06-061",
-"lec": "L06",
-"type": "concept",
-"level": 2,
-"q": "Which curve is the effective potential for $\\ell=0$?",
-"choices": [
-"Curve 1",
-"Curve 2",
-"Curve 3",
-"Curves 1 and 2",
-"Curves 2 and 3"
-],
-"answer": 2,
-"why": "Without the centrifugal term the potential is the pure Coulomb $-1/r$, which falls without any repulsive wall: curve 3. Curves 1 and 2 turn upwards at small $r$; the stronger barrier (curve 2) is $\\ell=2$.",
-"t": "Centrifugal barrier and radial functions · Identify $\\ell=0$",
-"s": "$V_{\\rm eff}(r)=-1/r+\\ell(\\ell+1)/2r^2$ (atomic units) for $\\ell=0,1,2$ in unknown order. Dotted line: $E_3$.",
-"src": "fig-h-centrifugal#0",
-"fig": [
-{
-"f": "quiz_h_veff.svg",
-"w": 343,
-"h": 276
-}
-]
-},
-{
-"id": "L06-062",
+"id": "L06-024",
 "lec": "L06",
 "type": "concept",
 "level": 2,
@@ -9722,7 +3295,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L06-063",
+"id": "L06-025",
 "lec": "L06",
 "type": "concept",
 "level": 2,
@@ -9753,7 +3326,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L06-064",
+"id": "L06-026",
 "lec": "L06",
 "type": "concept",
 "level": 2,
@@ -9779,7 +3352,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L06-065",
+"id": "L06-027",
 "lec": "L06",
 "type": "concept",
 "level": 2,
@@ -9805,7 +3378,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L06-066",
+"id": "L06-028",
 "lec": "L06",
 "type": "concept",
 "level": 2,
@@ -9831,7 +3404,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L06-067",
+"id": "L06-029",
 "lec": "L06",
 "type": "concept",
 "level": 2,
@@ -9857,33 +3430,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L06-068",
-"lec": "L06",
-"type": "concept",
-"level": 2,
-"q": "What is the best ground-state energy (in Hartree) this trial family can give?",
-"choices": [
-"$-0.50$",
-"$-0.42$",
-"$-0.28$",
-"$+0.28$",
-"$-0.20$"
-],
-"answer": 1,
-"why": "The variational estimate is the minimum of the curve, about $-0.42$. $0.28$ is the position $\\alpha_{\\min}$, not an energy, and $-0.50$ is the exact value, which a Gaussian cannot reach.",
-"t": "Variational energy curve · Best estimate",
-"s": "Hydrogen with the trial function $\\psi_\\alpha\\propto\\ee^{-\\alpha r^2}$: the curve is $E(\\alpha)=\\ev{H}_\\alpha$.",
-"src": "fig-var-gaussian#0",
-"fig": [
-{
-"f": "quiz_var_gauss_h.svg",
-"w": 343,
-"h": 267
-}
-]
-},
-{
-"id": "L06-069",
+"id": "L06-030",
 "lec": "L06",
 "type": "concept",
 "level": 2,
@@ -9909,7 +3456,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L06-070",
+"id": "L06-031",
 "lec": "L06",
 "type": "concept",
 "level": 2,
@@ -9944,44 +3491,6 @@ window.QUESTIONS = [
 "lec": "L07",
 "type": "estimate",
 "level": 1,
-"q": "For hydrogen ($Z=1$), what is the ratio $\\abs\\chi/\\abs\\varphi$ roughly?",
-"choices": [
-"$4\\times10^{-5}$",
-"$4\\times10^{-4}$",
-"$4\\times10^{-3}$",
-"$4\\times10^{-2}$",
-"$4\\times10^{-1}$"
-],
-"answer": 2,
-"why": "$\\abs{\\vb\\sigma\\cdot\\vb p}/2mc\\approx v/2c=Z\\alpha/2\\approx\\frac1{274}\\approx4\\times10^{-3}$. (D) forgets the $\\frac12$ and the $1/137$ mismatch; (A),(B) square $\\alpha$.",
-"t": "How relativistic is a hydrogen-like ion? · Small/large component",
-"s": "In the Dirac equation $\\psi=\\binom{\\varphi}{\\chi}$ with $\\chi\\approx\\frac{\\vb\\sigma\\cdot\\vb p}{2mc}\\varphi$. Consider the $1s$ state\nof a hydrogen-like ion, where $v\\approx Z\\alpha c$ and $\\alpha\\approx1/137$.",
-"src": "fs-dirac-small-component#0"
-},
-{
-"id": "L07-002",
-"lec": "L07",
-"type": "estimate",
-"level": 1,
-"q": "In hydrogen, the fine structure relative to the binding energy, $\\Delta E_{\\rm FS}/\\abs{E_n}$, is of order …",
-"choices": [
-"$5\\times10^{-7}$",
-"$5\\times10^{-6}$",
-"$5\\times10^{-5}$",
-"$5\\times10^{-4}$",
-"$5\\times10^{-3}$"
-],
-"answer": 2,
-"why": "$(v/c)^2=(Z\\alpha)^2\\approx5\\times10^{-5}$. (E) is $Z\\alpha$ (first order), (A),(B) over-suppress.",
-"t": "How relativistic is a hydrogen-like ion? · Fine structure size",
-"s": "In the Dirac equation $\\psi=\\binom{\\varphi}{\\chi}$ with $\\chi\\approx\\frac{\\vb\\sigma\\cdot\\vb p}{2mc}\\varphi$. Consider the $1s$ state\nof a hydrogen-like ion, where $v\\approx Z\\alpha c$ and $\\alpha\\approx1/137$.",
-"src": "fs-dirac-small-component#1"
-},
-{
-"id": "L07-003",
-"lec": "L07",
-"type": "estimate",
-"level": 1,
 "q": "For a hydrogen-like ion with $Z\\approx70$, how does $\\abs\\chi/\\abs\\varphi$ compare with hydrogen, and what follows?",
 "choices": [
 "About 70 times smaller, so the Dirac equation is not needed",
@@ -9997,26 +3506,7 @@ window.QUESTIONS = [
 "src": "fs-dirac-small-component#2"
 },
 {
-"id": "L07-004",
-"lec": "L07",
-"type": "estimate",
-"level": 1,
-"q": "Which expansion of $(E-mc^2)/mc^2$ for $E=\\sqrt{m^2c^4+p^2c^2}$ with $x=p/mc$ gives the mass–velocity term?",
-"choices": [
-"$\\dfrac{x^2}2+\\dfrac{x^4}8$, i.e. $W_{\\rm mv}=+\\dfrac{p^4}{8m^3c^2}$",
-"$\\dfrac{x^2}2-\\dfrac{x^4}8$, i.e. $W_{\\rm mv}=-\\dfrac{p^4}{8m^3c^2}$",
-"$\\dfrac{x^2}2-\\dfrac{x^4}4$, i.e. $W_{\\rm mv}=-\\dfrac{p^4}{4m^3c^2}$",
-"$x^2-\\dfrac{x^4}2$, i.e. $W_{\\rm mv}=-\\dfrac{p^4}{2m^3c^2}$",
-"$\\dfrac{x^2}2-\\dfrac{x^3}8$"
-],
-"answer": 1,
-"why": "$\\sqrt{1+u}\\approx1+\\frac u2-\\frac{u^2}8$ with $u=x^2$ (Appendix A.3). (A) has the wrong sign, (B),(C) a wrong factor, (D) a wrong power.",
-"t": "How relativistic is a hydrogen-like ion? · Expand the energy",
-"s": "In the Dirac equation $\\psi=\\binom{\\varphi}{\\chi}$ with $\\chi\\approx\\frac{\\vb\\sigma\\cdot\\vb p}{2mc}\\varphi$. Consider the $1s$ state\nof a hydrogen-like ion, where $v\\approx Z\\alpha c$ and $\\alpha\\approx1/137$.",
-"src": "fs-dirac-small-component#3"
-},
-{
-"id": "L07-005",
+"id": "L07-002",
 "lec": "L07",
 "type": "estimate",
 "level": 1,
@@ -10029,89 +3519,13 @@ window.QUESTIONS = [
 "It gives the same fine structure as Dirac"
 ],
 "answer": 0,
-"why": "Klein–Gordon is Lorentz invariant; the trouble is the probability interpretation and the missing spin. (C),(B),(A),(D) misstate its order, invariance or physics.",
+"why": "Klein–Gordon is Lorentz invariant; the trouble is the probability interpretation and the missing spin. (C),(B),(E),(D) misstate its order, invariance or physics.",
 "t": "How relativistic is a hydrogen-like ion? · Why Dirac?",
 "s": "In the Dirac equation $\\psi=\\binom{\\varphi}{\\chi}$ with $\\chi\\approx\\frac{\\vb\\sigma\\cdot\\vb p}{2mc}\\varphi$. Consider the $1s$ state\nof a hydrogen-like ion, where $v\\approx Z\\alpha c$ and $\\alpha\\approx1/137$.",
 "src": "fs-dirac-small-component#4"
 },
 {
-"id": "L07-006",
-"lec": "L07",
-"type": "calc",
-"level": 2,
-"q": "Which sequence of steps leads to $g_s=2$?  (a) Eliminate the small component, $\\chi\\approx\\frac{\\vb\\sigma\\cdot\\vb\\pi}{2mc}\\varphi$ (b) Use $\\vb\\pi\\times\\vb\\pi=\\ii\\hbar q\\vb B$, giving the term $-\\frac qm\\vb S\\cdot\\vb B$ (c) Minimal coupling, $\\vb p\\to\\vb\\pi=\\vb p-q\\vb A$, in the Dirac equation (d) Pauli identity, $(\\vb\\sigma\\cdot\\vb\\pi)^2=\\pi^2+\\ii\\vb\\sigma\\cdot(\\vb\\pi\\times\\vb\\pi)$",
-"choices": [
-"c, a, d, b",
-"a, c, d, b",
-"c, d, a, b",
-"c, a, b, d",
-"d, c, a, b"
-],
-"answer": 0,
-"why": "Coupling first, then elimination of $\\chi$, then the Pauli identity, and only then the commutator $\\vb\\pi\\times\\vb\\pi\\ne0$. The spin term appears because the components of $\\vb\\pi$ do not commute; nothing is added by hand. The other orders use a step before its input exists.",
-"t": "$g=2$ from Dirac and the size of the $n=2$ fine structure · Which sequence?",
-"s": "(i) Derive the spin magnetic moment from the non-relativistic limit of the Dirac equation. (ii) Size of the $2p_{3/2}$–$2p_{1/2}$ splitting of hydrogen.\nUse $\\alpha^2E_h/h\\approx350$ GHz and $c\\approx3\\times10^8$ m/s.",
-"src": "fs-dirac-g2-size#0"
-},
-{
-"id": "L07-007",
-"lec": "L07",
-"type": "calc",
-"level": 2,
-"q": "Roughly what is $E(2p_{3/2})-E(2p_{1/2})$ in hydrogen?",
-"choices": [
-"1.1 GHz",
-"3.5 GHz",
-"11 GHz",
-"35 GHz",
-"110 GHz"
-],
-"answer": 2,
-"why": "$\\frac{\\alpha^2}{2\\cdot16}(\\frac21-\\frac22)E_h=\\frac{\\alpha^2E_h}{32}\\approx\\frac{350}{32}\\approx11$ GHz. (A) is the Lamb shift scale; (D),(E) forget $\\frac1{32}$.",
-"t": "$g=2$ from Dirac and the size of the $n=2$ fine structure · $2p$ splitting",
-"s": "(i) Derive the spin magnetic moment from the non-relativistic limit of the Dirac equation. (ii) Size of the $2p_{3/2}$–$2p_{1/2}$ splitting of hydrogen.\nUse $\\alpha^2E_h/h\\approx350$ GHz and $c\\approx3\\times10^8$ m/s.",
-"src": "fs-dirac-g2-size#1"
-},
-{
-"id": "L07-008",
-"lec": "L07",
-"type": "calc",
-"level": 2,
-"q": "What is the wavelength of a photon driving this $11$ GHz transition?",
-"choices": [
-"0.27 mm",
-"2.7 mm",
-"2.7 cm",
-"27 cm",
-"2.7 m"
-],
-"answer": 2,
-"why": "$\\lambda=c/\\nu=3\\times10^8/1.1\\times10^{10}\\approx2.7$ cm: microwaves (Lamb–Retherford used this range). (A),(B) mistake GHz for THz; (D),(E) for MHz.",
-"t": "$g=2$ from Dirac and the size of the $n=2$ fine structure · Photon wavelength",
-"s": "(i) Derive the spin magnetic moment from the non-relativistic limit of the Dirac equation. (ii) Size of the $2p_{3/2}$–$2p_{1/2}$ splitting of hydrogen.\nUse $\\alpha^2E_h/h\\approx350$ GHz and $c\\approx3\\times10^8$ m/s.",
-"src": "fs-dirac-g2-size#2"
-},
-{
-"id": "L07-009",
-"lec": "L07",
-"type": "calc",
-"level": 2,
-"q": "Which of these effects is NOT obtained from the Dirac equation for an electron in a Coulomb potential?",
-"choices": [
-"The spin–orbit coupling including the Thomas factor",
-"The electron $g$-factor $g=2$",
-"The Darwin term",
-"The mass–velocity term",
-"The Lamb shift between $2s_{1/2}$ and $2p_{1/2}$ (1.06 GHz in H)"
-],
-"answer": 4,
-"why": "Spin–orbit (with Thomas factor), $g=2$, Darwin and mass–velocity all follow from Dirac; the Lamb shift and the anomaly $a_e\\approx\\alpha/2\\pi$ need QED.",
-"t": "$g=2$ from Dirac and the size of the $n=2$ fine structure · Beyond Dirac",
-"s": "(i) Derive the spin magnetic moment from the non-relativistic limit of the Dirac equation. (ii) Size of the $2p_{3/2}$–$2p_{1/2}$ splitting of hydrogen.\nUse $\\alpha^2E_h/h\\approx350$ GHz and $c\\approx3\\times10^8$ m/s.",
-"src": "fs-dirac-g2-size#3"
-},
-{
-"id": "L07-010",
+"id": "L07-003",
 "lec": "L07",
 "type": "calc",
 "level": 1,
@@ -10130,159 +3544,7 @@ window.QUESTIONS = [
 "src": "kl-klein-regimes#0"
 },
 {
-"id": "L07-011",
-"lec": "L07",
-"type": "calc",
-"level": 1,
-"q": "What is $\\hbar k_R/(mc)$ inside the step, roughly?",
-"choices": [
-"0.8",
-"1.5",
-"2.3",
-"4.5",
-"6.3"
-],
-"answer": 2,
-"why": "$\\hbar ck_R=mc^2\\sqrt{2.5^2-1}=mc^2\\sqrt{5.25}\\approx2.3\\,mc^2$: real, so propagating. (E) forgets the square root; (D) is $V_0/mc^2$.",
-"t": "Klein step — which regime, which wave? · Wavenumber in the step",
-"s": "An electron with total energy $E=2\\,mc^2$ hits a step of height $V_0=4.5\\,mc^2$ at $x=0$ (so $V_0-E=2.5\\,mc^2$).\nInside the step $\\hbar ck_R=\\sqrt{(E-V_0)^2-(mc^2)^2}$. Use $mc^2\\approx0.5$ MeV.",
-"src": "kl-klein-regimes#1"
-},
-{
-"id": "L07-012",
-"lec": "L07",
-"type": "calc",
-"level": 1,
-"q": "What is the smallest barrier height $V_0$ (in MeV) for which this $E=2mc^2$ electron is in regime III?",
-"choices": [
-"0.5 MeV",
-"1.0 MeV",
-"1.5 MeV",
-"3 MeV",
-"6 MeV"
-],
-"answer": 2,
-"why": "$V_0>E+mc^2=3\\,mc^2\\approx1.5$ MeV: a field dropping by $\\sim2mc^2$ over a Compton wavelength, about $10^{18}$ V/m. (B) is $2mc^2$; (D),(E) double or quadruple it.",
-"t": "Klein step — which regime, which wave? · Threshold for the Klein regime",
-"s": "An electron with total energy $E=2\\,mc^2$ hits a step of height $V_0=4.5\\,mc^2$ at $x=0$ (so $V_0-E=2.5\\,mc^2$).\nInside the step $\\hbar ck_R=\\sqrt{(E-V_0)^2-(mc^2)^2}$. Use $mc^2\\approx0.5$ MeV.",
-"src": "kl-klein-regimes#2"
-},
-{
-"id": "L07-013",
-"lec": "L07",
-"type": "calc",
-"level": 1,
-"q": "In regime II the wave inside the step is …",
-"choices": [
-"evanescent (ordinary tunnelling), because $k_R$ is imaginary",
-"propagating with the same group velocity as the incident wave",
-"propagating but made of positron states",
-"a standing wave with a node at the step",
-"amplified, because $R>1$"
-],
-"answer": 0,
-"why": "$\\abs{E-V_0}<mc^2$ lies in the forbidden gap: $k_R$ is imaginary. Regime III is the one that gives propagating positron-like states.",
-"t": "Klein step — which regime, which wave? · Regime II",
-"s": "An electron with total energy $E=2\\,mc^2$ hits a step of height $V_0=4.5\\,mc^2$ at $x=0$ (so $V_0-E=2.5\\,mc^2$).\nInside the step $\\hbar ck_R=\\sqrt{(E-V_0)^2-(mc^2)^2}$. Use $mc^2\\approx0.5$ MeV.",
-"src": "kl-klein-regimes#3"
-},
-{
-"id": "L07-014",
-"lec": "L07",
-"type": "calc",
-"level": 2,
-"q": "What is $R+T$ for any real $\\mu$?",
-"choices": [
-"$\\dfrac{1+\\mu^2}{(1+\\mu)^2}$",
-"$1$",
-"$\\dfrac{(1-\\mu)^2-4\\mu}{(1+\\mu)^2}$",
-"$\\mu^2$",
-"$0$"
-],
-"answer": 1,
-"why": "Numerator $(1-\\mu)^2+4\\mu=(1+\\mu)^2$, so the current is conserved. (B),(C) have wrong signs/terms; (D) and (E) are not conserved quantities.",
-"t": "Klein limit — reflection above unity and the pair-creation reading · $R+T$",
-"s": "$R=\\frac{(1-\\mu)^2}{(1+\\mu)^2}$, $T=\\frac{4\\mu}{(1+\\mu)^2}$ for a step with $V_0\\gg E+mc^2$,\nwhere $\\mu\\simeq-\\sqrt{(E+mc^2)/(E-mc^2)}$. The incident energy is $E=2\\,mc^2$. Use $\\sqrt3\\approx1.7$.",
-"src": "kl-klein-rt#0"
-},
-{
-"id": "L07-015",
-"lec": "L07",
-"type": "calc",
-"level": 2,
-"q": "What is $\\mu$ for $E=2mc^2$?",
-"choices": [
-"$+\\sqrt3\\approx+1.7$",
-"$-1/\\sqrt3\\approx-0.6$",
-"$-3$",
-"$-\\sqrt3\\approx-1.7$",
-"$-1/3$"
-],
-"answer": 3,
-"why": "$\\mu=-\\sqrt{(2+1)/(2-1)}=-\\sqrt3$, always $\\mu<-1$ for $E>mc^2$ (negative because the transmitted wave is selected by its group velocity). (B),(D) invert it; (A) has the wrong sign; (C) forgets the square root.",
-"t": "Klein limit — reflection above unity and the pair-creation reading · Value of $\\mu$",
-"s": "$R=\\frac{(1-\\mu)^2}{(1+\\mu)^2}$, $T=\\frac{4\\mu}{(1+\\mu)^2}$ for a step with $V_0\\gg E+mc^2$,\nwhere $\\mu\\simeq-\\sqrt{(E+mc^2)/(E-mc^2)}$. The incident energy is $E=2\\,mc^2$. Use $\\sqrt3\\approx1.7$.",
-"src": "kl-klein-rt#1"
-},
-{
-"id": "L07-016",
-"lec": "L07",
-"type": "calc",
-"level": 2,
-"q": "Roughly what is $R$ for $\\mu=-\\sqrt3$?",
-"choices": [
-"0.07",
-"0.5",
-"1",
-"14",
-"50"
-],
-"answer": 3,
-"why": "$R=\\frac{(1+\\sqrt3)^2}{(1-\\sqrt3)^2}=\\frac{7.5}{0.54}\\approx14$ — larger than 1 because $\\mu<0$. (C) is the naive expectation $R\\le1$; (A) is $1/R$.",
-"t": "Klein limit — reflection above unity and the pair-creation reading · Reflection coefficient",
-"s": "$R=\\frac{(1-\\mu)^2}{(1+\\mu)^2}$, $T=\\frac{4\\mu}{(1+\\mu)^2}$ for a step with $V_0\\gg E+mc^2$,\nwhere $\\mu\\simeq-\\sqrt{(E+mc^2)/(E-mc^2)}$. The incident energy is $E=2\\,mc^2$. Use $\\sqrt3\\approx1.7$.",
-"src": "kl-klein-rt#2"
-},
-{
-"id": "L07-017",
-"lec": "L07",
-"type": "calc",
-"level": 2,
-"q": "Roughly what is $T$ for $\\mu=-\\sqrt3$?",
-"choices": [
-"$+14$",
-"$-13$",
-"$-1$",
-"$0$",
-"$+1$"
-],
-"answer": 1,
-"why": "$T=1-R\\approx-13$, negative because the transmitted current flows opposite to the phase velocity (positron-like). (C),(D),(E) are the non-relativistic expectations; (A) has the wrong sign.",
-"t": "Klein limit — reflection above unity and the pair-creation reading · Transmission coefficient",
-"s": "$R=\\frac{(1-\\mu)^2}{(1+\\mu)^2}$, $T=\\frac{4\\mu}{(1+\\mu)^2}$ for a step with $V_0\\gg E+mc^2$,\nwhere $\\mu\\simeq-\\sqrt{(E+mc^2)/(E-mc^2)}$. The incident energy is $E=2\\,mc^2$. Use $\\sqrt3\\approx1.7$.",
-"src": "kl-klein-rt#3"
-},
-{
-"id": "L07-018",
-"lec": "L07",
-"type": "calc",
-"level": 2,
-"q": "Which numbered line of this argument is wrong?  1. For $V_0>E+mc^2$ the states in the step have $E-V_0<-mc^2$: the negative-energy (positron-like) branch, $k_R$ real 2. Choosing the transmitted wave by its group velocity (towards $+x$) gives $\\mu<0$ 3. Then $T=4\\mu/(1+\\mu)^2<0$ and $R>1$, still with $R+T=1$ 4. Since $T<0$ is unphysical, the true transmission is zero: for $V_0\\to\\infty$ the wave in the step decays as in regime II 5. The resolution is pair creation at the step, which a one-particle equation cannot describe",
-"choices": [
-"Line 1",
-"Line 2",
-"Line 3",
-"Line 4",
-"Line 5"
-],
-"answer": 3,
-"why": "In regime III $k_R$ is real: there is no decay, however high the barrier. The negative $T$ and $R>1$ are the paradox, resolved by pair creation at the step. The other lines are correct.",
-"t": "Klein limit — reflection above unity and the pair-creation reading · Find the wrong line",
-"s": "$R=\\frac{(1-\\mu)^2}{(1+\\mu)^2}$, $T=\\frac{4\\mu}{(1+\\mu)^2}$ for a step with $V_0\\gg E+mc^2$,\nwhere $\\mu\\simeq-\\sqrt{(E+mc^2)/(E-mc^2)}$. The incident energy is $E=2\\,mc^2$. Use $\\sqrt3\\approx1.7$.",
-"src": "kl-klein-rt#4"
-},
-{
-"id": "L07-019",
+"id": "L07-004",
 "lec": "L07",
 "type": "calc",
 "level": 2,
@@ -10295,32 +3557,13 @@ window.QUESTIONS = [
 "The step acts as a perfect mirror with gain"
 ],
 "answer": 0,
-"why": "The overlap of the electron and positron continua across the step ($V_0>2mc^2$) lets the incident electron stimulate pair production (Klein tunnelling). (A)–(D) blame energy, the equation, or causality instead.",
+"why": "The overlap of the electron and positron continua across the step ($V_0>2mc^2$) lets the incident electron stimulate pair production (Klein tunnelling). (B)–(D) blame energy, the equation, or causality instead.",
 "t": "Klein limit — reflection above unity and the pair-creation reading · Interpretation",
 "s": "$R=\\frac{(1-\\mu)^2}{(1+\\mu)^2}$, $T=\\frac{4\\mu}{(1+\\mu)^2}$ for a step with $V_0\\gg E+mc^2$,\nwhere $\\mu\\simeq-\\sqrt{(E+mc^2)/(E-mc^2)}$. The incident energy is $E=2\\,mc^2$. Use $\\sqrt3\\approx1.7$.",
 "src": "kl-klein-rt#5"
 },
 {
-"id": "L07-020",
-"lec": "L07",
-"type": "concept",
-"level": 1,
-"q": "Which sequence gives the logic of the Klein paradox?  (a) Find $R>1$, $T<0$ with $R+T=1$: read it as pair creation at the step (b) Classify by the radicand: $\\abs{E-V_0}>mc^2$ propagating, $<mc^2$ evanescent (c) Inside the step replace $E\\to E-V_0$ in $E^2=p^2c^2+m^2c^4$: $\\hbar ck_R=\\sqrt{(E-V_0)^2-m^2c^4}$ (d) Pick the transmitted wave by its group velocity and form $\\mu$; then $R=\\frac{(1-\\mu)^2}{(1+\\mu)^2}$, $T=\\frac{4\\mu}{(1+\\mu)^2}$ (e) For $V_0>E+mc^2$ the propagating states are on the negative-energy (positron) branch",
-"choices": [
-"c, e, b, d, a",
-"b, c, e, d, a",
-"c, b, e, a, d",
-"c, b, d, e, a",
-"c, b, e, d, a"
-],
-"answer": 4,
-"why": "Dispersion relation, regime, branch, current coefficients, interpretation. The others use $\\mu$ before the branch is known, or interpret before $R,T$ exist.",
-"t": "Klein step — the chain of the argument · Which sequence?",
-"s": "An electron of energy $E>mc^2$ hits a potential step $V_0$. Reconstruct the logic that leads to the Klein paradox.",
-"src": "kl-klein-argument#0"
-},
-{
-"id": "L07-021",
+"id": "L07-005",
 "lec": "L07",
 "type": "concept",
 "level": 1,
@@ -10339,121 +3582,7 @@ window.QUESTIONS = [
 "src": "kl-klein-argument#1"
 },
 {
-"id": "L07-022",
-"lec": "L07",
-"type": "exam",
-"level": 3,
-"q": "What is the total energy in units of $mc^2$?",
-"choices": [
-"0.6",
-"1.0",
-"1.6",
-"3",
-"6"
-],
-"answer": 2,
-"why": "$E=K+mc^2=(0.3+0.5)$ MeV $=1.6\\,mc^2$. (A) is $K/mc^2$ — the rest energy was forgotten.",
-"t": "Klein step for a 300 keV electron · (a) $E/mc^2$",
-"s": "An electron with kinetic energy $K=300$ keV approaches a step of height $V_0=2.5$ MeV. Use $mc^2\\approx0.5$ MeV, so $E=K+mc^2\\approx0.8$ MeV $=1.6\\,mc^2$,\nand $\\sqrt{4.3}\\approx2.1$. Assume $V_0\\gg E+mc^2$ is a good approximation for the transmission formulas.",
-"src": "kl-exam-klein-numbers#0"
-},
-{
-"id": "L07-023",
-"lec": "L07",
-"type": "exam",
-"level": 3,
-"q": "Which regime applies ($V_0$ against $E\\pm mc^2$)?",
-"choices": [
-"Regime I, because $V_0>E$",
-"Regime III, because $E+mc^2\\approx1.3$ MeV $<V_0$",
-"Regime II, because $V_0>K$",
-"Regime II, because $V_0>mc^2$",
-"No regime: the step is too high for any transmission"
-],
-"answer": 1,
-"why": "$V_0=2.5$ MeV exceeds $E+mc^2\\approx1.3$ MeV, so $E-V_0<-mc^2$: propagating positron-like states. (A) is not the regime I condition ($V_0<E-mc^2$); (B),(C) compare with the wrong energy; (D) is the non-relativistic reflex.",
-"t": "Klein step for a 300 keV electron · (b) Regime",
-"s": "An electron with kinetic energy $K=300$ keV approaches a step of height $V_0=2.5$ MeV. Use $mc^2\\approx0.5$ MeV, so $E=K+mc^2\\approx0.8$ MeV $=1.6\\,mc^2$,\nand $\\sqrt{4.3}\\approx2.1$. Assume $V_0\\gg E+mc^2$ is a good approximation for the transmission formulas.",
-"src": "kl-exam-klein-numbers#1"
-},
-{
-"id": "L07-024",
-"lec": "L07",
-"type": "exam",
-"level": 3,
-"q": "What is $\\mu=-\\sqrt{(E+mc^2)/(E-mc^2)}$ roughly?",
-"choices": [
-"$-0.5$",
-"$-1$",
-"$-2$",
-"$+2$",
-"$-4$"
-],
-"answer": 2,
-"why": "$\\mu=-\\sqrt{2.6/0.6}=-\\sqrt{4.3}\\approx-2.1$. (D) has the wrong sign; (E) forgets the square root; (A) is $1/\\mu$.",
-"t": "Klein step for a 300 keV electron · (c) $\\mu$",
-"s": "An electron with kinetic energy $K=300$ keV approaches a step of height $V_0=2.5$ MeV. Use $mc^2\\approx0.5$ MeV, so $E=K+mc^2\\approx0.8$ MeV $=1.6\\,mc^2$,\nand $\\sqrt{4.3}\\approx2.1$. Assume $V_0\\gg E+mc^2$ is a good approximation for the transmission formulas.",
-"src": "kl-exam-klein-numbers#2"
-},
-{
-"id": "L07-025",
-"lec": "L07",
-"type": "exam",
-"level": 3,
-"q": "Roughly what is the reflection coefficient $R=\\frac{(1-\\mu)^2}{(1+\\mu)^2}$ for $\\mu\\approx-2.1$?",
-"choices": [
-"0.1",
-"1",
-"8",
-"30",
-"100"
-],
-"answer": 2,
-"why": "$R=(3.1/1.1)^2\\approx8$, larger than 1. (B) is the naive expectation; (A) is $1/R$.",
-"t": "Klein step for a 300 keV electron · (d) $R$",
-"s": "An electron with kinetic energy $K=300$ keV approaches a step of height $V_0=2.5$ MeV. Use $mc^2\\approx0.5$ MeV, so $E=K+mc^2\\approx0.8$ MeV $=1.6\\,mc^2$,\nand $\\sqrt{4.3}\\approx2.1$. Assume $V_0\\gg E+mc^2$ is a good approximation for the transmission formulas.",
-"src": "kl-exam-klein-numbers#3"
-},
-{
-"id": "L07-026",
-"lec": "L07",
-"type": "exam",
-"level": 3,
-"q": "Roughly what is $T=4\\mu/(1+\\mu)^2$, so that $R+T=1$?",
-"choices": [
-"$+7$",
-"$-7$",
-"$-1$",
-"$0$",
-"$+1$"
-],
-"answer": 1,
-"why": "$T=1-R\\approx-7$: negative because the transmitted current is carried by positron-like states. (A) has the wrong sign.",
-"t": "Klein step for a 300 keV electron · (e) $T$",
-"s": "An electron with kinetic energy $K=300$ keV approaches a step of height $V_0=2.5$ MeV. Use $mc^2\\approx0.5$ MeV, so $E=K+mc^2\\approx0.8$ MeV $=1.6\\,mc^2$,\nand $\\sqrt{4.3}\\approx2.1$. Assume $V_0\\gg E+mc^2$ is a good approximation for the transmission formulas.",
-"src": "kl-exam-klein-numbers#4"
-},
-{
-"id": "L07-027",
-"lec": "L07",
-"type": "exam",
-"level": 3,
-"q": "Which statement about the Klein paradox is correct?",
-"choices": [
-"The result does not depend on the barrier height (no exponential suppression); the surplus $R-1$ is read as pairs created at the step",
-"The effect disappears for large $V_0$ because the wave decays",
-"The effect proves that the electron can move faster than light",
-"It needs only a field of a few V/m",
-"$R>1$ violates energy conservation"
-],
-"answer": 0,
-"why": "Pair creation at the step (Klein tunnelling); the group velocity stays below $c$ and the field must drop by $\\sim2mc^2$ over a Compton wavelength ($\\sim10^{18}$ V/m). (C)–(D) misread the physics.",
-"t": "Klein step for a 300 keV electron · (f) Paradox",
-"s": "An electron with kinetic energy $K=300$ keV approaches a step of height $V_0=2.5$ MeV. Use $mc^2\\approx0.5$ MeV, so $E=K+mc^2\\approx0.8$ MeV $=1.6\\,mc^2$,\nand $\\sqrt{4.3}\\approx2.1$. Assume $V_0\\gg E+mc^2$ is a good approximation for the transmission formulas.",
-"src": "kl-exam-klein-numbers#5"
-},
-{
-"id": "L07-028",
+"id": "L07-006",
 "lec": "L07",
 "type": "concept",
 "level": 2,
@@ -10479,104 +3608,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L07-029",
-"lec": "L07",
-"type": "concept",
-"level": 2,
-"q": "Which panel describes a massless Dirac particle?",
-"choices": [
-"Sketch iv",
-"Sketch iii",
-"Sketch i",
-"Sketch ii",
-"Sketches i and iv"
-],
-"answer": 3,
-"why": "With $m=0$, $E=\\pm c|p|$: the gap closes and the branches are straight lines, sketch ii.",
-"t": "Free-particle dispersion curves · Massless particle",
-"s": "Energy versus momentum $p$ for four model free particles; all panels have the same scales.",
-"src": "fig-dirac-dispersion#1",
-"fig": [
-{
-"f": "quiz_dirac_bands.svg",
-"w": 343,
-"h": 343
-}
-]
-},
-{
-"id": "L07-030",
-"lec": "L07",
-"type": "concept",
-"level": 2,
-"q": "For an electron in sketch iii, $E_1$ is the rest energy. What is the smallest energy that lifts a particle from the lower to the upper branch?",
-"choices": [
-"13.6 eV",
-"0.26 MeV",
-"0.51 MeV",
-"2.04 MeV",
-"1.02 MeV"
-],
-"answer": 4,
-"why": "The picture shows the gap from $-E_1$ to $+E_1$, so $2mc^2=1.02$ MeV (pair creation; a nearby nucleus takes up momentum). $0.51$ MeV is only $E_1$.",
-"t": "Free-particle dispersion curves · Gap in numbers",
-"s": "Energy versus momentum $p$ for four model free particles; all panels have the same scales.",
-"src": "fig-dirac-dispersion#2",
-"fig": [
-{
-"f": "quiz_dirac_bands.svg",
-"w": 343,
-"h": 343
-}
-]
-},
-{
-"id": "L07-031",
-"lec": "L07",
-"type": "concept",
-"level": 2,
-"q": "In sketch iii, what is the slope $\\dd E/\\dd p$ of the upper branch at very large momentum?",
-"choices": [
-"$p/m$, growing without limit",
-"$c$, the speed of light",
-"Zero, the branch saturates",
-"$2c$, because of the two branches",
-"$mc^2/p$"
-],
-"answer": 1,
-"why": "The branch straightens into the line $E=c|p|$, so the group velocity tends to $c$. $p/m$ is the parabola of sketch i.",
-"t": "Free-particle dispersion curves · Large-$p$ slope",
-"s": "Energy versus momentum $p$ for four model free particles; all panels have the same scales.",
-"src": "fig-dirac-dispersion#3",
-"fig": [
-{
-"f": "quiz_dirac_bands.svg",
-"w": 343,
-"h": 343
-}
-]
-},
-{
 "id": "L08-001",
-"lec": "L08",
-"type": "calc",
-"level": 1,
-"q": "What is $c$ in atomic units, and hence what does \"$E/c^2$\" mean on Sheet 4?",
-"choices": [
-"$c=1$, so $E/c^2=E$ and the corrections are as large as the energy itself",
-"$c=\\alpha\\approx1/137$, so $E/c^2=E/\\alpha^2$ is a huge correction",
-"$c=2\\pi\\alpha$, so $E/c^2=E/(2\\pi\\alpha)^2$",
-"$c=1/\\alpha\\approx137$, so $E/c^2=\\alpha^2E$: relativistic corrections are of order $\\alpha^2E_h$",
-"$c=1/\\alpha^2\\approx2\\times10^4$, so $E/c^2=\\alpha^4E$"
-],
-"answer": 3,
-"why": "The atomic unit of velocity is $\\alpha c$ (Bohr-orbit speed), so $c=1/\\alpha$ a.u. (A) is natural units of particle physics, not Hartree units; (B) inverts $\\alpha$; (E) squares it once too often.",
-"t": "Atomic units and the fine-structure energy scale · Speed of light in a.u.",
-"s": "Sheet 4 works in atomic units, $\\hbar=m_e=e=4\\pi\\epsilon_0=1$. Lengths are in $a_0$, energies in $E_h=2\\,\\mathrm{Ry}\\approx27$ eV.\nUse $\\alpha\\approx1/137$ (so $\\alpha^2\\approx5\\times10^{-5}$) and $1$ eV $\\leftrightarrow$ $242$ THz.",
-"src": "fs-atomic-units#0"
-},
-{
-"id": "L08-002",
 "lec": "L08",
 "type": "calc",
 "level": 1,
@@ -10589,108 +3621,13 @@ window.QUESTIONS = [
 "$R_{20}=\\left(\\frac Z2\\right)^{3/2}\\left(2-\\frac{Zr}2\\right)\\ee^{-Zr/4}$"
 ],
 "answer": 0,
-"why": "Setting $a_0=1$ in the SI form leaves the shape unchanged: the node at $r=2/Z$ and the decay $\\ee^{-Zr/n}$ with $n=2$. (A),(B) use the $1s$ decay or node; (D) has the wrong normalisation power; (E) has the wrong decay length.",
+"why": "Setting $a_0=1$ in the SI form leaves the shape unchanged: the node at $r=2/Z$ and the decay $\\ee^{-Zr/n}$ with $n=2$. (B),(C) use the $1s$ decay or node; (D) has the wrong normalisation power; (E) has the wrong decay length.",
 "t": "Atomic units and the fine-structure energy scale · Radial function $R_{20}$",
 "s": "Sheet 4 works in atomic units, $\\hbar=m_e=e=4\\pi\\epsilon_0=1$. Lengths are in $a_0$, energies in $E_h=2\\,\\mathrm{Ry}\\approx27$ eV.\nUse $\\alpha\\approx1/137$ (so $\\alpha^2\\approx5\\times10^{-5}$) and $1$ eV $\\leftrightarrow$ $242$ THz.",
 "src": "fs-atomic-units#1"
 },
 {
-"id": "L08-003",
-"lec": "L08",
-"type": "calc",
-"level": 1,
-"q": "What is the natural fine-structure unit $\\alpha^2E_h/h$, roughly?",
-"choices": [
-"3.5 GHz",
-"35 GHz",
-"350 GHz",
-"3.5 THz",
-"35 THz"
-],
-"answer": 2,
-"why": "$\\alpha^2E_h\\approx5\\times10^{-5}\\cdot27$ eV $\\approx1.4$ meV, and $1$ meV $\\leftrightarrow242$ GHz, so about $350$ GHz. (A),(B) lose a power of ten or two; (D),(E) are the Hartree energy scaled only by $\\alpha$.",
-"t": "Atomic units and the fine-structure energy scale · $\\alpha^2E_h$ as a frequency",
-"s": "Sheet 4 works in atomic units, $\\hbar=m_e=e=4\\pi\\epsilon_0=1$. Lengths are in $a_0$, energies in $E_h=2\\,\\mathrm{Ry}\\approx27$ eV.\nUse $\\alpha\\approx1/137$ (so $\\alpha^2\\approx5\\times10^{-5}$) and $1$ eV $\\leftrightarrow$ $242$ THz.",
-"src": "fs-atomic-units#2"
-},
-{
-"id": "L08-004",
-"lec": "L08",
-"type": "calc",
-"level": 1,
-"q": "The same energy $\\alpha^2E_h$ expressed as a wavenumber (use $1\\ \\mathrm{cm^{-1}}\\leftrightarrow30$ GHz) is about …",
-"choices": [
-"0.12 cm⁻¹",
-"1.2 cm⁻¹",
-"12 cm⁻¹",
-"120 cm⁻¹",
-"1200 cm⁻¹"
-],
-"answer": 2,
-"why": "$350\\ \\mathrm{GHz}/30\\ \\mathrm{GHz}\\approx12\\ \\mathrm{cm^{-1}}$. Other options are off by powers of ten (e.g. $\\alpha E_h$ would be $\\sim10^3$ cm$^{-1}$).",
-"t": "Atomic units and the fine-structure energy scale · Convert to cm⁻¹",
-"s": "Sheet 4 works in atomic units, $\\hbar=m_e=e=4\\pi\\epsilon_0=1$. Lengths are in $a_0$, energies in $E_h=2\\,\\mathrm{Ry}\\approx27$ eV.\nUse $\\alpha\\approx1/137$ (so $\\alpha^2\\approx5\\times10^{-5}$) and $1$ eV $\\leftrightarrow$ $242$ THz.",
-"src": "fs-atomic-units#3"
-},
-{
-"id": "L08-005",
-"lec": "L08",
-"type": "calc",
-"level": 1,
-"q": "What is the first step to get $\\ev{r^{-3}}_{32}$ without a normalisation constant?",
-"choices": [
-"Look up $N_{32}$ and integrate $\\abs{R_{32}}^2/r^3$ directly",
-"Use $\\ev{r^{-3}}=\\ev{r^{-1}}^3=1/27$ (virial theorem)",
-"Expand $r^{-3}$ in the $n=3$ energy $E_3=-\\frac1{18}$",
-"Integrate $\\abs{R_{32}}^2r^{-3}$ without the volume factor $r^2$",
-"Write $\\ev{r^{-3}}$ as a ratio of integrals with weight $\\abs{R_{32}}^2r^2\\propto r^6\\ee^{-2r/3}$, so the prefactor cancels"
-],
-"answer": 4,
-"why": "The ratio $\\int r^3\\ee^{-2r/3}\\dd r\\,/\\int r^6\\ee^{-2r/3}\\dd r$ needs only $k!/\\beta^{k+1}$. (B) is false: $\\ev{f^3}\\ne\\ev f^3$; (E) is the classic mistake (forgetting the $r^2$ of the volume element); (D) has no connection to $r^{-3}$.",
-"t": "$\\langle r^{-3}\\rangle$ for $3d$ without normalising · First step",
-"s": "Hydrogen ($Z=1$), atomic units. $R_{32}(r)\\propto r^2\\ee^{-r/3}$. We want $\\ev{r^{-3}}_{32}$ for the spin–orbit constant $\\xi_{32}$,\nwithout looking up a normalisation constant. Useful: $\\int_0^\\infty r^k\\ee^{-\\beta r}\\dd r=k!/\\beta^{k+1}$.",
-"src": "fs-radial-r3#0"
-},
-{
-"id": "L08-006",
-"lec": "L08",
-"type": "calc",
-"level": 1,
-"q": "With $\\beta=2/3$, what is $\\ev{r^{-3}}_{32}$ in units of $a_0^{-3}$?",
-"choices": [
-"$1/1215$",
-"$1/405$",
-"$1/135$",
-"$1/81$",
-"$1/27$"
-],
-"answer": 1,
-"why": "$\\frac{3!/\\beta^4}{6!/\\beta^7}=\\frac{\\beta^3}{120}=\\frac{8/27}{120}=\\frac1{405}$. (C) drops the $1/120$ ratio factor partly; (E) is $\\ev{r^{-1}}^3$ for $n=3$.",
-"t": "$\\langle r^{-3}\\rangle$ for $3d$ without normalising · Evaluate $\\ev{r^{-3}}_{32}$",
-"s": "Hydrogen ($Z=1$), atomic units. $R_{32}(r)\\propto r^2\\ee^{-r/3}$. We want $\\ev{r^{-3}}_{32}$ for the spin–orbit constant $\\xi_{32}$,\nwithout looking up a normalisation constant. Useful: $\\int_0^\\infty r^k\\ee^{-\\beta r}\\dd r=k!/\\beta^{k+1}$.",
-"src": "fs-radial-r3#1"
-},
-{
-"id": "L08-007",
-"lec": "L08",
-"type": "calc",
-"level": 1,
-"q": "Which expression gives $\\ev{r^{-3}}_{n\\ell}$ in atomic units (check it with $3d$: $1/405$)?",
-"choices": [
-"$\\dfrac{Z^3}{n^3\\,\\ell(\\ell+1)}$",
-"$\\dfrac{Z^3}{n^2\\,\\ell(\\ell+\\frac12)(\\ell+1)}$",
-"$\\dfrac{Z^2}{n^3\\,(\\ell+\\frac12)}$",
-"$\\dfrac{Z^3}{n^3\\,(\\ell+\\frac12)(\\ell+1)}$",
-"$\\dfrac{Z^3}{n^3\\,\\ell(\\ell+\\frac12)(\\ell+1)}$"
-],
-"answer": 4,
-"why": "For $n=3,\\ell=2$: $27\\cdot2\\cdot\\frac52\\cdot3=405$ ✓. (A) gives $1/162$; (B) gives $1/135$; (C) is $\\ev{r^{-2}}$; (D) gives $1/202.5$.",
-"t": "$\\langle r^{-3}\\rangle$ for $3d$ without normalising · General formula",
-"s": "Hydrogen ($Z=1$), atomic units. $R_{32}(r)\\propto r^2\\ee^{-r/3}$. We want $\\ev{r^{-3}}_{32}$ for the spin–orbit constant $\\xi_{32}$,\nwithout looking up a normalisation constant. Useful: $\\int_0^\\infty r^k\\ee^{-\\beta r}\\dd r=k!/\\beta^{k+1}$.",
-"src": "fs-radial-r3#2"
-},
-{
-"id": "L08-008",
+"id": "L08-002",
 "lec": "L08",
 "type": "calc",
 "level": 1,
@@ -10703,70 +3640,13 @@ window.QUESTIONS = [
 "It is finite but multiplied by $\\ell=0$ in the denominator"
 ],
 "answer": 1,
-"why": "$R_{n0}(0)\\ne0$, so $\\int r^2R^2r^{-3}\\dd r$ diverges logarithmically; the product $\\xi\\,\\vb L\\cdot\\vb S$ is nevertheless zero, and the Darwin term is the relevant contact correction. (A),(B) misread the divergence; (C) has no basis.",
+"why": "$R_{n0}(0)\\ne0$, so $\\int r^2R^2r^{-3}\\dd r$ diverges logarithmically; the product $\\xi\\,\\vb L\\cdot\\vb S$ is nevertheless zero, and the Darwin term is the relevant contact correction. (A),(E) misread the divergence; (D) has no basis.",
 "t": "$\\langle r^{-3}\\rangle$ for $3d$ without normalising · The $\\ell=0$ case",
 "s": "Hydrogen ($Z=1$), atomic units. $R_{32}(r)\\propto r^2\\ee^{-r/3}$. We want $\\ev{r^{-3}}_{32}$ for the spin–orbit constant $\\xi_{32}$,\nwithout looking up a normalisation constant. Useful: $\\int_0^\\infty r^k\\ee^{-\\beta r}\\dd r=k!/\\beta^{k+1}$.",
 "src": "fs-radial-r3#3"
 },
 {
-"id": "L08-009",
-"lec": "L08",
-"type": "calc",
-"level": 2,
-"q": "How do you avoid applying $\\nabla^4$ to $R_{30}$?",
-"choices": [
-"Use $p^2=2(H_0-V)$, so $W_{\\rm mv}=-\\frac{\\alpha^2}2(H_0-V)^2$ and $H_0\\ket{n\\ell}=E_n\\ket{n\\ell}$",
-"Use $p^4=4E_n^2$ for every state",
-"Use $\\ev{p^4}=\\ev{p^2}^2$",
-"Fourier-transform to momentum space and integrate numerically",
-"Treat $p^4$ as a delta function at the origin"
-],
-"answer": 0,
-"why": "Then $\\ev{W_{\\rm mv}}=-\\frac{\\alpha^2}2\\big[E_n^2-2E_n\\ev V+\\ev{V^2}\\big]$ needs only $\\ev{1/r}$ and $\\ev{1/r^2}$. (C),(B) drop the variance of $V$; (A) is not a route to a closed form; (D) is the Darwin term.",
-"t": "Mass–velocity term via the $p^4$ trick · Choose the route",
-"s": "Evaluate $\\ev{W_{\\rm mv}}$ for the $3s$ state of hydrogen ($Z=1$; Sheet 4 c did $n=2$). Atomic units: $W_{\\rm mv}=-\\frac{\\alpha^2}8p^4$,\nand $\\alpha^2E_h\\approx1.45$ meV.",
-"src": "fs-mass-velocity#0"
-},
-{
-"id": "L08-010",
-"lec": "L08",
-"type": "calc",
-"level": 2,
-"q": "Which expression is $E_{\\rm mv}(n,\\ell)$ in units of $\\alpha^2E_h$?",
-"choices": [
-"$-\\dfrac{Z^4}2\\left[\\dfrac1{n^3(\\ell+\\frac12)}-\\dfrac3{4n^4}\\right]$",
-"$-\\dfrac{Z^4}2\\left[\\dfrac1{n^3(\\ell+\\frac12)}+\\dfrac3{4n^4}\\right]$",
-"$-\\dfrac{Z^4}2\\left[\\dfrac1{n^3\\ell}-\\dfrac3{4n^4}\\right]$",
-"$-\\dfrac{Z^2}2\\left[\\dfrac1{n^3(\\ell+\\frac12)}-\\dfrac3{4n^4}\\right]$",
-"$+\\dfrac{Z^4}2\\left[\\dfrac1{n^3(\\ell+\\frac12)}-\\dfrac3{4n^4}\\right]$"
-],
-"answer": 0,
-"why": "$E_n=-\\frac{Z^2}{2n^2}$, $\\ev V=-\\frac{Z^2}{n^2}$, $\\ev{V^2}=\\frac{Z^4}{n^3(\\ell+\\frac12)}$ and $E_n^2-2E_n\\ev V=-\\frac{3Z^4}{4n^4}$. (A) has the wrong sign in the bracket, (B) diverges for $s$, (C) has the wrong $Z$ power, (D) the wrong overall sign.",
-"t": "Mass–velocity term via the $p^4$ trick · Closed formula",
-"s": "Evaluate $\\ev{W_{\\rm mv}}$ for the $3s$ state of hydrogen ($Z=1$; Sheet 4 c did $n=2$). Atomic units: $W_{\\rm mv}=-\\frac{\\alpha^2}8p^4$,\nand $\\alpha^2E_h\\approx1.45$ meV.",
-"src": "fs-mass-velocity#1"
-},
-{
-"id": "L08-011",
-"lec": "L08",
-"type": "calc",
-"level": 2,
-"q": "Roughly how large is $E_{\\rm mv}(3s)$ in hydrogen?",
-"choices": [
-"$-0.5\\ \\mu$eV",
-"$-5\\ \\mu$eV",
-"$-50\\ \\mu$eV",
-"$-0.5$ meV",
-"$-5$ meV"
-],
-"answer": 2,
-"why": "$-\\frac12\\big(\\frac2{27}-\\frac1{108}\\big)=-\\frac7{216}\\approx-0.03$ in units of $\\alpha^2E_h\\approx1450\\ \\mu$eV, so $\\approx-47\\ \\mu$eV. (D),(E) forget that the bracket is $\\ll1$.",
-"t": "Mass–velocity term via the $p^4$ trick · Size for $3s$",
-"s": "Evaluate $\\ev{W_{\\rm mv}}$ for the $3s$ state of hydrogen ($Z=1$; Sheet 4 c did $n=2$). Atomic units: $W_{\\rm mv}=-\\frac{\\alpha^2}8p^4$,\nand $\\alpha^2E_h\\approx1.45$ meV.",
-"src": "fs-mass-velocity#2"
-},
-{
-"id": "L08-012",
+"id": "L08-003",
 "lec": "L08",
 "type": "calc",
 "level": 2,
@@ -10785,64 +3665,7 @@ window.QUESTIONS = [
 "src": "fs-mass-velocity#3"
 },
 {
-"id": "L08-013",
-"lec": "L08",
-"type": "debug",
-"level": 1,
-"q": "A student computes $E_{\\rm D}$ for $2s$ of He$^+$ ($Z=2$). Which numbered line is wrong?  1. $R_{20}(0)=2(Z/2)^{3/2}$, so $R_{20}(0)^2=Z^3/2$ 2. $\\abs{\\psi_{200}(0)}^2=R_{20}(0)^2=Z^3/2$ 3. $E_{\\rm D}=\\frac{\\pi Z\\alpha^2}{2}\\abs{\\psi_{200}(0)}^2$ 4. For $2p$: $R_{21}(0)=0$, so $E_{\\rm D}(2p)=0$ 5. With the correct density, $E_{\\rm D}(2s)=Z^4\\alpha^2E_h/16$, i.e. $\\alpha^2E_h$ for $Z=2$",
-"choices": [
-"Line 1",
-"Line 2",
-"Line 3",
-"Line 4",
-"Line 5"
-],
-"answer": 1,
-"why": "$\\abs{\\psi(0)}^2=R_{20}(0)^2\\abs{Y_0^0}^2=\\frac{Z^3}2\\cdot\\frac1{4\\pi}=\\frac{Z^3}{8\\pi}$: line 2 misses $1/4\\pi$, making the result $4\\pi$ times too large. Lines 1, 3, 4, 5 are correct ($Z^4/16=1$ for $Z=2$).",
-"t": "Darwin term — only s states, always up · Find the wrong line",
-"s": "$W_{\\rm D}=\\frac{\\pi Z\\alpha^2}{2}\\delta^{(3)}(\\vb r)$ in atomic units, so $E_{\\rm D}=\\frac{\\pi Z\\alpha^2}2\\abs{\\psi(0)}^2$. Use $\\alpha^2E_h/h\\approx350$ GHz.",
-"src": "fs-darwin#0"
-},
-{
-"id": "L08-014",
-"lec": "L08",
-"type": "debug",
-"level": 1,
-"q": "Using $\\abs{\\psi_{n00}(0)}^2=Z^3/\\pi n^3$, which expression is $E_{\\rm D}(ns)$?",
-"choices": [
-"$E_{\\rm D}=\\dfrac{Z^4\\alpha^2}{n^3}E_h$",
-"$E_{\\rm D}=\\dfrac{\\pi Z^4\\alpha^2}{2n^3}E_h$",
-"$E_{\\rm D}=\\dfrac{Z^3\\alpha^2}{2n^3}E_h$",
-"$E_{\\rm D}=\\dfrac{Z^4\\alpha^2}{2n^3}E_h$",
-"$E_{\\rm D}=\\dfrac{Z^4\\alpha^2}{2n^2}E_h$"
-],
-"answer": 3,
-"why": "$\\frac{\\pi Z}{2}\\cdot\\frac{Z^3}{\\pi n^3}$: the $\\pi$ cancels. (A) misses the factor $\\frac12$, (B) keeps a stray $\\pi$, (C) has the wrong $Z$ power, (D) the wrong $n$ power ($n^{-3}$ is the density at the nucleus).",
-"t": "Darwin term — only s states, always up · Closed formula",
-"s": "$W_{\\rm D}=\\frac{\\pi Z\\alpha^2}{2}\\delta^{(3)}(\\vb r)$ in atomic units, so $E_{\\rm D}=\\frac{\\pi Z\\alpha^2}2\\abs{\\psi(0)}^2$. Use $\\alpha^2E_h/h\\approx350$ GHz.",
-"src": "fs-darwin#1"
-},
-{
-"id": "L08-015",
-"lec": "L08",
-"type": "debug",
-"level": 1,
-"q": "Roughly what is the Darwin shift of the hydrogen $3s$ state?",
-"choices": [
-"65 MHz",
-"650 MHz",
-"6.5 GHz",
-"65 GHz",
-"350 GHz"
-],
-"answer": 2,
-"why": "$\\frac1{2\\cdot27}\\cdot350\\ \\mathrm{GHz}\\approx6.5$ GHz. (E) forgets $2n^3=54$; (A),(B) are off by powers of ten.",
-"t": "Darwin term — only s states, always up · Size for $3s$ of H",
-"s": "$W_{\\rm D}=\\frac{\\pi Z\\alpha^2}{2}\\delta^{(3)}(\\vb r)$ in atomic units, so $E_{\\rm D}=\\frac{\\pi Z\\alpha^2}2\\abs{\\psi(0)}^2$. Use $\\alpha^2E_h/h\\approx350$ GHz.",
-"src": "fs-darwin#2"
-},
-{
-"id": "L08-016",
+"id": "L08-004",
 "lec": "L08",
 "type": "debug",
 "level": 1,
@@ -10855,32 +3678,13 @@ window.QUESTIONS = [
 "Only $\\ell=0$ states, because only they have $\\psi(0)\\ne0$"
 ],
 "answer": 4,
-"why": "$R_{n\\ell}\\propto r^\\ell$ near the origin, so $\\psi(0)=0$ for $\\ell\\ge1$. (B) fails: $2p_{1/2}$ has $j=\\frac12$ but no Darwin shift; (E) confuses the contact term with spin–orbit; (D) is too restrictive.",
+"why": "$R_{n\\ell}\\propto r^\\ell$ near the origin, so $\\psi(0)=0$ for $\\ell\\ge1$. (B) fails: $2p_{1/2}$ has $j=\\frac12$ but no Darwin shift; (D) confuses the contact term with spin–orbit; (C) is too restrictive.",
 "t": "Darwin term — only s states, always up · Which states?",
 "s": "$W_{\\rm D}=\\frac{\\pi Z\\alpha^2}{2}\\delta^{(3)}(\\vb r)$ in atomic units, so $E_{\\rm D}=\\frac{\\pi Z\\alpha^2}2\\abs{\\psi(0)}^2$. Use $\\alpha^2E_h/h\\approx350$ GHz.",
 "src": "fs-darwin#3"
 },
 {
-"id": "L08-017",
-"lec": "L08",
-"type": "calc",
-"level": 2,
-"q": "In which basis is $W_{\\rm SO}$ diagonal inside the 10-fold degenerate $3d$ level, and why?",
-"choices": [
-"$\\ket{m_\\ell,m_s}$, because $L_z$ and $S_z$ commute with $H_0$",
-"Any basis, because the level is degenerate",
-"$\\ket{m_\\ell,m_s}$, because $\\vb L\\cdot\\vb S=L_zS_z$",
-"$\\ket{n,\\ell,m_\\ell}$ only; spin plays no role",
-"$\\ket{j,m_j}$, because $\\vb L\\cdot\\vb S=\\frac12(\\vb J^2-\\vb L^2-\\vb S^2)$ commutes with $\\vb J^2$ and $J_z$"
-],
-"answer": 4,
-"why": "$\\vb L\\cdot\\vb S$ contains ladder terms that mix $\\ket{m_\\ell,m_s}$ states of equal $m_\\ell+m_s$; in $\\ket{j,m_j}$ it is diagonal. (A),(D) forget the ladder part; (B) mistakes degeneracy for freedom of basis.",
-"t": "Spin–orbit splitting of $3d$ with the $\\vb L\\cdot\\vb S$ trick · Choose the basis",
-"s": "Hydrogen ($Z=1$), $W_{\\rm SO}=\\xi_{n\\ell}\\,\\vb L\\cdot\\vb S$ with $\\xi_{n\\ell}=\\frac{\\alpha^2}2\\ev{r^{-3}}_{n\\ell}$ (atomic units, $\\hbar=1$),\nstate $3d$ with $\\ev{r^{-3}}_{32}=1/405$. Use $\\alpha^2E_h/h\\approx350$ GHz.",
-"src": "fs-spin-orbit-3d#0"
-},
-{
-"id": "L08-018",
+"id": "L08-005",
 "lec": "L08",
 "type": "calc",
 "level": 2,
@@ -10893,89 +3697,13 @@ window.QUESTIONS = [
 "$\\dfrac{\\hbar^2}2\\left[\\ell(\\ell+1)+\\dfrac34-j(j+1)\\right]$"
 ],
 "answer": 0,
-"why": "From $\\vb J^2=\\vb L^2+\\vb S^2+2\\vb L\\cdot\\vb S$ with $s(s+1)=\\frac34$. For $3d$: $+1$ ($j=\\frac52$) and $-\\frac32$ ($j=\\frac32$). (A) uses $\\frac14$, (B) a wrong sign, (C) misses the $\\frac12$, (D) flips the sign overall.",
+"why": "From $\\vb J^2=\\vb L^2+\\vb S^2+2\\vb L\\cdot\\vb S$ with $s(s+1)=\\frac34$. For $3d$: $+1$ ($j=\\frac52$) and $-\\frac32$ ($j=\\frac32$). (B) uses $\\frac14$, (C) a wrong sign, (D) misses the $\\frac12$, (E) flips the sign overall.",
 "t": "Spin–orbit splitting of $3d$ with the $\\vb L\\cdot\\vb S$ trick · Expectation value",
 "s": "Hydrogen ($Z=1$), $W_{\\rm SO}=\\xi_{n\\ell}\\,\\vb L\\cdot\\vb S$ with $\\xi_{n\\ell}=\\frac{\\alpha^2}2\\ev{r^{-3}}_{n\\ell}$ (atomic units, $\\hbar=1$),\nstate $3d$ with $\\ev{r^{-3}}_{32}=1/405$. Use $\\alpha^2E_h/h\\approx350$ GHz.",
 "src": "fs-spin-orbit-3d#1"
 },
 {
-"id": "L08-019",
-"lec": "L08",
-"type": "calc",
-"level": 2,
-"q": "Roughly how large is $\\xi_{32}/h$ for hydrogen $3d$?",
-"choices": [
-"4 MHz",
-"40 MHz",
-"0.4 GHz",
-"4 GHz",
-"40 GHz"
-],
-"answer": 2,
-"why": "$\\xi_{32}=\\frac{\\alpha^2}2\\cdot\\frac1{405}E_h=\\frac{\\alpha^2E_h}{810}\\approx\\frac{350}{810}$ GHz $\\approx0.4$ GHz. (D),(E) forget the $\\frac1{405}$ and $\\frac12$.",
-"t": "Spin–orbit splitting of $3d$ with the $\\vb L\\cdot\\vb S$ trick · Size of $\\xi_{32}$",
-"s": "Hydrogen ($Z=1$), $W_{\\rm SO}=\\xi_{n\\ell}\\,\\vb L\\cdot\\vb S$ with $\\xi_{n\\ell}=\\frac{\\alpha^2}2\\ev{r^{-3}}_{n\\ell}$ (atomic units, $\\hbar=1$),\nstate $3d$ with $\\ev{r^{-3}}_{32}=1/405$. Use $\\alpha^2E_h/h\\approx350$ GHz.",
-"src": "fs-spin-orbit-3d#2"
-},
-{
-"id": "L08-020",
-"lec": "L08",
-"type": "calc",
-"level": 2,
-"q": "What is $E(3d_{5/2})-E(3d_{3/2})$ for hydrogen?",
-"choices": [
-"0.11 GHz",
-"0.43 GHz",
-"1.1 GHz",
-"3.5 GHz",
-"11 GHz"
-],
-"answer": 2,
-"why": "$\\xi[1-(-\\frac32)]=\\frac52\\xi\\approx2.5\\times0.43\\approx1.1$ GHz; mass–velocity is equal for both $j$. (B) is just $\\xi$ itself; (D),(E) are one or two orders too large.",
-"t": "Spin–orbit splitting of $3d$ with the $\\vb L\\cdot\\vb S$ trick · Doublet splitting",
-"s": "Hydrogen ($Z=1$), $W_{\\rm SO}=\\xi_{n\\ell}\\,\\vb L\\cdot\\vb S$ with $\\xi_{n\\ell}=\\frac{\\alpha^2}2\\ev{r^{-3}}_{n\\ell}$ (atomic units, $\\hbar=1$),\nstate $3d$ with $\\ev{r^{-3}}_{32}=1/405$. Use $\\alpha^2E_h/h\\approx350$ GHz.",
-"src": "fs-spin-orbit-3d#3"
-},
-{
-"id": "L08-021",
-"lec": "L08",
-"type": "calc",
-"level": 2,
-"q": "Weighting each $j$ level by $2j+1$, the mean spin–orbit shift of $3d$ is …",
-"choices": [
-"$+\\xi$",
-"zero",
-"$-\\xi/2$",
-"$+\\xi/2$",
-"$-\\xi$"
-],
-"answer": 1,
-"why": "$6\\cdot(+1)+4\\cdot(-\\frac32)=0$: the trace of $\\vb L\\cdot\\vb S$ vanishes (\"centre of gravity unshifted\"). Use it to check any splitting.",
-"t": "Spin–orbit splitting of $3d$ with the $\\vb L\\cdot\\vb S$ trick · Sanity check",
-"s": "Hydrogen ($Z=1$), $W_{\\rm SO}=\\xi_{n\\ell}\\,\\vb L\\cdot\\vb S$ with $\\xi_{n\\ell}=\\frac{\\alpha^2}2\\ev{r^{-3}}_{n\\ell}$ (atomic units, $\\hbar=1$),\nstate $3d$ with $\\ev{r^{-3}}_{32}=1/405$. Use $\\alpha^2E_h/h\\approx350$ GHz.",
-"src": "fs-spin-orbit-3d#4"
-},
-{
-"id": "L08-022",
-"lec": "L08",
-"type": "calc",
-"level": 2,
-"q": "A student lists the contributions. Which numbered line is wrong?  1. $3s$: $E_{\\rm mv}=-\\frac12(\\frac1{13.5}-\\frac3{324})=-0.0324$ 2. $3s$: $E_{\\rm D}=\\frac1{2\\cdot27}=+0.0185$, $E_{\\rm SO}=0$ 3. $3p_{1/2}$: $E_{\\rm SO}=\\xi_{31}\\cdot(+\\frac12)$ with $\\xi_{31}=\\frac1{162}$ 4. $3s_{1/2}$ total $=-0.0139=-\\frac1{72}$, the same as $3p_{1/2}$ 5. $3p_{3/2}$: $E_{\\rm SO}=\\xi_{31}\\cdot(+\\frac12)=+\\frac1{324}$",
-"choices": [
-"Line 1",
-"Line 2",
-"Line 4",
-"Line 3",
-"Line 5"
-],
-"answer": 3,
-"why": "For $j=\\ell-\\frac12$, $\\ev{\\vb L\\cdot\\vb S}=-\\frac{\\ell+1}2=-1$, so $E_{\\rm SO}(3p_{1/2})=-\\frac1{162}=-0.0062$ and the total is $-0.0077-0.0062=-0.0139$ ✓. The other lines are correct.",
-"t": "The $n=3$ term scheme and the $E_{nj}$ formula · Find the wrong line",
-"s": "Sheet 4 built the $n=2$ scheme. Now do $n=3$ of hydrogen ($Z=1$; states $3s,3p,3d$). Energies in units of $\\alpha^2E_h$ unless stated; $\\alpha^2E_h/h\\approx350$ GHz.",
-"src": "fs-term-scheme-n3#0"
-},
-{
-"id": "L08-023",
+"id": "L08-006",
 "lec": "L08",
 "type": "calc",
 "level": 2,
@@ -10988,51 +3716,13 @@ window.QUESTIONS = [
 "$-\\dfrac{Z^4}{2n^3}\\left(\\dfrac n{j+\\frac12}-\\dfrac34\\right)$"
 ],
 "answer": 3,
-"why": "Sum of the three terms; $\\ell$ drops out. (A) keeps $\\ell$ instead of $j$ (that would split $3s$ from $3p_{1/2}$), (B) has a wrong sign, (C) a wrong $Z$ power, (D) a wrong $n$ power.",
+"why": "Sum of the three terms; $\\ell$ drops out. (A) keeps $\\ell$ instead of $j$ (that would split $3s$ from $3p_{1/2}$), (B) has a wrong sign, (C) a wrong $Z$ power, (E) a wrong $n$ power.",
 "t": "The $n=3$ term scheme and the $E_{nj}$ formula · Closed formula",
 "s": "Sheet 4 built the $n=2$ scheme. Now do $n=3$ of hydrogen ($Z=1$; states $3s,3p,3d$). Energies in units of $\\alpha^2E_h$ unless stated; $\\alpha^2E_h/h\\approx350$ GHz.",
 "src": "fs-term-scheme-n3#1"
 },
 {
-"id": "L08-024",
-"lec": "L08",
-"type": "calc",
-"level": 2,
-"q": "Which pair of $n=3$ levels remains degenerate in Dirac theory (no Lamb shift)?",
-"choices": [
-"$3p_{3/2}$ and $3d_{3/2}$",
-"$3s_{1/2}$ and $3p_{3/2}$",
-"$3p_{3/2}$ and $3d_{5/2}$",
-"$3p_{1/2}$ and $3d_{3/2}$",
-"$3d_{3/2}$ and $3d_{5/2}$"
-],
-"answer": 0,
-"why": "Only $n$ and $j$ enter, giving three distinct levels $j=\\frac12,\\frac32,\\frac52$; so $3p_{3/2}=3d_{3/2}$ (and $3s_{1/2}=3p_{1/2}$). The other pairs have different $j$.",
-"t": "The $n=3$ term scheme and the $E_{nj}$ formula · Degeneracies",
-"s": "Sheet 4 built the $n=2$ scheme. Now do $n=3$ of hydrogen ($Z=1$; states $3s,3p,3d$). Energies in units of $\\alpha^2E_h$ unless stated; $\\alpha^2E_h/h\\approx350$ GHz.",
-"src": "fs-term-scheme-n3#2"
-},
-{
-"id": "L08-025",
-"lec": "L08",
-"type": "calc",
-"level": 2,
-"q": "Roughly what is $E(3p_{3/2})-E(3p_{1/2})$ in hydrogen?",
-"choices": [
-"0.32 GHz",
-"1.1 GHz",
-"3.2 GHz",
-"11 GHz",
-"32 GHz"
-],
-"answer": 2,
-"why": "$-\\frac1{216}-(-\\frac1{72})=\\frac1{108}$, i.e. $\\frac{350}{108}\\approx3.2$ GHz. (B) mistakes $\\frac1{324}$; (D),(E) are off by powers of ten.",
-"t": "The $n=3$ term scheme and the $E_{nj}$ formula · $3p$ splitting",
-"s": "Sheet 4 built the $n=2$ scheme. Now do $n=3$ of hydrogen ($Z=1$; states $3s,3p,3d$). Energies in units of $\\alpha^2E_h$ unless stated; $\\alpha^2E_h/h\\approx350$ GHz.",
-"src": "fs-term-scheme-n3#3"
-},
-{
-"id": "L08-026",
+"id": "L08-007",
 "lec": "L08",
 "type": "calc",
 "level": 2,
@@ -11058,83 +3748,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L08-027",
-"lec": "L08",
-"type": "calc",
-"level": 2,
-"q": "Which identities make the constants in $\\Delta E_{\\rm D}$ collapse?",
-"choices": [
-"$\\kappa=e^2$ and $a_0=1$",
-"$\\kappa/a_0=mc^2\\alpha^2$ and $\\hbar/(mca_0)=\\alpha$",
-"$\\hbar c=197$ MeV fm and $mc^2=511$ keV only",
-"$\\kappa/a_0=mc^2\\alpha$ and $\\hbar/(mca_0)=\\alpha^2$",
-"$\\kappa/a_0=mc^2/\\alpha^2$ and $\\hbar/(mca_0)=1/\\alpha$"
-],
-"answer": 1,
-"why": "$\\Delta E_{\\rm D}=\\frac1{2n^3}\\cdot\\frac\\kappa{a_0}\\cdot\\big(\\frac\\hbar{mca_0}\\big)^2$. (A) is the a.u. route, (B) gives nuclear units, (C) has the wrong powers, (D) inverts $\\alpha$.",
-"t": "Fine structure without atomic units (SI route) · Pick the dictionary",
-"s": "Hydrogen, level $n=3$, $s$ state. Keep every constant (SI, as in the lecture): $V=-\\kappa/r$ with $\\kappa=e^2/4\\pi\\epsilon_0$,\n$\\abs{\\psi_{n00}(0)}^2=1/(\\pi n^3a_0^3)$, $W_{\\rm D}=\\frac{\\pi\\hbar^2}{2m^2c^2}\\kappa\\,\\delta^{(3)}(\\vb r)$. Use $\\alpha^2E_h\\approx1.45$ meV.",
-"src": "fs-si-route#0"
-},
-{
-"id": "L08-028",
-"lec": "L08",
-"type": "calc",
-"level": 2,
-"q": "Which expression is $\\Delta E_{\\rm D}(ns)/mc^2$ for a hydrogen-like ion?",
-"choices": [
-"$\\dfrac{(Z\\alpha)^2}{2n^3}$",
-"$\\dfrac{(Z\\alpha)^4}{2n^2}$",
-"$\\dfrac{(Z\\alpha)^4}{n^3}$",
-"$\\dfrac{(Z\\alpha)^4}{2n^3}$",
-"$\\dfrac{Z\\alpha^4}{2n^3}$"
-],
-"answer": 3,
-"why": "Insert $\\abs{\\psi(0)}^2$ and group $\\kappa/a_0=mc^2(Z\\alpha)^2$-type factors with $(\\hbar/mca_0)^2=\\alpha^2$: $mc^2\\alpha^4Z^4/2n^3$. (A) is the Bohr scale, (B),(C),(D) misplace $n$, a factor 2 or $Z$.",
-"t": "Fine structure without atomic units (SI route) · Darwin in units of $mc^2$",
-"s": "Hydrogen, level $n=3$, $s$ state. Keep every constant (SI, as in the lecture): $V=-\\kappa/r$ with $\\kappa=e^2/4\\pi\\epsilon_0$,\n$\\abs{\\psi_{n00}(0)}^2=1/(\\pi n^3a_0^3)$, $W_{\\rm D}=\\frac{\\pi\\hbar^2}{2m^2c^2}\\kappa\\,\\delta^{(3)}(\\vb r)$. Use $\\alpha^2E_h\\approx1.45$ meV.",
-"src": "fs-si-route#1"
-},
-{
-"id": "L08-029",
-"lec": "L08",
-"type": "calc",
-"level": 2,
-"q": "Roughly what is the total fine-structure shift of $3s_{1/2}$ in hydrogen, $\\Delta E=E_n\\frac{\\alpha^2}{n^2}\\big(\\frac n{j+1/2}-\\frac34\\big)$?",
-"choices": [
-"$-0.2\\ \\mu$eV",
-"$-2\\ \\mu$eV",
-"$-20\\ \\mu$eV",
-"$-200\\ \\mu$eV",
-"$-2$ meV"
-],
-"answer": 2,
-"why": "$\\Delta E=-\\frac1{72}\\alpha^2E_h\\approx-\\frac{1450}{72}\\ \\mu$eV $\\approx-20\\ \\mu$eV. (D),(E) forget the factor $\\frac1{72}$.",
-"t": "Fine structure without atomic units (SI route) · Total shift of $3s_{1/2}$",
-"s": "Hydrogen, level $n=3$, $s$ state. Keep every constant (SI, as in the lecture): $V=-\\kappa/r$ with $\\kappa=e^2/4\\pi\\epsilon_0$,\n$\\abs{\\psi_{n00}(0)}^2=1/(\\pi n^3a_0^3)$, $W_{\\rm D}=\\frac{\\pi\\hbar^2}{2m^2c^2}\\kappa\\,\\delta^{(3)}(\\vb r)$. Use $\\alpha^2E_h\\approx1.45$ meV.",
-"src": "fs-si-route#2"
-},
-{
-"id": "L08-030",
-"lec": "L08",
-"type": "calc",
-"level": 2,
-"q": "Which numbered line of this SI evaluation of the spin–orbit shift of $3d$ is wrong?  1. $\\frac1r\\frac{\\dd V}{\\dd r}=\\frac{\\kappa}{r^3}$ 2. $\\ev{r^{-3}}_{n\\ell}=\\frac1{n^3\\ell(\\ell+\\frac12)(\\ell+1)}$ 3. $\\ev{\\vb L\\cdot\\vb S}=\\frac{\\hbar^2}{2}[j(j+1)-\\ell(\\ell+1)-\\frac34]$ 4. $\\Delta E_{\\rm SO}=\\frac{\\kappa}{2m^2c^2}\\ev{r^{-3}}\\ev{\\vb L\\cdot\\vb S}$ 5. For $3d_{5/2}$: $\\ev{\\vb L\\cdot\\vb S}=+\\hbar^2$",
-"choices": [
-"Line 1",
-"Line 3",
-"Line 2",
-"Line 4",
-"Line 5"
-],
-"answer": 2,
-"why": "In SI $\\ev{r^{-3}}$ carries $a_0^{-3}$; without it the result has the dimension energy × length³. The other lines are dimensionally and numerically correct.",
-"t": "Fine structure without atomic units (SI route) · Spot the unit error",
-"s": "Hydrogen, level $n=3$, $s$ state. Keep every constant (SI, as in the lecture): $V=-\\kappa/r$ with $\\kappa=e^2/4\\pi\\epsilon_0$,\n$\\abs{\\psi_{n00}(0)}^2=1/(\\pi n^3a_0^3)$, $W_{\\rm D}=\\frac{\\pi\\hbar^2}{2m^2c^2}\\kappa\\,\\delta^{(3)}(\\vb r)$. Use $\\alpha^2E_h\\approx1.45$ meV.",
-"src": "fs-si-route#3"
-},
-{
-"id": "L08-031",
+"id": "L08-008",
 "lec": "L08",
 "type": "quiz",
 "level": 1,
@@ -11153,26 +3767,7 @@ window.QUESTIONS = [
 "src": "qz2-fs-scaling#0"
 },
 {
-"id": "L08-032",
-"lec": "L08",
-"type": "quiz",
-"level": 1,
-"q": "By what factor is the $2p_{3/2}-2p_{1/2}$ splitting of $\\mathrm{He}^+$ larger than for H?",
-"choices": [
-"$4$",
-"$8$",
-"$16$",
-"$2$",
-"$64$"
-],
-"answer": 2,
-"why": "$Z^4=2^4=16$. $4$ would come from $Z^2$ (the gross energy scaling) and $8$ from $Z^3$ (the density at the nucleus).",
-"t": "Quiz 2 (mid-November) · fine-structure scaling · $\\mathrm{He}^+$ versus H",
-"s": "Fine structure of hydrogen-like ions: relativistic kinetic energy, spin–orbit and Darwin terms, all of order $\\alpha^2\\times$ binding energy.",
-"src": "qz2-fs-scaling#1"
-},
-{
-"id": "L08-033",
+"id": "L08-009",
 "lec": "L08",
 "type": "quiz",
 "level": 1,
@@ -11191,26 +3786,7 @@ window.QUESTIONS = [
 "src": "qz2-fs-lamb#0"
 },
 {
-"id": "L08-034",
-"lec": "L08",
-"type": "quiz",
-"level": 1,
-"q": "Which effect lifts the $2s_{1/2}$–$2p_{1/2}$ degeneracy (about $1$ GHz)?",
-"choices": [
-"The spin–orbit interaction",
-"The Darwin term",
-"The nuclear spin (hyperfine structure)",
-"Vacuum fluctuations of the electromagnetic field (QED, Lamb shift)",
-"A static magnetic field (Zeeman effect)"
-],
-"answer": 3,
-"why": "The Lamb shift is a QED effect beyond the Dirac equation, pushing $2s_{1/2}$ above $2p_{1/2}$. Spin–orbit and Darwin are already contained in the Dirac energy; hyperfine and Zeeman split levels by nuclear spin or field, and are not the intrinsic lifting.",
-"t": "Quiz 2 (mid-November) · what lifts the Dirac degeneracy · Lamb shift",
-"s": "The Dirac equation gives hydrogen energies depending on $n$ and $j$ only.",
-"src": "qz2-fs-lamb#1"
-},
-{
-"id": "L08-035",
+"id": "L08-010",
 "lec": "L08",
 "type": "exam",
 "level": 3,
@@ -11229,102 +3805,7 @@ window.QUESTIONS = [
 "src": "ex-fs-zeeman-ion#0"
 },
 {
-"id": "L08-036",
-"lec": "L08",
-"type": "exam",
-"level": 3,
-"q": "What is $E(2p_{3/2})-E(2p_{1/2})$ for $Z=2$ as a frequency?",
-"choices": [
-"$11$ GHz",
-"$44$ GHz",
-"$88$ GHz",
-"$175$ GHz",
-"$700$ GHz"
-],
-"answer": 3,
-"why": "Fine structure scales as $Z^4$ (one $Z^2$ from the Bohr energy, one from $(Z\\alpha)^2$): $16\\times10.9\\approx175$ GHz. (B) is $Z^2$ scaling, (C) is $Z^3$.",
-"t": "Fine structure and Zeeman effect of $n=2$ in a hydrogen-like ion · The $2p$ fine-structure splitting",
-"s": "Hydrogen-like ion with $Z=2$ (He$^+$), level $n=2$. Use the fine-structure formula\n$\\Delta E_{nj}=-\\frac{Z^4\\alpha^2}{2n^4}\\big(\\frac{n}{j+\\frac12}-\\frac34\\big)E_h$ and $g_s=2$. A field $B=1$ T is applied.\nUseful numbers: for hydrogen $E(2p_{3/2})-E(2p_{1/2})=10.9$ GHz $\\times h$, and $\\mu_B/h\\approx14$ GHz/T.",
-"src": "ex-fs-zeeman-ion#1"
-},
-{
-"id": "L08-037",
-"lec": "L08",
-"type": "exam",
-"level": 3,
-"q": "What is $g_J$ of $2p_{3/2}$ ($\\ell=1$, $s=\\frac12$, $j=\\frac32$)?",
-"choices": [
-"$2$",
-"$1$",
-"$2/3$",
-"$4/3$",
-"$3/2$"
-],
-"answer": 3,
-"why": "$g_J=1+\\frac{j(j+1)+s(s+1)-\\ell(\\ell+1)}{2j(j+1)}=1+\\frac{\\frac{15}4+\\frac34-2}{2\\cdot\\frac{15}4}=\\frac43$. (C) is the value for $2p_{1/2}$; (A) is $2s_{1/2}$.",
-"t": "Fine structure and Zeeman effect of $n=2$ in a hydrogen-like ion · Landé factor of $2p_{3/2}$",
-"s": "Hydrogen-like ion with $Z=2$ (He$^+$), level $n=2$. Use the fine-structure formula\n$\\Delta E_{nj}=-\\frac{Z^4\\alpha^2}{2n^4}\\big(\\frac{n}{j+\\frac12}-\\frac34\\big)E_h$ and $g_s=2$. A field $B=1$ T is applied.\nUseful numbers: for hydrogen $E(2p_{3/2})-E(2p_{1/2})=10.9$ GHz $\\times h$, and $\\mu_B/h\\approx14$ GHz/T.",
-"src": "ex-fs-zeeman-ion#2"
-},
-{
-"id": "L08-038",
-"lec": "L08",
-"type": "exam",
-"level": 3,
-"q": "What is the spacing between adjacent $m_j$ sublevels of $2p_{3/2}$ at $B=1$ T?",
-"choices": [
-"$4.7$ GHz",
-"$9.3$ GHz",
-"$14$ GHz",
-"$19$ GHz",
-"$28$ GHz"
-],
-"answer": 3,
-"why": "$g_J\\mu_BB/h=\\frac43\\times14\\approx19$ GHz. (B) uses $g_J=\\frac23$, (C) uses $g_J=1$, (E) uses $g_J=2$. It is small compared with 175 GHz, which justifies first-order PT in the $j$ basis.",
-"t": "Fine structure and Zeeman effect of $n=2$ in a hydrogen-like ion · Zeeman spacing in $2p_{3/2}$",
-"s": "Hydrogen-like ion with $Z=2$ (He$^+$), level $n=2$. Use the fine-structure formula\n$\\Delta E_{nj}=-\\frac{Z^4\\alpha^2}{2n^4}\\big(\\frac{n}{j+\\frac12}-\\frac34\\big)E_h$ and $g_s=2$. A field $B=1$ T is applied.\nUseful numbers: for hydrogen $E(2p_{3/2})-E(2p_{1/2})=10.9$ GHz $\\times h$, and $\\mu_B/h\\approx14$ GHz/T.",
-"src": "ex-fs-zeeman-ion#3"
-},
-{
-"id": "L08-039",
-"lec": "L08",
-"type": "exam",
-"level": 3,
-"q": "At which field does $\\mu_BB$ equal the $2p$ fine-structure splitting?",
-"choices": [
-"$0.8$ T",
-"$1.6$ T",
-"$3$ T",
-"$12.5$ T",
-"$50$ T"
-],
-"answer": 3,
-"why": "$B^*=\\Delta E_{\\rm FS}/\\mu_B=175/14\\approx12.5$ T ($0.78$ T for H, times $Z^4=16$). Above $B^*$: Paschen–Back. (A) is the hydrogen value; (B) is $Z^2$ scaling.",
-"t": "Fine structure and Zeeman effect of $n=2$ in a hydrogen-like ion · Crossover field",
-"s": "Hydrogen-like ion with $Z=2$ (He$^+$), level $n=2$. Use the fine-structure formula\n$\\Delta E_{nj}=-\\frac{Z^4\\alpha^2}{2n^4}\\big(\\frac{n}{j+\\frac12}-\\frac34\\big)E_h$ and $g_s=2$. A field $B=1$ T is applied.\nUseful numbers: for hydrogen $E(2p_{3/2})-E(2p_{1/2})=10.9$ GHz $\\times h$, and $\\mu_B/h\\approx14$ GHz/T.",
-"src": "ex-fs-zeeman-ion#4"
-},
-{
-"id": "L08-040",
-"lec": "L08",
-"type": "exam",
-"level": 3,
-"q": "Which statement about the $n=2$ level is NOT correct?",
-"choices": [
-"In Dirac theory $2s_{1/2}$ and $2p_{1/2}$ are degenerate; the Lamb shift (QED) separates them",
-"In a weak field $2s_{1/2}$ and $2p_{1/2}$ split differently, $g_J=2$ versus $\\frac23$",
-"The fine-structure splitting scales as $Z^2$",
-"For $B\\gg B^*$ the good quantum numbers are $m_\\ell,m_s$ and $E\\approx\\mu_BB(m_\\ell+2m_s)+\\xi m_\\ell m_s$",
-"The fine-structure splitting scales as $Z^4$"
-],
-"answer": 2,
-"why": "Fine structure scales as $Z^4$, not $Z^2$; (E) is true and (C) is the false statement. (A)–(D) are standard results.",
-"t": "Fine structure and Zeeman effect of $n=2$ in a hydrogen-like ion · Which statement is NOT true?",
-"s": "Hydrogen-like ion with $Z=2$ (He$^+$), level $n=2$. Use the fine-structure formula\n$\\Delta E_{nj}=-\\frac{Z^4\\alpha^2}{2n^4}\\big(\\frac{n}{j+\\frac12}-\\frac34\\big)E_h$ and $g_s=2$. A field $B=1$ T is applied.\nUseful numbers: for hydrogen $E(2p_{3/2})-E(2p_{1/2})=10.9$ GHz $\\times h$, and $\\mu_B/h\\approx14$ GHz/T.",
-"src": "ex-fs-zeeman-ion#5"
-},
-{
-"id": "L08-041",
+"id": "L08-011",
 "lec": "L08",
 "type": "exam",
 "level": 3,
@@ -11350,45 +3831,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L08-042",
-"lec": "L08",
-"type": "exam",
-"level": 3,
-"q": "In the Dirac theory of a point-like nucleus, what is the relation between $2s_{1/2}$ and $2p_{1/2}$?",
-"choices": [
-"$2p_{1/2}$ lies higher, because $l=1>0$",
-"They are degenerate: the energy depends only on $n$ and $j$",
-"$2s_{1/2}$ lies higher by the Lamb shift",
-"$2s_{1/2}$ lies lower by $\\alpha^2\\mathrm{Ry}$ (spin–orbit)",
-"They are degenerate only for $Z=1$"
-],
-"answer": 1,
-"why": "The Lamb shift (B) is a QED effect beyond the Dirac theory; spin–orbit is already included in $E_{nj}$.",
-"t": "Is the fine structure of a hydrogen-like ion resolved? $(Z\\alpha)^4$ scaling · Dirac degeneracy $2s_{1/2}$, $2p_{1/2}$",
-"s": "A hydrogen-like ion of charge $Z=40$ is observed on its $2p_{1/2,3/2}\\to1s$ Lyman-$\\alpha_{1,2}$ doublet by a crystal detector with energy\nresolution $E/\\Delta E_{\\rm det}=300$. Use $\\mathrm{Ry}\\approx13.6$ eV, $\\alpha\\approx1/137$ ($\\alpha^2\\approx5.3\\times10^{-5}$) and the leading-order result\n$E_{nj}=-\\frac{Z^2\\mathrm{Ry}}{n^2}\\Big[1+\\frac{(Z\\alpha)^2}{n^2}\\Big(\\frac{n}{j+1/2}-\\frac34\\Big)\\Big]$.",
-"src": "pe-exam-fs-scaling#0"
-},
-{
-"id": "L08-043",
-"lec": "L08",
-"type": "exam",
-"level": 3,
-"q": "What is the relation between $2p_{1/2}$ and $2p_{3/2}$ in the Dirac theory?",
-"choices": [
-"Degenerate: same $n$ and $l$",
-"Degenerate: same parity",
-"Not degenerate: different $j$ give different energies",
-"Degenerate in the Dirac theory but split by the Lamb shift",
-"Split only in a magnetic field"
-],
-"answer": 2,
-"why": "The formula depends on $j$ through $n/(j+1/2)$. (A)-(C) treat $n,l$ as the only quantum numbers.",
-"t": "Is the fine structure of a hydrogen-like ion resolved? $(Z\\alpha)^4$ scaling · $2p$ fine-structure doublet",
-"s": "A hydrogen-like ion of charge $Z=40$ is observed on its $2p_{1/2,3/2}\\to1s$ Lyman-$\\alpha_{1,2}$ doublet by a crystal detector with energy\nresolution $E/\\Delta E_{\\rm det}=300$. Use $\\mathrm{Ry}\\approx13.6$ eV, $\\alpha\\approx1/137$ ($\\alpha^2\\approx5.3\\times10^{-5}$) and the leading-order result\n$E_{nj}=-\\frac{Z^2\\mathrm{Ry}}{n^2}\\Big[1+\\frac{(Z\\alpha)^2}{n^2}\\Big(\\frac{n}{j+1/2}-\\frac34\\Big)\\Big]$.",
-"src": "pe-exam-fs-scaling#1"
-},
-{
-"id": "L08-044",
+"id": "L08-012",
 "lec": "L08",
 "type": "exam",
 "level": 3,
@@ -11407,121 +3850,7 @@ window.QUESTIONS = [
 "src": "pe-exam-fs-scaling#2"
 },
 {
-"id": "L08-045",
-"lec": "L08",
-"type": "exam",
-"level": 3,
-"q": "How does the $2p_{3/2}-2p_{1/2}$ splitting scale with $Z$?",
-"choices": [
-"As $Z^2\\alpha^2\\mathrm{Ry}$",
-"As $Z^3\\alpha^2\\mathrm{Ry}$",
-"As $Z^4\\alpha^2\\mathrm{Ry}$",
-"As $Z^4\\alpha\\,\\mathrm{Ry}$",
-"As $Z^6\\alpha^4\\mathrm{Ry}$"
-],
-"answer": 2,
-"why": "The relative correction is $(Z\\alpha)^2$ times the $Z^2\\mathrm{Ry}$ binding scale. (A) forgets the extra $Z^2$.",
-"t": "Is the fine structure of a hydrogen-like ion resolved? $(Z\\alpha)^4$ scaling · $Z$-scaling of the 2p splitting",
-"s": "A hydrogen-like ion of charge $Z=40$ is observed on its $2p_{1/2,3/2}\\to1s$ Lyman-$\\alpha_{1,2}$ doublet by a crystal detector with energy\nresolution $E/\\Delta E_{\\rm det}=300$. Use $\\mathrm{Ry}\\approx13.6$ eV, $\\alpha\\approx1/137$ ($\\alpha^2\\approx5.3\\times10^{-5}$) and the leading-order result\n$E_{nj}=-\\frac{Z^2\\mathrm{Ry}}{n^2}\\Big[1+\\frac{(Z\\alpha)^2}{n^2}\\Big(\\frac{n}{j+1/2}-\\frac34\\Big)\\Big]$.",
-"src": "pe-exam-fs-scaling#3"
-},
-{
-"id": "L08-046",
-"lec": "L08",
-"type": "exam",
-"level": 3,
-"q": "What is the mean Lyman-$\\alpha$ energy of the ion?",
-"choices": [
-"$\\approx1.6$ keV",
-"$\\approx160$ keV",
-"$\\approx0.4$ keV",
-"$\\approx16$ keV",
-"$\\approx65$ keV"
-],
-"answer": 3,
-"why": "$\\frac34\\times13.6\\times1600=16.3$ keV.",
-"t": "Is the fine structure of a hydrogen-like ion resolved? $(Z\\alpha)^4$ scaling · Lyman-$\\alpha$ energy for $Z=40$",
-"s": "A hydrogen-like ion of charge $Z=40$ is observed on its $2p_{1/2,3/2}\\to1s$ Lyman-$\\alpha_{1,2}$ doublet by a crystal detector with energy\nresolution $E/\\Delta E_{\\rm det}=300$. Use $\\mathrm{Ry}\\approx13.6$ eV, $\\alpha\\approx1/137$ ($\\alpha^2\\approx5.3\\times10^{-5}$) and the leading-order result\n$E_{nj}=-\\frac{Z^2\\mathrm{Ry}}{n^2}\\Big[1+\\frac{(Z\\alpha)^2}{n^2}\\Big(\\frac{n}{j+1/2}-\\frac34\\Big)\\Big]$.",
-"src": "pe-exam-fs-scaling#4"
-},
-{
-"id": "L08-047",
-"lec": "L08",
-"type": "exam",
-"level": 3,
-"q": "What is $E(2p_{3/2})-E(2p_{1/2})=Z^4\\alpha^2\\mathrm{Ry}/16$ for $Z=40$?",
-"choices": [
-"$\\approx1.2$ eV",
-"$\\approx12$ keV",
-"$\\approx12$ eV",
-"$\\approx1.2$ keV",
-"$\\approx120$ eV"
-],
-"answer": 4,
-"why": "$2.56\\times10^6\\times5.3\\times10^{-5}=136$, times $13.6/16$ gives $116$ eV. The $1s$ level is common, so the Lyman-$\\alpha$ doublet splits by the same amount.",
-"t": "Is the fine structure of a hydrogen-like ion resolved? $(Z\\alpha)^4$ scaling · Size of the doublet splitting",
-"s": "A hydrogen-like ion of charge $Z=40$ is observed on its $2p_{1/2,3/2}\\to1s$ Lyman-$\\alpha_{1,2}$ doublet by a crystal detector with energy\nresolution $E/\\Delta E_{\\rm det}=300$. Use $\\mathrm{Ry}\\approx13.6$ eV, $\\alpha\\approx1/137$ ($\\alpha^2\\approx5.3\\times10^{-5}$) and the leading-order result\n$E_{nj}=-\\frac{Z^2\\mathrm{Ry}}{n^2}\\Big[1+\\frac{(Z\\alpha)^2}{n^2}\\Big(\\frac{n}{j+1/2}-\\frac34\\Big)\\Big]$.",
-"src": "pe-exam-fs-scaling#5"
-},
-{
-"id": "L08-048",
-"lec": "L08",
-"type": "exam",
-"level": 3,
-"q": "What is the energy resolution $\\Delta E_{\\rm det}=E_{\\mathrm{Ly}\\alpha}/300$?",
-"choices": [
-"$\\approx5.4$ eV",
-"$\\approx54$ eV",
-"$\\approx5.4$ keV",
-"$\\approx540$ eV",
-"$\\approx160$ eV"
-],
-"answer": 1,
-"why": "$16.3\\,\\mathrm{keV}/300=54$ eV; (E) would be $E/100$.",
-"t": "Is the fine structure of a hydrogen-like ion resolved? $(Z\\alpha)^4$ scaling · Detector resolution",
-"s": "A hydrogen-like ion of charge $Z=40$ is observed on its $2p_{1/2,3/2}\\to1s$ Lyman-$\\alpha_{1,2}$ doublet by a crystal detector with energy\nresolution $E/\\Delta E_{\\rm det}=300$. Use $\\mathrm{Ry}\\approx13.6$ eV, $\\alpha\\approx1/137$ ($\\alpha^2\\approx5.3\\times10^{-5}$) and the leading-order result\n$E_{nj}=-\\frac{Z^2\\mathrm{Ry}}{n^2}\\Big[1+\\frac{(Z\\alpha)^2}{n^2}\\Big(\\frac{n}{j+1/2}-\\frac34\\Big)\\Big]$.",
-"src": "pe-exam-fs-scaling#6"
-},
-{
-"id": "L08-049",
-"lec": "L08",
-"type": "exam",
-"level": 3,
-"q": "What is the ratio $\\Delta E_{\\rm fs}/\\Delta E_{\\rm det}$ and is the doublet resolved?",
-"choices": [
-"$\\approx0.2$: not resolved",
-"$\\approx20$: resolved by far",
-"$\\approx0.5$: not resolved",
-"$\\approx2$: resolved",
-"$\\approx1$ exactly: borderline"
-],
-"answer": 3,
-"why": "$116/54=2.1$; analytically $Z^2\\alpha^2R/12=2.13$. The ratio grows as $Z^2$.",
-"t": "Is the fine structure of a hydrogen-like ion resolved? $(Z\\alpha)^4$ scaling · Is the doublet resolved?",
-"s": "A hydrogen-like ion of charge $Z=40$ is observed on its $2p_{1/2,3/2}\\to1s$ Lyman-$\\alpha_{1,2}$ doublet by a crystal detector with energy\nresolution $E/\\Delta E_{\\rm det}=300$. Use $\\mathrm{Ry}\\approx13.6$ eV, $\\alpha\\approx1/137$ ($\\alpha^2\\approx5.3\\times10^{-5}$) and the leading-order result\n$E_{nj}=-\\frac{Z^2\\mathrm{Ry}}{n^2}\\Big[1+\\frac{(Z\\alpha)^2}{n^2}\\Big(\\frac{n}{j+1/2}-\\frac34\\Big)\\Big]$.",
-"src": "pe-exam-fs-scaling#7"
-},
-{
-"id": "L08-050",
-"lec": "L08",
-"type": "exam",
-"level": 3,
-"q": "For which $Z$ does the ratio $Z^2\\alpha^2R/12$ equal 1 with $R=300$?",
-"choices": [
-"$Z\\approx7$",
-"$Z\\approx27$",
-"$Z\\approx14$",
-"$Z\\approx55$",
-"$Z\\approx100$"
-],
-"answer": 1,
-"why": "$Z^2=12/(\\alpha^2R)=12\\times18\\,800/300\\approx750$, $Z\\approx27$. (C) is $2\\times27$ (forgetting the square root once).",
-"t": "Is the fine structure of a hydrogen-like ion resolved? $(Z\\alpha)^4$ scaling · Smallest resolvable $Z$",
-"s": "A hydrogen-like ion of charge $Z=40$ is observed on its $2p_{1/2,3/2}\\to1s$ Lyman-$\\alpha_{1,2}$ doublet by a crystal detector with energy\nresolution $E/\\Delta E_{\\rm det}=300$. Use $\\mathrm{Ry}\\approx13.6$ eV, $\\alpha\\approx1/137$ ($\\alpha^2\\approx5.3\\times10^{-5}$) and the leading-order result\n$E_{nj}=-\\frac{Z^2\\mathrm{Ry}}{n^2}\\Big[1+\\frac{(Z\\alpha)^2}{n^2}\\Big(\\frac{n}{j+1/2}-\\frac34\\Big)\\Big]$.",
-"src": "pe-exam-fs-scaling#8"
-},
-{
-"id": "L08-051",
+"id": "L08-013",
 "lec": "L08",
 "type": "concept",
 "level": 2,
@@ -11547,7 +3876,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L08-052",
+"id": "L08-014",
 "lec": "L08",
 "type": "concept",
 "level": 2,
@@ -11573,7 +3902,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L08-053",
+"id": "L08-015",
 "lec": "L08",
 "type": "concept",
 "level": 2,
@@ -11599,33 +3928,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L08-054",
-"lec": "L08",
-"type": "concept",
-"level": 2,
-"q": "What is the frequency of the X–Y splitting, with $\\alpha^2E_h/h\\approx350$ GHz?",
-"choices": [
-"0.11 GHz",
-"1.06 GHz",
-"110 GHz",
-"11 GHz",
-"350 GHz"
-],
-"answer": 3,
-"why": "From the axis, X $\\approx-0.008$ and Y $\\approx-0.039$: difference $\\approx0.031$, times 350 GHz $\\approx11$ GHz. $1.06$ GHz is the Lamb shift.",
-"t": "Building the $n=2$ fine structure · Read the X–Y gap",
-"s": "Hydrogen $n=2$: the three relativistic corrections (mass–velocity, Darwin, spin–orbit) are added one after another, in an order you have to find.",
-"src": "fig-fs-three-steps#3",
-"fig": [
-{
-"f": "quiz_fs_n2_steps.svg",
-"w": 343,
-"h": 343
-}
-]
-},
-{
-"id": "L08-055",
+"id": "L08-016",
 "lec": "L08",
 "type": "concept",
 "level": 2,
@@ -11651,7 +3954,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L08-056",
+"id": "L08-017",
 "lec": "L08",
 "type": "concept",
 "level": 2,
@@ -11668,32 +3971,6 @@ window.QUESTIONS = [
 "t": "Fine-structure components of $n=3\\to2$ · Splitting of $n=2$",
 "s": "Hydrogen $n=3\\to2$, electric dipole radiation; levels labelled by $j$ (spacings not to scale). Each $j$ level contains the degenerate $\\ell=j\\pm\\frac12$ states that exist.",
 "src": "fig-fs-halpha-lines#1",
-"fig": [
-{
-"f": "quiz_fs_halpha.svg",
-"w": 343,
-"h": 401
-}
-]
-},
-{
-"id": "L08-057",
-"lec": "L08",
-"type": "concept",
-"level": 2,
-"q": "Which allowed arrow has the highest frequency?",
-"choices": [
-"Arrow 1",
-"Arrow 2",
-"Arrow 3",
-"Arrow 4",
-"Arrow 5"
-],
-"answer": 1,
-"why": "Arrow 2 runs from $j=3/2$ of $n=3$ to the lowest level $2,j=1/2$. Arrow 3 is longer but forbidden; arrow 1 ends on the higher $n=2$ level.",
-"t": "Fine-structure components of $n=3\\to2$ · Highest frequency",
-"s": "Hydrogen $n=3\\to2$, electric dipole radiation; levels labelled by $j$ (spacings not to scale). Each $j$ level contains the degenerate $\\ell=j\\pm\\frac12$ states that exist.",
-"src": "fig-fs-halpha-lines#2",
 "fig": [
 {
 "f": "quiz_fs_halpha.svg",
@@ -11735,89 +4012,13 @@ window.QUESTIONS = [
 "$\\Delta E_F=\\dfrac A2\\big[F(F+1)-I(I+1)-\\dfrac34\\big]$"
 ],
 "answer": 3,
-"why": "$\\vb I\\cdot\\vb J=\\frac12(\\vb F^2-\\vb I^2-\\vb J^2)$ in the coupled basis $\\ket{F\\,m_F}$. (A) misses the $\\frac12$; (B) has wrong signs; (C) drops the $+1$ of $\\hbar^2x(x+1)$; (D) uses $s(s+1)$ of spin $\\frac12$ instead of $j(j+1)$.",
+"why": "$\\vb I\\cdot\\vb J=\\frac12(\\vb F^2-\\vb I^2-\\vb J^2)$ in the coupled basis $\\ket{F\\,m_F}$. (A) misses the $\\frac12$; (B) has wrong signs; (C) drops the $+1$ of $\\hbar^2x(x+1)$; (E) uses $s(s+1)$ of spin $\\frac12$ instead of $j(j+1)$.",
 "t": "Hyperfine levels of a $j=\\frac32$ state — $F$ values and the interval rule · Write $\\Delta E_F$",
 "s": "An excited level with $j=\\frac32$ belongs to an isotope with nuclear spin $I=\\frac52$. Its magnetic-dipole\nhyperfine constant is $A/h=40$ MHz, $H_{\\rm hfs}=A\\,\\vb I\\cdot\\vb J/\\hbar^2$; neglect the quadrupole term.",
 "src": "hfs-interval-rule#1"
 },
 {
 "id": "L09-003",
-"lec": "L09",
-"type": "calc",
-"level": 1,
-"q": "What is the frequency difference between the highest $F$ level and the one just below it?",
-"choices": [
-"40 MHz",
-"80 MHz",
-"160 MHz",
-"240 MHz",
-"400 MHz"
-],
-"answer": 2,
-"why": "Interval rule $\\Delta E_F-\\Delta E_{F-1}=AF$ with $F_{\\max}=4$: $4\\times40=160$ MHz. (A) is $A$; (B) is $2A$, the lowest interval; (D),(E) are $6A$, $10A$.",
-"t": "Hyperfine levels of a $j=\\frac32$ state — $F$ values and the interval rule · Top interval",
-"s": "An excited level with $j=\\frac32$ belongs to an isotope with nuclear spin $I=\\frac52$. Its magnetic-dipole\nhyperfine constant is $A/h=40$ MHz, $H_{\\rm hfs}=A\\,\\vb I\\cdot\\vb J/\\hbar^2$; neglect the quadrupole term.",
-"src": "hfs-interval-rule#2"
-},
-{
-"id": "L09-004",
-"lec": "L09",
-"type": "calc",
-"level": 1,
-"q": "What is the frequency difference between the highest and the lowest $F$ level?",
-"choices": [
-"160 MHz",
-"240 MHz",
-"360 MHz",
-"480 MHz",
-"720 MHz"
-],
-"answer": 2,
-"why": "Sum of the intervals $A(2+3+4)=9A=360$ MHz, equivalently $\\frac A2[4\\cdot5-1\\cdot2]$. (A) counts only the top interval; (B) $6A$ omits one; (D),(E) double-count.",
-"t": "Hyperfine levels of a $j=\\frac32$ state — $F$ values and the interval rule · Total spread",
-"s": "An excited level with $j=\\frac32$ belongs to an isotope with nuclear spin $I=\\frac52$. Its magnetic-dipole\nhyperfine constant is $A/h=40$ MHz, $H_{\\rm hfs}=A\\,\\vb I\\cdot\\vb J/\\hbar^2$; neglect the quadrupole term.",
-"src": "hfs-interval-rule#3"
-},
-{
-"id": "L09-005",
-"lec": "L09",
-"type": "calc",
-"level": 1,
-"q": "A student checks the centre of gravity for $I=\\frac32$, $j=\\frac32$. Which numbered line is wrong?  1. $F=0,1,2,3$ with $K=F(F+1)-\\frac{15}2=-\\frac{15}2,-\\frac{11}2,-\\frac32,+\\frac92$ 2. Shifts $\\Delta E_F=\\frac A2K$: $-\\frac{15}4A,\\ -\\frac{11}4A,\\ -\\frac34A,\\ +\\frac94A$ 3. Unweighted sum $-\\frac{15}4-\\frac{11}4-\\frac34+\\frac94=-5\\ne0$, so the formula must be wrong 4. Weighted with $2F+1$: $1\\cdot(-\\frac{15}4)+3\\cdot(-\\frac{11}4)+5\\cdot(-\\frac34)+7\\cdot\\frac94=0$ ✓ 5. Total spread $=\\frac94A+\\frac{15}4A=6A=A(1+2+3)$ ✓",
-"choices": [
-"Line 3",
-"Line 1",
-"Line 2",
-"Line 4",
-"Line 5"
-],
-"answer": 0,
-"why": "The centre of gravity is the $(2F+1)$-weighted mean (each $F$ has $2F+1$ states $m_F$); the unweighted sum need not vanish. Lines 1, 2, 4, 5 are correct.",
-"t": "Hyperfine levels of a $j=\\frac32$ state — $F$ values and the interval rule · Find the wrong line",
-"s": "An excited level with $j=\\frac32$ belongs to an isotope with nuclear spin $I=\\frac52$. Its magnetic-dipole\nhyperfine constant is $A/h=40$ MHz, $H_{\\rm hfs}=A\\,\\vb I\\cdot\\vb J/\\hbar^2$; neglect the quadrupole term.",
-"src": "hfs-interval-rule#4"
-},
-{
-"id": "L09-006",
-"lec": "L09",
-"type": "calc",
-"level": 2,
-"q": "Which sequence of steps gives the hyperfine splitting?  (a) Take the expectation value in $\\psi_{n00}$: the $\\delta$ function picks out $\\abs{\\psi_{n00}(0)}^2$ (b) The point dipole $\\vb\\mu_I$ field contains $\\frac{2\\mu_0}{3}\\vb\\mu_I\\,\\delta^{(3)}(\\vb r)$; the electron spin moment couples to it (c) Insert $\\abs{\\psi_{n00}(0)}^2=Z^3/(\\pi n^3a_0^3)$ and read off $A$ in $H=A\\,\\vb S\\cdot\\vb I/\\hbar^2$ (d) Couple $\\vb F=\\vb S+\\vb I$; the $F=1$–$F=0$ splitting equals $A$ (interval rule)",
-"choices": [
-"a, b, c, d",
-"b, c, a, d",
-"c, b, a, d",
-"b, a, d, c",
-"b, a, c, d"
-],
-"answer": 4,
-"why": "Field first, then the delta function in the expectation value, then the density, and the interval rule last. The same chain as for H($1s$); only $Z$, $n$ and $g_I$ change.",
-"t": "Fermi contact term in SI — from hydrogen to $^3$He$^+$ and deuterium · Which sequence?",
-"s": "Hydrogen-like $^3$He$^+$ ($Z=2$, $I=\\frac12$, $g_I=-4.3$) in the state $1s_{1/2}$.\nContact term: $H=\\frac{2\\mu_0}{3}\\,\\frac{2\\mu_B}{\\hbar}\\,\\frac{g_I\\mu_N}{\\hbar}\\,\\abs{\\psi(0)}^2\\,\\vb S\\cdot\\vb I$.\nReference: for hydrogen $A_{1s}/h=1.42$ GHz with $g_p=5.6$.",
-"src": "hfs-contact-transfer#0"
-},
-{
-"id": "L09-007",
 "lec": "L09",
 "type": "calc",
 "level": 2,
@@ -11836,26 +4037,7 @@ window.QUESTIONS = [
 "src": "hfs-contact-transfer#1"
 },
 {
-"id": "L09-008",
-"lec": "L09",
-"type": "calc",
-"level": 2,
-"q": "Roughly what is the hyperfine splitting of $^3$He$^+$ $1s$ (scale hydrogen by $g_I/g_p$ and by $Z^n$)?",
-"choices": [
-"1.1 GHz",
-"4.3 GHz",
-"8.7 GHz",
-"17 GHz",
-"87 GHz"
-],
-"answer": 2,
-"why": "$A\\propto g_IZ^3$: $1.42\\ \\mathrm{GHz}\\times\\frac{4.3}{5.6}\\times8\\approx8.7$ GHz (measured 8.67 GHz). (A) forgets $Z^3$; (B) uses $Z^2$; (D) uses $Z^4$.",
-"t": "Fermi contact term in SI — from hydrogen to $^3$He$^+$ and deuterium · Size of $\\abs A/h$",
-"s": "Hydrogen-like $^3$He$^+$ ($Z=2$, $I=\\frac12$, $g_I=-4.3$) in the state $1s_{1/2}$.\nContact term: $H=\\frac{2\\mu_0}{3}\\,\\frac{2\\mu_B}{\\hbar}\\,\\frac{g_I\\mu_N}{\\hbar}\\,\\abs{\\psi(0)}^2\\,\\vb S\\cdot\\vb I$.\nReference: for hydrogen $A_{1s}/h=1.42$ GHz with $g_p=5.6$.",
-"src": "hfs-contact-transfer#2"
-},
-{
-"id": "L09-009",
+"id": "L09-004",
 "lec": "L09",
 "type": "calc",
 "level": 2,
@@ -11868,32 +4050,13 @@ window.QUESTIONS = [
 "$F=0$, because $I=\\frac12$ is half-integer"
 ],
 "answer": 1,
-"why": "$A\\propto g_I<0$, so $\\Delta E_1=+A/4<\\Delta E_0=-3A/4$. (A),(C) assume $A>0$; (B),(D) are unrelated to the sign of $g_I$.",
+"why": "$A\\propto g_I<0$, so $\\Delta E_1=+A/4<\\Delta E_0=-3A/4$. (A),(D) assume $A>0$; (C),(E) are unrelated to the sign of $g_I$.",
 "t": "Fermi contact term in SI — from hydrogen to $^3$He$^+$ and deuterium · Which level is on top?",
 "s": "Hydrogen-like $^3$He$^+$ ($Z=2$, $I=\\frac12$, $g_I=-4.3$) in the state $1s_{1/2}$.\nContact term: $H=\\frac{2\\mu_0}{3}\\,\\frac{2\\mu_B}{\\hbar}\\,\\frac{g_I\\mu_N}{\\hbar}\\,\\abs{\\psi(0)}^2\\,\\vb S\\cdot\\vb I$.\nReference: for hydrogen $A_{1s}/h=1.42$ GHz with $g_p=5.6$.",
 "src": "hfs-contact-transfer#3"
 },
 {
-"id": "L09-010",
-"lec": "L09",
-"type": "calc",
-"level": 2,
-"q": "Deuterium $1s$ has $I=1$ and $g_I=0.86$. Roughly what is the splitting between $F=\\frac32$ and $F=\\frac12$?",
-"choices": [
-"110 MHz",
-"220 MHz",
-"330 MHz",
-"650 MHz",
-"1.4 GHz"
-],
-"answer": 2,
-"why": "$A/h\\approx1420\\cdot\\frac{0.86}{5.6}\\approx220$ MHz; the interval rule gives $\\frac32A\\approx330$ MHz (measured 327 MHz). (B) forgets the $\\frac32$ ($F_{\\max}=\\frac32$); (E) is hydrogen.",
-"t": "Fermi contact term in SI — from hydrogen to $^3$He$^+$ and deuterium · Transfer to deuterium",
-"s": "Hydrogen-like $^3$He$^+$ ($Z=2$, $I=\\frac12$, $g_I=-4.3$) in the state $1s_{1/2}$.\nContact term: $H=\\frac{2\\mu_0}{3}\\,\\frac{2\\mu_B}{\\hbar}\\,\\frac{g_I\\mu_N}{\\hbar}\\,\\abs{\\psi(0)}^2\\,\\vb S\\cdot\\vb I$.\nReference: for hydrogen $A_{1s}/h=1.42$ GHz with $g_p=5.6$.",
-"src": "hfs-contact-transfer#4"
-},
-{
-"id": "L09-011",
+"id": "L09-005",
 "lec": "L09",
 "type": "calc",
 "level": 2,
@@ -11906,89 +4069,13 @@ window.QUESTIONS = [
 "Any basis, since the hyperfine term is a small perturbation"
 ],
 "answer": 0,
-"why": "$\\vb I\\cdot\\vb G$ is a scalar under the joint rotations generated by $\\vb F=\\vb J+\\vb I$; it changes $m_j$ and $m_I$, so only $F,m_F$ are good. (C),(B),(A) are not eigenbases; (D) mistakes smallness for degeneracy.",
+"why": "$\\vb I\\cdot\\vb G$ is a scalar under the joint rotations generated by $\\vb F=\\vb J+\\vb I$; it changes $m_j$ and $m_I$, so only $F,m_F$ are good. (C),(B),(D) are not eigenbases; (E) mistakes smallness for degeneracy.",
 "t": "Projection theorem and the $n$, $\\ell$, $j$ scaling of $A$ in hydrogen · Choose the basis",
 "s": "Hydrogen: $H_{\\rm hfs}\\propto\\vb I\\cdot\\vb G/r^3$ with $\\vb G=\\vb L-\\vb S+3(\\vb S\\cdot\\hat{\\vb r})\\hat{\\vb r}$ for $\\ell\\ge1$.\nMeasured $A_{1s}/h\\approx1420$ MHz. Consider the level $2p_{3/2}$.",
 "src": "hfs-hydrogen-scaling#0"
 },
 {
-"id": "L09-012",
-"lec": "L09",
-"type": "calc",
-"level": 2,
-"q": "Which sequence reduces $\\vb I\\cdot\\vb G$ to $A\\,\\vb I\\cdot\\vb J/\\hbar^2$?  (a) Projection theorem, $\\vb G\\to\\frac{\\ev{\\vb G\\cdot\\vb J}}{\\hbar^2j(j+1)}\\vb J$, since $\\vb G$ is a vector operator (b) Restrict to one fine-structure level $\\ket{n\\,\\ell\\,j}$ (mixing with other $j$ is $10^{-3}$ suppressed) (c) Compute $\\vb G\\cdot\\vb J=\\vb L^2$, so $\\ev{\\vb G\\cdot\\vb J/r^3}=\\hbar^2\\ell(\\ell+1)\\ev{r^{-3}}$ (d) Insert $\\ev{r^{-3}}$ and use $\\vb I\\cdot\\vb J=\\frac12(\\vb F^2-\\vb I^2-\\vb J^2)$",
-"choices": [
-"b, a, c, d",
-"a, b, c, d",
-"b, c, a, d",
-"b, a, d, c",
-"c, b, a, d"
-],
-"answer": 0,
-"why": "The projection theorem is valid only inside a single $j$ multiplet, so restrict first, then project, evaluate $\\vb G\\cdot\\vb J$, and finally insert $\\ev{r^{-3}}$ and the interval formula.",
-"t": "Projection theorem and the $n$, $\\ell$, $j$ scaling of $A$ in hydrogen · Which sequence?",
-"s": "Hydrogen: $H_{\\rm hfs}\\propto\\vb I\\cdot\\vb G/r^3$ with $\\vb G=\\vb L-\\vb S+3(\\vb S\\cdot\\hat{\\vb r})\\hat{\\vb r}$ for $\\ell\\ge1$.\nMeasured $A_{1s}/h\\approx1420$ MHz. Consider the level $2p_{3/2}$.",
-"src": "hfs-hydrogen-scaling#1"
-},
-{
-"id": "L09-013",
-"lec": "L09",
-"type": "calc",
-"level": 2,
-"q": "Which numbered line of this evaluation of $\\vb G\\cdot\\vb J$ is wrong?  1. $\\vb L\\cdot\\vb J-\\vb S\\cdot\\vb J=\\vb L^2+\\vb L\\cdot\\vb S-\\vb S\\cdot\\vb L-\\vb S^2=\\vb L^2-\\vb S^2$ 2. $(\\vb S\\cdot\\hat{\\vb r})(\\hat{\\vb r}\\cdot\\vb J)=(\\vb S\\cdot\\hat{\\vb r})^2$ because $\\hat{\\vb r}\\cdot\\vb L=0$ 3. $(\\vb S\\cdot\\hat{\\vb r})^2=\\vb S^2=\\frac34\\hbar^2$ for spin $\\frac12$ 4. Hence $\\vb G\\cdot\\vb J=\\vb L^2-\\vb S^2+3(\\vb S\\cdot\\hat{\\vb r})^2$ 5. With the correct value of $(\\vb S\\cdot\\hat{\\vb r})^2$: $\\vb G\\cdot\\vb J=\\vb L^2-\\frac34\\hbar^2+\\frac34\\hbar^2=\\vb L^2$",
-"choices": [
-"Line 1",
-"Line 2",
-"Line 4",
-"Line 5",
-"Line 3"
-],
-"answer": 4,
-"why": "$(\\vb S\\cdot\\hat{\\vb r})^2=\\frac{\\hbar^2}{4}(\\vb\\sigma\\cdot\\hat{\\vb r})^2=\\frac{\\hbar^2}{4}$ — a projection squared, not $\\vb S^2$. Then $3\\cdot\\frac{\\hbar^2}4=\\frac34\\hbar^2$ cancels $-\\vb S^2$ and $\\vb G\\cdot\\vb J=\\vb L^2$.",
-"t": "Projection theorem and the $n$, $\\ell$, $j$ scaling of $A$ in hydrogen · Find the wrong line",
-"s": "Hydrogen: $H_{\\rm hfs}\\propto\\vb I\\cdot\\vb G/r^3$ with $\\vb G=\\vb L-\\vb S+3(\\vb S\\cdot\\hat{\\vb r})\\hat{\\vb r}$ for $\\ell\\ge1$.\nMeasured $A_{1s}/h\\approx1420$ MHz. Consider the level $2p_{3/2}$.",
-"src": "hfs-hydrogen-scaling#2"
-},
-{
-"id": "L09-014",
-"lec": "L09",
-"type": "calc",
-"level": 2,
-"q": "Which expression is $A_{n\\ell j}/A_{1s}$ (valid also for $\\ell=0$)?",
-"choices": [
-"$\\dfrac{3}{8\\,n^3\\ell\\,j(j+1)}$",
-"$\\dfrac{3}{8\\,n^3(\\ell+\\frac12)\\,j(j+1)}$",
-"$\\dfrac{3}{8\\,n^2(\\ell+\\frac12)\\,j(j+1)}$",
-"$\\dfrac{1}{n^3(\\ell+\\frac12)\\,j(j+1)}$",
-"$\\dfrac{3}{8\\,n^3(\\ell+\\frac12)\\,\\ell(\\ell+1)}$"
-],
-"answer": 1,
-"why": "$A\\propto\\frac1{n^3(\\ell+\\frac12)j(j+1)}$ and for $1s$ the denominator is $\\frac12\\cdot\\frac34=\\frac38$. (A) diverges for $s$; (B) has wrong $n$ power; (C) forgets the normalisation to $1s$; (D) uses $\\ell(\\ell+1)$ instead of $j(j+1)$.",
-"t": "Projection theorem and the $n$, $\\ell$, $j$ scaling of $A$ in hydrogen · Ratio $A_{n\\ell j}/A_{1s}$",
-"s": "Hydrogen: $H_{\\rm hfs}\\propto\\vb I\\cdot\\vb G/r^3$ with $\\vb G=\\vb L-\\vb S+3(\\vb S\\cdot\\hat{\\vb r})\\hat{\\vb r}$ for $\\ell\\ge1$.\nMeasured $A_{1s}/h\\approx1420$ MHz. Consider the level $2p_{3/2}$.",
-"src": "hfs-hydrogen-scaling#3"
-},
-{
-"id": "L09-015",
-"lec": "L09",
-"type": "calc",
-"level": 2,
-"q": "Roughly what is the splitting between $F=2$ and $F=1$ of $2p_{3/2}$?",
-"choices": [
-"6 MHz",
-"12 MHz",
-"24 MHz",
-"47 MHz",
-"180 MHz"
-],
-"answer": 2,
-"why": "$A=A_{1s}/(15n^3)=1420/120\\approx12$ MHz, and the interval $F=2\\to1$ is $2A\\approx24$ MHz. (B) quotes $A$ itself; (D) is $4A$; (E) forgets the $\\frac1{15n^3}$ scaling.",
-"t": "Projection theorem and the $n$, $\\ell$, $j$ scaling of $A$ in hydrogen · $2p_{3/2}$ interval",
-"s": "Hydrogen: $H_{\\rm hfs}\\propto\\vb I\\cdot\\vb G/r^3$ with $\\vb G=\\vb L-\\vb S+3(\\vb S\\cdot\\hat{\\vb r})\\hat{\\vb r}$ for $\\ell\\ge1$.\nMeasured $A_{1s}/h\\approx1420$ MHz. Consider the level $2p_{3/2}$.",
-"src": "hfs-hydrogen-scaling#4"
-},
-{
-"id": "L09-016",
+"id": "L09-006",
 "lec": "L09",
 "type": "exam",
 "level": 3,
@@ -12007,83 +4094,7 @@ window.QUESTIONS = [
 "src": "hfs-quadrupole-ab#0"
 },
 {
-"id": "L09-017",
-"lec": "L09",
-"type": "exam",
-"level": 3,
-"q": "How do you get $A$ and $B$ from the intervals?",
-"choices": [
-"Interval rule only: $A=\\nu(3)-\\nu(2)$ divided by 3; $B$ cannot be measured",
-"Average all intervals to get $A$; $B$ is the remainder of the largest one",
-"Fit $A$ from the largest interval and set $B=0$ for $P_{3/2}$",
-"Use $B=\\nu(2)-\\nu(1)$ directly, since the quadrupole term is the smaller interval",
-"Write each interval as $AF+B\\,c_F$ from the formula ($3A+B$, $2A-B$, $A-B$) and solve the linear system"
-],
-"answer": 4,
-"why": "For $I=j=\\frac32$ the denominator is 18 and the quadrupole parts of $\\Delta E_{3,2,1,0}$ are $\\frac14B,-\\frac34B,\\frac14B,\\frac54B$, giving the intervals above. (A),(D) ignore $B$; (B),(E) have no justification.",
-"t": "Electric quadrupole — when does it exist, and $A$, $B$ from measured intervals · Plan the extraction",
-"s": "An alkali $P_{3/2}$ level with $I=\\frac32$ shows four hyperfine levels $F'=0,1,2,3$. Measured intervals:\n$\\nu(3)-\\nu(2)=57$ MHz, $\\nu(2)-\\nu(1)=33$ MHz. With $I=j=\\frac32$,\n$\\Delta E_F=\\frac A2K+B\\,\\frac{\\frac34K(K+1)-I(I+1)j(j+1)}{2I(2I-1)j(2j-1)}$, $K=F(F+1)-I(I+1)-j(j+1)$.",
-"src": "hfs-quadrupole-ab#1"
-},
-{
-"id": "L09-018",
-"lec": "L09",
-"type": "exam",
-"level": 3,
-"q": "What is the magnetic-dipole constant $A/h$?",
-"choices": [
-"9 MHz",
-"18 MHz",
-"30 MHz",
-"45 MHz",
-"90 MHz"
-],
-"answer": 1,
-"why": "Adding $3A+B$ and $2A-B$ eliminates $B$: $A=(57+33)/5=18$ MHz. (A) is half of it; (C),(D),(E) mix up the sum with single intervals.",
-"t": "Electric quadrupole — when does it exist, and $A$, $B$ from measured intervals · Compute $A/h$",
-"s": "An alkali $P_{3/2}$ level with $I=\\frac32$ shows four hyperfine levels $F'=0,1,2,3$. Measured intervals:\n$\\nu(3)-\\nu(2)=57$ MHz, $\\nu(2)-\\nu(1)=33$ MHz. With $I=j=\\frac32$,\n$\\Delta E_F=\\frac A2K+B\\,\\frac{\\frac34K(K+1)-I(I+1)j(j+1)}{2I(2I-1)j(2j-1)}$, $K=F(F+1)-I(I+1)-j(j+1)$.",
-"src": "hfs-quadrupole-ab#2"
-},
-{
-"id": "L09-019",
-"lec": "L09",
-"type": "exam",
-"level": 3,
-"q": "What is the electric-quadrupole constant $B/h$?",
-"choices": [
-"0.3 MHz",
-"1 MHz",
-"3 MHz",
-"9 MHz",
-"30 MHz"
-],
-"answer": 2,
-"why": "$B=\\Delta_{32}-3A=57-54=3$ MHz. (A),(B) are too small to reproduce the deviation; (D),(E) misuse the intervals.",
-"t": "Electric quadrupole — when does it exist, and $A$, $B$ from measured intervals · Compute $B/h$",
-"s": "An alkali $P_{3/2}$ level with $I=\\frac32$ shows four hyperfine levels $F'=0,1,2,3$. Measured intervals:\n$\\nu(3)-\\nu(2)=57$ MHz, $\\nu(2)-\\nu(1)=33$ MHz. With $I=j=\\frac32$,\n$\\Delta E_F=\\frac A2K+B\\,\\frac{\\frac34K(K+1)-I(I+1)j(j+1)}{2I(2I-1)j(2j-1)}$, $K=F(F+1)-I(I+1)-j(j+1)$.",
-"src": "hfs-quadrupole-ab#3"
-},
-{
-"id": "L09-020",
-"lec": "L09",
-"type": "exam",
-"level": 3,
-"q": "What do you predict for $\\nu(1)-\\nu(0)$?",
-"choices": [
-"15 MHz",
-"16.5 MHz",
-"18 MHz",
-"33 MHz",
-"57 MHz"
-],
-"answer": 0,
-"why": "$A-B=18-3=15$ MHz. The pure interval rule would predict $\\Delta_{21}/2=16.5$ MHz; the deviation is the fingerprint of $Q\\ne0$. (C) is $A$ alone.",
-"t": "Electric quadrupole — when does it exist, and $A$, $B$ from measured intervals · Last interval",
-"s": "An alkali $P_{3/2}$ level with $I=\\frac32$ shows four hyperfine levels $F'=0,1,2,3$. Measured intervals:\n$\\nu(3)-\\nu(2)=57$ MHz, $\\nu(2)-\\nu(1)=33$ MHz. With $I=j=\\frac32$,\n$\\Delta E_F=\\frac A2K+B\\,\\frac{\\frac34K(K+1)-I(I+1)j(j+1)}{2I(2I-1)j(2j-1)}$, $K=F(F+1)-I(I+1)-j(j+1)$.",
-"src": "hfs-quadrupole-ab#4"
-},
-{
-"id": "L09-021",
+"id": "L09-007",
 "lec": "L09",
 "type": "exam",
 "level": 3,
@@ -12102,83 +4113,7 @@ window.QUESTIONS = [
 "src": "hfs-quadrupole-ab#5"
 },
 {
-"id": "L09-022",
-"lec": "L09",
-"type": "estimate",
-"level": 1,
-"q": "What is the hyperfine splitting of the hydrogen ground state ($F=1$ minus $F=0$)?",
-"choices": [
-"14 MHz",
-"140 MHz",
-"1.4 GHz",
-"14 GHz",
-"140 GHz"
-],
-"answer": 2,
-"why": "$\\frac43\\cdot5.6\\cdot\\frac1{1840}\\cdot350$ GHz $\\approx4\\times10^{-3}\\times350\\approx1.4$ GHz (measured 1.4204 GHz). (D),(E) forget $m_e/m_p$; (A),(B) square it.",
-"t": "The 21 cm line from a back-of-the-envelope formula · Compute $A/h$",
-"s": "For H(1s) the Fermi contact interaction gives $H_{\\rm hfs}=A\\,\\vb I\\cdot\\vb S/\\hbar^2$ with\n$A=\\frac43g_p\\frac{m_e}{m_p}\\alpha^2E_h$, $g_p=5.6$. Use $m_p/m_e\\approx1840$ and $\\alpha^2E_h/h\\approx350$ GHz.",
-"src": "pv-21cm-estimate#0"
-},
-{
-"id": "L09-023",
-"lec": "L09",
-"type": "estimate",
-"level": 1,
-"q": "What is the wavelength of the emitted photon for the $1.4$ GHz transition?",
-"choices": [
-"0.21 cm",
-"2.1 cm",
-"21 cm",
-"2.1 m",
-"21 m"
-],
-"answer": 2,
-"why": "$c/1.42$ GHz $=21$ cm — the radio-astronomy line. (A),(B) confuse GHz with tens of GHz; (D),(E) with 100 MHz.",
-"t": "The 21 cm line from a back-of-the-envelope formula · Compute the wavelength",
-"s": "For H(1s) the Fermi contact interaction gives $H_{\\rm hfs}=A\\,\\vb I\\cdot\\vb S/\\hbar^2$ with\n$A=\\frac43g_p\\frac{m_e}{m_p}\\alpha^2E_h$, $g_p=5.6$. Use $m_p/m_e\\approx1840$ and $\\alpha^2E_h/h\\approx350$ GHz.",
-"src": "pv-21cm-estimate#1"
-},
-{
-"id": "L09-024",
-"lec": "L09",
-"type": "estimate",
-"level": 1,
-"q": "What is the hyperfine splitting of $2s_{1/2}$ (same formula, $\\abs{\\psi(0)}^2\\propto1/n^3$)?",
-"choices": [
-"22 MHz",
-"89 MHz",
-"180 MHz",
-"355 MHz",
-"710 MHz"
-],
-"answer": 2,
-"why": "$1.42\\ \\mathrm{GHz}/8=178$ MHz (measured 177.6 MHz). (B) is $/16$; (D) is $/4$ ($n^{-2}$); (E) is $/2$.",
-"t": "The 21 cm line from a back-of-the-envelope formula · Scale to $2s$",
-"s": "For H(1s) the Fermi contact interaction gives $H_{\\rm hfs}=A\\,\\vb I\\cdot\\vb S/\\hbar^2$ with\n$A=\\frac43g_p\\frac{m_e}{m_p}\\alpha^2E_h$, $g_p=5.6$. Use $m_p/m_e\\approx1840$ and $\\alpha^2E_h/h\\approx350$ GHz.",
-"src": "pv-21cm-estimate#2"
-},
-{
-"id": "L09-025",
-"lec": "L09",
-"type": "estimate",
-"level": 1,
-"q": "$^{87}$Rb $5P_{3/2}$ has $J=\\frac32$, $I=\\frac32$. What is the ratio of the splittings $E_1-E_0:E_2-E_1:E_3-E_2$?",
-"choices": [
-"$1:2:3$",
-"$1:1:1$",
-"$3:2:1$",
-"$1:3:5$",
-"$1:4:9$"
-],
-"answer": 0,
-"why": "$E_F-E_{F-1}=AF$ (Landé interval rule), up to quadrupole corrections. (A) ignores $F$; (B) reverses the order; (C),(D) follow $2F+1$ or $F^2$.",
-"t": "The 21 cm line from a back-of-the-envelope formula · Interval rule",
-"s": "For H(1s) the Fermi contact interaction gives $H_{\\rm hfs}=A\\,\\vb I\\cdot\\vb S/\\hbar^2$ with\n$A=\\frac43g_p\\frac{m_e}{m_p}\\alpha^2E_h$, $g_p=5.6$. Use $m_p/m_e\\approx1840$ and $\\alpha^2E_h/h\\approx350$ GHz.",
-"src": "pv-21cm-estimate#3"
-},
-{
-"id": "L09-026",
+"id": "L09-008",
 "lec": "L09",
 "type": "quiz",
 "level": 1,
@@ -12197,7 +4132,7 @@ window.QUESTIONS = [
 "src": "qz2-hfs-contact#0"
 },
 {
-"id": "L09-027",
+"id": "L09-009",
 "lec": "L09",
 "type": "quiz",
 "level": 1,
@@ -12216,7 +4151,7 @@ window.QUESTIONS = [
 "src": "qz2-hfs-contact#1"
 },
 {
-"id": "L09-028",
+"id": "L09-010",
 "lec": "L09",
 "type": "quiz",
 "level": 1,
@@ -12235,26 +4170,7 @@ window.QUESTIONS = [
 "src": "qz2-hfs-interval#0"
 },
 {
-"id": "L09-029",
-"lec": "L09",
-"type": "quiz",
-"level": 1,
-"q": "For $J=\\frac12$ and $I=\\frac32$, the two levels are $F=1$ and $F=2$. What is their splitting?",
-"choices": [
-"$A$",
-"$2A$",
-"$3A$",
-"$A/2$",
-"$4A$"
-],
-"answer": 1,
-"why": "$E_2-E_1=A\\cdot F$ with $F=2$ (the upper one): $2A$. Check: $E_F=\\frac A2[F(F+1)-\\frac{15}4-\\frac34]$: $E_2=\\frac A2(6-4.5)=0.75A$, $E_1=\\frac A2(2-4.5)=-1.25A$, difference $2A$.",
-"t": "Quiz 2 (mid-November) · hyperfine interval rule · A numerical case",
-"s": "Magnetic dipole hyperfine energy $E_F=\\frac A2[F(F+1)-I(I+1)-J(J+1)]$.",
-"src": "qz2-hfs-interval#1"
-},
-{
-"id": "L09-030",
+"id": "L09-011",
 "lec": "L09",
 "type": "concept",
 "level": 2,
@@ -12280,58 +4196,6 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L09-031",
-"lec": "L09",
-"type": "concept",
-"level": 2,
-"q": "What is the nuclear spin $I$?",
-"choices": [
-"$3/2$",
-"$5/2$",
-"$3$",
-"$7/2$",
-"$4$"
-],
-"answer": 1,
-"why": "The largest value is $F_{\\max}=I+j=4$, so $I=5/2$; then $F_{\\min}=I-j=1$, four levels as drawn.",
-"t": "Read a hyperfine ladder · Nuclear spin",
-"s": "Hyperfine levels $a$–$d$ of a fine-structure level with $j=3/2$ and unknown nuclear spin $I$ (quadrupole term negligible).",
-"src": "fig-hfs-ladder#1",
-"fig": [
-{
-"f": "quiz_hfs_ladder.svg",
-"w": 343,
-"h": 324
-}
-]
-},
-{
-"id": "L09-032",
-"lec": "L09",
-"type": "concept",
-"level": 2,
-"q": "What is the hyperfine constant $A/h$?",
-"choices": [
-"$+60$ MHz",
-"$+120$ MHz",
-"$-60$ MHz",
-"$-120$ MHz",
-"$-240$ MHz"
-],
-"answer": 2,
-"why": "$|A|=240/4=60$ MHz. The level with the largest $F$ lies lowest, so the order is inverted and $A<0$.",
-"t": "Read a hyperfine ladder · Constant $A$",
-"s": "Hyperfine levels $a$–$d$ of a fine-structure level with $j=3/2$ and unknown nuclear spin $I$ (quadrupole term negligible).",
-"src": "fig-hfs-ladder#2",
-"fig": [
-{
-"f": "quiz_hfs_ladder.svg",
-"w": 343,
-"h": 324
-}
-]
-},
-{
 "id": "L10-001",
 "lec": "L10",
 "type": "calc",
@@ -12345,51 +4209,13 @@ window.QUESTIONS = [
 "$g_F=g_J$"
 ],
 "answer": 3,
-"why": "Projection of $\\vb J$ onto $\\vb F$ (projection theorem), as $g_J$ came from projecting $\\vb L+2\\vb S$ onto $\\vb J$. (A) swaps $J$ and $I$ (that is the nuclear projection); (B) divides by the wrong square; (C) misses the $2$; (D) ignores the projection.",
+"why": "Projection of $\\vb J$ onto $\\vb F$ (projection theorem), as $g_J$ came from projecting $\\vb L+2\\vb S$ onto $\\vb J$. (A) swaps $J$ and $I$ (that is the nuclear projection); (B) divides by the wrong square; (C) misses the $2$; (E) ignores the projection.",
 "t": "Landé $g_F$ of alkali ground states · Write $g_F$",
 "s": "Alkali ground state, $J=\\frac12$, $g_J=2$, nuclear spin $I=\\frac32$ (like $^{87}$Rb); weak field, $E=g_Fm_F\\mu_BB$, $\\mu_B/h\\approx1.4$ MHz/G.",
 "src": "pv-lande-gf#0"
 },
 {
 "id": "L10-002",
-"lec": "L10",
-"type": "calc",
-"level": 1,
-"q": "What is the Zeeman shift per unit $m_F$ in the upper hyperfine level $F=I+\\frac12=2$, per gauss?",
-"choices": [
-"0.23 MHz/G",
-"0.35 MHz/G",
-"0.7 MHz/G",
-"1.4 MHz/G",
-"2.8 MHz/G"
-],
-"answer": 2,
-"why": "$g_F=1/(I+\\frac12)=\\frac12$, so $0.5\\times1.4=0.7$ MHz/G ($^{87}$Rb). (D) uses $g_F=1$; (E) uses $g_J=2$.",
-"t": "Landé $g_F$ of alkali ground states · Shift per $m_F$",
-"s": "Alkali ground state, $J=\\frac12$, $g_J=2$, nuclear spin $I=\\frac32$ (like $^{87}$Rb); weak field, $E=g_Fm_F\\mu_BB$, $\\mu_B/h\\approx1.4$ MHz/G.",
-"src": "pv-lande-gf#1"
-},
-{
-"id": "L10-003",
-"lec": "L10",
-"type": "calc",
-"level": 1,
-"q": "$^6$Li has $I=1$. What does the Landé formula give for $F=\\frac12$ (with $J=\\frac12$, $g_J=2$)?",
-"choices": [
-"$g_F=-\\frac23$",
-"$g_F=+\\frac23$",
-"$g_F=-\\frac13$",
-"$g_F=+\\frac13$",
-"$g_F=0$"
-],
-"answer": 0,
-"why": "$2\\cdot\\frac{\\frac34+\\frac34-2}{2\\cdot\\frac34}=-\\frac23$: opposite force on $m_F=\\pm\\frac12$ compared with $F=\\frac32$ ($g_F=+\\frac23$). (A) has the wrong sign; (B),(C) miss a factor 2; (D) assumes no splitting.",
-"t": "Landé $g_F$ of alkali ground states · $^6$Li, $F=\\frac12$",
-"s": "Alkali ground state, $J=\\frac12$, $g_J=2$, nuclear spin $I=\\frac32$ (like $^{87}$Rb); weak field, $E=g_Fm_F\\mu_BB$, $\\mu_B/h\\approx1.4$ MHz/G.",
-"src": "pv-lande-gf#2"
-},
-{
-"id": "L10-004",
 "lec": "L10",
 "type": "calc",
 "level": 1,
@@ -12408,45 +4234,7 @@ window.QUESTIONS = [
 "src": "pv-lande-gf#3"
 },
 {
-"id": "L10-005",
-"lec": "L10",
-"type": "concept",
-"level": 2,
-"q": "What is the first step in choosing the good basis?",
-"choices": [
-"List the competing terms (hyperfine $A\\,\\vb I\\cdot\\vb J$, Zeeman $g_J\\mu_BBJ_z$) and estimate their sizes; diagonalise the larger one first",
-"Always start from $\\ket{F,m_F}$ because $F$ is conserved at any field",
-"Always start from $\\ket{m_J,m_I}$ because $B$ is an external field",
-"Diagonalise the smaller term first, then add the larger one as a perturbation",
-"Compare $\\mu_BB$ with the fine structure, not with the hyperfine splitting"
-],
-"answer": 0,
-"why": "The largest term defines the eigenbasis; the smaller one is treated at first order, or both are diagonalised in blocks of fixed $m_F=m_J+m_I$ if comparable. (C),(B) pick a basis without comparing; (A) reverses the logic; (D) is the classic trap.",
-"t": "Weak field or Paschen–Back? Choosing the good basis · First step",
-"s": "Alkali ground state with hyperfine splitting $\\Delta E_{\\rm hfs}/h\\approx7$ GHz in a field $B\\hat z$.\nBreit–Rabi parameter $x=g_J\\mu_BB/\\Delta E_{\\rm hfs}$ with $g_J=2$; $\\mu_B/h\\approx1.4$ MHz/G.",
-"src": "pv-zeeman-regimes#0"
-},
-{
-"id": "L10-006",
-"lec": "L10",
-"type": "concept",
-"level": 2,
-"q": "At what field is $x=1$ (i.e. $2\\mu_BB\\approx h\\times7$ GHz)?",
-"choices": [
-"25 G",
-"250 G",
-"2.5 kG",
-"25 kG",
-"250 kG"
-],
-"answer": 2,
-"why": "$B=\\Delta E_{\\rm hfs}/2\\mu_B=7000\\ \\mathrm{MHz}/2.8\\ \\mathrm{MHz/G}=2.5$ kG ($^{87}$Rb: about 2.4 kG). (A),(B) are too small by 100 or 10; (D),(E) too big.",
-"t": "Weak field or Paschen–Back? Choosing the good basis · Crossover field",
-"s": "Alkali ground state with hyperfine splitting $\\Delta E_{\\rm hfs}/h\\approx7$ GHz in a field $B\\hat z$.\nBreit–Rabi parameter $x=g_J\\mu_BB/\\Delta E_{\\rm hfs}$ with $g_J=2$; $\\mu_B/h\\approx1.4$ MHz/G.",
-"src": "pv-zeeman-regimes#1"
-},
-{
-"id": "L10-007",
+"id": "L10-003",
 "lec": "L10",
 "type": "concept",
 "level": 2,
@@ -12465,7 +4253,7 @@ window.QUESTIONS = [
 "src": "pv-zeeman-regimes#2"
 },
 {
-"id": "L10-008",
+"id": "L10-004",
 "lec": "L10",
 "type": "concept",
 "level": 2,
@@ -12478,13 +4266,13 @@ window.QUESTIONS = [
 "They are unaffected by the field at all orders"
 ],
 "answer": 1,
-"why": "For $m_F=0$ the linear term $g_Fm_F\\mu_BB$ vanishes; Breit–Rabi gives $\\propto x^2$. (A) is the opposite; (B) is false; (C) is not the mechanism; (D) ignores the quadratic shift.",
+"why": "For $m_F=0$ the linear term $g_Fm_F\\mu_BB$ vanishes; Breit–Rabi gives $\\propto x^2$. (A) is the opposite; (C) is false; (D) is not the mechanism; (E) ignores the quadratic shift.",
 "t": "Weak field or Paschen–Back? Choosing the good basis · Clock states",
 "s": "Alkali ground state with hyperfine splitting $\\Delta E_{\\rm hfs}/h\\approx7$ GHz in a field $B\\hat z$.\nBreit–Rabi parameter $x=g_J\\mu_BB/\\Delta E_{\\rm hfs}$ with $g_J=2$; $\\mu_B/h\\approx1.4$ MHz/G.",
 "src": "pv-zeeman-regimes#3"
 },
 {
-"id": "L10-009",
+"id": "L10-005",
 "lec": "L10",
 "type": "estimate",
 "level": 1,
@@ -12497,51 +4285,13 @@ window.QUESTIONS = [
 "$E_1+2m_s\\mu_BB$, i.e. $E_1\\pm\\mu_BB$"
 ],
 "answer": 4,
-"why": "For $\\ell=0$, $\\vb l$ annihilates the state, so $\\xi\\vb l\\cdot\\vb s$ and $\\omega_Ll_z$ give 0; $g_e\\omega_Ls_z$ gives $2m_s\\hbar\\omega_L=2m_s\\mu_BB$. (A) forgets $g_e=2$; (B) uses a $p_{1/2}$ value; (E),(D) invoke spin–orbit for an $s$ state.",
+"why": "For $\\ell=0$, $\\vb l$ annihilates the state, so $\\xi\\vb l\\cdot\\vb s$ and $\\omega_Ll_z$ give 0; $g_e\\omega_Ls_z$ gives $2m_s\\hbar\\omega_L=2m_s\\mu_BB$. (A) forgets $g_e=2$; (B) uses a $p_{1/2}$ value; (C),(D) invoke spin–orbit for an $s$ state.",
 "t": "Which field for an ESR line at a given microwave frequency? · Sublevel energies",
 "s": "Free hydrogen atoms in the $1s$ state (hyperfine structure neglected, $g_e=2$) sit in a field $B\\hat z$.\nMicrowaves of frequency $f=10$ GHz (X-band ESR) drive transitions between the two Zeeman sublevels. $H_Z=\\omega_L(l_z+g_es_z)$, $\\omega_L=eB/2m_e$.\nUse $\\mu_B/h\\approx14$ GHz/T.",
 "src": "zm-esr-field#0"
 },
 {
-"id": "L10-010",
-"lec": "L10",
-"type": "estimate",
-"level": 1,
-"q": "At which field $B$ does $hf=2\\mu_BB$ hold for $f=10$ GHz?",
-"choices": [
-"3.6 mT",
-"36 mT",
-"0.36 T",
-"3.6 T",
-"36 T"
-],
-"answer": 2,
-"why": "$B=hf/2\\mu_B=10/28$ T $\\approx0.36$ T (28 GHz/T for the spin flip). (D),(E) use the wrong prefactor by $10$–$100$; (B) uses $\\mu_B$ in kHz.",
-"t": "Which field for an ESR line at a given microwave frequency? · Resonance field",
-"s": "Free hydrogen atoms in the $1s$ state (hyperfine structure neglected, $g_e=2$) sit in a field $B\\hat z$.\nMicrowaves of frequency $f=10$ GHz (X-band ESR) drive transitions between the two Zeeman sublevels. $H_Z=\\omega_L(l_z+g_es_z)$, $\\omega_L=eB/2m_e$.\nUse $\\mu_B/h\\approx14$ GHz/T.",
-"src": "zm-esr-field#1"
-},
-{
-"id": "L10-011",
-"lec": "L10",
-"type": "estimate",
-"level": 1,
-"q": "By how much does the resonance field decrease if you use $g_e=2.0023$ instead of $2$?",
-"choices": [
-"0.04 G",
-"0.4 G",
-"4 G",
-"40 G",
-"400 G"
-],
-"answer": 2,
-"why": "$B=hf/(g_e\\mu_B)$: relative change $0.0023/2\\approx1.2\\times10^{-3}$ of $3.6$ kG, i.e. $\\approx4$ G — easily measurable, which is how ESR measures $g$-factors of radicals and defects. (A),(B) are too small; (D),(E) too large.",
-"t": "Which field for an ESR line at a given microwave frequency? · QED correction",
-"s": "Free hydrogen atoms in the $1s$ state (hyperfine structure neglected, $g_e=2$) sit in a field $B\\hat z$.\nMicrowaves of frequency $f=10$ GHz (X-band ESR) drive transitions between the two Zeeman sublevels. $H_Z=\\omega_L(l_z+g_es_z)$, $\\omega_L=eB/2m_e$.\nUse $\\mu_B/h\\approx14$ GHz/T.",
-"src": "zm-esr-field#2"
-},
-{
-"id": "L10-012",
+"id": "L10-006",
 "lec": "L10",
 "type": "estimate",
 "level": 1,
@@ -12554,13 +4304,13 @@ window.QUESTIONS = [
 "larger because of the Darwin shift"
 ],
 "answer": 0,
-"why": "$E=E_n\\pm\\mu_BB$ for every $n$: the splitting does not depend on $n$ (mass–velocity and Darwin shift $E_n$ but not the splitting). (A),(D) wrongly attach $n$ scaling; (E) confuses the shift of the level with the splitting.",
+"why": "$E=E_n\\pm\\mu_BB$ for every $n$: the splitting does not depend on $n$ (mass–velocity and Darwin shift $E_n$ but not the splitting). (B),(D) wrongly attach $n$ scaling; (E) confuses the shift of the level with the splitting.",
 "t": "Which field for an ESR line at a given microwave frequency? · Same line for $2s$?",
 "s": "Free hydrogen atoms in the $1s$ state (hyperfine structure neglected, $g_e=2$) sit in a field $B\\hat z$.\nMicrowaves of frequency $f=10$ GHz (X-band ESR) drive transitions between the two Zeeman sublevels. $H_Z=\\omega_L(l_z+g_es_z)$, $\\omega_L=eB/2m_e$.\nUse $\\mu_B/h\\approx14$ GHz/T.",
 "src": "zm-esr-field#3"
 },
 {
-"id": "L10-013",
+"id": "L10-007",
 "lec": "L10",
 "type": "concept",
 "level": 1,
@@ -12579,64 +4329,7 @@ window.QUESTIONS = [
 "src": "zm-why-so-identities#0"
 },
 {
-"id": "L10-014",
-"lec": "L10",
-"type": "concept",
-"level": 1,
-"q": "Which sequence derives $\\vb j\\cdot\\vb l=\\frac12(\\vb j^2+\\vb l^2-\\vb s^2)$?  (a) Square both sides, $\\vb s^2=\\vb j^2-\\vb j\\cdot\\vb l-\\vb l\\cdot\\vb j+\\vb l^2$ (b) Write $\\vb s=\\vb j-\\vb l$ (c) Solve for $\\vb j\\cdot\\vb l$ (d) Use $\\vb l\\cdot\\vb j=\\vb j\\cdot\\vb l$, since $\\sum_i[l_i,j_i]=0$",
-"choices": [
-"a, b, d, c",
-"b, a, d, c",
-"b, d, a, c",
-"b, a, c, d",
-"d, b, a, c"
-],
-"answer": 1,
-"why": "Square, then combine the two cross terms using commutativity, then solve. The same three moves with $\\vb l=\\vb j-\\vb s$ give $\\vb j\\cdot\\vb s=\\frac12(\\vb j^2+\\vb s^2-\\vb l^2)$.",
-"t": "Which fine-structure term splits a Zeeman pattern? The $\\vb j\\cdot\\vb l$ trick · Which sequence?",
-"s": "Hydrogen, one $(n,\\ell)$ manifold with $\\ell\\ge1$, in a field $B\\hat z$.\n$H_{\\rm FS}=H_{\\rm mv}+H_{\\rm D}+H_{\\rm SO}$ with $H_{\\rm mv}\\propto p^4$, $H_{\\rm D}\\propto\\delta^3(\\vb r)$, $H_{\\rm SO}=\\xi\\,\\vb l\\cdot\\vb s$.",
-"src": "zm-why-so-identities#1"
-},
-{
-"id": "L10-015",
-"lec": "L10",
-"type": "concept",
-"level": 1,
-"q": "Which expression is $\\ev{\\vb j\\cdot\\vb s}/\\hbar^2$ in $\\ket{n\\ell jm_j}$?",
-"choices": [
-"$\\tfrac12\\big[j(j+1)-s(s+1)-\\ell(\\ell+1)\\big]$",
-"$\\tfrac12\\big[j(j+1)+\\ell(\\ell+1)-s(s+1)\\big]$",
-"$\\tfrac12\\big[\\ell(\\ell+1)+s(s+1)-j(j+1)\\big]$",
-"$\\tfrac12\\big[j(j+1)+s(s+1)-\\ell(\\ell+1)\\big]$",
-"$j(j+1)+s(s+1)-\\ell(\\ell+1)$"
-],
-"answer": 3,
-"why": "All three squares are diagonal in the coupled basis. (A) is $\\vb l\\cdot\\vb s$ with a wrong pattern, (B) is $\\vb j\\cdot\\vb l$, (C) has the wrong sign, (D) misses the $\\frac12$.",
-"t": "Which fine-structure term splits a Zeeman pattern? The $\\vb j\\cdot\\vb l$ trick · Eigenvalue of $\\vb j\\cdot\\vb s$",
-"s": "Hydrogen, one $(n,\\ell)$ manifold with $\\ell\\ge1$, in a field $B\\hat z$.\n$H_{\\rm FS}=H_{\\rm mv}+H_{\\rm D}+H_{\\rm SO}$ with $H_{\\rm mv}\\propto p^4$, $H_{\\rm D}\\propto\\delta^3(\\vb r)$, $H_{\\rm SO}=\\xi\\,\\vb l\\cdot\\vb s$.",
-"src": "zm-why-so-identities#2"
-},
-{
-"id": "L10-016",
-"lec": "L10",
-"type": "concept",
-"level": 1,
-"q": "A student evaluates $\\ev{\\vb j\\cdot\\vb s}$ for $3d_{5/2}$. Which numbered line is wrong?  1. $\\vb l=\\vb j-\\vb s\\Rightarrow\\vb l^2=\\vb j^2+\\vb s^2-2\\,\\vb j\\cdot\\vb s$ 2. $\\vb j\\cdot\\vb s=\\frac12(\\vb j^2-\\vb s^2-\\vb l^2)$ 3. $3d_{5/2}$: $j(j+1)=\\frac{35}4$, $s(s+1)=\\frac34$, $\\ell(\\ell+1)=6$ 4. $\\ev{\\vb j\\cdot\\vb s}=\\frac12(\\frac{35}4+\\frac34-6)\\hbar^2=\\frac74\\hbar^2$ 5. Check: $\\ev{\\vb j\\cdot\\vb l}=\\frac12(\\frac{35}4+6-\\frac34)\\hbar^2=7\\hbar^2$ and $\\frac74+7=\\frac{35}4=j(j+1)$ ✓",
-"choices": [
-"Line 1",
-"Line 3",
-"Line 2",
-"Line 4",
-"Line 5"
-],
-"answer": 2,
-"why": "Solving line 1 gives $\\vb j\\cdot\\vb s=\\frac12(\\vb j^2+\\vb s^2-\\vb l^2)$ (the $\\vb L\\cdot\\vb S$ sign pattern was copied by mistake). Lines 3–5 use the correct formula and satisfy $\\ev{\\vb j\\cdot\\vb l}+\\ev{\\vb j\\cdot\\vb s}=j(j+1)\\hbar^2$.",
-"t": "Which fine-structure term splits a Zeeman pattern? The $\\vb j\\cdot\\vb l$ trick · Find the wrong line",
-"s": "Hydrogen, one $(n,\\ell)$ manifold with $\\ell\\ge1$, in a field $B\\hat z$.\n$H_{\\rm FS}=H_{\\rm mv}+H_{\\rm D}+H_{\\rm SO}$ with $H_{\\rm mv}\\propto p^4$, $H_{\\rm D}\\propto\\delta^3(\\vb r)$, $H_{\\rm SO}=\\xi\\,\\vb l\\cdot\\vb s$.",
-"src": "zm-why-so-identities#3"
-},
-{
-"id": "L10-017",
+"id": "L10-008",
 "lec": "L10",
 "type": "calc",
 "level": 2,
@@ -12655,26 +4348,7 @@ window.QUESTIONS = [
 "src": "zm-paschen-back-3d#0"
 },
 {
-"id": "L10-018",
-"lec": "L10",
-"type": "calc",
-"level": 2,
-"q": "What is $\\xi\\hbar^2/h$ for $3d$, given the zero-field splitting $1.1$ GHz?",
-"choices": [
-"0.043 GHz",
-"0.43 GHz",
-"1.1 GHz",
-"2.7 GHz",
-"11 GHz"
-],
-"answer": 1,
-"why": "$\\ev{\\vb l\\cdot\\vb s}=+\\hbar^2$ ($j=\\frac52$), $-\\frac32\\hbar^2$ ($j=\\frac32$): splitting $=\\frac52\\xi\\hbar^2$, so $\\xi\\hbar^2\\approx0.43$ GHz. (C) is the splitting itself; (D) multiplies by $\\frac52$ instead of dividing.",
-"t": "Paschen–Back pattern of a $3d$ level · Extract $\\xi\\hbar^2$",
-"s": "Hydrogen, level $3d$ ($\\ell=2$). Zero-field splitting $E(3d_{5/2})-E(3d_{3/2})=\\alpha^2E_h/324\\approx1.1$ GHz$\\times h$.\n$H_{\\rm SO}=\\xi\\,\\vb l\\cdot\\vb s$, $H_Z=\\omega_L(l_z+2s_z)$. The field is strong: $\\mu_BB\\gg$ fine-structure splitting. Use $\\mu_B/h\\approx14$ GHz/T.",
-"src": "zm-paschen-back-3d#1"
-},
-{
-"id": "L10-019",
+"id": "L10-009",
 "lec": "L10",
 "type": "calc",
 "level": 2,
@@ -12693,7 +4367,7 @@ window.QUESTIONS = [
 "src": "zm-paschen-back-3d#2"
 },
 {
-"id": "L10-020",
+"id": "L10-010",
 "lec": "L10",
 "type": "calc",
 "level": 2,
@@ -12706,89 +4380,13 @@ window.QUESTIONS = [
 "$\\xi\\hbar^2\\,m_\\ell(m_s+1)$"
 ],
 "answer": 0,
-"why": "$\\vb l\\cdot\\vb s=l_zs_z+\\frac12(l_+s_-+l_-s_+)$; the ladder part changes $m_\\ell$ and $m_s$, so its diagonal element is 0. (A) is not a product; (B) includes a ladder contribution; (C) keeps a stray $\\frac12$; (D) is not an eigenvalue of $l_zs_z$.",
+"why": "$\\vb l\\cdot\\vb s=l_zs_z+\\frac12(l_+s_-+l_-s_+)$; the ladder part changes $m_\\ell$ and $m_s$, so its diagonal element is 0. (B) is not a product; (C) includes a ladder contribution; (D) keeps a stray $\\frac12$; (E) is not an eigenvalue of $l_zs_z$.",
 "t": "Paschen–Back pattern of a $3d$ level · First-order shift",
 "s": "Hydrogen, level $3d$ ($\\ell=2$). Zero-field splitting $E(3d_{5/2})-E(3d_{3/2})=\\alpha^2E_h/324\\approx1.1$ GHz$\\times h$.\n$H_{\\rm SO}=\\xi\\,\\vb l\\cdot\\vb s$, $H_Z=\\omega_L(l_z+2s_z)$. The field is strong: $\\mu_BB\\gg$ fine-structure splitting. Use $\\mu_B/h\\approx14$ GHz/T.",
 "src": "zm-paschen-back-3d#3"
 },
 {
-"id": "L10-021",
-"lec": "L10",
-"type": "calc",
-"level": 2,
-"q": "$\\ket{m_\\ell=2,m_s=-\\frac12}$ and $\\ket{m_\\ell=0,m_s=+\\frac12}$ both have $m_\\ell+2m_s=1$. What is their splitting at first order?",
-"choices": [
-"0",
-"0.2 GHz",
-"0.43 GHz",
-"1.1 GHz",
-"2.7 GHz"
-],
-"answer": 2,
-"why": "$\\xi\\hbar^2(-1)$ versus $0$, so $\\xi\\hbar^2\\approx0.43$ GHz. Degenerate PT is not needed: the pair has $m_j=\\frac32$ and $\\frac12$ and $H_{\\rm SO}$ conserves $m_j$. (A) assumes degeneracy survives.",
-"t": "Paschen–Back pattern of a $3d$ level · Degenerate pair",
-"s": "Hydrogen, level $3d$ ($\\ell=2$). Zero-field splitting $E(3d_{5/2})-E(3d_{3/2})=\\alpha^2E_h/324\\approx1.1$ GHz$\\times h$.\n$H_{\\rm SO}=\\xi\\,\\vb l\\cdot\\vb s$, $H_Z=\\omega_L(l_z+2s_z)$. The field is strong: $\\mu_BB\\gg$ fine-structure splitting. Use $\\mu_B/h\\approx14$ GHz/T.",
-"src": "zm-paschen-back-3d#4"
-},
-{
-"id": "L10-022",
-"lec": "L10",
-"type": "calc",
-"level": 2,
-"q": "Which numbered line of the first-order calculation is wrong?  1. $\\vb l\\cdot\\vb s=l_zs_z+\\frac12(l_+s_-+l_-s_+)$ 2. $\\mel{m_\\ell m_s}{l_zs_z}{m_\\ell m_s}=\\hbar^2m_\\ell m_s$ 3. $\\mel{m_\\ell m_s}{l_+s_-}{m_\\ell m_s}=\\hbar^2\\sqrt{\\ell(\\ell+1)-m_\\ell(m_\\ell+1)}$ 4. So $\\Delta E^{(1)}=\\xi\\hbar^2m_\\ell m_s$ for every state 5. For $(m_\\ell,m_s)=(2,+\\frac12)$ this gives $+\\xi\\hbar^2$, equal to the weak-field value of $3d_{5/2}$",
-"choices": [
-"Line 1",
-"Line 3",
-"Line 2",
-"Line 4",
-"Line 5"
-],
-"answer": 1,
-"why": "$l_+s_-\\ket{m_\\ell,m_s}\\propto\\ket{m_\\ell+1,m_s-1}$, orthogonal to $\\ket{m_\\ell,m_s}$: the diagonal element is 0, not a ladder coefficient. The stretched state is a pure $\\ket{j=\\frac52,m_j=\\frac52}$.",
-"t": "Paschen–Back pattern of a $3d$ level · Find the wrong line",
-"s": "Hydrogen, level $3d$ ($\\ell=2$). Zero-field splitting $E(3d_{5/2})-E(3d_{3/2})=\\alpha^2E_h/324\\approx1.1$ GHz$\\times h$.\n$H_{\\rm SO}=\\xi\\,\\vb l\\cdot\\vb s$, $H_Z=\\omega_L(l_z+2s_z)$. The field is strong: $\\mu_BB\\gg$ fine-structure splitting. Use $\\mu_B/h\\approx14$ GHz/T.",
-"src": "zm-paschen-back-3d#5"
-},
-{
-"id": "L10-023",
-"lec": "L10",
-"type": "calc",
-"level": 2,
-"q": "At which field does $\\mu_BB$ equal the $3d$ fine-structure splitting of $1.1$ GHz?",
-"choices": [
-"8 mT",
-"80 mT",
-"0.8 T",
-"8 T",
-"80 T"
-],
-"answer": 1,
-"why": "$1.1\\ \\mathrm{GHz}/14\\ \\mathrm{GHz\\,T^{-1}}\\approx0.08$ T; Paschen–Back needs $B$ well above this. (A) is too small by 10; (C)–(E) too large.",
-"t": "Paschen–Back pattern of a $3d$ level · Field for Paschen–Back",
-"s": "Hydrogen, level $3d$ ($\\ell=2$). Zero-field splitting $E(3d_{5/2})-E(3d_{3/2})=\\alpha^2E_h/324\\approx1.1$ GHz$\\times h$.\n$H_{\\rm SO}=\\xi\\,\\vb l\\cdot\\vb s$, $H_Z=\\omega_L(l_z+2s_z)$. The field is strong: $\\mu_BB\\gg$ fine-structure splitting. Use $\\mu_B/h\\approx14$ GHz/T.",
-"src": "zm-paschen-back-3d#6"
-},
-{
-"id": "L10-024",
-"lec": "L10",
-"type": "calc",
-"level": 2,
-"q": "Which sequence gives $\\ev{H_Z}$ in $\\ket{3p\\,j\\,m_j}$ via the projection theorem?  (a) Collect into $\\Delta E=g_jm_j\\mu_BB$ and read off $g_j$ (b) Evaluate $\\vb j\\cdot\\vb l$ and $\\vb j\\cdot\\vb s$ by squaring $\\vb s=\\vb j-\\vb l$ and $\\vb l=\\vb j-\\vb s$ (c) Check that $\\ket{\\ell jm_j}$ diagonalises $H_0+H_{\\rm SO}$ and that $\\mu_BB\\ll$ fine-structure splitting (d) Apply the projection theorem to $l_z$ and $s_z$ separately, $\\ev{l_z}=\\frac{\\ev{\\vb l\\cdot\\vb j}}{\\hbar^2j(j+1)}\\hbar m_j$, same for $s_z$",
-"choices": [
-"d, c, b, a",
-"c, b, d, a",
-"c, d, a, b",
-"c, d, b, a",
-"b, c, d, a"
-],
-"answer": 3,
-"why": "First justify the basis (weak field), then project, then evaluate the scalar products, then collect. The projection theorem holds component by component and only inside one $j$ multiplet.",
-"t": "Projection theorem and Landé $g_j$ for the sodium D lines · Which sequence?",
-"s": "Sodium: one valence electron, $3s_{1/2}$, $3p_{1/2}$, $3p_{3/2}$ (fine-structure splitting 515 GHz), in a weak field\n$B=10$ G. $H_Z=\\omega_L(l_z+g_es_z)$ with $g_e=2$; $\\mu_B/h\\approx1.4$ MHz/G.",
-"src": "zm-lande-sodium#0"
-},
-{
-"id": "L10-025",
+"id": "L10-011",
 "lec": "L10",
 "type": "calc",
 "level": 2,
@@ -12801,51 +4399,13 @@ window.QUESTIONS = [
 "$1-\\dfrac{j(j+1)+s(s+1)-\\ell(\\ell+1)}{2j(j+1)}$"
 ],
 "answer": 3,
-"why": "$g_j=\\frac{\\ev{\\vb j\\cdot\\vb l}+2\\ev{\\vb j\\cdot\\vb s}}{\\hbar^2j(j+1)}=1+\\frac{\\ev{\\vb j\\cdot\\vb s}}{\\hbar^2j(j+1)}$. (A) is $g_j$ with $\\ell$ and $s$ swapped; (B) misses the $\\frac12$; (C) drops the leading 1; (D) has a wrong sign.",
+"why": "$g_j=\\frac{\\ev{\\vb j\\cdot\\vb l}+2\\ev{\\vb j\\cdot\\vb s}}{\\hbar^2j(j+1)}=1+\\frac{\\ev{\\vb j\\cdot\\vb s}}{\\hbar^2j(j+1)}$. (A) is $g_j$ with $\\ell$ and $s$ swapped; (B) misses the $\\frac12$; (C) drops the leading 1; (E) has a wrong sign.",
 "t": "Projection theorem and Landé $g_j$ for the sodium D lines · Write $g_j$",
 "s": "Sodium: one valence electron, $3s_{1/2}$, $3p_{1/2}$, $3p_{3/2}$ (fine-structure splitting 515 GHz), in a weak field\n$B=10$ G. $H_Z=\\omega_L(l_z+g_es_z)$ with $g_e=2$; $\\mu_B/h\\approx1.4$ MHz/G.",
 "src": "zm-lande-sodium#1"
 },
 {
-"id": "L10-026",
-"lec": "L10",
-"type": "calc",
-"level": 2,
-"q": "Roughly what is the spacing between adjacent $m_j$ sublevels of $3p_{3/2}$ at 10 G ($g_j=\\frac43$)?",
-"choices": [
-"1.9 MHz",
-"9.3 MHz",
-"19 MHz",
-"28 MHz",
-"190 MHz"
-],
-"answer": 2,
-"why": "$\\frac43\\times1.4\\ \\mathrm{MHz/G}\\times10$ G $\\approx19$ MHz. (B) uses $g=\\frac23$; (D) uses $g=2$; (A),(E) are off by 10.",
-"t": "Projection theorem and Landé $g_j$ for the sodium D lines · $3p_{3/2}$ spacing",
-"s": "Sodium: one valence electron, $3s_{1/2}$, $3p_{1/2}$, $3p_{3/2}$ (fine-structure splitting 515 GHz), in a weak field\n$B=10$ G. $H_Z=\\omega_L(l_z+g_es_z)$ with $g_e=2$; $\\mu_B/h\\approx1.4$ MHz/G.",
-"src": "zm-lande-sodium#2"
-},
-{
-"id": "L10-027",
-"lec": "L10",
-"type": "calc",
-"level": 2,
-"q": "How many distinct lines does the D1 line ($3s_{1/2}\\to3p_{1/2}$) split into ($\\Delta m_j=0,\\pm1$)?",
-"choices": [
-"2",
-"3",
-"4",
-"6",
-"8"
-],
-"answer": 2,
-"why": "$g=2$ (lower) and $\\frac23$ (upper) differ: shifts $(\\frac23m_j^{\\rm up}-2m_j^{\\rm low})\\mu_BB\\in\\{\\pm\\frac23,\\pm\\frac43\\}\\mu_BB$ — 4 lines. Equal $g$ would give the normal-Zeeman triplet (B); (D),(E) are D2-like counts.",
-"t": "Projection theorem and Landé $g_j$ for the sodium D lines · Count the D1 lines",
-"s": "Sodium: one valence electron, $3s_{1/2}$, $3p_{1/2}$, $3p_{3/2}$ (fine-structure splitting 515 GHz), in a weak field\n$B=10$ G. $H_Z=\\omega_L(l_z+g_es_z)$ with $g_e=2$; $\\mu_B/h\\approx1.4$ MHz/G.",
-"src": "zm-lande-sodium#3"
-},
-{
-"id": "L10-028",
+"id": "L10-012",
 "lec": "L10",
 "type": "calc",
 "level": 2,
@@ -12858,146 +4418,13 @@ window.QUESTIONS = [
 "Those diagonal in $m_j$"
 ],
 "answer": 0,
-"why": "$H_Z$ conserves $m_j$ but couples $j=\\frac32$ and $j=\\frac12$; they enter only at order $(\\mu_BB)^2/\\Delta E_{\\rm FS}$, negligible for $\\mu_BB\\ll h\\times515$ GHz (about 37 T for Na). (A) are zero by $m_j$ conservation; (B) is false at strong field; (D) is the retained part; (C) is zero by parity.",
+"why": "$H_Z$ conserves $m_j$ but couples $j=\\frac32$ and $j=\\frac12$; they enter only at order $(\\mu_BB)^2/\\Delta E_{\\rm FS}$, negligible for $\\mu_BB\\ll h\\times515$ GHz (about 37 T for Na). (B) are zero by $m_j$ conservation; (C) is false at strong field; (E) is the retained part; (D) is zero by parity.",
 "t": "Projection theorem and Landé $g_j$ for the sodium D lines · What is neglected?",
 "s": "Sodium: one valence electron, $3s_{1/2}$, $3p_{1/2}$, $3p_{3/2}$ (fine-structure splitting 515 GHz), in a weak field\n$B=10$ G. $H_Z=\\omega_L(l_z+g_es_z)$ with $g_e=2$; $\\mu_B/h\\approx1.4$ MHz/G.",
 "src": "zm-lande-sodium#4"
 },
 {
-"id": "L10-029",
-"lec": "L10",
-"type": "exam",
-"level": 3,
-"q": "Why may $H_{\\rm FS}$ be replaced by $\\xi\\,\\vb l\\cdot\\vb s$ for the pattern inside $3p$?",
-"choices": [
-"Mass–velocity and Darwin are scalars in $(\\vb l,\\vb s)$ and shift all six $3p$ states equally",
-"They are of higher order in $\\alpha$ than spin–orbit",
-"Mass–velocity and Darwin vanish for hydrogen",
-"Darwin vanishes for $p$ and mass–velocity shifts $m_\\ell=0$ only",
-"Spin–orbit is the only term that exists for $p$ states"
-],
-"answer": 0,
-"why": "All three terms are $\\order{\\alpha^2}$; only spin–orbit depends on $m_\\ell,m_s$ or $j$. (C),(B) are false; (A) mistakes the $m_\\ell$ dependence; (D) overstates: mass–velocity exists but is uniform.",
-"t": "Zeeman effect of hydrogen $n=3$ — from ESR to Paschen–Back · (a) Which part of $H_{\\rm FS}$?",
-"s": "Hydrogen, $n=3$, hyperfine structure neglected, $H=H_0+H_{\\rm FS}+H_Z$ with $H_Z=\\omega_L(l_z+g_es_z)$, $g_e=2$,\n$\\omega_L=eB/2m_e$. Measured $E(3p_{3/2})-E(3p_{1/2})\\approx3.2$ GHz$\\times h$. Weak field $B_w=0.02$ T,\nstrong field $B_s=5$ T. Use $\\mu_B/h\\approx14$ GHz/T.",
-"src": "zm-exam-hydrogen-3p#0"
-},
-{
-"id": "L10-030",
-"lec": "L10",
-"type": "exam",
-"level": 3,
-"q": "What is $E(3s,m_s=+\\frac12)-E(3s,m_s=-\\frac12)$ at $5$ T?",
-"choices": [
-"14 GHz",
-"28 GHz",
-"70 GHz",
-"140 GHz",
-"280 GHz"
-],
-"answer": 3,
-"why": "$E=E_3+2m_s\\mu_BB$ exactly (no spin–orbit for $\\ell=0$): $28\\ \\mathrm{GHz/T}\\times5$ T $=140$ GHz. (C) uses $\\mu_B$ instead of $2\\mu_B$; (E) doubles again.",
-"t": "Zeeman effect of hydrogen $n=3$ — from ESR to Paschen–Back · (b) $3s$ splitting at $B_s$",
-"s": "Hydrogen, $n=3$, hyperfine structure neglected, $H=H_0+H_{\\rm FS}+H_Z$ with $H_Z=\\omega_L(l_z+g_es_z)$, $g_e=2$,\n$\\omega_L=eB/2m_e$. Measured $E(3p_{3/2})-E(3p_{1/2})\\approx3.2$ GHz$\\times h$. Weak field $B_w=0.02$ T,\nstrong field $B_s=5$ T. Use $\\mu_B/h\\approx14$ GHz/T.",
-"src": "zm-exam-hydrogen-3p#1"
-},
-{
-"id": "L10-031",
-"lec": "L10",
-"type": "exam",
-"level": 3,
-"q": "What is $\\xi\\hbar^2/h$ for $3p$?",
-"choices": [
-"1.1 GHz",
-"2.2 GHz",
-"3.2 GHz",
-"4.9 GHz",
-"6.5 GHz"
-],
-"answer": 1,
-"why": "Splitting $=\\frac32\\xi\\hbar^2$ ($+\\frac12$ versus $-1$), so $\\xi\\hbar^2\\approx3.2/1.5\\approx2.2$ GHz. (C) is the splitting itself; (D) multiplies by $\\frac32$.",
-"t": "Zeeman effect of hydrogen $n=3$ — from ESR to Paschen–Back · (c) Extract $\\xi\\hbar^2$",
-"s": "Hydrogen, $n=3$, hyperfine structure neglected, $H=H_0+H_{\\rm FS}+H_Z$ with $H_Z=\\omega_L(l_z+g_es_z)$, $g_e=2$,\n$\\omega_L=eB/2m_e$. Measured $E(3p_{3/2})-E(3p_{1/2})\\approx3.2$ GHz$\\times h$. Weak field $B_w=0.02$ T,\nstrong field $B_s=5$ T. Use $\\mu_B/h\\approx14$ GHz/T.",
-"src": "zm-exam-hydrogen-3p#2"
-},
-{
-"id": "L10-032",
-"lec": "L10",
-"type": "exam",
-"level": 3,
-"q": "What is the Landé factor of $3p_{1/2}$?",
-"choices": [
-"$\\frac43$",
-"$2$",
-"$1$",
-"$-\\frac13$",
-"$\\frac23$"
-],
-"answer": 4,
-"why": "$1+\\frac{\\frac34+\\frac34-2}{2\\cdot\\frac34}=\\frac23$, independent of $n$. (A) is $3p_{3/2}$; (B) is the free spin; (C) is spinless; (D) has a wrong sign.",
-"t": "Zeeman effect of hydrogen $n=3$ — from ESR to Paschen–Back · (d) $g_j$ of $3p_{1/2}$",
-"s": "Hydrogen, $n=3$, hyperfine structure neglected, $H=H_0+H_{\\rm FS}+H_Z$ with $H_Z=\\omega_L(l_z+g_es_z)$, $g_e=2$,\n$\\omega_L=eB/2m_e$. Measured $E(3p_{3/2})-E(3p_{1/2})\\approx3.2$ GHz$\\times h$. Weak field $B_w=0.02$ T,\nstrong field $B_s=5$ T. Use $\\mu_B/h\\approx14$ GHz/T.",
-"src": "zm-exam-hydrogen-3p#3"
-},
-{
-"id": "L10-033",
-"lec": "L10",
-"type": "exam",
-"level": 3,
-"q": "What is $E(m_j=+\\frac12)-E(m_j=-\\frac12)$ in $3p_{1/2}$ at $B_w=0.02$ T?",
-"choices": [
-"19 MHz",
-"95 MHz",
-"190 MHz",
-"560 MHz",
-"1.9 GHz"
-],
-"answer": 2,
-"why": "$g_j\\mu_BB_w=\\frac23\\times14\\ \\mathrm{GHz/T}\\times0.02$ T $\\approx0.19$ GHz. (D) uses $g=2$; (B) is half; (A),(E) are off by 10.",
-"t": "Zeeman effect of hydrogen $n=3$ — from ESR to Paschen–Back · (e) Weak-field splitting",
-"s": "Hydrogen, $n=3$, hyperfine structure neglected, $H=H_0+H_{\\rm FS}+H_Z$ with $H_Z=\\omega_L(l_z+g_es_z)$, $g_e=2$,\n$\\omega_L=eB/2m_e$. Measured $E(3p_{3/2})-E(3p_{1/2})\\approx3.2$ GHz$\\times h$. Weak field $B_w=0.02$ T,\nstrong field $B_s=5$ T. Use $\\mu_B/h\\approx14$ GHz/T.",
-"src": "zm-exam-hydrogen-3p#4"
-},
-{
-"id": "L10-034",
-"lec": "L10",
-"type": "exam",
-"level": 3,
-"q": "At $B_s$, what is $E(m_\\ell=1,m_s=+\\frac12)-E(m_\\ell=0,m_s=+\\frac12)-\\mu_BB_s$ (the part not due to $H_Z$)?",
-"choices": [
-"0.27 GHz",
-"0.54 GHz",
-"1.1 GHz",
-"2.2 GHz",
-"4.3 GHz"
-],
-"answer": 2,
-"why": "The shift is $\\xi\\hbar^2m_\\ell m_s$: $\\frac12\\xi\\hbar^2-0\\approx1.1$ GHz. (D) forgets the $m_\\ell m_s=\\frac12$; (E) doubles it.",
-"t": "Zeeman effect of hydrogen $n=3$ — from ESR to Paschen–Back · (f) Spin–orbit in the pattern",
-"s": "Hydrogen, $n=3$, hyperfine structure neglected, $H=H_0+H_{\\rm FS}+H_Z$ with $H_Z=\\omega_L(l_z+g_es_z)$, $g_e=2$,\n$\\omega_L=eB/2m_e$. Measured $E(3p_{3/2})-E(3p_{1/2})\\approx3.2$ GHz$\\times h$. Weak field $B_w=0.02$ T,\nstrong field $B_s=5$ T. Use $\\mu_B/h\\approx14$ GHz/T.",
-"src": "zm-exam-hydrogen-3p#5"
-},
-{
-"id": "L10-035",
-"lec": "L10",
-"type": "exam",
-"level": 3,
-"q": "What is $\\ev{s_z}$ in $\\ket{3p_{3/2},m_j}$?",
-"choices": [
-"$\\frac12\\hbar m_j$",
-"$\\frac13\\hbar m_j$",
-"$\\frac23\\hbar m_j$",
-"$\\hbar m_j$",
-"$\\frac15\\hbar m_j$"
-],
-"answer": 1,
-"why": "$\\ev{s_z}=\\frac{\\ev{\\vb j\\cdot\\vb s}}{\\hbar^2j(j+1)}\\hbar m_j=\\frac{5/4}{15/4}\\hbar m_j=\\frac13\\hbar m_j$. (A) would be fully aligned spin; (B) is $\\ev{l_z}$; (C) is $\\ev{j_z}$; (D) has no basis.",
-"t": "Zeeman effect of hydrogen $n=3$ — from ESR to Paschen–Back · (g) $\\ev{s_z}$ in $3p_{3/2}$",
-"s": "Hydrogen, $n=3$, hyperfine structure neglected, $H=H_0+H_{\\rm FS}+H_Z$ with $H_Z=\\omega_L(l_z+g_es_z)$, $g_e=2$,\n$\\omega_L=eB/2m_e$. Measured $E(3p_{3/2})-E(3p_{1/2})\\approx3.2$ GHz$\\times h$. Weak field $B_w=0.02$ T,\nstrong field $B_s=5$ T. Use $\\mu_B/h\\approx14$ GHz/T.",
-"src": "zm-exam-hydrogen-3p#6"
-},
-{
-"id": "L10-036",
+"id": "L10-013",
 "lec": "L10",
 "type": "exam",
 "level": 3,
@@ -13023,45 +4450,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L10-037",
-"lec": "L10",
-"type": "calc",
-"level": 1,
-"q": "How do you get the eigenvalues fastest?",
-"choices": [
-"The matrix is $\\hat{\\vb n}\\cdot\\vb\\sigma$ (traceless, $\\det=-1$), so $\\lambda=\\pm1$ for any $\\theta,\\phi$",
-"Diagonalise numerically for each $\\theta$",
-"Rotate the field to the $z$ axis only for $\\theta=0$ and extrapolate",
-"Expand in $\\sin\\theta$ to first order",
-"Use $\\lambda=\\pm\\cos\\theta$ since the diagonal dominates"
-],
-"answer": 0,
-"why": "Trace and determinant of a $2\\times2$ matrix fix the eigenvalues: $\\lambda^2-\\mathrm{tr}\\,\\lambda+\\det=0$. (A),(B),(C) are slow or wrong; (D) neglects the off-diagonal terms.",
-"t": "Spin-½ in a tilted field — eigenvalues and axis choice · Shortest route",
-"s": "$H=g_s\\frac{\\mu_B}{\\hbar}\\vb S\\cdot\\vb B=\\frac12g_s\\mu_BB_0\\begin{pmatrix}\\cos\\theta&\\sin\\theta\\,e^{-\\ii\\phi}\\\\\\sin\\theta\\,e^{\\ii\\phi}&-\\cos\\theta\\end{pmatrix}$\nwith quantization axis $z$ and the field at polar angle $\\theta=60^\\circ$.",
-"src": "zm-axis-eigenvalues#0"
-},
-{
-"id": "L10-038",
-"lec": "L10",
-"type": "calc",
-"level": 1,
-"q": "What is $\\det M$ of the $2\\times2$ matrix $M$ (without the prefactor)?",
-"choices": [
-"$+1$",
-"$0$",
-"$-\\cos\\theta$",
-"$-\\cos2\\theta$",
-"$-1$"
-],
-"answer": 4,
-"why": "$-\\cos^2\\theta-\\sin^2\\theta(\\cos^2\\phi+\\sin^2\\phi)=-1$, independent of $\\theta$ and $\\phi$. (A) has the wrong sign; (B) would mean a zero eigenvalue; (C),(D) depend on the angle.",
-"t": "Spin-½ in a tilted field — eigenvalues and axis choice · Determinant",
-"s": "$H=g_s\\frac{\\mu_B}{\\hbar}\\vb S\\cdot\\vb B=\\frac12g_s\\mu_BB_0\\begin{pmatrix}\\cos\\theta&\\sin\\theta\\,e^{-\\ii\\phi}\\\\\\sin\\theta\\,e^{\\ii\\phi}&-\\cos\\theta\\end{pmatrix}$\nwith quantization axis $z$ and the field at polar angle $\\theta=60^\\circ$.",
-"src": "zm-axis-eigenvalues#1"
-},
-{
-"id": "L10-039",
+"id": "L10-014",
 "lec": "L10",
 "type": "calc",
 "level": 1,
@@ -13080,7 +4469,7 @@ window.QUESTIONS = [
 "src": "zm-axis-eigenvalues#2"
 },
 {
-"id": "L10-040",
+"id": "L10-015",
 "lec": "L10",
 "type": "calc",
 "level": 1,
@@ -13093,108 +4482,13 @@ window.QUESTIONS = [
 "It reduces the field strength seen by the spin"
 ],
 "answer": 1,
-"why": "The physics (energies) is axis independent; only the labelling and eigenvectors change. (A),(B) claim axis-dependent energies; (C) the opposite of simple $\\Delta m_s=\\pm1$ rules; (D) does not change $B_0$.",
+"why": "The physics (energies) is axis independent; only the labelling and eigenvectors change. (A),(C) claim axis-dependent energies; (D) the opposite of simple $\\Delta m_s=\\pm1$ rules; (E) does not change $B_0$.",
 "t": "Spin-½ in a tilted field — eigenvalues and axis choice · Why $z\\parallel\\vb B$?",
 "s": "$H=g_s\\frac{\\mu_B}{\\hbar}\\vb S\\cdot\\vb B=\\frac12g_s\\mu_BB_0\\begin{pmatrix}\\cos\\theta&\\sin\\theta\\,e^{-\\ii\\phi}\\\\\\sin\\theta\\,e^{\\ii\\phi}&-\\cos\\theta\\end{pmatrix}$\nwith quantization axis $z$ and the field at polar angle $\\theta=60^\\circ$.",
 "src": "zm-axis-eigenvalues#3"
 },
 {
-"id": "L10-041",
-"lec": "L10",
-"type": "estimate",
-"level": 1,
-"q": "Which numbered line of this conversion is wrong?  1. $B=1\\ \\mathrm G=10^{-4}$ T 2. $\\mu_BB/h\\approx(9.3\\times10^{-24})(10^{-4})/(6.6\\times10^{-34})\\approx1.4$ MHz 3. The levels are at $\\pm\\frac12g_s\\mu_BB=\\pm\\mu_BB$, i.e. each moves by $\\approx1.4$ MHz 4. So the splitting between $m_s=\\pm\\frac12$ is also 1.4 MHz 5. Therefore at 5 G each level moves by $\\approx7$ MHz",
-"choices": [
-"Line 1",
-"Line 2",
-"Line 3",
-"Line 4",
-"Line 5"
-],
-"answer": 3,
-"why": "The splitting is $g_s\\mu_BB/h=2\\times1.4=2.8$ MHz per gauss (two levels, each shifted by $\\pm1.4$ MHz). Line 4 confuses the shift of one level with the splitting.",
-"t": "Zeeman shift in MHz per gauss · Find the wrong line",
-"s": "A free electron ($g_s=2$, $\\mu_B/h\\approx1.4$ MHz/G) in a field of $5$ G.",
-"src": "zm-mhz-per-gauss#0"
-},
-{
-"id": "L10-042",
-"lec": "L10",
-"type": "estimate",
-"level": 1,
-"q": "What is $\\Delta E/h$ between the two $m_s$ states at 5 G?",
-"choices": [
-"1.4 MHz",
-"7 MHz",
-"14 MHz",
-"28 MHz",
-"140 MHz"
-],
-"answer": 2,
-"why": "$2.8\\ \\mathrm{MHz/G}\\times5$ G $=14$ MHz. (B) is the shift of one level; (A) forgets the 5; (D),(E) are off by powers of 2 or 10.",
-"t": "Zeeman shift in MHz per gauss · Splitting at 5 G",
-"s": "A free electron ($g_s=2$, $\\mu_B/h\\approx1.4$ MHz/G) in a field of $5$ G.",
-"src": "zm-mhz-per-gauss#1"
-},
-{
-"id": "L10-043",
-"lec": "L10",
-"type": "estimate",
-"level": 1,
-"q": "At which field does the electron-spin splitting equal 10 GHz (X-band ESR)?",
-"choices": [
-"3.6 mT",
-"36 mT",
-"0.36 T",
-"3.6 T",
-"36 T"
-],
-"answer": 2,
-"why": "$B=h\\nu/(g_s\\mu_B)=10\\ \\mathrm{GHz}/28\\ \\mathrm{GHz\\,T^{-1}}\\approx0.36$ T $=3.6$ kG. (D) uses $\\mu_B$ in MHz/G wrongly by 10; (A),(B) are too small.",
-"t": "Zeeman shift in MHz per gauss · Inverse question",
-"s": "A free electron ($g_s=2$, $\\mu_B/h\\approx1.4$ MHz/G) in a field of $5$ G.",
-"src": "zm-mhz-per-gauss#2"
-},
-{
-"id": "L10-044",
-"lec": "L10",
-"type": "estimate",
-"level": 1,
-"q": "To label the two levels simply, you choose $z$ …",
-"choices": [
-"perpendicular to $\\vb B$",
-"at $45^\\circ$ to $\\vb B$",
-"along the spin direction before the field is switched on",
-"it makes no difference to the labels",
-"parallel to $\\vb B$"
-],
-"answer": 4,
-"why": "Then $H\\propto\\sigma_z$ is diagonal and $m_s=\\pm\\frac12$ are the eigenstates. (A),(B) leave off-diagonal terms; (E) the energies do not depend on it but the labels do; (D) is unrelated to the eigenbasis.",
-"t": "Zeeman shift in MHz per gauss · Which axis?",
-"s": "A free electron ($g_s=2$, $\\mu_B/h\\approx1.4$ MHz/G) in a field of $5$ G.",
-"src": "zm-mhz-per-gauss#3"
-},
-{
-"id": "L10-045",
-"lec": "L10",
-"type": "calc",
-"level": 2,
-"q": "What is the energy difference of the two eigenstates, $\\Delta E/h$?",
-"choices": [
-"1.4 MHz",
-"7 MHz",
-"14 MHz",
-"28 MHz",
-"140 MHz"
-],
-"answer": 2,
-"why": "Eigenvalues $\\pm\\mu_BB$ (any $\\theta$): $\\Delta E/h=2.8\\ \\mathrm{MHz/G}\\times5\\ \\mathrm G=14$ MHz. (B) is a single shift; (D),(E) are wrong factors.",
-"t": "Spin precession in a tilted field · Splitting",
-"s": "An electron spin ($g_s=2$) points along $+z$ at $t=0$. A field $B=5$ G is switched on at polar angle $\\theta=60^\\circ$ from $z$. Use $\\mu_B/h\\approx1.4$ MHz/G.",
-"src": "zm-tilted-precession#0"
-},
-{
-"id": "L10-046",
+"id": "L10-016",
 "lec": "L10",
 "type": "calc",
 "level": 2,
@@ -13213,159 +4507,7 @@ window.QUESTIONS = [
 "src": "zm-tilted-precession#1"
 },
 {
-"id": "L10-047",
-"lec": "L10",
-"type": "calc",
-"level": 2,
-"q": "What is the smallest value of $P_{+z}$ during the precession?",
-"choices": [
-"$\\frac14$",
-"0",
-"$\\frac12$",
-"$\\frac34$",
-"$\\frac{\\sqrt3}2$"
-],
-"answer": 0,
-"why": "$1-\\sin^2\\theta=\\cos^2\\theta=\\cos^260^\\circ=\\frac14$. (A) holds only for $\\theta=90^\\circ$; (C) is $\\sin^2\\theta$; (B),(D) are other angles.",
-"t": "Spin precession in a tilted field · Minimum probability",
-"s": "An electron spin ($g_s=2$) points along $+z$ at $t=0$. A field $B=5$ G is switched on at polar angle $\\theta=60^\\circ$ from $z$. Use $\\mu_B/h\\approx1.4$ MHz/G.",
-"src": "zm-tilted-precession#2"
-},
-{
-"id": "L10-048",
-"lec": "L10",
-"type": "calc",
-"level": 2,
-"q": "Between which values does $\\ev{\\sigma_z}$ oscillate?",
-"choices": [
-"$+1$ and $-1$",
-"$+1$ and $-\\frac12$",
-"$+1$ and $0$",
-"$+1$ and $+\\frac14$",
-"$+\\frac12$ and $-\\frac12$"
-],
-"answer": 1,
-"why": "$\\ev{\\sigma_z}=2P_{+z}-1$ oscillates between $1$ and $2\\cos^2\\theta-1=\\cos2\\theta=-\\frac12$. (A) holds for $\\theta=90^\\circ$; (C) is the probability not $\\ev{\\sigma_z}$; (D) is symmetric about zero.",
-"t": "Spin precession in a tilted field · Range of $\\ev{\\sigma_z}$",
-"s": "An electron spin ($g_s=2$) points along $+z$ at $t=0$. A field $B=5$ G is switched on at polar angle $\\theta=60^\\circ$ from $z$. Use $\\mu_B/h\\approx1.4$ MHz/G.",
-"src": "zm-tilted-precession#3"
-},
-{
-"id": "L10-049",
-"lec": "L10",
-"type": "exam",
-"level": 3,
-"q": "How do you answer all parts quickest?",
-"choices": [
-"Diagonalise the full $2\\times2$ matrix numerically",
-"Neglect the off-diagonal terms since $\\theta<90^\\circ$",
-"Treat the off-diagonal terms as a perturbation of $\\cos\\theta\\,\\sigma_z$",
-"Use $\\vb S\\cdot\\vb B=\\frac{\\hbar}2B_0\\,\\hat{\\vb n}\\cdot\\vb\\sigma$: eigenvalues $\\pm\\frac\\hbar2B_0$, eigenvectors along $\\hat{\\vb n}$",
-"Rotate the spin, not the field, and recompute the energies"
-],
-"answer": 3,
-"why": "Orientation only rotates the eigenvectors. (A) is slow; (B),(C) throw away exact information; (D) changes nothing physical.",
-"t": "A tilted-field Zeeman problem · Route",
-"s": "A spin-½ particle with $g_s=2$ sits in a field $B_0=5$ G whose direction is at polar angle $\\theta=60^\\circ$ and\nazimuth $\\phi=30^\\circ$ from the quantization axis $z$. $H=g_s\\frac{\\mu_B}{\\hbar}\\vb S\\cdot\\vb B$. Use $\\mu_B/h\\approx1.4$ MHz/G and $\\sin60^\\circ\\approx0.87$.",
-"src": "zm-exam-tilted-field#0"
-},
-{
-"id": "L10-050",
-"lec": "L10",
-"type": "exam",
-"level": 3,
-"q": "What is the level splitting $\\Delta E/h$?",
-"choices": [
-"1.4 MHz",
-"7 MHz",
-"14 MHz",
-"28 MHz",
-"140 MHz"
-],
-"answer": 2,
-"why": "$g_s\\mu_BB_0/h=2.8\\ \\mathrm{MHz/G}\\times5\\ \\mathrm G=14$ MHz, independent of $\\theta,\\phi$. (B) is half of it; (D) double.",
-"t": "A tilted-field Zeeman problem · (a) Splitting",
-"s": "A spin-½ particle with $g_s=2$ sits in a field $B_0=5$ G whose direction is at polar angle $\\theta=60^\\circ$ and\nazimuth $\\phi=30^\\circ$ from the quantization axis $z$. $H=g_s\\frac{\\mu_B}{\\hbar}\\vb S\\cdot\\vb B$. Use $\\mu_B/h\\approx1.4$ MHz/G and $\\sin60^\\circ\\approx0.87$.",
-"src": "zm-exam-tilted-field#1"
-},
-{
-"id": "L10-051",
-"lec": "L10",
-"type": "exam",
-"level": 3,
-"q": "What is $\\abs{H_{12}}/h$ in the $z$ basis?",
-"choices": [
-"1.4 MHz",
-"3.5 MHz",
-"6 MHz",
-"14 MHz",
-"28 MHz"
-],
-"answer": 2,
-"why": "$H_{12}=\\frac12g_s\\mu_BB_0\\sin\\theta\\,\\ee^{-\\ii\\phi}$: $7\\ \\mathrm{MHz}\\times0.87\\approx6$ MHz; it mixes the $m_s$ states. (D) is the splitting; (B) uses $\\sin30^\\circ$.",
-"t": "A tilted-field Zeeman problem · (b) Off-diagonal element",
-"s": "A spin-½ particle with $g_s=2$ sits in a field $B_0=5$ G whose direction is at polar angle $\\theta=60^\\circ$ and\nazimuth $\\phi=30^\\circ$ from the quantization axis $z$. $H=g_s\\frac{\\mu_B}{\\hbar}\\vb S\\cdot\\vb B$. Use $\\mu_B/h\\approx1.4$ MHz/G and $\\sin60^\\circ\\approx0.87$.",
-"src": "zm-exam-tilted-field#2"
-},
-{
-"id": "L10-052",
-"lec": "L10",
-"type": "exam",
-"level": 3,
-"q": "What is the upper eigenvalue divided by $h$?",
-"choices": [
-"$-7$ MHz",
-"$+14$ MHz",
-"$+6$ MHz",
-"$+7$ MHz",
-"$0$"
-],
-"answer": 3,
-"why": "$+\\frac12g_s\\mu_BB_0/h=7$ MHz, independent of $\\theta,\\phi$. (A) is the lower one; (B) is the full splitting; (C) is $H_{12}$; (D) would be a degenerate level.",
-"t": "A tilted-field Zeeman problem · (c) Upper eigenvalue",
-"s": "A spin-½ particle with $g_s=2$ sits in a field $B_0=5$ G whose direction is at polar angle $\\theta=60^\\circ$ and\nazimuth $\\phi=30^\\circ$ from the quantization axis $z$. $H=g_s\\frac{\\mu_B}{\\hbar}\\vb S\\cdot\\vb B$. Use $\\mu_B/h\\approx1.4$ MHz/G and $\\sin60^\\circ\\approx0.87$.",
-"src": "zm-exam-tilted-field#3"
-},
-{
-"id": "L10-053",
-"lec": "L10",
-"type": "exam",
-"level": 3,
-"q": "Which choice makes $H$ diagonal with the simplest labels?",
-"choices": [
-"$z\\parallel\\vb B$ ($\\theta=0$)",
-"$z\\perp\\vb B$",
-"Any axis, the result is the same",
-"$z$ at the magic angle $54.7^\\circ$ to $\\vb B$",
-"$z$ along $\\hat{\\vb n}\\times\\hat{\\vb z}$"
-],
-"answer": 0,
-"why": "Then $m_s$ is conserved and the eigenvalues are unchanged. (A),(D) maximise the off-diagonal terms; (B) the energies are the same but the labels are not simple; (C) is unrelated.",
-"t": "A tilted-field Zeeman problem · (d) Better basis",
-"s": "A spin-½ particle with $g_s=2$ sits in a field $B_0=5$ G whose direction is at polar angle $\\theta=60^\\circ$ and\nazimuth $\\phi=30^\\circ$ from the quantization axis $z$. $H=g_s\\frac{\\mu_B}{\\hbar}\\vb S\\cdot\\vb B$. Use $\\mu_B/h\\approx1.4$ MHz/G and $\\sin60^\\circ\\approx0.87$.",
-"src": "zm-exam-tilted-field#4"
-},
-{
-"id": "L10-054",
-"lec": "L10",
-"type": "exam",
-"level": 3,
-"q": "What is the probability of finding $m_s=+\\frac12$ along $z$ in the upper eigenstate?",
-"choices": [
-"$\\cos^2(\\theta/2)=\\frac34$",
-"$\\cos^2\\theta=\\frac14$",
-"$\\sin^2(\\theta/2)=\\frac14$",
-"$\\frac12$",
-"$\\frac{\\sqrt3}2$"
-],
-"answer": 0,
-"why": "The eigenvector is $(\\cos\\frac\\theta2,\\sin\\frac\\theta2\\,\\ee^{\\ii\\phi})$; $\\phi$ does not enter. (C) is the lower eigenstate; (B) is the full-angle mistake; (A) holds for $\\theta=90^\\circ$; (D) is the amplitude.",
-"t": "A tilted-field Zeeman problem · (e) Probability along $z$",
-"s": "A spin-½ particle with $g_s=2$ sits in a field $B_0=5$ G whose direction is at polar angle $\\theta=60^\\circ$ and\nazimuth $\\phi=30^\\circ$ from the quantization axis $z$. $H=g_s\\frac{\\mu_B}{\\hbar}\\vb S\\cdot\\vb B$. Use $\\mu_B/h\\approx1.4$ MHz/G and $\\sin60^\\circ\\approx0.87$.",
-"src": "zm-exam-tilted-field#5"
-},
-{
-"id": "L10-055",
+"id": "L10-017",
 "lec": "L10",
 "type": "quiz",
 "level": 1,
@@ -13384,26 +4526,7 @@ window.QUESTIONS = [
 "src": "qz2-zeeman-regimes#0"
 },
 {
-"id": "L10-056",
-"lec": "L10",
-"type": "quiz",
-"level": 1,
-"q": "At which field is the electron Zeeman energy comparable to $A_{\\rm hfs}$ for the $1s$ state (use $g_J=2$)?",
-"choices": [
-"About $5$ G",
-"About $50$ G",
-"About $50\\,000$ G",
-"About $5000$ G",
-"About $500$ G"
-],
-"answer": 4,
-"why": "$g_J\\mu_BB/h\\approx2.8$ MHz/G$\\times B=1420$ MHz gives $B\\approx500$ G. For fields well below this the weak-field description holds; above, $m_J$ and $m_I$ are good quantum numbers.",
-"t": "Quiz 2 (mid-November) · weak and strong field regimes · Crossover field",
-"s": "Zeeman effect of the hydrogen ground state $1s$, with $A_{\\rm hfs}/h\\approx1420$ MHz and $\\mu_B/h\\approx1.4$ MHz/G.",
-"src": "qz2-zeeman-regimes#1"
-},
-{
-"id": "L10-057",
+"id": "L10-018",
 "lec": "L10",
 "type": "quiz",
 "level": 1,
@@ -13422,121 +4545,7 @@ window.QUESTIONS = [
 "src": "qz2-zeeman-g#0"
 },
 {
-"id": "L10-058",
-"lec": "L10",
-"type": "quiz",
-"level": 1,
-"q": "What is the linear Zeeman shift of the hydrogen $1s$, $F=1$, $m_F=+1$ state?",
-"choices": [
-"$+0.7$ MHz/G",
-"$+2.8$ MHz/G",
-"$+5.6$ MHz/G",
-"$0$",
-"$+1.4$ MHz/G"
-],
-"answer": 4,
-"why": "$g_F=g_J\\frac{F(F+1)+J(J+1)-I(I+1)}{2F(F+1)}=2\\cdot\\frac{2+\\frac34-\\frac34}{4}=1$, so the shift is $g_Fm_F\\mu_BB=1\\times1\\times1.4$ MHz/G. $2.8$ MHz/G is the free-electron value $g_J\\mu_B$ (the strong-field slope).",
-"t": "Quiz 2 (mid-November) · Landé factors and linear Zeeman shift · Hydrogen $F=1$ shift",
-"s": "Linear Zeeman shift $\\Delta E=g\\mu_Bm\\,B$. Use $\\mu_B/h\\approx1.4$ MHz/G and $g_s=2$.",
-"src": "qz2-zeeman-g#1"
-},
-{
-"id": "L10-059",
-"lec": "L10",
-"type": "exam",
-"level": 3,
-"q": "In the Paschen–Back regime, which quantum numbers describe the states?",
-"choices": [
-"$m_l$ and $m_s$ ($\\vb L$ and $\\vb S$ are decoupled by the field)",
-"$l$ and $j$ only",
-"$m_j$ only",
-"$F$ and $m_F$",
-"$j$ and $m_j$"
-],
-"answer": 0,
-"why": "The Zeeman term dominates the spin–orbit coupling, so $L_z$ and $S_z$ are conserved separately. (E) is the weak-field basis; (A) needs a nuclear spin.",
-"t": "He$^+$ $n=3$ in a strong magnetic field — Paschen–Back shifts, SG components, lines · Good quantum numbers",
-"s": "He$^+$ ($Z=2$, no nuclear spin) is placed in a strong field $\\vb B=B\\hat z$ with $B=30$ T so that $\\mu_BB\\gg$ fine structure.\nIn this regime $H_Z=\\frac{\\mu_B}{\\hbar}(L_z+2S_z)B$ and the states $\\ket{n\\,l\\,m_l\\,m_s}$ are eigenstates, shifted by $\\mu_BB(m_l+2m_s)$.\nUse $\\mu_B\\approx58\\,\\mu$eV/T $\\approx14$ GHz/T, $\\mathrm{Ry}\\approx13.6$ eV, $\\alpha^2\\approx5.3\\times10^{-5}$.",
-"src": "pe-exam-zeeman-pb#0"
-},
-{
-"id": "L10-060",
-"lec": "L10",
-"type": "exam",
-"level": 3,
-"q": "For given $m_l,m_s$, how does the Paschen–Back shift depend on $l$?",
-"choices": [
-"It grows with $l(l+1)$",
-"It is proportional to the Landé factor $g_j(l)$",
-"It grows as $l$ because of the orbital moment",
-"It is proportional to $1/l$",
-"It does not: the shift $\\mu_BB(m_l+2m_s)$ contains only $m_l,m_s$"
-],
-"answer": 4,
-"why": "(B) is the weak-field result; the strong field has $g_l=1$, $g_s=2$ for every $l$.",
-"t": "He$^+$ $n=3$ in a strong magnetic field — Paschen–Back shifts, SG components, lines · Dependence of the shift on $l$",
-"s": "He$^+$ ($Z=2$, no nuclear spin) is placed in a strong field $\\vb B=B\\hat z$ with $B=30$ T so that $\\mu_BB\\gg$ fine structure.\nIn this regime $H_Z=\\frac{\\mu_B}{\\hbar}(L_z+2S_z)B$ and the states $\\ket{n\\,l\\,m_l\\,m_s}$ are eigenstates, shifted by $\\mu_BB(m_l+2m_s)$.\nUse $\\mu_B\\approx58\\,\\mu$eV/T $\\approx14$ GHz/T, $\\mathrm{Ry}\\approx13.6$ eV, $\\alpha^2\\approx5.3\\times10^{-5}$.",
-"src": "pe-exam-zeeman-pb#1"
-},
-{
-"id": "L10-061",
-"lec": "L10",
-"type": "exam",
-"level": 3,
-"q": "What defines the Paschen–Back regime?",
-"choices": [
-"$\\mu_BB$ larger than the binding energy $Z^2\\mathrm{Ry}/n^2$",
-"$\\mu_BB$ much smaller than the fine-structure splitting",
-"$\\mu_BB$ much larger than the fine-structure splitting of the manifold",
-"$B$ larger than the hyperfine field of the nucleus",
-"$\\mu_BB$ equal to $\\hbar\\omega$ of the transition"
-],
-"answer": 2,
-"why": "Decoupling of $\\vb L$ and $\\vb S$ requires the Zeeman energy to beat the spin–orbit energy. (C) is the Zeeman (weak-field) regime.",
-"t": "He$^+$ $n=3$ in a strong magnetic field — Paschen–Back shifts, SG components, lines · Criterion for the strong-field regime",
-"s": "He$^+$ ($Z=2$, no nuclear spin) is placed in a strong field $\\vb B=B\\hat z$ with $B=30$ T so that $\\mu_BB\\gg$ fine structure.\nIn this regime $H_Z=\\frac{\\mu_B}{\\hbar}(L_z+2S_z)B$ and the states $\\ket{n\\,l\\,m_l\\,m_s}$ are eigenstates, shifted by $\\mu_BB(m_l+2m_s)$.\nUse $\\mu_B\\approx58\\,\\mu$eV/T $\\approx14$ GHz/T, $\\mathrm{Ry}\\approx13.6$ eV, $\\alpha^2\\approx5.3\\times10^{-5}$.",
-"src": "pe-exam-zeeman-pb#2"
-},
-{
-"id": "L10-062",
-"lec": "L10",
-"type": "exam",
-"level": 3,
-"q": "Into how many components does a beam of He$^+$ ions with all $n=3$ states populated split in a field gradient (force $\\propto m_l+2m_s$)?",
-"choices": [
-"5",
-"18",
-"9",
-"7",
-"3"
-],
-"answer": 3,
-"why": "$l=0$ gives $\\pm1$, $l=1$ gives $-2\\dots2$, $l=2$ gives $-3\\dots3$: the integers from $-3$ to $3$, 7 values (and 5 for $n=2$). (C) counts $2n^2=18$ states.",
-"t": "He$^+$ $n=3$ in a strong magnetic field — Paschen–Back shifts, SG components, lines · Stern–Gerlach components",
-"s": "He$^+$ ($Z=2$, no nuclear spin) is placed in a strong field $\\vb B=B\\hat z$ with $B=30$ T so that $\\mu_BB\\gg$ fine structure.\nIn this regime $H_Z=\\frac{\\mu_B}{\\hbar}(L_z+2S_z)B$ and the states $\\ket{n\\,l\\,m_l\\,m_s}$ are eigenstates, shifted by $\\mu_BB(m_l+2m_s)$.\nUse $\\mu_B\\approx58\\,\\mu$eV/T $\\approx14$ GHz/T, $\\mathrm{Ry}\\approx13.6$ eV, $\\alpha^2\\approx5.3\\times10^{-5}$.",
-"src": "pe-exam-zeeman-pb#3"
-},
-{
-"id": "L10-063",
-"lec": "L10",
-"type": "exam",
-"level": 3,
-"q": "The state $3d$, $m_l=2$, $m_s=+\\frac12$ is shifted by $3\\mu_BB$. How large is that at 30 T?",
-"choices": [
-"$\\approx5$ meV",
-"$\\approx0.17$ meV",
-"$\\approx1.7$ meV",
-"$\\approx50$ meV",
-"$\\approx500$ meV"
-],
-"answer": 0,
-"why": "$\\mu_BB=58\\,\\mu\\mathrm{eV}\\times30=1.7$ meV; times 3 gives $5.2$ meV. (A) is $\\mu_BB$ itself.",
-"t": "He$^+$ $n=3$ in a strong magnetic field — Paschen–Back shifts, SG components, lines · Largest shift",
-"s": "He$^+$ ($Z=2$, no nuclear spin) is placed in a strong field $\\vb B=B\\hat z$ with $B=30$ T so that $\\mu_BB\\gg$ fine structure.\nIn this regime $H_Z=\\frac{\\mu_B}{\\hbar}(L_z+2S_z)B$ and the states $\\ket{n\\,l\\,m_l\\,m_s}$ are eigenstates, shifted by $\\mu_BB(m_l+2m_s)$.\nUse $\\mu_B\\approx58\\,\\mu$eV/T $\\approx14$ GHz/T, $\\mathrm{Ry}\\approx13.6$ eV, $\\alpha^2\\approx5.3\\times10^{-5}$.",
-"src": "pe-exam-zeeman-pb#4"
-},
-{
-"id": "L10-064",
+"id": "L10-019",
 "lec": "L10",
 "type": "exam",
 "level": 3,
@@ -13555,64 +4564,7 @@ window.QUESTIONS = [
 "src": "pe-exam-zeeman-pb#5"
 },
 {
-"id": "L10-065",
-"lec": "L10",
-"type": "exam",
-"level": 3,
-"q": "What is the spacing of adjacent lines of the triplet, $\\mu_BB/h$, at 30 T?",
-"choices": [
-"$\\approx4.2$ GHz",
-"$\\approx420$ GHz",
-"$\\approx42$ GHz",
-"$\\approx4.2$ THz",
-"$\\approx840$ GHz"
-],
-"answer": 1,
-"why": "$14\\,\\mathrm{GHz/T}\\times30\\,\\mathrm{T}=420$ GHz. (E) is $2\\mu_BB/h$.",
-"t": "He$^+$ $n=3$ in a strong magnetic field — Paschen–Back shifts, SG components, lines · Line spacing",
-"s": "He$^+$ ($Z=2$, no nuclear spin) is placed in a strong field $\\vb B=B\\hat z$ with $B=30$ T so that $\\mu_BB\\gg$ fine structure.\nIn this regime $H_Z=\\frac{\\mu_B}{\\hbar}(L_z+2S_z)B$ and the states $\\ket{n\\,l\\,m_l\\,m_s}$ are eigenstates, shifted by $\\mu_BB(m_l+2m_s)$.\nUse $\\mu_B\\approx58\\,\\mu$eV/T $\\approx14$ GHz/T, $\\mathrm{Ry}\\approx13.6$ eV, $\\alpha^2\\approx5.3\\times10^{-5}$.",
-"src": "pe-exam-zeeman-pb#6"
-},
-{
-"id": "L10-066",
-"lec": "L10",
-"type": "exam",
-"level": 3,
-"q": "What is the $3p_{3/2}-3p_{1/2}$ splitting of He$^+$, $Z^4\\alpha^2\\mathrm{Ry}/[n^3l(l+1)]$?",
-"choices": [
-"$\\approx2.1\\,\\mu$eV",
-"$\\approx21\\,\\mu$eV",
-"$\\approx210\\,\\mu$eV",
-"$\\approx21$ meV",
-"$\\approx2.1$ meV"
-],
-"answer": 2,
-"why": "$16\\times5.3\\times10^{-5}\\times13.6/54\\,\\mathrm{eV}=2.1\\times10^{-4}$ eV. Compare $\\mu_BB=1.7$ meV at 30 T: the ratio is $\\sim8$.",
-"t": "He$^+$ $n=3$ in a strong magnetic field — Paschen–Back shifts, SG components, lines · Fine-structure scale",
-"s": "He$^+$ ($Z=2$, no nuclear spin) is placed in a strong field $\\vb B=B\\hat z$ with $B=30$ T so that $\\mu_BB\\gg$ fine structure.\nIn this regime $H_Z=\\frac{\\mu_B}{\\hbar}(L_z+2S_z)B$ and the states $\\ket{n\\,l\\,m_l\\,m_s}$ are eigenstates, shifted by $\\mu_BB(m_l+2m_s)$.\nUse $\\mu_B\\approx58\\,\\mu$eV/T $\\approx14$ GHz/T, $\\mathrm{Ry}\\approx13.6$ eV, $\\alpha^2\\approx5.3\\times10^{-5}$.",
-"src": "pe-exam-zeeman-pb#7"
-},
-{
-"id": "L10-067",
-"lec": "L10",
-"type": "exam",
-"level": 3,
-"q": "At which field does $\\mu_BB$ equal this splitting?",
-"choices": [
-"$\\approx1.9$ T",
-"$\\approx0.37$ T",
-"$\\approx37$ T",
-"$\\approx370$ T",
-"$\\approx3.7$ T"
-],
-"answer": 4,
-"why": "$210\\,\\mu\\mathrm{eV}/58\\,\\mu\\mathrm{eV/T}=3.6$ T; the strong-field picture holds well above this, hence at 30 T.",
-"t": "He$^+$ $n=3$ in a strong magnetic field — Paschen–Back shifts, SG components, lines · Critical field",
-"s": "He$^+$ ($Z=2$, no nuclear spin) is placed in a strong field $\\vb B=B\\hat z$ with $B=30$ T so that $\\mu_BB\\gg$ fine structure.\nIn this regime $H_Z=\\frac{\\mu_B}{\\hbar}(L_z+2S_z)B$ and the states $\\ket{n\\,l\\,m_l\\,m_s}$ are eigenstates, shifted by $\\mu_BB(m_l+2m_s)$.\nUse $\\mu_B\\approx58\\,\\mu$eV/T $\\approx14$ GHz/T, $\\mathrm{Ry}\\approx13.6$ eV, $\\alpha^2\\approx5.3\\times10^{-5}$.",
-"src": "pe-exam-zeeman-pb#8"
-},
-{
-"id": "L10-068",
+"id": "L10-020",
 "lec": "L10",
 "type": "concept",
 "level": 2,
@@ -13638,7 +4590,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L10-069",
+"id": "L10-021",
 "lec": "L10",
 "type": "concept",
 "level": 2,
@@ -13664,7 +4616,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L10-070",
+"id": "L10-022",
 "lec": "L10",
 "type": "concept",
 "level": 2,
@@ -13690,59 +4642,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L10-071",
-"lec": "L10",
-"type": "concept",
-"level": 2,
-"q": "What is the hyperfine constant $A/h$, read from the zero-field splitting?",
-"choices": [
-"3.4 GHz",
-"6.8 GHz",
-"1.4 GHz",
-"2.3 GHz",
-"13.6 GHz"
-],
-"answer": 0,
-"why": "At $B=0$ the two groups sit near $+2.6$ and $-4.3$ GHz, $6.8$ GHz apart. For $j=1/2$ the gap is $A(I+\\frac12)=2A$, so $A\\approx3.4$ GHz.",
-"t": "Breit–Rabi diagram of $^{87}$Rb · Read $A$",
-"s": "Ground state $5s_{1/2}$ of $^{87}$Rb ($I=3/2$) in a magnetic field: eight levels, numbered.",
-"src": "fig-br-rb87-full#3",
-"fig": [
-{
-"f": "quiz_br_rb87.svg",
-"w": 343,
-"h": 401
-}
-]
-},
-{
-"id": "L10-072",
-"lec": "L10",
-"type": "concept",
-"level": 3,
-"q": "What is $|g_F|$ of the upper manifold?",
-"choices": [
-"$1/4$",
-"$2$",
-"$1$",
-"$1/2$",
-"$2/3$"
-],
-"answer": 3,
-"why": "Line $p$ ($m_F=2$) rises by 140 MHz over 100 G, $1.4$ MHz/G $=g_Fm_F\\mu_B/h$, so $g_F=1/2$. $1$ forgets $m_F=2$.",
-"t": "$^{87}$Rb at low field · $g_F$ from slope",
-"s": "$^{87}$Rb ground state at low field: Zeeman shifts of the $F=2$ (upper) and $F=1$ (lower) manifolds, each measured from its zero-field energy. $\\mu_B/h\\approx1.4$ MHz/G.",
-"src": "fig-br-rb87-low#0",
-"fig": [
-{
-"f": "quiz_br_rb87_low.svg",
-"w": 343,
-"h": 343
-}
-]
-},
-{
-"id": "L10-073",
+"id": "L10-023",
 "lec": "L10",
 "type": "concept",
 "level": 3,
@@ -13768,7 +4668,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L10-074",
+"id": "L10-024",
 "lec": "L10",
 "type": "concept",
 "level": 3,
@@ -13794,7 +4694,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L10-075",
+"id": "L10-025",
 "lec": "L10",
 "type": "concept",
 "level": 3,
@@ -13825,7 +4725,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L10-076",
+"id": "L10-026",
 "lec": "L10",
 "type": "concept",
 "level": 2,
@@ -13851,7 +4751,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L10-077",
+"id": "L10-027",
 "lec": "L10",
 "type": "concept",
 "level": 2,
@@ -13877,7 +4777,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L10-078",
+"id": "L10-028",
 "lec": "L10",
 "type": "concept",
 "level": 2,
@@ -13903,7 +4803,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L10-079",
+"id": "L10-029",
 "lec": "L10",
 "type": "concept",
 "level": 2,
@@ -13933,44 +4833,6 @@ window.QUESTIONS = [
 "lec": "L11",
 "type": "debug",
 "level": 1,
-"q": "Exactly one numbered line of the argument is wrong. Which one?",
-"choices": [
-"Line 1: no linear shift for $1s$",
-"Line 2: the second-order formula",
-"Line 3: the sign of the shift",
-"Line 4: the definition of $\\alpha_0$",
-"None: the argument is correct"
-],
-"answer": 2,
-"why": "The denominators $E_{1s}-E_k$ are negative, so $\\Delta E<0$: the ground state is always pushed down. Lines 1, 2, 4 are standard (A: parity; B: second-order PT; D: $\\alpha_0>0$ by definition).",
-"t": "Quadratic Stark shift of H(1s) — sign and size · Find the wrong line",
-"s": "Hydrogen $1s$ in a static field $\\mathcal E=10$ kV/cm. Polarisability $\\alpha_0=\\frac92(4\\pi\\epsilon_0)a_0^3$.\nUseful: $E_h/h\\approx6.6\\times10^{15}$ Hz, atomic field $\\mathcal E_{\\rm at}\\approx5\\times10^{9}$ V/cm. A student argues:\n\n1. $1s$ has definite parity and is non-degenerate, so $\\mel{1s}{z}{1s}=0$: no linear shift.\n2. Second order: $\\Delta E=\\sum_k\\abs{\\mel k{e\\mathcal Ez}{1s}}^2/(E_{1s}-E_k)$.\n3. All $E_k>E_{1s}$, so $\\Delta E>0$: the ground state is pushed up.\n4. Writing $\\Delta E=-\\frac12\\alpha_0\\mathcal E^2$ defines $\\alpha_0>0$.",
-"src": "pv-stark-sign#0"
-},
-{
-"id": "L11-002",
-"lec": "L11",
-"type": "debug",
-"level": 1,
-"q": "What is $\\abs{\\Delta E}/h$ for $\\Delta E=-\\frac12\\alpha_0\\mathcal E^2$ at $10$ kV/cm?",
-"choices": [
-"$\\approx5.6$ kHz",
-"$\\approx56$ kHz",
-"$\\approx560$ kHz",
-"$\\approx5.6$ MHz",
-"$\\approx56$ MHz"
-],
-"answer": 1,
-"why": "$\\Delta E\\approx\\frac12\\cdot\\frac92E_h(\\mathcal E/\\mathcal E_{\\rm at})^2=2.25\\times6.6\\times10^{15}\\times(2\\times10^{-6})^2\\approx6\\times10^4$ Hz: tiny, because the atomic field is $5\\times10^{9}$ V/cm. (A), (C)–(E) are powers of ten off (e.g. a slip in $\\mathcal E/\\mathcal E_{\\rm at}$).",
-"t": "Quadratic Stark shift of H(1s) — sign and size · Compute the shift",
-"s": "Hydrogen $1s$ in a static field $\\mathcal E=10$ kV/cm. Polarisability $\\alpha_0=\\frac92(4\\pi\\epsilon_0)a_0^3$.\nUseful: $E_h/h\\approx6.6\\times10^{15}$ Hz, atomic field $\\mathcal E_{\\rm at}\\approx5\\times10^{9}$ V/cm. A student argues:\n\n1. $1s$ has definite parity and is non-degenerate, so $\\mel{1s}{z}{1s}=0$: no linear shift.\n2. Second order: $\\Delta E=\\sum_k\\abs{\\mel k{e\\mathcal Ez}{1s}}^2/(E_{1s}-E_k)$.\n3. All $E_k>E_{1s}$, so $\\Delta E>0$: the ground state is pushed up.\n4. Writing $\\Delta E=-\\frac12\\alpha_0\\mathcal E^2$ defines $\\alpha_0>0$.",
-"src": "pv-stark-sign#1"
-},
-{
-"id": "L11-003",
-"lec": "L11",
-"type": "debug",
-"level": 1,
 "q": "The field is doubled. How does the shift of $1s$ change?",
 "choices": [
 "It doubles",
@@ -13986,121 +4848,7 @@ window.QUESTIONS = [
 "src": "pv-stark-sign#2"
 },
 {
-"id": "L11-004",
-"lec": "L11",
-"type": "calc",
-"level": 2,
-"q": "With red detuning ($\\Delta<0$) where are the atoms trapped?",
-"choices": [
-"At the intensity minimum, because they are repelled by light",
-"At the intensity maximum (focus), because $U<0$ where $I$ is large",
-"Nowhere: the dipole force averages to zero",
-"At the intensity maximum, because of radiation pressure",
-"Only on the optical axis outside the focus"
-],
-"answer": 1,
-"why": "$\\Delta<0\\Rightarrow U<0$ where $I$ is large: attraction to the focus. Blue detuning repels (box traps, lattice minima). (A) is the blue case; (D) confuses the dipole force with radiation pressure.",
-"t": "Red or blue? Depth and heating of a dipole trap · Where are the atoms trapped?",
-"s": "Sodium atoms (D2 line, $\\lambda_0=589$ nm, $\\Gamma/2\\pi=9.8$ MHz) in a single focused beam of peak intensity\n$I=10$ W/cm², detuned by $\\abs\\Delta/2\\pi=10$ GHz to the **red**. Two-level formulas:\n$U=\\frac{3\\pi c^2}{2\\omega_0^3}\\frac\\Gamma\\Delta I$, $\\hbar\\Gamma_{\\rm sc}=\\frac\\Gamma\\Delta U$.\nUseful: $\\frac{3\\pi c^2}{2\\omega_0^3}\\approx1.3\\times10^{-29}$ J m²/W, $k_B\\approx1.4\\times10^{-23}$ J/K, $\\hbar\\approx1.05\\times10^{-34}$ J s.",
-"src": "pv-dipole-trap#0"
-},
-{
-"id": "L11-005",
-"lec": "L11",
-"type": "calc",
-"level": 2,
-"q": "What is the depth $\\abs U/k_B$ at the focus?",
-"choices": [
-"$\\approx0.9\\ \\mu$K",
-"$\\approx9\\ \\mu$K",
-"$\\approx9$ mK",
-"$\\approx900\\ \\mu$K",
-"$\\approx90\\ \\mu$K"
-],
-"answer": 4,
-"why": "$U=1.3\\times10^{-29}\\cdot10^{-3}\\cdot10^{5}\\ \\mathrm J=1.3\\times10^{-27}$ J ($I=10^5$ W/m², $\\Gamma/\\Delta\\approx10^{-3}$, the $2\\pi$ cancel), and $/k_B\\approx9\\times10^{-5}$ K. Other options are powers of ten off (e.g. W/cm² used as W/m²).",
-"t": "Red or blue? Depth and heating of a dipole trap · Compute the trap depth",
-"s": "Sodium atoms (D2 line, $\\lambda_0=589$ nm, $\\Gamma/2\\pi=9.8$ MHz) in a single focused beam of peak intensity\n$I=10$ W/cm², detuned by $\\abs\\Delta/2\\pi=10$ GHz to the **red**. Two-level formulas:\n$U=\\frac{3\\pi c^2}{2\\omega_0^3}\\frac\\Gamma\\Delta I$, $\\hbar\\Gamma_{\\rm sc}=\\frac\\Gamma\\Delta U$.\nUseful: $\\frac{3\\pi c^2}{2\\omega_0^3}\\approx1.3\\times10^{-29}$ J m²/W, $k_B\\approx1.4\\times10^{-23}$ J/K, $\\hbar\\approx1.05\\times10^{-34}$ J s.",
-"src": "pv-dipole-trap#1"
-},
-{
-"id": "L11-006",
-"lec": "L11",
-"type": "calc",
-"level": 2,
-"q": "What is the photon scattering rate $\\Gamma_{\\rm sc}=\\frac{\\Gamma}{\\abs\\Delta}\\frac{\\abs U}{\\hbar}$ at the focus?",
-"choices": [
-"$\\approx1.2\\times10^{2}\\ \\mathrm{s^{-1}}$",
-"$\\approx1.2\\times10^{3}\\ \\mathrm{s^{-1}}$",
-"$\\approx1.2\\times10^{5}\\ \\mathrm{s^{-1}}$",
-"$\\approx1.2\\times10^{4}\\ \\mathrm{s^{-1}}$",
-"$\\approx1.2\\times10^{6}\\ \\mathrm{s^{-1}}$"
-],
-"answer": 3,
-"why": "$10^{-3}\\times1.3\\times10^{-27}/10^{-34}\\approx1.2\\times10^{4}$ s$^{-1}$. Each photon heats by $\\sim$ two recoil energies. The other options come from wrong powers in $\\Gamma/\\Delta$ or in $\\hbar$.",
-"t": "Red or blue? Depth and heating of a dipole trap · Compute the scattering rate",
-"s": "Sodium atoms (D2 line, $\\lambda_0=589$ nm, $\\Gamma/2\\pi=9.8$ MHz) in a single focused beam of peak intensity\n$I=10$ W/cm², detuned by $\\abs\\Delta/2\\pi=10$ GHz to the **red**. Two-level formulas:\n$U=\\frac{3\\pi c^2}{2\\omega_0^3}\\frac\\Gamma\\Delta I$, $\\hbar\\Gamma_{\\rm sc}=\\frac\\Gamma\\Delta U$.\nUseful: $\\frac{3\\pi c^2}{2\\omega_0^3}\\approx1.3\\times10^{-29}$ J m²/W, $k_B\\approx1.4\\times10^{-23}$ J/K, $\\hbar\\approx1.05\\times10^{-34}$ J s.",
-"src": "pv-dipole-trap#2"
-},
-{
-"id": "L11-007",
-"lec": "L11",
-"type": "calc",
-"level": 2,
-"q": "You double $\\abs\\Delta$ and double $I$. How do the depth and the scattering rate change?",
-"choices": [
-"Depth the same, scattering rate halved",
-"Both unchanged",
-"Depth doubled, scattering rate the same",
-"Depth the same, scattering rate doubled",
-"Depth halved, scattering rate quartered"
-],
-"answer": 0,
-"why": "$U\\propto I/\\Delta$ stays fixed, $\\Gamma_{\\rm sc}\\propto I/\\Delta^2$ is halved: far detuning with more power reduces heating. (C), (D) mix up the two scalings.",
-"t": "Red or blue? Depth and heating of a dipole trap · Design choice",
-"s": "Sodium atoms (D2 line, $\\lambda_0=589$ nm, $\\Gamma/2\\pi=9.8$ MHz) in a single focused beam of peak intensity\n$I=10$ W/cm², detuned by $\\abs\\Delta/2\\pi=10$ GHz to the **red**. Two-level formulas:\n$U=\\frac{3\\pi c^2}{2\\omega_0^3}\\frac\\Gamma\\Delta I$, $\\hbar\\Gamma_{\\rm sc}=\\frac\\Gamma\\Delta U$.\nUseful: $\\frac{3\\pi c^2}{2\\omega_0^3}\\approx1.3\\times10^{-29}$ J m²/W, $k_B\\approx1.4\\times10^{-23}$ J/K, $\\hbar\\approx1.05\\times10^{-34}$ J s.",
-"src": "pv-dipole-trap#3"
-},
-{
-"id": "L11-008",
-"lec": "L11",
-"type": "calc",
-"level": 2,
-"q": "Which perturbation theory applies at first order for the $n=3$ shell?",
-"choices": [
-"Non-degenerate first order, $\\Delta E=\\mel{n\\ell m}{e\\mathcal Ez}{n\\ell m}$, state by state",
-"Second order only, since $z$ is odd",
-"Non-degenerate second order with the $1s$ polarisability",
-"Variational method with hydrogenic trial functions",
-"Degenerate first order: diagonalise $e\\mathcal Ez$ inside the $n=3$ subspace"
-],
-"answer": 4,
-"why": "All nine states have the same $E_3$ (no fine structure), so the unperturbed states are not determined: diagonalise $H_1$ in the degenerate subspace. Diagonal elements vanish by parity, but off-diagonal ones do not. (A) gives zero for every state; (B), (C) discard the first-order effect.",
-"t": "Route for the linear Stark effect of a hydrogen level · Choose the method",
-"s": "Hydrogen in $\\vb{\\mathcal E}=\\mathcal E\\hat z$, fine structure neglected. You want the first-order energies of the\n$n=3$ shell (9 states). Plan the calculation before computing anything.",
-"src": "st-route-n3#0"
-},
-{
-"id": "L11-009",
-"lec": "L11",
-"type": "calc",
-"level": 2,
-"q": "Steps: (1) write $z=\\sqrt{4\\pi/3}\\,r\\,Y_1^0$ so the angular integral is $\\int Y_{\\ell^\\prime}^{m^\\prime*}Y_1^0Y_\\ell^m\\,\\dd\\Omega$; (2) use parity and $\\Delta m=0$ to cut the $9\\times9$ matrix into blocks of fixed $m$; (3) compute the surviving radial and angular factors separately; (4) diagonalise each small block and collect the eigenvalues. Which order minimises the work?",
-"choices": [
-"4 → 3 → 2 → 1",
-"1 → 3 → 2 → 4",
-"2 → 1 → 3 → 4",
-"1 → 2 → 3 → 4",
-"3 → 1 → 2 → 4"
-],
-"answer": 3,
-"why": "First express $z$ via $Y_1^0$ (this gives the selection rules), then cut the matrix by symmetry, only then compute the few surviving elements, then diagonalise. (B), (E) compute all elements before using symmetry; (A) diagonalises first; (C) applies $\\Delta m=0$ before the operator is written in $Y_1^0$ form.",
-"t": "Route for the linear Stark effect of a hydrogen level · Order the steps",
-"s": "Hydrogen in $\\vb{\\mathcal E}=\\mathcal E\\hat z$, fine structure neglected. You want the first-order energies of the\n$n=3$ shell (9 states). Plan the calculation before computing anything.",
-"src": "st-route-n3#1"
-},
-{
-"id": "L11-010",
+"id": "L11-002",
 "lec": "L11",
 "type": "calc",
 "level": 2,
@@ -14119,7 +4867,7 @@ window.QUESTIONS = [
 "src": "st-route-n3#2"
 },
 {
-"id": "L11-011",
+"id": "L11-003",
 "lec": "L11",
 "type": "calc",
 "level": 2,
@@ -14138,121 +4886,7 @@ window.QUESTIONS = [
 "src": "st-n3-blocks#0"
 },
 {
-"id": "L11-012",
-"lec": "L11",
-"type": "calc",
-"level": 2,
-"q": "The $m=\\pm1$ block is $\\begin{pmatrix}0&c\\\\c&0\\end{pmatrix}$ with $c=\\mel{3p_1}{e\\mathcal Ez}{3d_1}$. What is $\\abs{\\Delta E}/h$?",
-"choices": [
-"$\\approx580$ MHz",
-"$\\approx290$ MHz",
-"$\\approx58$ MHz",
-"$\\approx1.15$ GHz",
-"$\\approx5.8$ GHz"
-],
-"answer": 0,
-"why": "Angular factor ($\\ell=1,m=1$): $\\sqrt{(4-1)/15}=1/\\sqrt5$; times $\\frac92\\sqrt5$ gives $c=-4.5\\,ea_0\\mathcal E$, so $\\Delta E=\\pm4.5\\times128\\approx580$ MHz. (D) is the $m=0$ shift $9ea_0\\mathcal E$; (B) halves, (C), (E) slip by 10.",
-"t": "Hydrogen n = 3 — which states couple, and how far do they move? · $m=\\pm1$ shift",
-"s": "Hydrogen $n=3$ in $\\mathcal E=100$ V/cm, with $ea_0\\mathcal E/h\\approx128$ MHz. Radial integrals (units $a_0$): $\\mel{3s}{r}{3p}=-9\\sqrt2$,\n$\\mel{3p}{r}{3d}=-\\frac92\\sqrt5$. Angular factors $\\int Y_{\\ell+1}^{m*}\\cos\\vartheta\\,Y_\\ell^m\\dd\\Omega=\n\\sqrt{\\frac{(\\ell+1)^2-m^2}{(2\\ell+1)(2\\ell+3)}}$.",
-"src": "st-n3-blocks#1"
-},
-{
-"id": "L11-013",
-"lec": "L11",
-"type": "calc",
-"level": 2,
-"q": "The $m=0$ block is tridiagonal with $a=\\mel{3s}{z}{3p_0}\\,e\\mathcal E=-3\\sqrt6\\,ea_0\\mathcal E$ and $b=\\mel{3p_0}{z}{3d_0}\\,e\\mathcal E=-3\\sqrt3\\,ea_0\\mathcal E$. What is its largest eigenvalue in units of $ea_0\\mathcal E$?",
-"choices": [
-"$3\\sqrt3\\approx5.2$",
-"$3\\sqrt6\\approx7.3$",
-"$3(\\sqrt6+\\sqrt3)\\approx12.5$",
-"$81$",
-"$9$"
-],
-"answer": 4,
-"why": "Eigenvalues of $\\begin{pmatrix}0&a&0\\\\a&0&b\\\\0&b&0\\end{pmatrix}$ are $0,\\pm\\sqrt{a^2+b^2}=\\pm\\sqrt{54+27}=\\pm9$. (A), (B) use only one coupling; (C) adds instead of adding in quadrature; (D) forgets the square root.",
-"t": "Hydrogen n = 3 — which states couple, and how far do they move? · $m=0$ maximum shift",
-"s": "Hydrogen $n=3$ in $\\mathcal E=100$ V/cm, with $ea_0\\mathcal E/h\\approx128$ MHz. Radial integrals (units $a_0$): $\\mel{3s}{r}{3p}=-9\\sqrt2$,\n$\\mel{3p}{r}{3d}=-\\frac92\\sqrt5$. Angular factors $\\int Y_{\\ell+1}^{m*}\\cos\\vartheta\\,Y_\\ell^m\\dd\\Omega=\n\\sqrt{\\frac{(\\ell+1)^2-m^2}{(2\\ell+1)(2\\ell+3)}}$.",
-"src": "st-n3-blocks#2"
-},
-{
-"id": "L11-014",
-"lec": "L11",
-"type": "calc",
-"level": 2,
-"q": "How many of the 9 states stay at $E_3$ at first order?",
-"choices": [
-"1",
-"2",
-"3",
-"5",
-"9"
-],
-"answer": 2,
-"why": "One combination in $m=0$ (eigenvalue 0) plus $3d_{\\pm2}$: three states. (A) forgets $3d_{\\pm2}$; (D) would be the $n=2$-like pattern of unshifted states.",
-"t": "Hydrogen n = 3 — which states couple, and how far do they move? · Count",
-"s": "Hydrogen $n=3$ in $\\mathcal E=100$ V/cm, with $ea_0\\mathcal E/h\\approx128$ MHz. Radial integrals (units $a_0$): $\\mel{3s}{r}{3p}=-9\\sqrt2$,\n$\\mel{3p}{r}{3d}=-\\frac92\\sqrt5$. Angular factors $\\int Y_{\\ell+1}^{m*}\\cos\\vartheta\\,Y_\\ell^m\\dd\\Omega=\n\\sqrt{\\frac{(\\ell+1)^2-m^2}{(2\\ell+1)(2\\ell+3)}}$.",
-"src": "st-n3-blocks#3"
-},
-{
-"id": "L11-015",
-"lec": "L11",
-"type": "estimate",
-"level": 2,
-"q": "Which expression gives the extreme shift in units of $ea_0\\mathcal E$?",
-"choices": [
-"$\\tfrac32\\,n^3$",
-"$\\tfrac34\\,n(n-1)$",
-"$\\tfrac32\\,n(n+1)$",
-"$\\tfrac32\\,n(n-1)$",
-"$3\\,n$"
-],
-"answer": 3,
-"why": "From the parabolic result $\\frac32n(n_1-n_2)$ with $n_1-n_2\\le n-1$; scales as $n^2$ (dipole $\\sim n^2ea_0$): Rydberg atoms are extremely polarisable. (B) misses a factor 2; (C) has the wrong maximum $n_1-n_2$; (A), (E) have the wrong powers of $n$.",
-"t": "Stark fan of a Rydberg state — and why quadratic soon becomes linear · Write the extreme shift",
-"s": "Hydrogenic Rydberg level $n=30$ in a field of $1$ V/cm. The extreme states of the $m=0$ manifold shift by\n$\\Delta E=\\pm\\frac32\\,n(n-1)\\,ea_0\\mathcal E$ (linear Stark effect); neighbouring $n$ shells are separated by\n$\\approx E_h/n^3$. Useful: $ea_0\\mathcal E/h\\approx1.28$ MHz per V/cm, $E_h/(ea_0)\\approx5\\times10^{9}$ V/cm, $30^5\\approx2.4\\times10^{7}$.",
-"src": "st-rydberg-scaling#0"
-},
-{
-"id": "L11-016",
-"lec": "L11",
-"type": "estimate",
-"level": 2,
-"q": "What is the extreme shift $\\abs{\\Delta E}/h$ at $1$ V/cm?",
-"choices": [
-"$\\approx17$ MHz",
-"$\\approx170$ MHz",
-"$\\approx170$ GHz",
-"$\\approx17$ GHz",
-"$\\approx1.7$ GHz"
-],
-"answer": 4,
-"why": "$\\frac32\\cdot30\\cdot29\\approx1300$, times $1.28$ MHz gives $\\approx1.7$ GHz. The other options differ by powers of ten.",
-"t": "Stark fan of a Rydberg state — and why quadratic soon becomes linear · Estimate the extreme shift",
-"s": "Hydrogenic Rydberg level $n=30$ in a field of $1$ V/cm. The extreme states of the $m=0$ manifold shift by\n$\\Delta E=\\pm\\frac32\\,n(n-1)\\,ea_0\\mathcal E$ (linear Stark effect); neighbouring $n$ shells are separated by\n$\\approx E_h/n^3$. Useful: $ea_0\\mathcal E/h\\approx1.28$ MHz per V/cm, $E_h/(ea_0)\\approx5\\times10^{9}$ V/cm, $30^5\\approx2.4\\times10^{7}$.",
-"src": "st-rydberg-scaling#1"
-},
-{
-"id": "L11-017",
-"lec": "L11",
-"type": "estimate",
-"level": 2,
-"q": "At which field does $\\frac32n^2ea_0\\mathcal E=E_h/n^3$ hold (shells begin to overlap; Inglis–Teller scaling $\\propto n^{-5}$)?",
-"choices": [
-"$\\approx140$ V/cm",
-"$\\approx14$ V/cm",
-"$\\approx1.4$ V/cm",
-"$\\approx1.4$ kV/cm",
-"$\\approx14$ kV/cm"
-],
-"answer": 0,
-"why": "$\\mathcal E=\\frac{2}{3n^5}E_h/(ea_0)\\approx\\frac23\\cdot5\\times10^{9}/2.4\\times10^{7}\\approx140$ V/cm; strongly $n$-dependent. The other options are powers of ten off.",
-"t": "Stark fan of a Rydberg state — and why quadratic soon becomes linear · Field at which shells touch",
-"s": "Hydrogenic Rydberg level $n=30$ in a field of $1$ V/cm. The extreme states of the $m=0$ manifold shift by\n$\\Delta E=\\pm\\frac32\\,n(n-1)\\,ea_0\\mathcal E$ (linear Stark effect); neighbouring $n$ shells are separated by\n$\\approx E_h/n^3$. Useful: $ea_0\\mathcal E/h\\approx1.28$ MHz per V/cm, $E_h/(ea_0)\\approx5\\times10^{9}$ V/cm, $30^5\\approx2.4\\times10^{7}$.",
-"src": "st-rydberg-scaling#2"
-},
-{
-"id": "L11-018",
+"id": "L11-004",
 "lec": "L11",
 "type": "estimate",
 "level": 2,
@@ -14271,292 +4905,7 @@ window.QUESTIONS = [
 "src": "st-rydberg-scaling#3"
 },
 {
-"id": "L11-019",
-"lec": "L11",
-"type": "calc",
-"level": 1,
-"q": "What field $\\mathcal E$ gives $\\frac12\\alpha_0\\mathcal E^2=h\\times1$ MHz?",
-"choices": [
-"$\\approx4$ kV/cm",
-"$\\approx13$ kV/cm",
-"$\\approx420$ kV/cm",
-"$\\approx130$ kV/cm",
-"$\\approx42$ kV/cm"
-],
-"answer": 4,
-"why": "$\\mathcal E=\\sqrt{1000/0.56}\\ \\mathrm{kV/cm}\\approx42$ kV/cm — close to breakdown fields in air, so this is only measurable in vacuum. (B), (D) are off by $\\sqrt{10}$ (confusing $\\mathcal E^2$ with $\\mathcal E$ for the exponent); (A), (C) by 10.",
-"t": "Which field gives a 1 MHz shift of the ground state? · Required field",
-"s": "Inverse question for hydrogen $1s$ ($\\alpha_0=\\frac92\\,4\\pi\\epsilon_0a_0^3$): what static field produces a shift of $1$ MHz?\nUseful: $\\Delta E/h\\approx0.56\\ \\mathrm{kHz}\\times(\\mathcal E/\\mathrm{kV\\,cm^{-1}})^2$ for $1s$, and $ea_0\\mathcal E/h\\approx1.28$ MHz per V/cm.",
-"src": "st-field-for-shift#0"
-},
-{
-"id": "L11-020",
-"lec": "L11",
-"type": "calc",
-"level": 1,
-"q": "At that same field ($42$ kV/cm), what is the linear shift $3ea_0\\mathcal E/h$ of hydrogen $n=2$?",
-"choices": [
-"$\\approx0.16$ MHz",
-"$\\approx1$ MHz",
-"$\\approx160$ MHz",
-"$\\approx160$ GHz",
-"$\\approx160$ THz"
-],
-"answer": 3,
-"why": "$3\\times1.28\\ \\mathrm{MHz}\\times4.2\\times10^{4}\\approx1.6\\times10^{5}$ MHz $=160$ GHz $\\gg1$ MHz: linear beats quadratic by five orders of magnitude. (B) is the $1s$ value; (A), (C), (E) slip by powers of ten.",
-"t": "Which field gives a 1 MHz shift of the ground state? · Compare with $n=2$",
-"s": "Inverse question for hydrogen $1s$ ($\\alpha_0=\\frac92\\,4\\pi\\epsilon_0a_0^3$): what static field produces a shift of $1$ MHz?\nUseful: $\\Delta E/h\\approx0.56\\ \\mathrm{kHz}\\times(\\mathcal E/\\mathrm{kV\\,cm^{-1}})^2$ for $1s$, and $ea_0\\mathcal E/h\\approx1.28$ MHz per V/cm.",
-"src": "st-field-for-shift#1"
-},
-{
-"id": "L11-021",
-"lec": "L11",
-"type": "debug",
-"level": 1,
-"q": "Exactly one numbered line is wrong. Which one?",
-"choices": [
-"Line 1: only $2s$–$2p$ elements survive",
-"Line 2: the angular integral is non-zero for $m=-1,0,+1$",
-"Line 3: the structure of the $4\\times4$ matrix",
-"Line 4: the trace and the $\\pm$ pairing",
-"None: the argument is correct"
-],
-"answer": 1,
-"why": "$\\cos\\vartheta\\propto Y_1^0$, so orthonormality gives $\\delta_{m,0}$: $z$ commutes with $L_z$ ($\\Delta m=0$). Only $2p_0$ couples. Line 3 is wrong as a consequence of line 2, but the first wrong statement is line 2.",
-"t": "Spot the error — the n = 2 Stark matrix · Find the wrong line",
-"s": "A student diagonalises $H_1=e\\mathcal Ez$ in the hydrogen $n=2$ shell.\n\n1. $z$ is odd, so $\\mel{2s}{z}{2s}=\\mel{2p_m}{z}{2p_{m^\\prime}}=0$ and only $2s$–$2p$ elements survive.\n2. $\\mel{2p_m}{z}{2s}\\propto\\int Y_1^{m*}\\cos\\vartheta\\,Y_0^0\\,\\dd\\Omega$ is non-zero for $m=-1,0,+1$, because parity does not restrict $m$.\n3. So the $4\\times4$ matrix has $2s$ coupled to three $2p$ states, with eigenvalues $0,0,\\pm\\sqrt3\\cdot3ea_0\\mathcal E$.\n4. Check: the trace is $0$ and the eigenvalues come in $\\pm$ pairs, as $z$ anticommutes with parity.",
-"src": "st-spot-delta-m#0"
-},
-{
-"id": "L11-022",
-"lec": "L11",
-"type": "debug",
-"level": 1,
-"q": "What are the first-order energy shifts in the $n=2$ shell?",
-"choices": [
-"$0,0,\\pm3\\sqrt3\\,ea_0\\mathcal E$",
-"$\\pm3\\,ea_0\\mathcal E$ and two zeros",
-"$\\pm3\\,ea_0\\mathcal E$ (two each)",
-"$+3ea_0\\mathcal E$ (three-fold) and $-9ea_0\\mathcal E$",
-"all four unshifted"
-],
-"answer": 1,
-"why": "With only $2p_0$ coupled to $2s$ ($\\abs{c}=3ea_0\\mathcal E$): $\\pm3ea_0\\mathcal E$ and two zeros. (A) is the student’s wrong result (line 3); (D) violates tracelessness; (E) is the no-linear-effect trap.",
-"t": "Spot the error — the n = 2 Stark matrix · Correct eigenvalues",
-"s": "A student diagonalises $H_1=e\\mathcal Ez$ in the hydrogen $n=2$ shell.\n\n1. $z$ is odd, so $\\mel{2s}{z}{2s}=\\mel{2p_m}{z}{2p_{m^\\prime}}=0$ and only $2s$–$2p$ elements survive.\n2. $\\mel{2p_m}{z}{2s}\\propto\\int Y_1^{m*}\\cos\\vartheta\\,Y_0^0\\,\\dd\\Omega$ is non-zero for $m=-1,0,+1$, because parity does not restrict $m$.\n3. So the $4\\times4$ matrix has $2s$ coupled to three $2p$ states, with eigenvalues $0,0,\\pm\\sqrt3\\cdot3ea_0\\mathcal E$.\n4. Check: the trace is $0$ and the eigenvalues come in $\\pm$ pairs, as $z$ anticommutes with parity.",
-"src": "st-spot-delta-m#1"
-},
-{
-"id": "L11-023",
-"lec": "L11",
-"type": "debug",
-"level": 1,
-"q": "Which states are shifted at first order?",
-"choices": [
-"All four",
-"Only $2p_{\\pm1}$",
-"Only $2s$",
-"$(2s\\pm2p_0)/\\sqrt2$ only, and $2p_{\\pm1}$ are unshifted",
-"None"
-],
-"answer": 3,
-"why": "The $2p_{\\pm1}$ states are decoupled (block of size 1) and unshifted; the mixed states $(2s\\pm2p_0)/\\sqrt2$ move by $\\pm3ea_0\\mathcal E$. (C) forgets the partner $2p_0$.",
-"t": "Spot the error — the n = 2 Stark matrix · Consequence",
-"s": "A student diagonalises $H_1=e\\mathcal Ez$ in the hydrogen $n=2$ shell.\n\n1. $z$ is odd, so $\\mel{2s}{z}{2s}=\\mel{2p_m}{z}{2p_{m^\\prime}}=0$ and only $2s$–$2p$ elements survive.\n2. $\\mel{2p_m}{z}{2s}\\propto\\int Y_1^{m*}\\cos\\vartheta\\,Y_0^0\\,\\dd\\Omega$ is non-zero for $m=-1,0,+1$, because parity does not restrict $m$.\n3. So the $4\\times4$ matrix has $2s$ coupled to three $2p$ states, with eigenvalues $0,0,\\pm\\sqrt3\\cdot3ea_0\\mathcal E$.\n4. Check: the trace is $0$ and the eigenvalues come in $\\pm$ pairs, as $z$ anticommutes with parity.",
-"src": "st-spot-delta-m#2"
-},
-{
-"id": "L11-024",
-"lec": "L11",
-"type": "calc",
-"level": 1,
-"q": "What is $\\alpha(0)$ in units of $4\\pi\\epsilon_0a_0^3$?",
-"choices": [
-"$\\approx17$",
-"$\\approx55$",
-"$\\approx500$",
-"$\\approx167$",
-"$\\approx1700$"
-],
-"answer": 3,
-"why": "$\\hbar\\omega_0=1240/589\\approx2.1$ eV $=0.077\\,E_h$, so $\\alpha(0)=1/0.077^2\\approx167$. Na has $\\alpha\\approx160$–$165$ in these units. (A), (E) slip by a factor 10; (B), (C) come from an arithmetic slip in $\\hbar\\omega_0/E_h$ (e.g. $0.13$ or $0.045$).",
-"t": "Lorentz model — static polarizability and the sign of the light shift · DC polarizability",
-"s": "Classical electron oscillator with resonance wavelength $\\lambda_0=589$ nm, $\\alpha(\\omega)=\\frac{e^2}{m}\\frac{1}{\\omega_0^2-\\omega^2-\\ii\\gamma\\omega}$.\nUseful: $hc\\approx1240$ eV nm, $E_h\\approx27.2$ eV; in atomic units $\\alpha(0)=1/\\omega_0^2$ with $\\omega_0\\to\\hbar\\omega_0/E_h$.",
-"src": "st-lorentz-sodium#0"
-},
-{
-"id": "L11-025",
-"lec": "L11",
-"type": "calc",
-"level": 1,
-"q": "A laser slightly below $\\omega_0$ ($\\omega<\\omega_0$) is applied. What are the signs of $\\mathrm{Re}\\,\\alpha$ and of the ground-state light shift?",
-"choices": [
-"$\\mathrm{Re}\\,\\alpha>0$, shift negative (attractive)",
-"$\\mathrm{Re}\\,\\alpha>0$, shift positive",
-"$\\mathrm{Re}\\,\\alpha<0$, shift negative",
-"$\\mathrm{Re}\\,\\alpha<0$, shift positive",
-"$\\mathrm{Re}\\,\\alpha=0$, no shift"
-],
-"answer": 0,
-"why": "Below resonance $\\omega_0^2-\\omega^2>0\\Rightarrow\\mathrm{Re}\\,\\alpha>0$ and $U=-\\mathrm{Re}\\,\\alpha\\,I/2\\epsilon_0c<0$: red detuning attracts. (B), (D) have the wrong sign of $U$ for the given $\\mathrm{Re}\\,\\alpha$.",
-"t": "Lorentz model — static polarizability and the sign of the light shift · Sign",
-"s": "Classical electron oscillator with resonance wavelength $\\lambda_0=589$ nm, $\\alpha(\\omega)=\\frac{e^2}{m}\\frac{1}{\\omega_0^2-\\omega^2-\\ii\\gamma\\omega}$.\nUseful: $hc\\approx1240$ eV nm, $E_h\\approx27.2$ eV; in atomic units $\\alpha(0)=1/\\omega_0^2$ with $\\omega_0\\to\\hbar\\omega_0/E_h$.",
-"src": "st-lorentz-sodium#1"
-},
-{
-"id": "L11-026",
-"lec": "L11",
-"type": "calc",
-"level": 1,
-"q": "The laser is now slightly above $\\omega_0$. What happens to the dipole force on a ground-state atom?",
-"choices": [
-"It stays attractive, because $\\mathrm{Im}\\,\\alpha$ dominates",
-"It is zero, because the atom is resonant",
-"It vanishes only exactly at $\\omega=\\omega_0$ and has the same sign on both sides",
-"It becomes repulsive: $\\mathrm{Re}\\,\\alpha$ changes sign at resonance, so the atoms are pushed out of the high-intensity region",
-"It becomes twice as large"
-],
-"answer": 3,
-"why": "$\\mathrm{Re}\\,\\alpha$ changes sign at resonance; blue detuning repels. (A), (C) ignore the sign change; (B) confuses slightly above with exactly at resonance.",
-"t": "Lorentz model — static polarizability and the sign of the light shift · Above resonance",
-"s": "Classical electron oscillator with resonance wavelength $\\lambda_0=589$ nm, $\\alpha(\\omega)=\\frac{e^2}{m}\\frac{1}{\\omega_0^2-\\omega^2-\\ii\\gamma\\omega}$.\nUseful: $hc\\approx1240$ eV nm, $E_h\\approx27.2$ eV; in atomic units $\\alpha(0)=1/\\omega_0^2$ with $\\omega_0\\to\\hbar\\omega_0/E_h$.",
-"src": "st-lorentz-sodium#2"
-},
-{
-"id": "L11-027",
-"lec": "L11",
-"type": "exam",
-"level": 3,
-"q": "How do you get the first-order $n=3$ shifts?",
-"choices": [
-"Non-degenerate PT for each of the nine states",
-"Second order with the $1s$ polarizability",
-"Exact solution in spherical coordinates with the $1/r$ potential",
-"Variational ansatz with a field-dependent Bohr radius",
-"Degenerate PT: $9\\times9$ matrix of $H_1$, reduced by parity and $\\Delta m=0$ to blocks"
-],
-"answer": 4,
-"why": "Nine degenerate states (no fine structure); diagonal elements vanish but off-diagonals do not. (A) gives zero; (B) is the ground-state recipe; (C) separates only in parabolic, not spherical, coordinates.",
-"t": "Stark effect of hydrogen n = 3 — blocks, shifts, map · Route",
-"s": "Hydrogen, fine structure neglected, $H_1=e\\mathcal Ez=2e\\mathcal E r\\sqrt{\\pi/3}\\,Y_1^0$, $\\mathcal E=100$ V/cm ($ea_0\\mathcal E/h\\approx128$ MHz).\nRadial integrals ($a_0$): $\\mel{3s}{r}{3p}=-9\\sqrt2$, $\\mel{3p}{r}{3d}=-\\frac92\\sqrt5$.\nAngular: $\\int Y_{\\ell+1}^{m*}\\cos\\vartheta\\,Y_\\ell^m=\\sqrt{\\frac{(\\ell+1)^2-m^2}{(2\\ell+1)(2\\ell+3)}}$.\nFor $1s$: $\\Delta E/h\\approx0.56\\ \\mathrm{kHz}\\times(\\mathcal E/\\mathrm{kV\\,cm^{-1}})^2$.",
-"src": "st-exam-hydrogen-n3#0"
-},
-{
-"id": "L11-028",
-"lec": "L11",
-"type": "exam",
-"level": 3,
-"q": "What are the blocks of the $9\\times9$ matrix, listed by $m$?",
-"choices": [
-"$m=0$: $3\\times3$; $m=\\pm1$: $2\\times2$; $m=\\pm2$: $1\\times1$",
-"One $9\\times9$ block",
-"$m=0$: $2\\times2$; all others $1\\times1$",
-"$m=0$: $3\\times3$; $m=\\pm1$: $3\\times3$; $m=\\pm2$: $3\\times3$",
-"$m=0$: $1\\times1$; $m=\\pm1$: $2\\times2$; $m=\\pm2$: $3\\times3$"
-],
-"answer": 0,
-"why": "Parity: $\\Delta\\ell=\\pm1$; $\\Delta m=0$: blocks of fixed $m$ with $\\ell\\ge\\abs m$: $3,2,1$ states. (E) reverses the order; (B) ignores the selection rules.",
-"t": "Stark effect of hydrogen n = 3 — blocks, shifts, map · (a) Block structure",
-"s": "Hydrogen, fine structure neglected, $H_1=e\\mathcal Ez=2e\\mathcal E r\\sqrt{\\pi/3}\\,Y_1^0$, $\\mathcal E=100$ V/cm ($ea_0\\mathcal E/h\\approx128$ MHz).\nRadial integrals ($a_0$): $\\mel{3s}{r}{3p}=-9\\sqrt2$, $\\mel{3p}{r}{3d}=-\\frac92\\sqrt5$.\nAngular: $\\int Y_{\\ell+1}^{m*}\\cos\\vartheta\\,Y_\\ell^m=\\sqrt{\\frac{(\\ell+1)^2-m^2}{(2\\ell+1)(2\\ell+3)}}$.\nFor $1s$: $\\Delta E/h\\approx0.56\\ \\mathrm{kHz}\\times(\\mathcal E/\\mathrm{kV\\,cm^{-1}})^2$.",
-"src": "st-exam-hydrogen-n3#1"
-},
-{
-"id": "L11-029",
-"lec": "L11",
-"type": "exam",
-"level": 3,
-"q": "What is $\\abs{\\mel{3s}{e\\mathcal Ez}{3p_0}}/(ea_0\\mathcal E)$?",
-"choices": [
-"$3\\sqrt2\\approx4.2$",
-"$3\\sqrt3\\approx5.2$",
-"$9$",
-"$9\\sqrt2\\approx12.7$",
-"$3\\sqrt6\\approx7.3$"
-],
-"answer": 4,
-"why": "Angular factor $\\sqrt{1/3}$ ($\\ell=0,m=0$); times $9\\sqrt2$ gives $3\\sqrt6\\approx7.3$. (D) forgets the angular factor.",
-"t": "Stark effect of hydrogen n = 3 — blocks, shifts, map · (b) Matrix element $3s$–$3p_0$",
-"s": "Hydrogen, fine structure neglected, $H_1=e\\mathcal Ez=2e\\mathcal E r\\sqrt{\\pi/3}\\,Y_1^0$, $\\mathcal E=100$ V/cm ($ea_0\\mathcal E/h\\approx128$ MHz).\nRadial integrals ($a_0$): $\\mel{3s}{r}{3p}=-9\\sqrt2$, $\\mel{3p}{r}{3d}=-\\frac92\\sqrt5$.\nAngular: $\\int Y_{\\ell+1}^{m*}\\cos\\vartheta\\,Y_\\ell^m=\\sqrt{\\frac{(\\ell+1)^2-m^2}{(2\\ell+1)(2\\ell+3)}}$.\nFor $1s$: $\\Delta E/h\\approx0.56\\ \\mathrm{kHz}\\times(\\mathcal E/\\mathrm{kV\\,cm^{-1}})^2$.",
-"src": "st-exam-hydrogen-n3#2"
-},
-{
-"id": "L11-030",
-"lec": "L11",
-"type": "exam",
-"level": 3,
-"q": "What is $\\abs{\\mel{3p_0}{e\\mathcal Ez}{3d_0}}/(ea_0\\mathcal E)$?",
-"choices": [
-"$\\frac92$",
-"$3\\sqrt2\\approx4.2$",
-"$3\\sqrt3\\approx5.2$",
-"$\\frac92\\sqrt5\\approx10$",
-"$3\\sqrt6\\approx7.3$"
-],
-"answer": 2,
-"why": "Angular factor $\\sqrt{4/15}$ ($\\ell=1,m=0$); times $\\frac92\\sqrt5$ gives $3\\sqrt3\\approx5.2$. (D) forgets the angular factor; (A) is the $m=\\pm1$ value.",
-"t": "Stark effect of hydrogen n = 3 — blocks, shifts, map · (c) Matrix element $3p_0$–$3d_0$",
-"s": "Hydrogen, fine structure neglected, $H_1=e\\mathcal Ez=2e\\mathcal E r\\sqrt{\\pi/3}\\,Y_1^0$, $\\mathcal E=100$ V/cm ($ea_0\\mathcal E/h\\approx128$ MHz).\nRadial integrals ($a_0$): $\\mel{3s}{r}{3p}=-9\\sqrt2$, $\\mel{3p}{r}{3d}=-\\frac92\\sqrt5$.\nAngular: $\\int Y_{\\ell+1}^{m*}\\cos\\vartheta\\,Y_\\ell^m=\\sqrt{\\frac{(\\ell+1)^2-m^2}{(2\\ell+1)(2\\ell+3)}}$.\nFor $1s$: $\\Delta E/h\\approx0.56\\ \\mathrm{kHz}\\times(\\mathcal E/\\mathrm{kV\\,cm^{-1}})^2$.",
-"src": "st-exam-hydrogen-n3#3"
-},
-{
-"id": "L11-031",
-"lec": "L11",
-"type": "exam",
-"level": 3,
-"q": "What is the largest eigenvalue of the $m=0$ block, divided by $h$?",
-"choices": [
-"$\\approx115$ MHz",
-"$\\approx580$ MHz",
-"$\\approx2.3$ GHz",
-"$\\approx1.15$ GHz",
-"$\\approx11.5$ GHz"
-],
-"answer": 3,
-"why": "$\\sqrt{a^2+b^2}=\\sqrt{54+27}=9$ in units of $ea_0\\mathcal E$: $9\\times128\\approx1.15$ GHz. (B) is the $m=\\pm1$ shift $4.5ea_0\\mathcal E$; (C) doubles; (A), (E) slip by ten.",
-"t": "Stark effect of hydrogen n = 3 — blocks, shifts, map · (d) Largest shift of the shell",
-"s": "Hydrogen, fine structure neglected, $H_1=e\\mathcal Ez=2e\\mathcal E r\\sqrt{\\pi/3}\\,Y_1^0$, $\\mathcal E=100$ V/cm ($ea_0\\mathcal E/h\\approx128$ MHz).\nRadial integrals ($a_0$): $\\mel{3s}{r}{3p}=-9\\sqrt2$, $\\mel{3p}{r}{3d}=-\\frac92\\sqrt5$.\nAngular: $\\int Y_{\\ell+1}^{m*}\\cos\\vartheta\\,Y_\\ell^m=\\sqrt{\\frac{(\\ell+1)^2-m^2}{(2\\ell+1)(2\\ell+3)}}$.\nFor $1s$: $\\Delta E/h\\approx0.56\\ \\mathrm{kHz}\\times(\\mathcal E/\\mathrm{kV\\,cm^{-1}})^2$.",
-"src": "st-exam-hydrogen-n3#4"
-},
-{
-"id": "L11-032",
-"lec": "L11",
-"type": "exam",
-"level": 3,
-"q": "What are the first-order energies (units $ea_0\\mathcal E$) and their degeneracies?",
-"choices": [
-"$\\pm9$ (1 each), $\\pm4.5$ (1 each), $0$ (5)",
-"$\\pm3$ (2 each), $0$ (5)",
-"$\\pm9$ (1 each), $\\pm4.5$ (2 each), $0$ (1)",
-"$\\pm9$ (2 each), $\\pm4.5$ (1 each), $0$ (3)",
-"$\\pm9$ (1 each), $\\pm4.5$ (2 each), $0$ (3)"
-],
-"answer": 4,
-"why": "Total $1+1+2+2+3=9$; $\\pm4.5$ each from $m=+1$ and $m=-1$; zero: one $m=0$ state and $3d_{\\pm2}$. (A) misses the $m=\\pm1$ doubling; (B) is the $n=2$ pattern; (C) does not sum to 9.",
-"t": "Stark effect of hydrogen n = 3 — blocks, shifts, map · (e) Degeneracies at first order",
-"s": "Hydrogen, fine structure neglected, $H_1=e\\mathcal Ez=2e\\mathcal E r\\sqrt{\\pi/3}\\,Y_1^0$, $\\mathcal E=100$ V/cm ($ea_0\\mathcal E/h\\approx128$ MHz).\nRadial integrals ($a_0$): $\\mel{3s}{r}{3p}=-9\\sqrt2$, $\\mel{3p}{r}{3d}=-\\frac92\\sqrt5$.\nAngular: $\\int Y_{\\ell+1}^{m*}\\cos\\vartheta\\,Y_\\ell^m=\\sqrt{\\frac{(\\ell+1)^2-m^2}{(2\\ell+1)(2\\ell+3)}}$.\nFor $1s$: $\\Delta E/h\\approx0.56\\ \\mathrm{kHz}\\times(\\mathcal E/\\mathrm{kV\\,cm^{-1}})^2$.",
-"src": "st-exam-hydrogen-n3#5"
-},
-{
-"id": "L11-033",
-"lec": "L11",
-"type": "exam",
-"level": 3,
-"q": "What is the quadratic shift $\\abs{\\Delta E}/h$ of $1s$ at the same field?",
-"choices": [
-"$\\approx0.56$ Hz",
-"$\\approx56$ Hz",
-"$\\approx5.6$ kHz",
-"$\\approx560$ kHz",
-"$\\approx5.6$ Hz"
-],
-"answer": 4,
-"why": "$0.56\\ \\mathrm{kHz}\\times(0.1)^2=5.6$ Hz, vastly below the GHz-scale linear shifts of $n=3$. (A)–(D) are powers of ten off (e.g. $100$ V/cm used as $100$ kV/cm).",
-"t": "Stark effect of hydrogen n = 3 — blocks, shifts, map · (f) Compare with the ground state",
-"s": "Hydrogen, fine structure neglected, $H_1=e\\mathcal Ez=2e\\mathcal E r\\sqrt{\\pi/3}\\,Y_1^0$, $\\mathcal E=100$ V/cm ($ea_0\\mathcal E/h\\approx128$ MHz).\nRadial integrals ($a_0$): $\\mel{3s}{r}{3p}=-9\\sqrt2$, $\\mel{3p}{r}{3d}=-\\frac92\\sqrt5$.\nAngular: $\\int Y_{\\ell+1}^{m*}\\cos\\vartheta\\,Y_\\ell^m=\\sqrt{\\frac{(\\ell+1)^2-m^2}{(2\\ell+1)(2\\ell+3)}}$.\nFor $1s$: $\\Delta E/h\\approx0.56\\ \\mathrm{kHz}\\times(\\mathcal E/\\mathrm{kV\\,cm^{-1}})^2$.",
-"src": "st-exam-hydrogen-n3#6"
-},
-{
-"id": "L11-034",
+"id": "L11-005",
 "lec": "L11",
 "type": "exam",
 "level": 3,
@@ -14582,197 +4931,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L11-035",
-"lec": "L11",
-"type": "calc",
-"level": 1,
-"q": "For $\\omega\\ll\\omega_0$, which term of the left-hand side balances the drive?",
-"choices": [
-"The spring term $\\omega_0^2p$, so $p$ follows $E$ instantaneously (in phase)",
-"The inertia term $\\ddot p$, so $p$ is opposite to $E$",
-"The damping term $\\gamma\\dot p$, so $p$ lags by $\\pi/2$",
-"All three terms equally",
-"No term: the response vanishes"
-],
-"answer": 0,
-"why": "$\\abs{\\ddot p}\\sim\\omega^2p\\ll\\omega_0^2p$ and $\\abs{\\gamma\\dot p}\\sim\\gamma\\omega p\\ll\\omega_0^2p$. Quasi-static response, $p=\\frac{e^2}{m\\omega_0^2}E$, the static polarizability. (C) is the resonant case, (B) the fast-driving case.",
-"t": "Lorentz oscillator — reading the three limits from the equation of motion · Slow driving",
-"s": "A damped, driven oscillator for the induced dipole, $\\ddot p+\\gamma\\dot p+\\omega_0^2p=\\frac{e^2}{m}E_0\\cos\\omega t$, with\n$\\omega,\\omega_0\\gg\\gamma$. Without solving the full steady state, decide in each regime which term balances the drive.",
-"src": "lm-limits-route#0"
-},
-{
-"id": "L11-036",
-"lec": "L11",
-"type": "calc",
-"level": 1,
-"q": "At $\\omega=\\omega_0$ the spring and inertia terms cancel ($-\\omega^2p+\\omega_0^2p=0$). What is left to balance the drive?",
-"choices": [
-"Nothing, the amplitude diverges",
-"The spring term alone",
-"The inertia term alone",
-"The damping term $\\gamma\\dot p$ alone, so $p$ is finite, set by $\\gamma$, and lags by $\\pi/2$",
-"The sum of spring and damping terms"
-],
-"answer": 3,
-"why": "$\\gamma\\dot p=\\frac{e^2}{m}E_0\\cos\\omega t$ with $\\dot p\\propto\\sin$-type gives $p=\\frac{e^2E_0}{m\\gamma\\omega_0}\\sin\\omega t$. (A) is the undamped limit $\\gamma\\to0$; (B), (C) cancel at resonance.",
-"t": "Lorentz oscillator — reading the three limits from the equation of motion · Resonance",
-"s": "A damped, driven oscillator for the induced dipole, $\\ddot p+\\gamma\\dot p+\\omega_0^2p=\\frac{e^2}{m}E_0\\cos\\omega t$, with\n$\\omega,\\omega_0\\gg\\gamma$. Without solving the full steady state, decide in each regime which term balances the drive.",
-"src": "lm-limits-route#1"
-},
-{
-"id": "L11-037",
-"lec": "L11",
-"type": "calc",
-"level": 1,
-"q": "For $\\omega\\gg\\omega_0$, how does $p(t)$ behave relative to $E(t)$?",
-"choices": [
-"In phase, amplitude $\\frac{e^2E_0}{m\\omega_0^2}$",
-"In antiphase (lag $\\pi$), amplitude $\\frac{e^2E_0}{m\\omega^2}$, because the inertia term dominates",
-"Lagging by $\\pi/2$, amplitude $\\frac{e^2E_0}{m\\gamma\\omega}$",
-"In antiphase with amplitude $\\frac{e^2E_0}{m\\omega_0^2}$",
-"In phase with amplitude $\\frac{e^2E_0}{m\\omega^2}$"
-],
-"answer": 1,
-"why": "$-\\omega^2p\\simeq\\frac{e^2}{m}E_0\\cos\\omega t$ gives $p=-\\frac{e^2}{m\\omega^2}E_0\\cos\\omega t$: the free-electron response, as in plasma and X-ray scattering. (A) is the slow limit; (E) misses the sign; (D) mixes amplitudes.",
-"t": "Lorentz oscillator — reading the three limits from the equation of motion · Fast driving",
-"s": "A damped, driven oscillator for the induced dipole, $\\ddot p+\\gamma\\dot p+\\omega_0^2p=\\frac{e^2}{m}E_0\\cos\\omega t$, with\n$\\omega,\\omega_0\\gg\\gamma$. Without solving the full steady state, decide in each regime which term balances the drive.",
-"src": "lm-limits-route#2"
-},
-{
-"id": "L11-038",
-"lec": "L11",
-"type": "calc",
-"level": 1,
-"q": "Steps: (1) complex ansatz $p=\\mathrm{Re}[\\tilde\\alpha E_0\\ee^{-\\ii\\omega t}]$ gives $\\tilde\\alpha=\\frac{e^2}{m}\\frac{1}{\\omega_0^2-\\omega^2-\\ii\\gamma\\omega}$; (2) rationalise to separate $\\mathrm{Re}\\,\\alpha$ and $\\mathrm{Im}\\,\\alpha$ over $(\\omega_0^2-\\omega^2)^2+\\gamma^2\\omega^2$; (3) keep the dominant denominator term in each regime; (4) form the ratio $\\abs{\\mathrm{Re}\\,\\alpha/\\mathrm{Im}\\,\\alpha}=\\abs{\\omega_0^2-\\omega^2}/\\gamma\\omega$; (5) read the phase from $\\tan\\varphi=\\mathrm{Im}\\,\\alpha/\\mathrm{Re}\\,\\alpha$ and sketch. Which sequence is efficient?",
-"choices": [
-"1 → 2 → 3 → 4 → 5",
-"3 → 1 → 2 → 4 → 5",
-"1 → 3 → 2 → 4 → 5",
-"1 → 2 → 4 → 3 → 5",
-"5 → 1 → 2 → 3 → 4"
-],
-"answer": 0,
-"why": "Ansatz, separation, limits, ratio, phase and picture. (B), (C) take limits before the expression is derived or separated (the slow way); (D) forms the ratio before the limits are known; (E) cannot read a phase before it exists.",
-"t": "Lorentz oscillator — reading the three limits from the equation of motion · Order the derivation of the table",
-"s": "A damped, driven oscillator for the induced dipole, $\\ddot p+\\gamma\\dot p+\\omega_0^2p=\\frac{e^2}{m}E_0\\cos\\omega t$, with\n$\\omega,\\omega_0\\gg\\gamma$. Without solving the full steady state, decide in each regime which term balances the drive.",
-"src": "lm-limits-route#3"
-},
-{
-"id": "L11-039",
-"lec": "L11",
-"type": "calc",
-"level": 1,
-"q": "What is the exact ratio $\\abs{\\mathrm{Re}\\,\\alpha/\\mathrm{Im}\\,\\alpha}=\\abs{\\omega_0^2-\\omega^2}/(\\gamma\\omega)$?",
-"choices": [
-"$7.5$",
-"$37.5$",
-"$75$",
-"$100$",
-"$750$"
-],
-"answer": 2,
-"why": "The denominators cancel: $(1-0.25)/(0.02\\times0.5)=0.75/0.01=75$. (D) is the leading-order table value $\\omega_0^2/\\gamma\\omega$; (A), (E) slip by ten; (B) halves.",
-"t": "Dispersion versus absorption below resonance and at the mirror frequency · Exact ratio",
-"s": "A Lorentz oscillator with $\\gamma/\\omega_0=0.02$ is driven at $\\omega=0.5\\,\\omega_0$.\n$\\mathrm{Re}\\,\\alpha\\propto\\frac{\\omega_0^2-\\omega^2}{(\\omega_0^2-\\omega^2)^2+\\gamma^2\\omega^2}$, $\\mathrm{Im}\\,\\alpha\\propto\\frac{\\gamma\\omega}{(\\omega_0^2-\\omega^2)^2+\\gamma^2\\omega^2}$ (same prefactor).",
-"src": "lm-ratio-detuning#0"
-},
-{
-"id": "L11-040",
-"lec": "L11",
-"type": "calc",
-"level": 1,
-"q": "The tabulated limit for $\\omega\\ll\\omega_0$ is $\\omega_0^2/(\\gamma\\omega)=100$. By what factor does it overestimate the exact ratio here?",
-"choices": [
-"No overestimate: the table is exact",
-"$\\approx1.33$ (the factor $1/(1-r^2)$ with $r=0.5$)",
-"$\\approx2$",
-"$\\approx4$",
-"$\\approx0.75$ (it underestimates)"
-],
-"answer": 1,
-"why": "$100/75=1/(1-r^2)=4/3$, i.e. $33\\,\\%$. The table needs $\\omega\\ll\\omega_0$ for quantitative use; qualitatively, \"dispersion dominates\" holds for all $r$ not within $\\gamma$ of 1. (E) has the direction wrong.",
-"t": "Dispersion versus absorption below resonance and at the mirror frequency · Ratio from the table",
-"s": "A Lorentz oscillator with $\\gamma/\\omega_0=0.02$ is driven at $\\omega=0.5\\,\\omega_0$.\n$\\mathrm{Re}\\,\\alpha\\propto\\frac{\\omega_0^2-\\omega^2}{(\\omega_0^2-\\omega^2)^2+\\gamma^2\\omega^2}$, $\\mathrm{Im}\\,\\alpha\\propto\\frac{\\gamma\\omega}{(\\omega_0^2-\\omega^2)^2+\\gamma^2\\omega^2}$ (same prefactor).",
-"src": "lm-ratio-detuning#1"
-},
-{
-"id": "L11-041",
-"lec": "L11",
-"type": "calc",
-"level": 1,
-"q": "What is the phase lag $\\varphi$ of $p$ behind $E$?",
-"choices": [
-"$\\approx0.08^\\circ$",
-"$\\approx7.6^\\circ$",
-"$\\approx45^\\circ$",
-"$\\approx76^\\circ$",
-"$\\approx0.76^\\circ$"
-],
-"answer": 4,
-"why": "$\\tan\\varphi=\\mathrm{Im}\\,\\alpha/\\mathrm{Re}\\,\\alpha=1/75=0.013$, so $\\varphi\\approx0.76^\\circ$, first quadrant and tiny. (C) would be the half-width point of a resonance; (D) confuses ratio with phase; (A), (B) slip by ten.",
-"t": "Dispersion versus absorption below resonance and at the mirror frequency · Phase lag",
-"s": "A Lorentz oscillator with $\\gamma/\\omega_0=0.02$ is driven at $\\omega=0.5\\,\\omega_0$.\n$\\mathrm{Re}\\,\\alpha\\propto\\frac{\\omega_0^2-\\omega^2}{(\\omega_0^2-\\omega^2)^2+\\gamma^2\\omega^2}$, $\\mathrm{Im}\\,\\alpha\\propto\\frac{\\gamma\\omega}{(\\omega_0^2-\\omega^2)^2+\\gamma^2\\omega^2}$ (same prefactor).",
-"src": "lm-ratio-detuning#2"
-},
-{
-"id": "L11-042",
-"lec": "L11",
-"type": "calc",
-"level": 1,
-"q": "Now the drive is at $\\omega^\\prime=\\omega_0/r=2\\omega_0$ (same distance on a logarithmic scale, above resonance). How do the ratio $\\abs{\\mathrm{Re}/\\mathrm{Im}}$ and the lag behave?",
-"choices": [
-"A different ratio, and the lag is $\\varphi$",
-"The same ratio, and the lag is $\\varphi$",
-"The ratio is $1/r^2$ times larger, and the lag is $\\pi-\\varphi$",
-"The same ratio, and the lag is $\\pi-\\varphi$",
-"The same ratio, and the lag is $\\pi/2-\\varphi$"
-],
-"answer": 3,
-"why": "$\\abs{1-r^{-2}}/(g/r)=(1-r^2)/(gr)$ is symmetric under $\\omega\\to\\omega_0^2/\\omega$, but $\\mathrm{Re}\\,\\alpha$ changes sign: $\\tan\\varphi<0$ with $\\mathrm{Im}\\,\\alpha>0$ puts $\\varphi$ in the second quadrant, $\\varphi_{\\rm mirror}=\\pi-\\varphi$.",
-"t": "Dispersion versus absorption below resonance and at the mirror frequency · Mirror frequency",
-"s": "A Lorentz oscillator with $\\gamma/\\omega_0=0.02$ is driven at $\\omega=0.5\\,\\omega_0$.\n$\\mathrm{Re}\\,\\alpha\\propto\\frac{\\omega_0^2-\\omega^2}{(\\omega_0^2-\\omega^2)^2+\\gamma^2\\omega^2}$, $\\mathrm{Im}\\,\\alpha\\propto\\frac{\\gamma\\omega}{(\\omega_0^2-\\omega^2)^2+\\gamma^2\\omega^2}$ (same prefactor).",
-"src": "lm-ratio-detuning#3"
-},
-{
-"id": "L11-043",
-"lec": "L11",
-"type": "calc",
-"level": 2,
-"q": "Which expression gives the lag $\\varphi$ for $\\omega<\\omega_0$?",
-"choices": [
-"$\\varphi=\\arctan\\dfrac{\\omega_0^2-\\omega^2}{\\gamma\\omega}$",
-"$\\varphi=\\arctan\\dfrac{\\gamma\\omega}{\\omega^2-\\omega_0^2}$",
-"$\\varphi=\\arctan\\dfrac{\\gamma}{\\omega_0-\\omega}$",
-"$\\varphi=\\arctan\\dfrac{\\gamma\\omega}{\\omega_0^2-\\omega^2}$",
-"$\\varphi=\\arctan\\dfrac{\\gamma\\omega_0}{\\omega_0^2+\\omega^2}$"
-],
-"answer": 3,
-"why": "Write $\\frac{1}{\\omega_0^2-\\omega^2-\\ii\\gamma\\omega}=\\abs\\alpha\\ee^{\\ii\\varphi}$ with $\\tan\\varphi=\\mathrm{Im}/\\mathrm{Re}=\\gamma\\omega/(\\omega_0^2-\\omega^2)$. For $\\omega>\\omega_0$ add $\\pi$ so that $\\varphi\\in(0,\\pi)$. (A) is the inverse; (B) has the wrong sign for $\\omega<\\omega_0$; (C), (E) are not the exact form.",
-"t": "Phase lag of a driven oscillator across the resonance · Write $\\varphi(\\omega)$ below resonance",
-"s": "A driven damped oscillator, $\\ddot p+\\gamma\\dot p+\\omega_0^2p=F\\cos\\omega t$, with $\\gamma/\\omega_0=0.04$. In steady state\n$p=\\abs\\alpha F\\cos(\\omega t-\\varphi)$.",
-"src": "lm-phase-halfwidth#0"
-},
-{
-"id": "L11-044",
-"lec": "L11",
-"type": "calc",
-"level": 2,
-"q": "What is the lag at $\\omega=\\omega_0-\\gamma/2$?",
-"choices": [
-"$\\approx5^\\circ$",
-"$\\approx22^\\circ$",
-"$\\approx135^\\circ$",
-"$\\approx90^\\circ$",
-"$\\approx45^\\circ$"
-],
-"answer": 4,
-"why": "Near resonance $\\omega_0^2-\\omega^2\\simeq2\\omega_0\\cdot\\gamma/2=\\gamma\\omega_0$, so $\\tan\\varphi\\simeq1$: $\\varphi\\simeq45^\\circ$ (small corrections $\\sim\\gamma/\\omega_0$). (D) is the lag exactly at resonance; (C) the upper half-width point.",
-"t": "Phase lag of a driven oscillator across the resonance · Lag below the half-width point",
-"s": "A driven damped oscillator, $\\ddot p+\\gamma\\dot p+\\omega_0^2p=F\\cos\\omega t$, with $\\gamma/\\omega_0=0.04$. In steady state\n$p=\\abs\\alpha F\\cos(\\omega t-\\varphi)$.",
-"src": "lm-phase-halfwidth#1"
-},
-{
-"id": "L11-045",
+"id": "L11-006",
 "lec": "L11",
 "type": "calc",
 "level": 2,
@@ -14791,26 +4950,7 @@ window.QUESTIONS = [
 "src": "lm-phase-halfwidth#2"
 },
 {
-"id": "L11-046",
-"lec": "L11",
-"type": "calc",
-"level": 2,
-"q": "Which statement about the lag is NOT true?",
-"choices": [
-"$\\varphi$ rises from $0$ through $\\pi/2$ at $\\omega_0$ to $\\pi$, always growing (the response never leads the drive)",
-"The rise from $\\pi/4$ to $3\\pi/4$ takes place over a frequency interval of about $\\gamma$, so smaller damping gives a sharper phase jump",
-"At $\\omega=\\omega_0$ the lag is $\\pi/2$ for any $\\gamma>0$",
-"Above resonance $\\mathrm{Re}\\,\\alpha<0$, so $\\varphi$ lies in the second quadrant",
-"For $\\omega\\gg\\omega_0$ the response leads the drive by $\\pi$"
-],
-"answer": 4,
-"why": "Causality: the response cannot precede the drive, so the phase is a lag in $(0,\\pi)$; a lag by $\\pi$ and a lead by $\\pi$ look identical in a sketch, but the lag is the physically continuous description. All other statements are true.",
-"t": "Phase lag of a driven oscillator across the resonance · Check",
-"s": "A driven damped oscillator, $\\ddot p+\\gamma\\dot p+\\omega_0^2p=F\\cos\\omega t$, with $\\gamma/\\omega_0=0.04$. In steady state\n$p=\\abs\\alpha F\\cos(\\omega t-\\varphi)$.",
-"src": "lm-phase-halfwidth#3"
-},
-{
-"id": "L11-047",
+"id": "L11-007",
 "lec": "L11",
 "type": "calc",
 "level": 2,
@@ -14829,45 +4969,7 @@ window.QUESTIONS = [
 "src": "lm-refractive-index#0"
 },
 {
-"id": "L11-048",
-"lec": "L11",
-"type": "calc",
-"level": 2,
-"q": "Using the static limit $\\mathrm{Re}\\,\\alpha\\to e^2/(m\\omega_0^2)$, what is $n-1$?",
-"choices": [
-"$\\approx10^{-6}$",
-"$\\approx10^{-5}$",
-"$\\approx10^{-3}$",
-"$\\approx10^{-4}$",
-"$\\approx10^{-2}$"
-],
-"answer": 3,
-"why": "$n-1=2\\pi\\times3.7\\times10^{-6}\\times4.8\\approx1.1\\times10^{-4}$, the right order for air ($2.9\\times10^{-4}$). The other options are powers of ten off.",
-"t": "Real part of $\\alpha$ as a refractive index — a dilute gas far below resonance · Compute $n-1$",
-"s": "A dilute gas of atoms (each a Lorentz oscillator with resonance wavelength $\\lambda_0=100$ nm) has number density\n$N=2.5\\times10^{25}$ m$^{-3}$ ($\\approx$ air at 1 bar). Visible light ($\\omega\\ll\\omega_0$) passes through; $\\gamma$ is negligible.\nUseful (atomic units): $\\hbar\\omega_0=124\\ \\mathrm{eV}\\,\\mathrm{nm}/100\\ \\mathrm{nm}\\approx12.4$ eV $=0.46\\,E_h$, so $\\alpha(0)=1/\\omega_0^2\\approx4.8$;\n$N a_0^3\\approx3.7\\times10^{-6}$; $n-1=2\\pi N\\alpha$ in these units.",
-"src": "lm-refractive-index#1"
-},
-{
-"id": "L11-049",
-"lec": "L11",
-"type": "calc",
-"level": 2,
-"q": "What is $\\mathrm{Im}\\,\\alpha/\\mathrm{Re}\\,\\alpha=\\gamma\\omega/(\\omega_0^2-\\omega^2)$ at $\\lambda=550$ nm for $\\gamma/\\omega_0=10^{-7}$?",
-"choices": [
-"$\\approx2\\times10^{-10}$",
-"$\\approx2\\times10^{-6}$",
-"$\\approx2\\times10^{-4}$",
-"$\\approx2\\times10^{-8}$",
-"$\\approx0.2$"
-],
-"answer": 3,
-"why": "With $\\omega/\\omega_0=100/550\\approx0.18$: $10^{-7}\\times0.18/(1-0.03)\\approx2\\times10^{-8}$. Far from resonance the gas is transparent: dispersion without absorption. This is why glass and air are clear.",
-"t": "Real part of $\\alpha$ as a refractive index — a dilute gas far below resonance · Ratio of absorption to dispersion",
-"s": "A dilute gas of atoms (each a Lorentz oscillator with resonance wavelength $\\lambda_0=100$ nm) has number density\n$N=2.5\\times10^{25}$ m$^{-3}$ ($\\approx$ air at 1 bar). Visible light ($\\omega\\ll\\omega_0$) passes through; $\\gamma$ is negligible.\nUseful (atomic units): $\\hbar\\omega_0=124\\ \\mathrm{eV}\\,\\mathrm{nm}/100\\ \\mathrm{nm}\\approx12.4$ eV $=0.46\\,E_h$, so $\\alpha(0)=1/\\omega_0^2\\approx4.8$;\n$N a_0^3\\approx3.7\\times10^{-6}$; $n-1=2\\pi N\\alpha$ in these units.",
-"src": "lm-refractive-index#2"
-},
-{
-"id": "L11-050",
+"id": "L11-008",
 "lec": "L11",
 "type": "calc",
 "level": 2,
@@ -14886,140 +4988,7 @@ window.QUESTIONS = [
 "src": "lm-refractive-index#3"
 },
 {
-"id": "L11-051",
-"lec": "L11",
-"type": "debug",
-"level": 2,
-"q": "Exactly one numbered line is wrong. Which one?",
-"choices": [
-"Line 1",
-"Line 2",
-"Line 3",
-"Line 4",
-"Line 5"
-],
-"answer": 3,
-"why": "$\\mathrm{Re}\\,\\alpha<0$ means the in-phase component is negative: $p$ is opposite to $E$, a lag of $\\pi$ (line 5 even draws the antiphase correctly). The ratio in line 3 only says which quadrature dominates, not its sign.",
-"t": "Debug the fast-driving limit of the Lorentz oscillator · Find the wrong line",
-"s": "A student fills the column $\\omega\\gg\\omega_0$ for $\\ddot p+\\gamma\\dot p+\\omega_0^2p=\\frac{e^2}{m}E_0\\cos\\omega t$ ($\\omega\\gg\\omega_0\\gg\\gamma$).\n\n1. Inertia dominates the left-hand side, $-\\omega^2p\\simeq\\frac{e^2}{m}E_0\\cos\\omega t$.\n2. $\\mathrm{Re}\\,\\alpha=-\\frac{e^2}{m\\omega^2}$, and $\\mathrm{Im}\\,\\alpha=\\frac{e^2}{m}\\frac{\\gamma\\omega}{\\omega^4}=\\frac{e^2\\gamma}{m\\omega^3}>0$.\n3. $\\abs{\\mathrm{Re}\\,\\alpha/\\mathrm{Im}\\,\\alpha}=\\omega/\\gamma\\gg1$, so dispersion dominates again.\n4. Since $\\mathrm{Re}\\,\\alpha<0$ and $\\mathrm{Im}\\,\\alpha\\ll\\abs{\\mathrm{Re}\\,\\alpha}$, $p$ lags $E$ by $0$ (it is in phase, as at low frequency).\n5. Sketch $p(t)=-\\frac{e^2E_0}{m\\omega^2}\\cos\\omega t$, a small-amplitude oscillation in antiphase with $E(t)$.",
-"src": "lm-spot-fast-driving#0"
-},
-{
-"id": "L11-052",
-"lec": "L11",
-"type": "debug",
-"level": 2,
-"q": "How large is the amplitude at $\\omega=5\\omega_0$ in units of the static amplitude $e^2E_0/(m\\omega_0^2)$?",
-"choices": [
-"$\\approx0.004$",
-"$\\approx0.04$",
-"$\\approx0.2$",
-"$\\approx1$",
-"$\\approx25$"
-],
-"answer": 1,
-"why": "$\\abs{\\mathrm{Re}\\,\\alpha}=\\frac{e^2}{m(\\omega^2-\\omega_0^2)}$ exactly (for $\\gamma\\to0$), so $1/(25-1)\\approx0.04$ (the limit $\\omega_0^2/\\omega^2=0.04$ is within 4 %). (C) is $1/5$; (E) inverts; (D) is the static value.",
-"t": "Debug the fast-driving limit of the Lorentz oscillator · Amplitude relative to the static value",
-"s": "A student fills the column $\\omega\\gg\\omega_0$ for $\\ddot p+\\gamma\\dot p+\\omega_0^2p=\\frac{e^2}{m}E_0\\cos\\omega t$ ($\\omega\\gg\\omega_0\\gg\\gamma$).\n\n1. Inertia dominates the left-hand side, $-\\omega^2p\\simeq\\frac{e^2}{m}E_0\\cos\\omega t$.\n2. $\\mathrm{Re}\\,\\alpha=-\\frac{e^2}{m\\omega^2}$, and $\\mathrm{Im}\\,\\alpha=\\frac{e^2}{m}\\frac{\\gamma\\omega}{\\omega^4}=\\frac{e^2\\gamma}{m\\omega^3}>0$.\n3. $\\abs{\\mathrm{Re}\\,\\alpha/\\mathrm{Im}\\,\\alpha}=\\omega/\\gamma\\gg1$, so dispersion dominates again.\n4. Since $\\mathrm{Re}\\,\\alpha<0$ and $\\mathrm{Im}\\,\\alpha\\ll\\abs{\\mathrm{Re}\\,\\alpha}$, $p$ lags $E$ by $0$ (it is in phase, as at low frequency).\n5. Sketch $p(t)=-\\frac{e^2E_0}{m\\omega^2}\\cos\\omega t$, a small-amplitude oscillation in antiphase with $E(t)$.",
-"src": "lm-spot-fast-driving#1"
-},
-{
-"id": "L11-053",
-"lec": "L11",
-"type": "debug",
-"level": 2,
-"q": "How do you get the lag unambiguously?",
-"choices": [
-"Use $\\tan\\varphi=\\mathrm{Im}\\,\\alpha/\\mathrm{Re}\\,\\alpha$ with the signs of both parts, so $\\varphi=\\pi-\\arctan\\abs{\\mathrm{Im}/\\mathrm{Re}}$ for $\\mathrm{Re}<0$",
-"It is always $\\pi/2$ for a damped oscillator",
-"Use only $\\abs{\\mathrm{Im}/\\mathrm{Re}}$",
-"Use $\\varphi=\\arctan(\\omega/\\gamma)$ for all frequencies",
-"Use $\\varphi=\\omega\\tau$ with the transit time $\\tau$"
-],
-"answer": 0,
-"why": "The quadrant is set by the signs: $(\\mathrm{Re},\\mathrm{Im})=(+,+)$, $(0,+)$, $(-,+)$ give lags in $(0,\\pi/2)$, $\\pi/2$, $(\\pi/2,\\pi)$. (C) loses the sign; (B) is only the resonant value.",
-"t": "Debug the fast-driving limit of the Lorentz oscillator · Phase from the signs",
-"s": "A student fills the column $\\omega\\gg\\omega_0$ for $\\ddot p+\\gamma\\dot p+\\omega_0^2p=\\frac{e^2}{m}E_0\\cos\\omega t$ ($\\omega\\gg\\omega_0\\gg\\gamma$).\n\n1. Inertia dominates the left-hand side, $-\\omega^2p\\simeq\\frac{e^2}{m}E_0\\cos\\omega t$.\n2. $\\mathrm{Re}\\,\\alpha=-\\frac{e^2}{m\\omega^2}$, and $\\mathrm{Im}\\,\\alpha=\\frac{e^2}{m}\\frac{\\gamma\\omega}{\\omega^4}=\\frac{e^2\\gamma}{m\\omega^3}>0$.\n3. $\\abs{\\mathrm{Re}\\,\\alpha/\\mathrm{Im}\\,\\alpha}=\\omega/\\gamma\\gg1$, so dispersion dominates again.\n4. Since $\\mathrm{Re}\\,\\alpha<0$ and $\\mathrm{Im}\\,\\alpha\\ll\\abs{\\mathrm{Re}\\,\\alpha}$, $p$ lags $E$ by $0$ (it is in phase, as at low frequency).\n5. Sketch $p(t)=-\\frac{e^2E_0}{m\\omega^2}\\cos\\omega t$, a small-amplitude oscillation in antiphase with $E(t)$.",
-"src": "lm-spot-fast-driving#2"
-},
-{
-"id": "L11-054",
-"lec": "L11",
-"type": "exam",
-"level": 3,
-"q": "Which route gives the table for the three regimes fastest?",
-"choices": [
-"Solve the equation of motion numerically for each $\\omega$",
-"Use $\\omega_0^2-\\omega^2\\simeq-2\\omega_0\\Delta$ in all three regimes",
-"Use perturbation theory in $\\gamma$ around the undamped solution at every frequency",
-"Fourier transform the equation and integrate over all frequencies",
-"Common denominator $(\\omega_0^2-\\omega^2)^2+\\gamma^2\\omega^2$; keep the dominant term in each regime; then ratio and phase from the signs of $\\mathrm{Re}$ and $\\mathrm{Im}$"
-],
-"answer": 4,
-"why": "The RWA form $-2\\omega_0\\Delta$ (B) only works near resonance; for $\\omega\\ll\\omega_0$ and $\\omega\\gg\\omega_0$ the full denominator is needed. (A), (D), (C) are slower than the algebraic route.",
-"t": "Lorentz oscillator for the sodium D line — table, amplitude and absorbed power · Plan",
-"s": "The classical electron oscillator of the sodium D line ($\\lambda_0=589$ nm) has the damping rate $\\gamma/2\\pi=10$ MHz.\nIt is driven by $E(t)=E_0\\cos\\omega t$ with $E_0=10$ V/m. $\\ddot p+\\gamma\\dot p+\\omega_0^2p=\\frac{e^2}{m}E$,\n$p=E_0[\\mathrm{Re}\\,\\alpha\\cos\\omega t+\\mathrm{Im}\\,\\alpha\\sin\\omega t]$.\nUseful: $\\gamma\\approx6\\times10^{7}\\ \\mathrm{s^{-1}}$, $\\omega_0\\approx3\\times10^{15}\\ \\mathrm{s^{-1}}$, $\\gamma/\\omega_0\\approx2\\times10^{-8}$,\n$e/m\\approx1.8\\times10^{11}$ C/kg, $e\\approx1.6\\times10^{-19}$ C.",
-"src": "lm-exam-sodium-oscillator#0"
-},
-{
-"id": "L11-055",
-"lec": "L11",
-"type": "exam",
-"level": 3,
-"q": "What is $\\abs{\\mathrm{Re}\\,\\alpha/\\mathrm{Im}\\,\\alpha}$ at $\\omega=\\omega_0/10$ (exact expression $\\abs{\\omega_0^2-\\omega^2}/\\gamma\\omega$)?",
-"choices": [
-"$\\approx5\\times10^{4}$",
-"$\\approx5\\times10^{6}$",
-"$\\approx5\\times10^{10}$",
-"$\\approx5\\times10^{8}$",
-"$\\approx0.5$"
-],
-"answer": 3,
-"why": "$0.99/(0.1\\times2\\times10^{-8})\\approx5\\times10^{8}$: practically pure dispersion, lag $\\approx2\\times10^{-9}$ rad. The other options are powers of ten off; (E) inverts the ratio.",
-"t": "Lorentz oscillator for the sodium D line — table, amplitude and absorbed power · (a) Ratio for slow driving",
-"s": "The classical electron oscillator of the sodium D line ($\\lambda_0=589$ nm) has the damping rate $\\gamma/2\\pi=10$ MHz.\nIt is driven by $E(t)=E_0\\cos\\omega t$ with $E_0=10$ V/m. $\\ddot p+\\gamma\\dot p+\\omega_0^2p=\\frac{e^2}{m}E$,\n$p=E_0[\\mathrm{Re}\\,\\alpha\\cos\\omega t+\\mathrm{Im}\\,\\alpha\\sin\\omega t]$.\nUseful: $\\gamma\\approx6\\times10^{7}\\ \\mathrm{s^{-1}}$, $\\omega_0\\approx3\\times10^{15}\\ \\mathrm{s^{-1}}$, $\\gamma/\\omega_0\\approx2\\times10^{-8}$,\n$e/m\\approx1.8\\times10^{11}$ C/kg, $e\\approx1.6\\times10^{-19}$ C.",
-"src": "lm-exam-sodium-oscillator#1"
-},
-{
-"id": "L11-056",
-"lec": "L11",
-"type": "exam",
-"level": 3,
-"q": "What is the amplitude $x_0=p_0/e$ of the electron displacement at $\\omega=\\omega_0$, $x_0=eE_0/(m\\gamma\\omega_0)$?",
-"choices": [
-"$\\approx10$ pm",
-"$\\approx1$ pm",
-"$\\approx0.1$ pm",
-"$\\approx100$ pm",
-"$\\approx10$ nm"
-],
-"answer": 0,
-"why": "$x_0=(e/m)E_0/(\\gamma\\omega_0)=1.8\\times10^{11}\\cdot10/(6\\times10^{7}\\cdot3\\times10^{15})\\approx10^{-11}$ m: about 10 pm, far below the Bohr radius, so the linear model is consistent. (D) would be the Bohr radius.",
-"t": "Lorentz oscillator for the sodium D line — table, amplitude and absorbed power · (b) Amplitude at resonance",
-"s": "The classical electron oscillator of the sodium D line ($\\lambda_0=589$ nm) has the damping rate $\\gamma/2\\pi=10$ MHz.\nIt is driven by $E(t)=E_0\\cos\\omega t$ with $E_0=10$ V/m. $\\ddot p+\\gamma\\dot p+\\omega_0^2p=\\frac{e^2}{m}E$,\n$p=E_0[\\mathrm{Re}\\,\\alpha\\cos\\omega t+\\mathrm{Im}\\,\\alpha\\sin\\omega t]$.\nUseful: $\\gamma\\approx6\\times10^{7}\\ \\mathrm{s^{-1}}$, $\\omega_0\\approx3\\times10^{15}\\ \\mathrm{s^{-1}}$, $\\gamma/\\omega_0\\approx2\\times10^{-8}$,\n$e/m\\approx1.8\\times10^{11}$ C/kg, $e\\approx1.6\\times10^{-19}$ C.",
-"src": "lm-exam-sodium-oscillator#2"
-},
-{
-"id": "L11-057",
-"lec": "L11",
-"type": "exam",
-"level": 3,
-"q": "What is the time-averaged power absorbed by one oscillator at resonance, $P=\\frac12E_0^2e^2/(m\\gamma)$?",
-"choices": [
-"$\\approx0.2$ fW",
-"$\\approx2$ fW",
-"$\\approx200$ fW",
-"$\\approx20$ fW",
-"$\\approx20$ pW"
-],
-"answer": 3,
-"why": "$P=\\frac12\\cdot100\\cdot(1.8\\times10^{11})(1.6\\times10^{-19})/6\\times10^{7}\\approx2\\times10^{-14}$ W $=20$ fW: $\\propto1/\\gamma$ and independent of $\\omega_0$. The other options are powers of ten off.",
-"t": "Lorentz oscillator for the sodium D line — table, amplitude and absorbed power · (c) Absorbed power at resonance",
-"s": "The classical electron oscillator of the sodium D line ($\\lambda_0=589$ nm) has the damping rate $\\gamma/2\\pi=10$ MHz.\nIt is driven by $E(t)=E_0\\cos\\omega t$ with $E_0=10$ V/m. $\\ddot p+\\gamma\\dot p+\\omega_0^2p=\\frac{e^2}{m}E$,\n$p=E_0[\\mathrm{Re}\\,\\alpha\\cos\\omega t+\\mathrm{Im}\\,\\alpha\\sin\\omega t]$.\nUseful: $\\gamma\\approx6\\times10^{7}\\ \\mathrm{s^{-1}}$, $\\omega_0\\approx3\\times10^{15}\\ \\mathrm{s^{-1}}$, $\\gamma/\\omega_0\\approx2\\times10^{-8}$,\n$e/m\\approx1.8\\times10^{11}$ C/kg, $e\\approx1.6\\times10^{-19}$ C.",
-"src": "lm-exam-sodium-oscillator#3"
-},
-{
-"id": "L11-058",
+"id": "L11-009",
 "lec": "L11",
 "type": "exam",
 "level": 3,
@@ -15038,45 +5007,7 @@ window.QUESTIONS = [
 "src": "lm-exam-sodium-oscillator#4"
 },
 {
-"id": "L11-059",
-"lec": "L11",
-"type": "exam",
-"level": 3,
-"q": "What is the lag $\\varphi$ of $p$ behind $E$ at $\\omega=\\omega_0+\\gamma/2$?",
-"choices": [
-"$45^\\circ$",
-"$90^\\circ$",
-"$180^\\circ$",
-"$-45^\\circ$",
-"$135^\\circ$"
-],
-"answer": 4,
-"why": "$\\tan\\varphi=\\gamma\\omega/(\\omega_0^2-\\omega^2)\\simeq-1$ with $\\mathrm{Re}\\,\\alpha<0$: $135^\\circ$. (A) is the lower half-width point; (D) uses the principal arctan without the quadrant.",
-"t": "Lorentz oscillator for the sodium D line — table, amplitude and absorbed power · (e) Phase lag at the same point",
-"s": "The classical electron oscillator of the sodium D line ($\\lambda_0=589$ nm) has the damping rate $\\gamma/2\\pi=10$ MHz.\nIt is driven by $E(t)=E_0\\cos\\omega t$ with $E_0=10$ V/m. $\\ddot p+\\gamma\\dot p+\\omega_0^2p=\\frac{e^2}{m}E$,\n$p=E_0[\\mathrm{Re}\\,\\alpha\\cos\\omega t+\\mathrm{Im}\\,\\alpha\\sin\\omega t]$.\nUseful: $\\gamma\\approx6\\times10^{7}\\ \\mathrm{s^{-1}}$, $\\omega_0\\approx3\\times10^{15}\\ \\mathrm{s^{-1}}$, $\\gamma/\\omega_0\\approx2\\times10^{-8}$,\n$e/m\\approx1.8\\times10^{11}$ C/kg, $e\\approx1.6\\times10^{-19}$ C.",
-"src": "lm-exam-sodium-oscillator#5"
-},
-{
-"id": "L11-060",
-"lec": "L11",
-"type": "exam",
-"level": 3,
-"q": "Which statement is NOT correct?",
-"choices": [
-"For $\\omega<\\omega_0$ the cycle-averaged interaction energy $-\\frac14\\mathrm{Re}\\,\\alpha\\,E_0^2$ is negative: red detuning attracts the atom to high intensity",
-"The absorbed power is $\\frac12\\omega\\,\\mathrm{Im}\\,\\alpha\\,E_0^2$: only the quadrature part of $p$ takes energy from the field",
-"For $\\omega\\gg\\omega_0$ the energy $-\\frac14\\mathrm{Re}\\,\\alpha\\,E_0^2$ is positive",
-"$\\mathrm{Im}\\,\\alpha$ is the in-phase part of $p$ and gives the AC Stark shift",
-"At $\\omega=\\omega_0$, $\\mathrm{Re}\\,\\alpha=0$, so the light shift vanishes and only absorption remains"
-],
-"answer": 3,
-"why": "$\\mathrm{Re}\\,\\alpha$ (in phase) stores energy and gives the shift; $\\mathrm{Im}\\,\\alpha$ (quadrature) dissipates. The sign of $\\mathrm{Re}\\,\\alpha$ flips above resonance, so the shift changes sign. (D) swaps the roles and is the false one.",
-"t": "Lorentz oscillator for the sodium D line — table, amplitude and absorbed power · (f) Energy and signs",
-"s": "The classical electron oscillator of the sodium D line ($\\lambda_0=589$ nm) has the damping rate $\\gamma/2\\pi=10$ MHz.\nIt is driven by $E(t)=E_0\\cos\\omega t$ with $E_0=10$ V/m. $\\ddot p+\\gamma\\dot p+\\omega_0^2p=\\frac{e^2}{m}E$,\n$p=E_0[\\mathrm{Re}\\,\\alpha\\cos\\omega t+\\mathrm{Im}\\,\\alpha\\sin\\omega t]$.\nUseful: $\\gamma\\approx6\\times10^{7}\\ \\mathrm{s^{-1}}$, $\\omega_0\\approx3\\times10^{15}\\ \\mathrm{s^{-1}}$, $\\gamma/\\omega_0\\approx2\\times10^{-8}$,\n$e/m\\approx1.8\\times10^{11}$ C/kg, $e\\approx1.6\\times10^{-19}$ C.",
-"src": "lm-exam-sodium-oscillator#6"
-},
-{
-"id": "L11-061",
+"id": "L11-010",
 "lec": "L11",
 "type": "exam",
 "level": 3,
@@ -15102,7 +5033,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L11-062",
+"id": "L11-011",
 "lec": "L11",
 "type": "concept",
 "level": 2,
@@ -15121,7 +5052,7 @@ window.QUESTIONS = [
 "src": "pe-stark-yesno#0"
 },
 {
-"id": "L11-063",
+"id": "L11-012",
 "lec": "L11",
 "type": "concept",
 "level": 2,
@@ -15140,64 +5071,7 @@ window.QUESTIONS = [
 "src": "pe-stark-yesno#1"
 },
 {
-"id": "L11-064",
-"lec": "L11",
-"type": "concept",
-"level": 2,
-"q": "How are the states $2p,\\,m_l=\\pm1$ shifted at first order by $E\\hat z$?",
-"choices": [
-"By $\\pm3ea_0E$",
-"By $+3ea_0E$ and $-3ea_0E$ respectively",
-"By $\\pm ea_0E$",
-"Not at all: $z$ conserves $m_l$ and has no diagonal elements",
-"By $\\pm3ea_0E/\\sqrt2$"
-],
-"answer": 3,
-"why": "$z$ connects only states with $\\Delta m_l=0$, so $m_l=\\pm1$ have no partner in the degenerate manifold.",
-"t": "Stark effect YES/NO block with numbers · The $2p,\\ m_l=\\pm1$ states",
-"s": "Hydrogen in a static electric field $\\vb E=E\\hat z$ with $E=5$ kV/cm. Use $ea_0/h\\approx1.3$ GHz per kV/cm.",
-"src": "pe-stark-yesno#2"
-},
-{
-"id": "L11-065",
-"lec": "L11",
-"type": "concept",
-"level": 2,
-"q": "Which are the linear-Stark eigenstates in $\\{\\ket{2s},\\ket{2p_0}\\}$ and their shifts?",
-"choices": [
-"$\\ket{2s}$ and $\\ket{2p_0}$ with shifts $\\pm3ea_0E$",
-"$(\\ket{2s}\\pm\\ket{2p_0})/\\sqrt2$ with shifts $\\mp3ea_0E$",
-"$(\\ket{2s}\\pm\\ket{2p_0})/\\sqrt2$ with shifts $\\pm3ea_0E/2$",
-"$(\\ket{2s}\\pm\\ket{2p_0})/\\sqrt2$ with shifts $\\pm ea_0E$",
-"$\\ket{2s}$ shifted by $+3ea_0E$, $\\ket{2p_0}$ unshifted"
-],
-"answer": 1,
-"why": "The block $\\begin{pmatrix}0&-3ea_0E\\\\-3ea_0E&0\\end{pmatrix}$ has eigenvectors $(1,\\pm1)/\\sqrt2$ and eigenvalues $\\mp3ea_0E$. (A) ignores the off-diagonal coupling.",
-"t": "Stark effect YES/NO block with numbers · Eigenstates and shifts",
-"s": "Hydrogen in a static electric field $\\vb E=E\\hat z$ with $E=5$ kV/cm. Use $ea_0/h\\approx1.3$ GHz per kV/cm.",
-"src": "pe-stark-yesno#3"
-},
-{
-"id": "L11-066",
-"lec": "L11",
-"type": "concept",
-"level": 2,
-"q": "Does $E\\hat z$ mix $\\ket{2s}$ with $\\ket{2p,m_l=+1}$?",
-"choices": [
-"Yes, but with $\\sqrt2\\times$ smaller strength",
-"Yes, with a matrix element $3ea_0E$",
-"No: $\\Delta m_l=0$ for a field along $z$",
-"No, because the parities are equal",
-"Yes, at second order only"
-],
-"answer": 2,
-"why": "The matrix element of $z$ vanishes for $\\Delta m_l\\ne0$; (A) is wrong since $2s$ and $2p$ have opposite parity.",
-"t": "Stark effect YES/NO block with numbers · Mixing $2s$ with $2p_{+1}$",
-"s": "Hydrogen in a static electric field $\\vb E=E\\hat z$ with $E=5$ kV/cm. Use $ea_0/h\\approx1.3$ GHz per kV/cm.",
-"src": "pe-stark-yesno#4"
-},
-{
-"id": "L11-067",
+"id": "L11-013",
 "lec": "L11",
 "type": "concept",
 "level": 2,
@@ -15216,45 +5090,7 @@ window.QUESTIONS = [
 "src": "pe-stark-yesno#5"
 },
 {
-"id": "L11-068",
-"lec": "L11",
-"type": "concept",
-"level": 2,
-"q": "What is the shift $3ea_0E/h$ of one linear Stark state at $E=5$ kV/cm?",
-"choices": [
-"$\\approx19$ GHz",
-"$\\approx1.9$ GHz",
-"$\\approx190$ GHz",
-"$\\approx6.5$ GHz",
-"$\\approx0.19$ GHz"
-],
-"answer": 0,
-"why": "$3\\times1.3\\,\\mathrm{GHz}\\times5\\approx19$ GHz. (D) is $ea_0E/h$.",
-"t": "Stark effect YES/NO block with numbers · Size of the linear shift",
-"s": "Hydrogen in a static electric field $\\vb E=E\\hat z$ with $E=5$ kV/cm. Use $ea_0/h\\approx1.3$ GHz per kV/cm.",
-"src": "pe-stark-yesno#6"
-},
-{
-"id": "L11-069",
-"lec": "L11",
-"type": "concept",
-"level": 2,
-"q": "At which field is the linear shift $3ea_0E/h$ equal to the $2s$–$2p_{1/2}$ Lamb shift of 1058 MHz?",
-"choices": [
-"$\\approx0.028$ kV/cm",
-"$\\approx0.9$ kV/cm",
-"$\\approx2.8$ kV/cm",
-"$\\approx28$ kV/cm",
-"$\\approx0.28$ kV/cm"
-],
-"answer": 4,
-"why": "$1.06\\,\\mathrm{GHz}/(3.9\\,\\mathrm{GHz/(kV/cm)})=0.27$: a weak field already mixes $2s$ and $2p$ (quenching of the metastable $2s$). (B) uses $ea_0$ without the factor 3.",
-"t": "Stark effect YES/NO block with numbers · Field comparable to the Lamb shift",
-"s": "Hydrogen in a static electric field $\\vb E=E\\hat z$ with $E=5$ kV/cm. Use $ea_0/h\\approx1.3$ GHz per kV/cm.",
-"src": "pe-stark-yesno#7"
-},
-{
-"id": "L11-070",
+"id": "L11-014",
 "lec": "L11",
 "type": "concept",
 "level": 2,
@@ -15280,59 +5116,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L11-071",
-"lec": "L11",
-"type": "concept",
-"level": 2,
-"q": "Which state follows line $c$?",
-"choices": [
-"$(\\ket{200}-\\ket{210})/\\sqrt2$",
-"$\\ket{200}$",
-"$\\ket{210}$",
-"$(\\ket{200}+\\ket{210})/\\sqrt2$",
-"$\\ket{21{\\pm}1}$"
-],
-"answer": 3,
-"why": "The coupling $\\mel{200}{H_1}{210}=-3ea_0\\mathcal E$ is negative, so the symmetric combination is lowered. Pure $\\ket{200}$ or $\\ket{210}$ are not eigenstates; $m=\\pm1$ are on line $b$.",
-"t": "Linear Stark fan of $n=2$ · State on line c",
-"s": "Hydrogen $n=2$ (no spin or fine structure), field along $z$, $H_1=e\\mathcal Ez$, $\\mel{200}{z}{210}=-3a_0$, $a_0\\approx0.53$ Å.",
-"src": "fig-stark-n2-fan#1",
-"fig": [
-{
-"f": "quiz_stark_n2_lines.svg",
-"w": 343,
-"h": 286
-}
-]
-},
-{
-"id": "L11-072",
-"lec": "L11",
-"type": "concept",
-"level": 2,
-"q": "What is the size of the permanent dipole moment of the state on line $a$, read from the slope?",
-"choices": [
-"$0.3\\,ea_0$",
-"$1\\,ea_0$",
-"$3\\,ea_0$",
-"$30\\,ea_0$",
-"$300\\,ea_0$"
-],
-"answer": 2,
-"why": "$1.6$ meV at $10^7$ V/m gives $d=\\Delta E/\\mathcal E=1.6\\times10^{-10}\\,e\\,$m $=3ea_0$.",
-"t": "Linear Stark fan of $n=2$ · Dipole from slope",
-"s": "Hydrogen $n=2$ (no spin or fine structure), field along $z$, $H_1=e\\mathcal Ez$, $\\mel{200}{z}{210}=-3a_0$, $a_0\\approx0.53$ Å.",
-"src": "fig-stark-n2-fan#2",
-"fig": [
-{
-"f": "quiz_stark_n2_lines.svg",
-"w": 343,
-"h": 286
-}
-]
-},
-{
-"id": "L11-073",
+"id": "L11-015",
 "lec": "L11",
 "type": "concept",
 "level": 2,
@@ -15358,7 +5142,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L11-074",
+"id": "L11-016",
 "lec": "L11",
 "type": "concept",
 "level": 2,
@@ -15384,33 +5168,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L11-075",
-"lec": "L11",
-"type": "concept",
-"level": 2,
-"q": "Near which field does the behaviour change, if the coupling is $|V|/h\\approx2.2$ MHz per V/cm?",
-"choices": [
-"24 V/cm",
-"110 V/cm",
-"240 V/cm",
-"1100 V/cm",
-"2400 V/cm"
-],
-"answer": 2,
-"why": "Crossover where $|V|$ equals half the zero-field gap, $529$ MHz: $529/2.2\\approx240$ V/cm. Using the full gap or dropping a factor of 10 gives the others.",
-"t": "Stark effect of $2s_{1/2}$ and $2p_{1/2}$ · Crossover field",
-"s": "Hydrogen $2s_{1/2}$ and $2p_{1/2}$ in a static field (two-level model; energies measured from their mean).",
-"src": "fig-stark-lamb-crossover#2",
-"fig": [
-{
-"f": "quiz_stark_lamb.svg",
-"w": 343,
-"h": 305
-}
-]
-},
-{
-"id": "L11-076",
+"id": "L11-017",
 "lec": "L11",
 "type": "concept",
 "level": 2,
@@ -15436,7 +5194,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L11-077",
+"id": "L11-018",
 "lec": "L11",
 "type": "concept",
 "level": 2,
@@ -15462,59 +5220,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L11-078",
-"lec": "L11",
-"type": "concept",
-"level": 2,
-"q": "Which curve is the excited-state shift for red detuning $-\\Delta_0$?",
-"choices": [
-"Curve 1",
-"Curve 2",
-"Curve 3",
-"Curve 4",
-"The same as for the ground state"
-],
-"answer": 0,
-"why": "$\\delta E_e=-\\delta E_g$: the excited state shifts by $+1$ unit, curve 1, and is anti-trapped.",
-"t": "Light shift across a Gaussian beam · Excited state",
-"s": "A two-level atom in a far-detuned Gaussian beam. For detuning $-\\Delta_0$ the peak size of the ground-state shift is 1 unit; all cases use the same beam.",
-"src": "fig-acstark-beam#2",
-"fig": [
-{
-"f": "quiz_beam_shift.svg",
-"w": 343,
-"h": 315
-}
-]
-},
-{
-"id": "L11-079",
-"lec": "L11",
-"type": "concept",
-"level": 2,
-"q": "What is the waist $w_0$ of the beam (radius where the intensity has dropped to $\\ee^{-2}\\approx0.14$)?",
-"choices": [
-"10 µm",
-"20 µm",
-"40 µm",
-"80 µm",
-"160 µm"
-],
-"answer": 2,
-"why": "The shift follows the intensity; it has fallen to about $0.14$ of its peak at $|x|=40$ µm.",
-"t": "Light shift across a Gaussian beam · Beam waist",
-"s": "A two-level atom in a far-detuned Gaussian beam. For detuning $-\\Delta_0$ the peak size of the ground-state shift is 1 unit; all cases use the same beam.",
-"src": "fig-acstark-beam#3",
-"fig": [
-{
-"f": "quiz_beam_shift.svg",
-"w": 343,
-"h": 315
-}
-]
-},
-{
-"id": "L11-080",
+"id": "L11-019",
 "lec": "L11",
 "type": "concept",
 "level": 2,
@@ -15540,33 +5246,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L11-081",
-"lec": "L11",
-"type": "concept",
-"level": 2,
-"q": "Which curve gives the photon scattering rate?",
-"choices": [
-"Curve 3",
-"Curve 2",
-"Curves 2 and 3",
-"Curve 1",
-"Curves 1 and 3"
-],
-"answer": 3,
-"why": "The scattering rate is positive for both signs of $\\Delta$ and peaks on resonance (Lorentzian): curve 1.",
-"t": "Light shift and scattering versus detuning · Scattering rate",
-"s": "Three curves against detuning at fixed intensity (weak drive, two-level atom; vertical scales arbitrary).",
-"src": "fig-lightshift-vs-detuning#1",
-"fig": [
-{
-"f": "quiz_lightshift_detuning.svg",
-"w": 343,
-"h": 286
-}
-]
-},
-{
-"id": "L11-082",
+"id": "L11-020",
 "lec": "L11",
 "type": "concept",
 "level": 2,
@@ -15596,63 +5276,6 @@ window.QUESTIONS = [
 "lec": "L12",
 "type": "calc",
 "level": 1,
-"q": "At which frequency $\\Omega_{\\rm eff}/2\\pi$ does $P_e(t)$ oscillate?",
-"choices": [
-"$70$ kHz",
-"$40$ kHz",
-"$10$ kHz",
-"$100$ kHz",
-"$50$ kHz"
-],
-"answer": 4,
-"why": "$\\Omega_{\\rm eff}=\\sqrt{\\Omega^2+\\Delta^2}$, a 3-4-5 triangle. (A) adds, (B) ignores $\\Delta$, (C) subtracts, (E) is $\\Omega+\\Delta$ doubled.",
-"t": "Rabi oscillation with detuning — frequencies, amplitude, π-pulse · Oscillation frequency of $P_e$",
-"s": "A two-level atom starts in $\\ket g$ and is driven with $\\Omega/2\\pi=40$ kHz at detuning $\\Delta/2\\pi=30$ kHz\n(note $40^2+30^2=50^2$).",
-"src": "pe-rabi-numbers#0"
-},
-{
-"id": "L12-002",
-"lec": "L12",
-"type": "calc",
-"level": 1,
-"q": "What is the maximum of $P_e(t)$?",
-"choices": [
-"$1$",
-"$0.36=\\Delta^2/\\Omega_{\\rm eff}^2$",
-"$0.64=\\Omega^2/\\Omega_{\\rm eff}^2$",
-"$0.8=\\Omega/\\Omega_{\\rm eff}$",
-"$0.5$"
-],
-"answer": 2,
-"why": "$P_e^{\\max}=\\Omega^2/(\\Omega^2+\\Delta^2)=16/25$. (A) is the resonant value; (B) swaps $\\Omega$ and $\\Delta$; (D) forgets to square.",
-"t": "Rabi oscillation with detuning — frequencies, amplitude, π-pulse · Maximum excited population",
-"s": "A two-level atom starts in $\\ket g$ and is driven with $\\Omega/2\\pi=40$ kHz at detuning $\\Delta/2\\pi=30$ kHz\n(note $40^2+30^2=50^2$).",
-"src": "pe-rabi-numbers#1"
-},
-{
-"id": "L12-003",
-"lec": "L12",
-"type": "calc",
-"level": 1,
-"q": "At what time does $P_e$ first reach its maximum?",
-"choices": [
-"$10\\,\\mu$s",
-"$12.5\\,\\mu$s",
-"$20\\,\\mu$s",
-"$63\\,\\mu$s",
-"$125\\,\\mu$s"
-],
-"answer": 0,
-"why": "$\\Omega_{\\rm eff}t=\\pi\\Rightarrow t=1/(2\\nu_{\\rm eff})=1/(100\\,\\mathrm{kHz})$. (A) uses $\\Omega$ instead of $\\Omega_{\\rm eff}$; (B) is the full period; (D) forgets the $2\\pi$ in $\\Omega_{\\rm eff}$.",
-"t": "Rabi oscillation with detuning — frequencies, amplitude, π-pulse · Time of the first maximum",
-"s": "A two-level atom starts in $\\ket g$ and is driven with $\\Omega/2\\pi=40$ kHz at detuning $\\Delta/2\\pi=30$ kHz\n(note $40^2+30^2=50^2$).",
-"src": "pe-rabi-numbers#2"
-},
-{
-"id": "L12-004",
-"lec": "L12",
-"type": "calc",
-"level": 1,
 "q": "Is a pulse of the resonant $\\pi$-pulse duration $t=\\pi/\\Omega$ sufficient for full inversion when $\\Delta\\neq0$?",
 "choices": [
 "No: the amplitude is only $\\Omega^2/\\Omega_{\\rm eff}^2<1$, so full inversion is impossible",
@@ -15662,13 +5285,13 @@ window.QUESTIONS = [
 "Yes: detuning only shifts the phase of the oscillation"
 ],
 "answer": 0,
-"why": "For $\\Delta\\ne0$ the maximum is $<1$ for every pulse length; (C) fails for the same reason; (B) and (A) are false because $P_e$ depends on $\\Delta^2$ only.",
+"why": "For $\\Delta\\ne0$ the maximum is $<1$ for every pulse length; (C) fails for the same reason.",
 "t": "Rabi oscillation with detuning — frequencies, amplitude, π-pulse · Does a resonant $\\pi$-pulse invert?",
 "s": "A two-level atom starts in $\\ket g$ and is driven with $\\Omega/2\\pi=40$ kHz at detuning $\\Delta/2\\pi=30$ kHz\n(note $40^2+30^2=50^2$).",
 "src": "pe-rabi-numbers#3"
 },
 {
-"id": "L12-005",
+"id": "L12-002",
 "lec": "L12",
 "type": "calc",
 "level": 1,
@@ -15687,26 +5310,7 @@ window.QUESTIONS = [
 "src": "pe-rabi-numbers#4"
 },
 {
-"id": "L12-006",
-"lec": "L12",
-"type": "calc",
-"level": 1,
-"q": "At which $|\\Delta|$ does $P_e^{\\max}$ drop to $\\frac12$ for $\\Omega/2\\pi=40$ kHz?",
-"choices": [
-"$20$ kHz",
-"$80$ kHz",
-"$50$ kHz",
-"$30$ kHz",
-"$|\\Delta|/2\\pi=40$ kHz ($=\\Omega/2\\pi$)"
-],
-"answer": 4,
-"why": "$\\Omega^2/(\\Omega^2+\\Delta^2)=\\frac12\\Rightarrow\\Delta^2=\\Omega^2$. (A) and (B) assume linear scaling, (D) and (E) are the values used above.",
-"t": "Rabi oscillation with detuning — frequencies, amplitude, π-pulse · Detuning that halves the maximum",
-"s": "A two-level atom starts in $\\ket g$ and is driven with $\\Omega/2\\pi=40$ kHz at detuning $\\Delta/2\\pi=30$ kHz\n(note $40^2+30^2=50^2$).",
-"src": "pe-rabi-numbers#5"
-},
-{
-"id": "L12-007",
+"id": "L12-003",
 "lec": "L12",
 "type": "exam",
 "level": 3,
@@ -15719,172 +5323,13 @@ window.QUESTIONS = [
 "Yes, but only on a closed transition"
 ],
 "answer": 1,
-"why": "The steady state is $n_e=R/(\\Gamma+2R)<\\frac12$ for every intensity. (C) forgets stimulated emission; (B) is wrong since $R\\gg\\Gamma$ gives saturation, not decay-domination.",
+"why": "The steady state is $n_e=R/(\\Gamma+2R)<\\frac12$ for every intensity. (C) forgets stimulated emission; (D) is wrong since $R\\gg\\Gamma$ gives saturation, not decay-domination.",
 "t": "Photon flux, cross section and saturated population of a caesium atom · Inversion by a resonant beam?",
 "s": "A flat-top beam (power $0.44$ mW, radius $2.5$ mm) is resonant with the closed transition of Cs at $\\lambda=852$ nm (lifetime $30.5$ ns, so $\\Gamma\\approx3.3\\times10^7\\,\\mathrm{s^{-1}}$).\nTreat it as a two-level system with equal absorption and stimulated-emission cross sections $\\sigma_0=3\\lambda^2/2\\pi$.\nUse $\\hbar\\omega\\approx2.3\\times10^{-19}$ J, $\\lambda^2\\approx7.3\\times10^{-13}\\,\\mathrm{m^2}$, $\\pi\\approx3$.",
 "src": "pe-exam-rate-eq#0"
 },
 {
-"id": "L12-008",
-"lec": "L12",
-"type": "exam",
-"level": 3,
-"q": "What is the resonant cross section $\\sigma_0=3\\lambda^2/2\\pi$ of the transition?",
-"choices": [
-"$\\approx7.3\\times10^{-13}\\,\\mathrm{m^2}$",
-"$\\approx1.1\\times10^{-12}\\,\\mathrm{m^2}$",
-"$\\approx3.5\\times10^{-13}\\,\\mathrm{m^2}$",
-"$\\approx3.5\\times10^{-16}\\,\\mathrm{m^2}$",
-"$\\approx3.5\\times10^{-10}\\,\\mathrm{m^2}$"
-],
-"answer": 2,
-"why": "$\\sigma_0\\approx3\\times7.3\\times10^{-13}/6=3.5\\times10^{-13}$ m$^2$. (A) is $\\lambda^2$; (B) forgets the $\\pi$; (D) and (C) are powers of ten off.",
-"t": "Photon flux, cross section and saturated population of a caesium atom · Resonant cross section",
-"s": "A flat-top beam (power $0.44$ mW, radius $2.5$ mm) is resonant with the closed transition of Cs at $\\lambda=852$ nm (lifetime $30.5$ ns, so $\\Gamma\\approx3.3\\times10^7\\,\\mathrm{s^{-1}}$).\nTreat it as a two-level system with equal absorption and stimulated-emission cross sections $\\sigma_0=3\\lambda^2/2\\pi$.\nUse $\\hbar\\omega\\approx2.3\\times10^{-19}$ J, $\\lambda^2\\approx7.3\\times10^{-13}\\,\\mathrm{m^2}$, $\\pi\\approx3$.",
-"src": "pe-exam-rate-eq#1"
-},
-{
-"id": "L12-009",
-"lec": "L12",
-"type": "exam",
-"level": 3,
-"q": "What is the intensity $I=P/\\pi r^2$ of the beam?",
-"choices": [
-"$\\approx0.22\\,\\mathrm{W/m^2}$",
-"$\\approx2.2\\,\\mathrm{W/m^2}$",
-"$\\approx220\\,\\mathrm{W/m^2}$",
-"$\\approx2200\\,\\mathrm{W/m^2}$",
-"$\\approx22\\,\\mathrm{W/m^2}$"
-],
-"answer": 4,
-"why": "$0.44\\times10^{-3}/(3\\times6.25\\times10^{-6})\\approx23$ W/m$^2$ (taking $\\pi\\approx3$); the others are decade slips with mm$^2\\to$m$^2$.",
-"t": "Photon flux, cross section and saturated population of a caesium atom · Beam intensity",
-"s": "A flat-top beam (power $0.44$ mW, radius $2.5$ mm) is resonant with the closed transition of Cs at $\\lambda=852$ nm (lifetime $30.5$ ns, so $\\Gamma\\approx3.3\\times10^7\\,\\mathrm{s^{-1}}$).\nTreat it as a two-level system with equal absorption and stimulated-emission cross sections $\\sigma_0=3\\lambda^2/2\\pi$.\nUse $\\hbar\\omega\\approx2.3\\times10^{-19}$ J, $\\lambda^2\\approx7.3\\times10^{-13}\\,\\mathrm{m^2}$, $\\pi\\approx3$.",
-"src": "pe-exam-rate-eq#2"
-},
-{
-"id": "L12-010",
-"lec": "L12",
-"type": "exam",
-"level": 3,
-"q": "What is the photon flux $\\Phi=I/\\hbar\\omega$?",
-"choices": [
-"$\\approx10^{20}\\,\\mathrm{m^{-2}s^{-1}}$",
-"$\\approx10^{19}\\,\\mathrm{m^{-2}s^{-1}}$",
-"$\\approx10^{18}\\,\\mathrm{m^{-2}s^{-1}}$",
-"$\\approx10^{21}\\,\\mathrm{m^{-2}s^{-1}}$",
-"$\\approx10^{22}\\,\\mathrm{m^{-2}s^{-1}}$"
-],
-"answer": 0,
-"why": "$22/2.3\\times10^{-19}\\approx1\\times10^{20}$. The options differ by decades.",
-"t": "Photon flux, cross section and saturated population of a caesium atom · Photon flux",
-"s": "A flat-top beam (power $0.44$ mW, radius $2.5$ mm) is resonant with the closed transition of Cs at $\\lambda=852$ nm (lifetime $30.5$ ns, so $\\Gamma\\approx3.3\\times10^7\\,\\mathrm{s^{-1}}$).\nTreat it as a two-level system with equal absorption and stimulated-emission cross sections $\\sigma_0=3\\lambda^2/2\\pi$.\nUse $\\hbar\\omega\\approx2.3\\times10^{-19}$ J, $\\lambda^2\\approx7.3\\times10^{-13}\\,\\mathrm{m^2}$, $\\pi\\approx3$.",
-"src": "pe-exam-rate-eq#3"
-},
-{
-"id": "L12-011",
-"lec": "L12",
-"type": "exam",
-"level": 3,
-"q": "What is the pumping rate $R=\\sigma_0\\Phi$, compared with $\\Gamma$?",
-"choices": [
-"$R\\approx3\\times10^5\\,\\mathrm{s^{-1}}\\approx\\Gamma/100$",
-"$R\\approx3\\times10^6\\,\\mathrm{s^{-1}}\\approx\\Gamma/10$",
-"$R\\approx3\\times10^7\\,\\mathrm{s^{-1}}\\approx\\Gamma$",
-"$R\\approx3\\times10^8\\,\\mathrm{s^{-1}}\\approx10\\,\\Gamma$",
-"$R\\approx3\\times10^9\\,\\mathrm{s^{-1}}\\approx100\\,\\Gamma$"
-],
-"answer": 2,
-"why": "$3.5\\times10^{-13}\\times10^{20}=3.5\\times10^7\\,\\mathrm{s^{-1}}$, within 10 % of $\\Gamma=3.3\\times10^7$.",
-"t": "Photon flux, cross section and saturated population of a caesium atom · Pumping rate",
-"s": "A flat-top beam (power $0.44$ mW, radius $2.5$ mm) is resonant with the closed transition of Cs at $\\lambda=852$ nm (lifetime $30.5$ ns, so $\\Gamma\\approx3.3\\times10^7\\,\\mathrm{s^{-1}}$).\nTreat it as a two-level system with equal absorption and stimulated-emission cross sections $\\sigma_0=3\\lambda^2/2\\pi$.\nUse $\\hbar\\omega\\approx2.3\\times10^{-19}$ J, $\\lambda^2\\approx7.3\\times10^{-13}\\,\\mathrm{m^2}$, $\\pi\\approx3$.",
-"src": "pe-exam-rate-eq#4"
-},
-{
-"id": "L12-012",
-"lec": "L12",
-"type": "exam",
-"level": 3,
-"q": "From $\\dot n_e=R(1-n_e)-Rn_e-\\Gamma n_e=0$ with $R=\\Gamma$, what is $n_e$?",
-"choices": [
-"$\\frac12$",
-"$\\frac16$",
-"$\\frac14$",
-"$\\frac13$",
-"$\\frac23$"
-],
-"answer": 3,
-"why": "$n_e=R/(\\Gamma+2R)=\\Gamma/3\\Gamma$. (A) is the saturation limit (or $R/(R+\\Gamma)$ if stimulated emission is forgotten); (D) uses $\\Gamma+3R$; (B) divides the wrong way.",
-"t": "Photon flux, cross section and saturated population of a caesium atom · Steady-state excited fraction",
-"s": "A flat-top beam (power $0.44$ mW, radius $2.5$ mm) is resonant with the closed transition of Cs at $\\lambda=852$ nm (lifetime $30.5$ ns, so $\\Gamma\\approx3.3\\times10^7\\,\\mathrm{s^{-1}}$).\nTreat it as a two-level system with equal absorption and stimulated-emission cross sections $\\sigma_0=3\\lambda^2/2\\pi$.\nUse $\\hbar\\omega\\approx2.3\\times10^{-19}$ J, $\\lambda^2\\approx7.3\\times10^{-13}\\,\\mathrm{m^2}$, $\\pi\\approx3$.",
-"src": "pe-exam-rate-eq#5"
-},
-{
-"id": "L12-013",
-"lec": "L12",
-"type": "exam",
-"level": 3,
-"q": "What is the photon scattering rate $\\Gamma n_e$?",
-"choices": [
-"$\\approx3\\times10^6\\,\\mathrm{s^{-1}}$",
-"$\\approx10^7\\,\\mathrm{s^{-1}}$",
-"$\\approx3\\times10^7\\,\\mathrm{s^{-1}}$",
-"$\\approx10^8\\,\\mathrm{s^{-1}}$",
-"$\\approx3\\times10^8\\,\\mathrm{s^{-1}}$"
-],
-"answer": 1,
-"why": "$\\Gamma/3\\approx1.1\\times10^7\\,\\mathrm{s^{-1}}$. (C) would be $\\Gamma$ itself ($n_e=1$), the others are powers of ten off.",
-"t": "Photon flux, cross section and saturated population of a caesium atom · Scattering rate",
-"s": "A flat-top beam (power $0.44$ mW, radius $2.5$ mm) is resonant with the closed transition of Cs at $\\lambda=852$ nm (lifetime $30.5$ ns, so $\\Gamma\\approx3.3\\times10^7\\,\\mathrm{s^{-1}}$).\nTreat it as a two-level system with equal absorption and stimulated-emission cross sections $\\sigma_0=3\\lambda^2/2\\pi$.\nUse $\\hbar\\omega\\approx2.3\\times10^{-19}$ J, $\\lambda^2\\approx7.3\\times10^{-13}\\,\\mathrm{m^2}$, $\\pi\\approx3$.",
-"src": "pe-exam-rate-eq#6"
-},
-{
-"id": "L12-014",
-"lec": "L12",
-"type": "exam",
-"level": 3,
-"q": "By what factor does the scattering rate increase when the intensity is doubled ($R=2\\Gamma$)?",
-"choices": [
-"$1.2$",
-"$2$",
-"$1.5$",
-"$1$ (no change)",
-"$0.5$"
-],
-"answer": 0,
-"why": "$n_e=2\\Gamma/(\\Gamma+4\\Gamma)=0.4$ versus $\\frac13$: factor $1.2$. The scattering rate saturates at $\\Gamma/2$, so (A) assumes linear scaling.",
-"t": "Photon flux, cross section and saturated population of a caesium atom · Doubling the intensity",
-"s": "A flat-top beam (power $0.44$ mW, radius $2.5$ mm) is resonant with the closed transition of Cs at $\\lambda=852$ nm (lifetime $30.5$ ns, so $\\Gamma\\approx3.3\\times10^7\\,\\mathrm{s^{-1}}$).\nTreat it as a two-level system with equal absorption and stimulated-emission cross sections $\\sigma_0=3\\lambda^2/2\\pi$.\nUse $\\hbar\\omega\\approx2.3\\times10^{-19}$ J, $\\lambda^2\\approx7.3\\times10^{-13}\\,\\mathrm{m^2}$, $\\pi\\approx3$.",
-"src": "pe-exam-rate-eq#7"
-},
-{
-"id": "L12-015",
-"lec": "L12",
-"type": "concept",
-"level": 2,
-"q": "What is the Rabi frequency $\\Omega/2\\pi$?",
-"choices": [
-"0.5 MHz",
-"1 MHz",
-"2 MHz",
-"3.1 MHz",
-"6.3 MHz"
-],
-"answer": 1,
-"why": "Curve 1 (undamped) has a period of 1 µs, and $P_e=\\sin^2(\\Omega t/2)$ repeats after $2\\pi/\\Omega$, so $\\Omega/2\\pi=1$ MHz. 2 MHz confuses $\\Omega$ with $\\Omega/2$ in the argument; 6.3 is $\\Omega$ in rad/µs, not $\\Omega/2\\pi$.",
-"t": "Driven two-level atom with decay · Read the Rabi frequency",
-"s": "Excited-state population of an atom in $\\ket g$ at $t=0$, driven **on resonance** with the same Rabi frequency $\\Omega$ for all three curves; only the decay rate $\\Gamma$ differs.",
-"src": "fig-rabi-damping#0",
-"fig": [
-{
-"f": "quiz_c_rabi_damping.svg",
-"w": 343,
-"h": 267
-}
-]
-},
-{
-"id": "L12-016",
+"id": "L12-004",
 "lec": "L12",
 "type": "concept",
 "level": 2,
@@ -15910,33 +5355,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L12-017",
-"lec": "L12",
-"type": "concept",
-"level": 2,
-"q": "Curve 3 settles near $\\rho_{ee}=0.09$. With $\\rho_{ee}=\\tfrac12 s/(1+s)$, what is the saturation parameter $s$?",
-"choices": [
-"About $0.2$",
-"About $0.09$",
-"About $0.9$",
-"About $2$",
-"About $10$"
-],
-"answer": 0,
-"why": "$s/(1+s)=0.18$ gives $s\\approx0.22$. $0.09$ takes $\\rho_{ee}$ itself for $s$; the low-$s$ limit is $\\rho_{ee}\\approx s/2$, not $s$.",
-"t": "Driven two-level atom with decay · Saturation parameter",
-"s": "Excited-state population of an atom in $\\ket g$ at $t=0$, driven **on resonance** with the same Rabi frequency $\\Omega$ for all three curves; only the decay rate $\\Gamma$ differs.",
-"src": "fig-rabi-damping#2",
-"fig": [
-{
-"f": "quiz_c_rabi_damping.svg",
-"w": 343,
-"h": 267
-}
-]
-},
-{
-"id": "L12-018",
+"id": "L12-005",
 "lec": "L12",
 "type": "concept",
 "level": 2,
@@ -15962,33 +5381,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L12-019",
-"lec": "L12",
-"type": "concept",
-"level": 1,
-"q": "What is $s_0$ for curve 2?",
-"choices": [
-"0.25",
-"0.5",
-"1",
-"4",
-"8"
-],
-"answer": 2,
-"why": "The peak is $s_0/2(1+s_0)=0.25$, so $s_0=1$. Reading $s_0=0.25$ takes the peak height for $s_0$; $0.5$ forgets the $1+s_0$.",
-"t": "Saturation and power broadening · Intensity of curve 2",
-"s": "Steady-state excited population of a two-level atom versus detuning, for three intensities. $s_0$ = on-resonance saturation parameter, $\\rho_{ee}=\\dfrac{s_0/2}{1+s_0+4\\Delta^2/\\Gamma^2}$.",
-"src": "fig-power-broadening#0",
-"fig": [
-{
-"f": "quiz_c_power_broadening.svg",
-"w": 343,
-"h": 267
-}
-]
-},
-{
-"id": "L12-020",
+"id": "L12-006",
 "lec": "L12",
 "type": "concept",
 "level": 1,
@@ -16014,7 +5407,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L12-021",
+"id": "L12-007",
 "lec": "L12",
 "type": "concept",
 "level": 1,
@@ -16040,7 +5433,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L12-022",
+"id": "L12-008",
 "lec": "L12",
 "type": "concept",
 "level": 2,
@@ -16066,33 +5459,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L12-023",
-"lec": "L12",
-"type": "concept",
-"level": 2,
-"q": "The full width at half maximum of curve 2 is the natural linewidth $\\Gamma/2\\pi$. What is the lifetime $1/\\Gamma$?",
-"choices": [
-"1.6 ns",
-"16 ns",
-"50 ns",
-"100 ns",
-"160 ns"
-],
-"answer": 1,
-"why": "The FWHM is 10 MHz, so $\\tau=1/(2\\pi\\cdot10^7\\,\\mathrm{s^{-1}})\\approx16$ ns. 100 ns forgets the $2\\pi$; 160 ns and 1.6 ns are decimal slips.",
-"t": "Real and imaginary part of the response · Read the lifetime",
-"s": "Real and imaginary part of the polarisability $\\alpha(\\omega)$ of a weakly driven atomic transition, near resonance. P marks a laser frequency.",
-"src": "fig-polarisability#1",
-"fig": [
-{
-"f": "quiz_c_polarisability.svg",
-"w": 343,
-"h": 257
-}
-]
-},
-{
-"id": "L12-024",
+"id": "L12-009",
 "lec": "L12",
 "type": "concept",
 "level": 2,
@@ -16109,32 +5476,6 @@ window.QUESTIONS = [
 "t": "Real and imaginary part of the response · Force at P",
 "s": "Real and imaginary part of the polarisability $\\alpha(\\omega)$ of a weakly driven atomic transition, near resonance. P marks a laser frequency.",
 "src": "fig-polarisability#2",
-"fig": [
-{
-"f": "quiz_c_polarisability.svg",
-"w": 343,
-"h": 257
-}
-]
-},
-{
-"id": "L12-025",
-"lec": "L12",
-"type": "concept",
-"level": 2,
-"q": "Far from resonance, how do curves 1 and 2 fall off with detuning $\\Delta$?",
-"choices": [
-"Curve 1 as $1/\\Delta^2$, curve 2 as $1/\\Delta$",
-"Both as $1/\\Delta$",
-"Both as $1/\\Delta^2$",
-"Curve 1 as $1/\\Delta$, curve 2 as $1/\\Delta^4$",
-"Curve 1 as $1/\\Delta$, curve 2 as $1/\\Delta^2$"
-],
-"answer": 4,
-"why": "$\\alpha\\propto 1/(-\\Delta-\\ii\\Gamma/2)$: the real part is $\\sim1/\\Delta$, the imaginary part $\\sim\\Gamma/\\Delta^2$. This is why a far-detuned dipole trap keeps its depth while scattering becomes negligible.",
-"t": "Real and imaginary part of the response · Far off resonance",
-"s": "Real and imaginary part of the polarisability $\\alpha(\\omega)$ of a weakly driven atomic transition, near resonance. P marks a laser frequency.",
-"src": "fig-polarisability#3",
 "fig": [
 {
 "f": "quiz_c_polarisability.svg",
@@ -16186,25 +5527,6 @@ window.QUESTIONS = [
 "lec": "L13",
 "type": "concept",
 "level": 1,
-"q": "Steps: (1) diagonalise each block, $E^{(\\pm)}_m=-\\frac\\hbar2(\\delta\\pm\\Omega_m)$; (2) expand for large $\\delta$, $\\Omega_m\\approx\\delta+2g^2(m+1)/\\delta$; (3) identify the blocks (which bare states share the same excitation number); (4) multiply each dressed component by $e^{-\\ii E\\tau/\\hbar}$; (5) read off the relative phase of $\\ket1$ and $\\ket2$. Which sequence is correct?",
-"choices": [
-"1 → 2 → 3 → 4 → 5",
-"3 → 2 → 1 → 4 → 5",
-"3 → 1 → 2 → 4 → 5",
-"3 → 1 → 2 → 5 → 4",
-"4 → 3 → 1 → 2 → 5"
-],
-"answer": 2,
-"why": "Blocks first (3), then diagonalise (1), then approximate (2), then phases (4) and the readout (5). (A) diagonalises before knowing the blocks; (B) expands a quantity not yet defined; (D) reads a phase before it exists; (E) multiplies phases before the energies are known.",
-"t": "Dispersive Jaynes–Cummings — the route from $V$ to a phase · Order the derivation",
-"s": "An atom (levels $\\ket1,\\ket2$, detuning $\\delta$) crosses a cavity mode with coupling $g$ and\n$V=-\\hbar\\delta\\hat A_{22}-\\hbar g(\\hat A_{21}\\hat a+\\hat a^\\dagger\\hat A_{12})$. The cavity holds $m$ photons, the atom enters in\n$c\\ket1+d\\ket2$. You want the state when it leaves after $\\tau$.",
-"src": "jc-dispersive-route#2"
-},
-{
-"id": "L13-004",
-"lec": "L13",
-"type": "concept",
-"level": 1,
 "q": "Which condition justifies $\\Omega_m\\approx\\delta+2g^2(m+1)/\\delta$?",
 "choices": [
 "$\\delta\\gg g\\sqrt{m+1}$, since the small parameter is $4g^2(m+1)/\\delta^2$",
@@ -16220,45 +5542,7 @@ window.QUESTIONS = [
 "src": "jc-dispersive-route#3"
 },
 {
-"id": "L13-005",
-"lec": "L13",
-"type": "calc",
-"level": 2,
-"q": "What is the energy shift of $\\ket{1,3}$ (three photons) as a frequency $\\abs{\\Delta E}/h$? Note which manifold it lies in.",
-"choices": [
-"$\\approx8$ kHz",
-"$\\approx17$ kHz",
-"$\\approx150$ kHz",
-"$\\approx33$ kHz",
-"$\\approx25$ kHz"
-],
-"answer": 4,
-"why": "$\\ket{1,3}=\\ket{-,2}$, so $\\Delta E=\\hbar g^2(2+1)/\\delta=3\\hbar g^2/\\delta$, i.e. $3\\times8.3\\approx25$ kHz (the shift is $g^2m/\\delta$ for $\\ket{1,m}$). (A) forgets the factor 3; (B) uses $m-1$; (D) uses $m+1=4$ (wrong manifold); (C) confuses $g/2\\pi$ with $g$.",
-"t": "Phase per photon and light shift · Light shift of $\\ket{1,3}$",
-"s": "Rydberg atoms cross a microwave cavity: $g/2\\pi=50$ kHz, $\\delta/2\\pi=300$ kHz, flight time $\\tau=30\\ \\mu$s.\nDispersive limit, $\\delta>0$. The dressed energies are $E^{(+)}_m\\approx-\\hbar\\delta-\\hbar g^2(m+1)/\\delta$ (for $\\ket{2,m}$)\nand $E^{(-)}_m\\approx+\\hbar g^2(m+1)/\\delta$ (for $\\ket{1,m+1}$). Useful: $(g/2\\pi)^2/(\\delta/2\\pi)\\approx8.3$ kHz.",
-"src": "jc-phase-per-photon#0"
-},
-{
-"id": "L13-006",
-"lec": "L13",
-"type": "calc",
-"level": 2,
-"q": "What is $\\Delta\\varphi=\\varphi_{m+1}-\\varphi_m$ of the $\\ket2$ component relative to $\\ket1$ after the flight?",
-"choices": [
-"$\\pi$",
-"$\\pi/2$",
-"$\\pi/4$",
-"$2\\pi$",
-"$4\\pi$"
-],
-"answer": 0,
-"why": "$\\varphi_m=\\delta\\tau+(2m+1)g^2\\tau/\\delta$, so each photon adds $2g^2\\tau/\\delta=2\\cdot2\\pi\\cdot8.3\\ \\mathrm{kHz}\\cdot30\\ \\mu\\mathrm{s}=\\pi$. The $\\ket2$ level shifts down and $\\ket1$ up: the phases add, hence the 2. (B) counts only one level; (C) loses another factor 2; (D), (E) drop the $2\\pi$ bookkeeping.",
-"t": "Phase per photon and light shift · Relative phase change per photon",
-"s": "Rydberg atoms cross a microwave cavity: $g/2\\pi=50$ kHz, $\\delta/2\\pi=300$ kHz, flight time $\\tau=30\\ \\mu$s.\nDispersive limit, $\\delta>0$. The dressed energies are $E^{(+)}_m\\approx-\\hbar\\delta-\\hbar g^2(m+1)/\\delta$ (for $\\ket{2,m}$)\nand $E^{(-)}_m\\approx+\\hbar g^2(m+1)/\\delta$ (for $\\ket{1,m+1}$). Useful: $(g/2\\pi)^2/(\\delta/2\\pi)\\approx8.3$ kHz.",
-"src": "jc-phase-per-photon#1"
-},
-{
-"id": "L13-007",
+"id": "L13-004",
 "lec": "L13",
 "type": "calc",
 "level": 2,
@@ -16277,83 +5561,7 @@ window.QUESTIONS = [
 "src": "jc-phase-per-photon#2"
 },
 {
-"id": "L13-008",
-"lec": "L13",
-"type": "calc",
-"level": 2,
-"q": "For $\\delta<0$ (atom transition below the cavity frequency) what happens to the phase per photon?",
-"choices": [
-"It is unchanged",
-"It vanishes",
-"It doubles",
-"It changes sign",
-"It is replaced by a photon-number-independent phase"
-],
-"answer": 3,
-"why": "$\\Delta\\varphi=2g^2\\tau/\\delta$ is odd in $\\delta$: blue and red detuning give opposite light shifts. (A), (B), (C), (E) all ignore the $1/\\delta$ dependence.",
-"t": "Phase per photon and light shift · Sign check",
-"s": "Rydberg atoms cross a microwave cavity: $g/2\\pi=50$ kHz, $\\delta/2\\pi=300$ kHz, flight time $\\tau=30\\ \\mu$s.\nDispersive limit, $\\delta>0$. The dressed energies are $E^{(+)}_m\\approx-\\hbar\\delta-\\hbar g^2(m+1)/\\delta$ (for $\\ket{2,m}$)\nand $E^{(-)}_m\\approx+\\hbar g^2(m+1)/\\delta$ (for $\\ket{1,m+1}$). Useful: $(g/2\\pi)^2/(\\delta/2\\pi)\\approx8.3$ kHz.",
-"src": "jc-phase-per-photon#3"
-},
-{
-"id": "L13-009",
-"lec": "L13",
-"type": "calc",
-"level": 2,
-"q": "Which expression gives the detuning $\\delta_\\pi$ (angular frequency) that makes $\\Delta\\varphi=2g^2\\tau/\\delta=\\pi$?",
-"choices": [
-"$\\delta_\\pi=\\pi g^2\\tau/2$",
-"$\\delta_\\pi=2g^2\\tau/\\pi$",
-"$\\delta_\\pi=g^2\\tau/\\pi$",
-"$\\delta_\\pi=2\\pi g^2\\tau$",
-"$\\delta_\\pi=2g\\tau/\\pi$"
-],
-"answer": 1,
-"why": "Set $2g^2\\tau/\\delta=\\pi$ and solve: $\\delta_\\pi=2g^2\\tau/\\pi$. (A) inverts the ratio; (C) loses the factor 2; (D) multiplies by $\\pi$ instead of dividing; (E) has the wrong power of $g$.",
-"t": "Which detuning gives a $\\pi$ phase per photon? · Invert $\\Delta\\varphi=\\pi$",
-"s": "A cavity with $g/2\\pi=50$ kHz is crossed by atoms with $\\tau=40\\ \\mu$s. For a parity-type measurement the phase per\nphoton should be $\\Delta\\varphi=\\pi$ (even and odd photon numbers give opposite Ramsey fringes).",
-"src": "jc-pi-detuning#0"
-},
-{
-"id": "L13-010",
-"lec": "L13",
-"type": "calc",
-"level": 2,
-"q": "What is the required detuning $\\delta_\\pi/2\\pi$?",
-"choices": [
-"$\\approx400$ kHz",
-"$\\approx200$ kHz",
-"$\\approx100$ kHz",
-"$\\approx800$ kHz",
-"$\\approx1.6$ MHz"
-],
-"answer": 0,
-"why": "$\\delta_\\pi/2\\pi=g^2\\tau/\\pi^2=4\\,(g/2\\pi)^2\\tau=4\\cdot2.5\\times10^{9}\\,\\mathrm{s^{-2}}\\cdot4\\times10^{-5}\\,\\mathrm{s}=4\\times10^5$ Hz. (C) forgets the 4 from $(2\\pi)^2/\\pi^2$; (B) loses a 2; (D), (E) overcount.",
-"t": "Which detuning gives a $\\pi$ phase per photon? · Evaluate $\\delta_\\pi/2\\pi$",
-"s": "A cavity with $g/2\\pi=50$ kHz is crossed by atoms with $\\tau=40\\ \\mu$s. For a parity-type measurement the phase per\nphoton should be $\\Delta\\varphi=\\pi$ (even and odd photon numbers give opposite Ramsey fringes).",
-"src": "jc-pi-detuning#1"
-},
-{
-"id": "L13-011",
-"lec": "L13",
-"type": "calc",
-"level": 2,
-"q": "For $m=3$ photons, what is the ratio $2g\\sqrt{m+1}/\\delta_\\pi$ and what does it imply?",
-"choices": [
-"$\\approx0.05$: the expansion is excellent",
-"$\\approx0.1$: the expansion is excellent",
-"$\\approx5$: the atom is resonant with the cavity",
-"$\\approx2$: the system is in the strong-coupling regime, the dispersive limit does not apply at all",
-"$\\approx0.5$: the expansion is poor, use the exact $\\Omega_m$"
-],
-"answer": 4,
-"why": "$2g\\sqrt{4}/\\delta_\\pi=4\\cdot50/400=0.5$: of order 1, so the first-order expansion is poor and the exact $\\Omega_m$ should be used for the phase. (A), (B) would hold for a much larger $\\delta$; (D), (C) invert the ratio.",
-"t": "Which detuning gives a $\\pi$ phase per photon? · Is the dispersive limit valid?",
-"s": "A cavity with $g/2\\pi=50$ kHz is crossed by atoms with $\\tau=40\\ \\mu$s. For a parity-type measurement the phase per\nphoton should be $\\Delta\\varphi=\\pi$ (even and odd photon numbers give opposite Ramsey fringes).",
-"src": "jc-pi-detuning#2"
-},
-{
-"id": "L13-012",
+"id": "L13-005",
 "lec": "L13",
 "type": "calc",
 "level": 2,
@@ -16372,140 +5580,7 @@ window.QUESTIONS = [
 "src": "jc-pi-detuning#3"
 },
 {
-"id": "L13-013",
-"lec": "L13",
-"type": "debug",
-"level": 2,
-"q": "Exactly one numbered line of the student's argument is wrong. Which one?",
-"choices": [
-"Line 1: the energy of $\\ket{2,m}$",
-"Line 2: the identification of $\\ket{1,m}$ with $\\ket{-,m}$",
-"Line 3: the phases of the two components",
-"Line 4: the statement that the photon number is unchanged",
-"None: the argument is correct"
-],
-"answer": 1,
-"why": "$\\ket{-,m}\\approx\\ket{1,m+1}$, not $\\ket{1,m}$; $\\ket{1,m}$ belongs to manifold $m-1$ with energy $\\hbar g^2m/\\delta$. (A) is fine; (C) and (D) follow from line 2 and are only wrong because of it (and $n$ is conserved).",
-"t": "Spot the wrong manifold · Find the wrong line",
-"s": "A student computes the state of atom plus $m$-photon cavity after the flight, starting from $(c\\ket1+d\\ket2)\\otimes\\ket m$ in the dispersive limit.\n\n1. $\\ket{2,m}\\approx\\ket{+,m}$ has $E=-\\hbar\\delta-\\hbar g^2(m+1)/\\delta$.\n2. $\\ket{1,m}\\approx\\ket{-,m}$ has $E=+\\hbar g^2(m+1)/\\delta$.\n3. Hence $\\ket{\\Psi(\\tau)}=c\\,e^{-\\ii g^2(m+1)\\tau/\\delta}\\ket{1,m}+d\\,e^{\\ii[\\delta+g^2(m+1)/\\delta]\\tau}\\ket{2,m}$.\n4. The relative phase $\\delta\\tau+2g^2(m+1)\\tau/\\delta$ depends on $m$ and the photon number is unchanged.",
-"src": "jc-spot-manifold#0"
-},
-{
-"id": "L13-014",
-"lec": "L13",
-"type": "debug",
-"level": 2,
-"q": "What is the correct relative phase of $\\ket2$ with respect to $\\ket1$?",
-"choices": [
-"$\\delta\\tau+2g^2(m+1)\\tau/\\delta$",
-"$\\delta\\tau+(2m+1)g^2\\tau/\\delta$",
-"$\\delta\\tau+(m+1)g^2\\tau/\\delta$",
-"$\\delta\\tau+2m\\,g^2\\tau/\\delta$",
-"$\\delta\\tau-(2m+1)g^2\\tau/\\delta$"
-],
-"answer": 1,
-"why": "$\\ket{1,m}$ is shifted by $+\\hbar g^2m/\\delta$ and $\\ket{2,m}$ by $-\\hbar g^2(m+1)/\\delta$ (beyond $-\\hbar\\delta$), so the phases add to $(2m+1)g^2\\tau/\\delta$. (A) is the student’s own result; (C) forgets $\\ket1$; (D) shifts $m$; (E) flips the sign.",
-"t": "Spot the wrong manifold · Correct relative phase",
-"s": "A student computes the state of atom plus $m$-photon cavity after the flight, starting from $(c\\ket1+d\\ket2)\\otimes\\ket m$ in the dispersive limit.\n\n1. $\\ket{2,m}\\approx\\ket{+,m}$ has $E=-\\hbar\\delta-\\hbar g^2(m+1)/\\delta$.\n2. $\\ket{1,m}\\approx\\ket{-,m}$ has $E=+\\hbar g^2(m+1)/\\delta$.\n3. Hence $\\ket{\\Psi(\\tau)}=c\\,e^{-\\ii g^2(m+1)\\tau/\\delta}\\ket{1,m}+d\\,e^{\\ii[\\delta+g^2(m+1)/\\delta]\\tau}\\ket{2,m}$.\n4. The relative phase $\\delta\\tau+2g^2(m+1)\\tau/\\delta$ depends on $m$ and the photon number is unchanged.",
-"src": "jc-spot-manifold#1"
-},
-{
-"id": "L13-015",
-"lec": "L13",
-"type": "debug",
-"level": 2,
-"q": "For $m=0$ and $\\Delta\\varphi=2g^2\\tau/\\delta=\\pi$, by how much does the wrong line-4 phase exceed the correct one (beyond $\\delta\\tau$)?",
-"choices": [
-"$\\pi/8$",
-"$\\pi/4$",
-"$2\\pi$",
-"$\\pi$",
-"$\\pi/2$"
-],
-"answer": 4,
-"why": "Correct: $g^2\\tau/\\delta=\\pi/2$; wrong: $2g^2\\tau/\\delta=\\pi$; difference $\\pi/2$. (D) is the wrong phase itself; (A), (B) mis-halve.",
-"t": "Spot the wrong manifold · Size of the error",
-"s": "A student computes the state of atom plus $m$-photon cavity after the flight, starting from $(c\\ket1+d\\ket2)\\otimes\\ket m$ in the dispersive limit.\n\n1. $\\ket{2,m}\\approx\\ket{+,m}$ has $E=-\\hbar\\delta-\\hbar g^2(m+1)/\\delta$.\n2. $\\ket{1,m}\\approx\\ket{-,m}$ has $E=+\\hbar g^2(m+1)/\\delta$.\n3. Hence $\\ket{\\Psi(\\tau)}=c\\,e^{-\\ii g^2(m+1)\\tau/\\delta}\\ket{1,m}+d\\,e^{\\ii[\\delta+g^2(m+1)/\\delta]\\tau}\\ket{2,m}$.\n4. The relative phase $\\delta\\tau+2g^2(m+1)\\tau/\\delta$ depends on $m$ and the photon number is unchanged.",
-"src": "jc-spot-manifold#2"
-},
-{
-"id": "L13-016",
-"lec": "L13",
-"type": "exam",
-"level": 3,
-"q": "What is the shortest route to $P_2(m)$?",
-"choices": [
-"Solve the full Rabi problem of the atom with a classical field of amplitude $\\propto\\sqrt m$",
-"Compute $\\ev{\\hat n}$ from the energy of the cavity and divide by $\\hbar\\omega$",
-"Use the resonant vacuum Rabi frequency $2g\\sqrt{m+1}$ and read off the Rabi phase",
-"Average over all atom velocities and use the Maxwell–Boltzmann distribution",
-"Dressed-state phases in the dispersive limit give $\\varphi_m-\\varphi_0=m\\,\\Delta\\varphi$; insert in the Ramsey formula"
-],
-"answer": 4,
-"why": "The cavity is not driven and the atom is far detuned; it only imprints a photon-number dependent phase, which the second Ramsey pulse converts into a population. (A), (C) treat the atom as resonant; (B) is not a measurement route; (D) is irrelevant.",
-"t": "Counting photons with Ramsey interferometry · Route",
-"s": "A Ramsey interferometer on circular Rydberg atoms: source B prepares $\\ket1$, a $\\pi/2$ pulse R1 creates $(\\ket1+\\ket2)/\\sqrt2$,\nthe atom crosses the cavity C (field in $\\ket m$) for $\\tau=25\\ \\mu$s, a second $\\pi/2$ pulse R2 follows, and the detector D\nreads out $\\ket2$ with probability $P_2=\\frac12\\,[1+\\cos(\\varphi_m-\\varphi_0)]$ (any $m$-independent offset is absorbed in $\\varphi_0$ and\ntuned so that $\\varphi_0=\\varphi_{m=0}$). $g/2\\pi=40$ kHz, $\\delta/2\\pi=400$ kHz $\\gg g$.\nUseful: $(g/2\\pi)^2/(\\delta/2\\pi)=4$ kHz; $\\cos72^\\circ\\approx0.3$.",
-"src": "jc-exam-photon-counting#0"
-},
-{
-"id": "L13-017",
-"lec": "L13",
-"type": "exam",
-"level": 3,
-"q": "What is $\\Delta\\varphi=2g^2\\tau/\\delta$?",
-"choices": [
-"$0.04\\pi$",
-"$0.2\\pi$",
-"$0.4\\pi$",
-"$0.8\\pi$",
-"$4\\pi$"
-],
-"answer": 2,
-"why": "$g^2/\\delta=2\\pi\\cdot4$ kHz, times $\\tau=25\\ \\mu$s gives $2\\pi\\cdot0.1$; doubling gives $0.4\\pi$ ($72^\\circ$). (B) forgets the factor 2 of the two shifted levels; (D) doubles it again; (A), (E) are off by $2\\pi$ bookkeeping.",
-"t": "Counting photons with Ramsey interferometry · (a) Phase per photon",
-"s": "A Ramsey interferometer on circular Rydberg atoms: source B prepares $\\ket1$, a $\\pi/2$ pulse R1 creates $(\\ket1+\\ket2)/\\sqrt2$,\nthe atom crosses the cavity C (field in $\\ket m$) for $\\tau=25\\ \\mu$s, a second $\\pi/2$ pulse R2 follows, and the detector D\nreads out $\\ket2$ with probability $P_2=\\frac12\\,[1+\\cos(\\varphi_m-\\varphi_0)]$ (any $m$-independent offset is absorbed in $\\varphi_0$ and\ntuned so that $\\varphi_0=\\varphi_{m=0}$). $g/2\\pi=40$ kHz, $\\delta/2\\pi=400$ kHz $\\gg g$.\nUseful: $(g/2\\pi)^2/(\\delta/2\\pi)=4$ kHz; $\\cos72^\\circ\\approx0.3$.",
-"src": "jc-exam-photon-counting#1"
-},
-{
-"id": "L13-018",
-"lec": "L13",
-"type": "exam",
-"level": 3,
-"q": "What is $P_2$ for $m=1$?",
-"choices": [
-"$0.15$",
-"$0.35$",
-"$0.5$",
-"$0.65$",
-"$0.95$"
-],
-"answer": 3,
-"why": "$P_2=\\frac12[1+\\cos(0.4\\pi)]=\\frac12(1+0.31)\\approx0.65$. (B) uses $\\frac12[1-\\cos]$; (C) is the signal for a phase of $\\pi/2$; (E) is almost $\\cos=1$.",
-"t": "Counting photons with Ramsey interferometry · (b) Signal for one photon",
-"s": "A Ramsey interferometer on circular Rydberg atoms: source B prepares $\\ket1$, a $\\pi/2$ pulse R1 creates $(\\ket1+\\ket2)/\\sqrt2$,\nthe atom crosses the cavity C (field in $\\ket m$) for $\\tau=25\\ \\mu$s, a second $\\pi/2$ pulse R2 follows, and the detector D\nreads out $\\ket2$ with probability $P_2=\\frac12\\,[1+\\cos(\\varphi_m-\\varphi_0)]$ (any $m$-independent offset is absorbed in $\\varphi_0$ and\ntuned so that $\\varphi_0=\\varphi_{m=0}$). $g/2\\pi=40$ kHz, $\\delta/2\\pi=400$ kHz $\\gg g$.\nUseful: $(g/2\\pi)^2/(\\delta/2\\pi)=4$ kHz; $\\cos72^\\circ\\approx0.3$.",
-"src": "jc-exam-photon-counting#2"
-},
-{
-"id": "L13-019",
-"lec": "L13",
-"type": "exam",
-"level": 3,
-"q": "What is the largest integer $m\\ge0$ with $m\\Delta\\varphi\\le\\pi$, i.e. the range over which one atom discriminates all smaller photon numbers?",
-"choices": [
-"$m=1$",
-"$m=2$",
-"$m=3$",
-"$m=5$",
-"$m=8$"
-],
-"answer": 1,
-"why": "$\\pi/\\Delta\\varphi=2.5$, so $m\\le2$; beyond $m\\Delta\\varphi=\\pi$ the fringe turns around and $m$ and its mirror value give the same $P_2$ (a second atom or a different $\\tau$ resolves it). (C) would give $1.2\\pi$; (D), (E) ignore $\\Delta\\varphi$.",
-"t": "Counting photons with Ramsey interferometry · (c) Unambiguous range",
-"s": "A Ramsey interferometer on circular Rydberg atoms: source B prepares $\\ket1$, a $\\pi/2$ pulse R1 creates $(\\ket1+\\ket2)/\\sqrt2$,\nthe atom crosses the cavity C (field in $\\ket m$) for $\\tau=25\\ \\mu$s, a second $\\pi/2$ pulse R2 follows, and the detector D\nreads out $\\ket2$ with probability $P_2=\\frac12\\,[1+\\cos(\\varphi_m-\\varphi_0)]$ (any $m$-independent offset is absorbed in $\\varphi_0$ and\ntuned so that $\\varphi_0=\\varphi_{m=0}$). $g/2\\pi=40$ kHz, $\\delta/2\\pi=400$ kHz $\\gg g$.\nUseful: $(g/2\\pi)^2/(\\delta/2\\pi)=4$ kHz; $\\cos72^\\circ\\approx0.3$.",
-"src": "jc-exam-photon-counting#3"
-},
-{
-"id": "L13-020",
+"id": "L13-006",
 "lec": "L13",
 "type": "exam",
 "level": 3,
@@ -16524,45 +5599,7 @@ window.QUESTIONS = [
 "src": "jc-exam-photon-counting#4"
 },
 {
-"id": "L13-021",
-"lec": "L13",
-"type": "exam",
-"level": 3,
-"q": "What is the small parameter $4g^2(m+1)/\\delta^2$ of the expansion for $m=2$?",
-"choices": [
-"$\\approx0.012$",
-"$\\approx0.035$",
-"$\\approx1.2$",
-"$\\approx0.35$",
-"$\\approx0.12$"
-],
-"answer": 4,
-"why": "$4\\cdot3\\cdot(40/400)^2=0.12$: the neglected next term is $x/4\\approx3\\,\\%$ of the shift, so the first-order result is trustworthy. (D) is $\\sqrt{x}$ (the ratio $2g\\sqrt{m+1}/\\delta$), not $x$; (C) would break the expansion.",
-"t": "Counting photons with Ramsey interferometry · (e) Validity",
-"s": "A Ramsey interferometer on circular Rydberg atoms: source B prepares $\\ket1$, a $\\pi/2$ pulse R1 creates $(\\ket1+\\ket2)/\\sqrt2$,\nthe atom crosses the cavity C (field in $\\ket m$) for $\\tau=25\\ \\mu$s, a second $\\pi/2$ pulse R2 follows, and the detector D\nreads out $\\ket2$ with probability $P_2=\\frac12\\,[1+\\cos(\\varphi_m-\\varphi_0)]$ (any $m$-independent offset is absorbed in $\\varphi_0$ and\ntuned so that $\\varphi_0=\\varphi_{m=0}$). $g/2\\pi=40$ kHz, $\\delta/2\\pi=400$ kHz $\\gg g$.\nUseful: $(g/2\\pi)^2/(\\delta/2\\pi)=4$ kHz; $\\cos72^\\circ\\approx0.3$.",
-"src": "jc-exam-photon-counting#5"
-},
-{
-"id": "L13-022",
-"lec": "L13",
-"type": "exam",
-"level": 3,
-"q": "What is the uncertainty $\\Delta\\mathcal E_c$ of the vacuum state?",
-"choices": [
-"$0$, since $\\ev{\\mathcal E_c}=0$",
-"$\\mathcal E_0$",
-"$\\mathcal E_0/2$, the zero-point fluctuation, although $\\ev{\\mathcal E_c}=0$",
-"$\\mathcal E_0/4$",
-"$\\mathcal E_0\\sqrt{\\bar n}/2$"
-],
-"answer": 2,
-"why": "$\\ev{(a+a^\\dagger)^2}=1$ in the vacuum, so $\\Delta\\mathcal E_c^2=\\mathcal E_0^2/4$. (A) confuses zero mean with zero variance; (E) grows with $\\bar n$, which is wrong for the vacuum and for $\\ket\\alpha$.",
-"t": "Quadratures of a coherent state and phase uncertainty · Vacuum fluctuations",
-"s": "A single mode has $\\hat{\\mathcal E}_c=\\frac{\\mathcal E_0}2(\\hat a+\\hat a^\\dagger)$, $\\hat{\\mathcal E}_s=\\frac{\\mathcal E_0}{2\\ii}(\\hat a-\\hat a^\\dagger)$.\nIt is prepared in the coherent state $\\ket\\alpha$ with $\\alpha=3+4\\ii$ (mean photon number $\\bar n=25$).",
-"src": "pe-exam-field-quadratures#0"
-},
-{
-"id": "L13-023",
+"id": "L13-007",
 "lec": "L13",
 "type": "exam",
 "level": 3,
@@ -16575,32 +5612,13 @@ window.QUESTIONS = [
 "Zero only for $n=0$"
 ],
 "answer": 3,
-"why": "$\\bra n(\\hat a+\\hat a^\\dagger)\\ket n=0$: a ring in phase space. (A)-(C) would be classical field amplitudes; (D) wrongly restricts the result to the vacuum.",
+"why": "$\\bra n(\\hat a+\\hat a^\\dagger)\\ket n=0$: a ring in phase space. (A)-(C) would be classical field amplitudes; (E) wrongly restricts the result to the vacuum.",
 "t": "Quadratures of a coherent state and phase uncertainty · Fock-state mean field",
 "s": "A single mode has $\\hat{\\mathcal E}_c=\\frac{\\mathcal E_0}2(\\hat a+\\hat a^\\dagger)$, $\\hat{\\mathcal E}_s=\\frac{\\mathcal E_0}{2\\ii}(\\hat a-\\hat a^\\dagger)$.\nIt is prepared in the coherent state $\\ket\\alpha$ with $\\alpha=3+4\\ii$ (mean photon number $\\bar n=25$).",
 "src": "pe-exam-field-quadratures#1"
 },
 {
-"id": "L13-024",
-"lec": "L13",
-"type": "exam",
-"level": 3,
-"q": "What is the photon-number spread $\\sigma_n$ of $\\ket\\alpha$ with $\\bar n=25$?",
-"choices": [
-"$25$",
-"$5$, because the variance equals the mean (Poisson)",
-"$2.5$",
-"$0$",
-"$12.5$"
-],
-"answer": 1,
-"why": "$\\sigma_n^2=\\bar n=|\\alpha|^2$, so $\\sigma_n=\\sqrt{25}$. (A) quotes the variance; (C) is a Fock state; (B), (E) halve wrongly.",
-"t": "Quadratures of a coherent state and phase uncertainty · Photon statistics of $\\ket\\alpha$",
-"s": "A single mode has $\\hat{\\mathcal E}_c=\\frac{\\mathcal E_0}2(\\hat a+\\hat a^\\dagger)$, $\\hat{\\mathcal E}_s=\\frac{\\mathcal E_0}{2\\ii}(\\hat a-\\hat a^\\dagger)$.\nIt is prepared in the coherent state $\\ket\\alpha$ with $\\alpha=3+4\\ii$ (mean photon number $\\bar n=25$).",
-"src": "pe-exam-field-quadratures#2"
-},
-{
-"id": "L13-025",
+"id": "L13-008",
 "lec": "L13",
 "type": "exam",
 "level": 3,
@@ -16619,45 +5637,7 @@ window.QUESTIONS = [
 "src": "pe-exam-field-quadratures#3"
 },
 {
-"id": "L13-026",
-"lec": "L13",
-"type": "exam",
-"level": 3,
-"q": "What are $\\ev{\\hat{\\mathcal E}_c}/\\mathcal E_0$ and $\\ev{\\hat{\\mathcal E}_s}/\\mathcal E_0$ for $\\alpha=3+4\\ii$?",
-"choices": [
-"$4$ and $3$",
-"$3$ and $4$ ($\\mathrm{Re}\\,\\alpha$ and $\\mathrm{Im}\\,\\alpha$)",
-"$6$ and $8$",
-"$1.5$ and $2$",
-"$5$ and $0$"
-],
-"answer": 1,
-"why": "$\\ev{\\mathcal E_c}=\\mathcal E_0\\mathrm{Re}\\,\\alpha$, $\\ev{\\mathcal E_s}=\\mathcal E_0\\mathrm{Im}\\,\\alpha$. (B) swaps them, (C) and (D) are factors $2$ and $\\frac12$ from a wrong prefactor, (E) is $|\\alpha|$ on the $c$ axis only.",
-"t": "Quadratures of a coherent state and phase uncertainty · Quadrature means",
-"s": "A single mode has $\\hat{\\mathcal E}_c=\\frac{\\mathcal E_0}2(\\hat a+\\hat a^\\dagger)$, $\\hat{\\mathcal E}_s=\\frac{\\mathcal E_0}{2\\ii}(\\hat a-\\hat a^\\dagger)$.\nIt is prepared in the coherent state $\\ket\\alpha$ with $\\alpha=3+4\\ii$ (mean photon number $\\bar n=25$).",
-"src": "pe-exam-field-quadratures#4"
-},
-{
-"id": "L13-027",
-"lec": "L13",
-"type": "exam",
-"level": 3,
-"q": "The phase noise is the vacuum width $\\mathcal E_0/2$ of a quadrature divided by the amplitude $\\mathcal E_0|\\alpha|$. What is $\\Delta\\varphi$ for $|\\alpha|=5$?",
-"choices": [
-"$\\approx0.5$ rad",
-"$\\approx0.2$ rad ($=1/|\\alpha|$)",
-"$\\approx0.02$ rad ($=1/2\\bar n$)",
-"$\\approx0.1$ rad ($=1/2|\\alpha|$)",
-"$\\approx0.01$ rad"
-],
-"answer": 3,
-"why": "$\\Delta\\varphi=1/(2|\\alpha|)=0.1$; check $\\Delta n\\,\\Delta\\varphi=5\\times0.1=\\frac12$, the minimum. (D) forgets the 2; (B) uses $\\bar n$ instead of $|\\alpha|$.",
-"t": "Quadratures of a coherent state and phase uncertainty · Phase uncertainty",
-"s": "A single mode has $\\hat{\\mathcal E}_c=\\frac{\\mathcal E_0}2(\\hat a+\\hat a^\\dagger)$, $\\hat{\\mathcal E}_s=\\frac{\\mathcal E_0}{2\\ii}(\\hat a-\\hat a^\\dagger)$.\nIt is prepared in the coherent state $\\ket\\alpha$ with $\\alpha=3+4\\ii$ (mean photon number $\\bar n=25$).",
-"src": "pe-exam-field-quadratures#5"
-},
-{
-"id": "L13-028",
+"id": "L13-009",
 "lec": "L13",
 "type": "exam",
 "level": 3,
@@ -16670,13 +5650,13 @@ window.QUESTIONS = [
 "It grows as $|\\alpha|$"
 ],
 "answer": 0,
-"why": "$\\ket\\alpha=D(\\alpha)\\ket0$ is a displaced vacuum: the noise circle is rigidly shifted. (E), (B), (A) confuse amplitude with width.",
+"why": "$\\ket\\alpha=D(\\alpha)\\ket0$ is a displaced vacuum: the noise circle is rigidly shifted. (E), (B), (D) confuse amplitude with width.",
 "t": "Quadratures of a coherent state and phase uncertainty · Width of the quadratures",
 "s": "A single mode has $\\hat{\\mathcal E}_c=\\frac{\\mathcal E_0}2(\\hat a+\\hat a^\\dagger)$, $\\hat{\\mathcal E}_s=\\frac{\\mathcal E_0}{2\\ii}(\\hat a-\\hat a^\\dagger)$.\nIt is prepared in the coherent state $\\ket\\alpha$ with $\\alpha=3+4\\ii$ (mean photon number $\\bar n=25$).",
 "src": "pe-exam-field-quadratures#6"
 },
 {
-"id": "L13-029",
+"id": "L13-010",
 "lec": "L13",
 "type": "exam",
 "level": 3,
@@ -16689,13 +5669,13 @@ window.QUESTIONS = [
 "$A\\cos\\omega t$"
 ],
 "answer": 4,
-"why": "$\\mathrm{Re}\\,\\alpha(t)=A\\cos\\omega t$: the point $(\\ev{\\mathcal E_c},\\ev{\\mathcal E_s})$ circles with radius $\\mathcal E_0A$. (A) is $\\mathcal E_s$, (E) has a wrong factor $\\frac12$, (D) is complex.",
+"why": "$\\mathrm{Re}\\,\\alpha(t)=A\\cos\\omega t$: the point $(\\ev{\\mathcal E_c},\\ev{\\mathcal E_s})$ circles with radius $\\mathcal E_0A$. (A) is $\\mathcal E_s$, (B) has a wrong factor $\\frac12$, (D) is complex.",
 "t": "Quadratures of a coherent state and phase uncertainty · Time-dependent classical field",
 "s": "A single mode has $\\hat{\\mathcal E}_c=\\frac{\\mathcal E_0}2(\\hat a+\\hat a^\\dagger)$, $\\hat{\\mathcal E}_s=\\frac{\\mathcal E_0}{2\\ii}(\\hat a-\\hat a^\\dagger)$.\nIt is prepared in the coherent state $\\ket\\alpha$ with $\\alpha=3+4\\ii$ (mean photon number $\\bar n=25$).",
 "src": "pe-exam-field-quadratures#7"
 },
 {
-"id": "L13-030",
+"id": "L13-011",
 "lec": "L13",
 "type": "exam",
 "level": 3,
@@ -16714,7 +5694,7 @@ window.QUESTIONS = [
 "src": "pe-exam-shot-noise#0"
 },
 {
-"id": "L13-031",
+"id": "L13-012",
 "lec": "L13",
 "type": "exam",
 "level": 3,
@@ -16733,197 +5713,7 @@ window.QUESTIONS = [
 "src": "pe-exam-shot-noise#1"
 },
 {
-"id": "L13-032",
-"lec": "L13",
-"type": "exam",
-"level": 3,
-"q": "Four steps: (a) $\\ev{\\hat n}^2=|\\alpha|^4$ is subtracted; (b) $\\hat a\\ket\\alpha=\\alpha\\ket\\alpha$ is used to evaluate $\\ev{\\hat n^2}$; (c) the operator $\\hat n^2$ is normal-ordered; (d) $\\sigma_n^2=|\\alpha|^2$ is read off. Which order is correct?",
-"choices": [
-"(b) $\\to$ (c) $\\to$ (a) $\\to$ (d)",
-"(c) $\\to$ (b) $\\to$ (a) $\\to$ (d)",
-"(c) $\\to$ (a) $\\to$ (b) $\\to$ (d)",
-"(a) $\\to$ (c) $\\to$ (b) $\\to$ (d)",
-"(c) $\\to$ (b) $\\to$ (d) $\\to$ (a)"
-],
-"answer": 1,
-"why": "First $\\hat n^2=\\hat a^\\dagger\\hat a^\\dagger\\hat a\\hat a+\\hat a^\\dagger\\hat a$ (commutator), then evaluate with $\\hat a\\ket\\alpha=\\alpha\\ket\\alpha$ to get $|\\alpha|^4+|\\alpha|^2$, then subtract $|\\alpha|^4$. The other orders use a result before it exists.",
-"t": "Shot noise of a laser beam — how long must we measure? · Derivation of the variance",
-"s": "A laser of wavelength $1064$ nm and power $P=10$ mW is a coherent state. We count the photons arriving in $\\tau=1\\,\\mu$s.\nUse $hc\\approx1240$ eV nm, $1\\,\\mathrm{eV}=1.6\\times10^{-19}$ J, i.e. $\\hbar\\omega\\approx1.9\\times10^{-19}$ J per photon.",
-"src": "pe-exam-shot-noise#2"
-},
-{
-"id": "L13-033",
-"lec": "L13",
-"type": "exam",
-"level": 3,
-"q": "How many photons arrive in $\\tau=1\\,\\mu$s: $\\bar n=P\\tau/\\hbar\\omega$?",
-"choices": [
-"$\\approx5\\times10^{8}$",
-"$\\approx5\\times10^{9}$",
-"$\\approx5\\times10^{11}$",
-"$\\approx5\\times10^{10}$",
-"$\\approx5\\times10^{13}$"
-],
-"answer": 3,
-"why": "$10^{-2}\\times10^{-6}/1.9\\times10^{-19}=5\\times10^{10}$. The other options come from slips by decades (mW, µs).",
-"t": "Shot noise of a laser beam — how long must we measure? · Mean photon number detected",
-"s": "A laser of wavelength $1064$ nm and power $P=10$ mW is a coherent state. We count the photons arriving in $\\tau=1\\,\\mu$s.\nUse $hc\\approx1240$ eV nm, $1\\,\\mathrm{eV}=1.6\\times10^{-19}$ J, i.e. $\\hbar\\omega\\approx1.9\\times10^{-19}$ J per photon.",
-"src": "pe-exam-shot-noise#3"
-},
-{
-"id": "L13-034",
-"lec": "L13",
-"type": "exam",
-"level": 3,
-"q": "What is the photon-number spread $\\sigma_n=\\sqrt{\\bar n}$?",
-"choices": [
-"$\\approx2\\times10^3$",
-"$\\approx2\\times10^4$",
-"$\\approx5\\times10^{10}$",
-"$\\approx2\\times10^6$",
-"$\\approx2\\times10^5$"
-],
-"answer": 4,
-"why": "$\\sqrt{5\\times10^{10}}=2.2\\times10^5$. (C) is $\\bar n$ itself; the others are wrong square roots (decade slips).",
-"t": "Shot noise of a laser beam — how long must we measure? · Shot-noise spread",
-"s": "A laser of wavelength $1064$ nm and power $P=10$ mW is a coherent state. We count the photons arriving in $\\tau=1\\,\\mu$s.\nUse $hc\\approx1240$ eV nm, $1\\,\\mathrm{eV}=1.6\\times10^{-19}$ J, i.e. $\\hbar\\omega\\approx1.9\\times10^{-19}$ J per photon.",
-"src": "pe-exam-shot-noise#4"
-},
-{
-"id": "L13-035",
-"lec": "L13",
-"type": "exam",
-"level": 3,
-"q": "What is the relative shot-noise $\\sigma_n/\\bar n=1/\\sqrt{\\bar n}$ of one 1 µs measurement?",
-"choices": [
-"$\\approx0.4$ ppm",
-"$\\approx40$ ppm",
-"$\\approx4$ ppm",
-"$\\approx4\\times10^{-3}$ ppm",
-"$\\approx400$ ppm"
-],
-"answer": 2,
-"why": "$1/(2.2\\times10^5)=4.4\\times10^{-6}$. The quantum limit of the power measurement in the time $\\tau$.",
-"t": "Shot noise of a laser beam — how long must we measure? · Relative power noise",
-"s": "A laser of wavelength $1064$ nm and power $P=10$ mW is a coherent state. We count the photons arriving in $\\tau=1\\,\\mu$s.\nUse $hc\\approx1240$ eV nm, $1\\,\\mathrm{eV}=1.6\\times10^{-19}$ J, i.e. $\\hbar\\omega\\approx1.9\\times10^{-19}$ J per photon.",
-"src": "pe-exam-shot-noise#5"
-},
-{
-"id": "L13-036",
-"lec": "L13",
-"type": "exam",
-"level": 3,
-"q": "How long must one average to reach a relative power resolution of $1$ ppm, given $\\tau=\\hbar\\omega/(P\\epsilon^2)$?",
-"choices": [
-"$\\approx1.9$ ms",
-"$\\approx1.9\\,\\mu$s",
-"$\\approx4.3\\,\\mu$s",
-"$\\approx190\\,\\mu$s",
-"$\\approx19\\,\\mu$s"
-],
-"answer": 4,
-"why": "Starting from $4.3$ ppm at $1\\,\\mu$s, one needs a factor $4.3^2\\approx19$ more time (resolution improves as $\\tau^{-1/2}$). (B) is the linear estimate $\\tau\\cdot4.3$; (C) and (A) are decade slips.",
-"t": "Shot noise of a laser beam — how long must we measure? · Averaging time for 1 ppm",
-"s": "A laser of wavelength $1064$ nm and power $P=10$ mW is a coherent state. We count the photons arriving in $\\tau=1\\,\\mu$s.\nUse $hc\\approx1240$ eV nm, $1\\,\\mathrm{eV}=1.6\\times10^{-19}$ J, i.e. $\\hbar\\omega\\approx1.9\\times10^{-19}$ J per photon.",
-"src": "pe-exam-shot-noise#6"
-},
-{
-"id": "L13-037",
-"lec": "L13",
-"type": "concept",
-"level": 2,
-"q": "Which pair of potentials results?",
-"choices": [
-"$U_-=U_0\\sin^2kz$ and $U_+=U_0\\cos^2kz$",
-"Both $U_\\pm=U_0$",
-"$U_-=U_0\\cos^2kz$ and $U_+=U_0\\sin^2kz$",
-"$U_-=U_0\\cos kz$ and $U_+=U_0\\sin kz$",
-"$U_\\pm=\\pm U_0\\cos^2kz$"
-],
-"answer": 2,
-"why": "$g_-$ sees the $\\sigma^+$ intensity $\\cos^2kz$, and $g_+$ sees the $\\sigma^-$ intensity $\\sin^2kz$. (A) swaps them; (B) loses the state dependence; (D) forgets the square; (E) adds a sign that would not arise.",
-"t": "State-dependent dipole potentials · Potentials",
-"s": "In the lin⊥lin field the state $g_-$ couples to $\\sigma^+$ (intensity $\\propto\\cos^2kz$) and $g_+$ to $\\sigma^-$ ($\\propto\\sin^2kz$).\nThe light shift is $U\\propto\\hbar\\Omega^2/4\\Delta$ ($\\Delta=\\omega-\\omega_0$).",
-"src": "t8-dipole-potentials#0"
-},
-{
-"id": "L13-038",
-"lec": "L13",
-"type": "concept",
-"level": 2,
-"q": "Which sign does $U_0$ have for $\\Delta>0$ and for $\\Delta<0$?",
-"choices": [
-"$U_0>0$ for both",
-"$U_0>0$ for blue, $U_0<0$ for red",
-"The sign does not depend on the detuning",
-"$U_0=0$ for both",
-"$U_0<0$ for blue, $U_0>0$ for red"
-],
-"answer": 1,
-"why": "$U_0\\propto\\Omega^2/\\Delta$ changes sign with $\\Delta$; atoms are repelled from light on the blue side. (E) inverts; (A) and (C) ignore the detuning; (D) is false.",
-"t": "State-dependent dipole potentials · Sign for blue detuning",
-"s": "In the lin⊥lin field the state $g_-$ couples to $\\sigma^+$ (intensity $\\propto\\cos^2kz$) and $g_+$ to $\\sigma^-$ ($\\propto\\sin^2kz$).\nThe light shift is $U\\propto\\hbar\\Omega^2/4\\Delta$ ($\\Delta=\\omega-\\omega_0$).",
-"src": "t8-dipole-potentials#1"
-},
-{
-"id": "L13-039",
-"lec": "L13",
-"type": "concept",
-"level": 2,
-"q": "For blue detuning, where is the minimum of $U_+(z)$ (state $g_+$)?",
-"choices": [
-"At $z=\\lambda/4$",
-"At $z=\\lambda/2$ only",
-"At $z=\\lambda/8$",
-"Everywhere",
-"At $z=0$, where there is no $\\sigma^-$ light"
-],
-"answer": 4,
-"why": "$U_+=U_0\\sin^2kz$ with $U_0>0$ is zero at $z=0$. (A) is the maximum; (B) is a half-wavelength shift of the same type; (D) is false; (C) is intermediate.",
-"t": "State-dependent dipole potentials · Minimum for blue detuning",
-"s": "In the lin⊥lin field the state $g_-$ couples to $\\sigma^+$ (intensity $\\propto\\cos^2kz$) and $g_+$ to $\\sigma^-$ ($\\propto\\sin^2kz$).\nThe light shift is $U\\propto\\hbar\\Omega^2/4\\Delta$ ($\\Delta=\\omega-\\omega_0$).",
-"src": "t8-dipole-potentials#2"
-},
-{
-"id": "L13-040",
-"lec": "L13",
-"type": "concept",
-"level": 2,
-"q": "How does $U_0$ change if the intensity is doubled and $|\\Delta|$ is doubled?",
-"choices": [
-"It doubles",
-"It halves",
-"It is unchanged",
-"It quadruples",
-"It becomes $\\sqrt2$ times larger"
-],
-"answer": 2,
-"why": "$U_0\\propto I/\\Delta$. (A), (B) change only one variable; (D) squares both; (E) uses a root.",
-"t": "State-dependent dipole potentials · Scaling",
-"s": "In the lin⊥lin field the state $g_-$ couples to $\\sigma^+$ (intensity $\\propto\\cos^2kz$) and $g_+$ to $\\sigma^-$ ($\\propto\\sin^2kz$).\nThe light shift is $U\\propto\\hbar\\Omega^2/4\\Delta$ ($\\Delta=\\omega-\\omega_0$).",
-"src": "t8-dipole-potentials#3"
-},
-{
-"id": "L13-041",
-"lec": "L13",
-"type": "concept",
-"level": 2,
-"q": "What is $U_+(z)+U_-(z)$?",
-"choices": [
-"A constant $U_0$, since $\\sin^2+\\cos^2=1$",
-"$U_0\\cos2kz$",
-"$2U_0$",
-"$0$",
-"$U_0\\sin^2kz$"
-],
-"answer": 0,
-"why": "The two potentials are exactly out of phase, so the sum is constant. (D) would need opposite signs; (C) forgets the identity; (B), (E) are not constant.",
-"t": "State-dependent dipole potentials · Sum of potentials",
-"s": "In the lin⊥lin field the state $g_-$ couples to $\\sigma^+$ (intensity $\\propto\\cos^2kz$) and $g_+$ to $\\sigma^-$ ($\\propto\\sin^2kz$).\nThe light shift is $U\\propto\\hbar\\Omega^2/4\\Delta$ ($\\Delta=\\omega-\\omega_0$).",
-"src": "t8-dipole-potentials#4"
-},
-{
-"id": "L13-042",
+"id": "L13-013",
 "lec": "L13",
 "type": "concept",
 "level": 2,
@@ -16949,7 +5739,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L13-043",
+"id": "L13-014",
 "lec": "L13",
 "type": "concept",
 "level": 2,
@@ -16975,7 +5765,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L13-044",
+"id": "L13-015",
 "lec": "L13",
 "type": "concept",
 "level": 2,
@@ -17001,33 +5791,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L13-045",
-"lec": "L13",
-"type": "concept",
-"level": 2,
-"q": "If $\\bar n$ of the coherent state is made four times larger, how does the revival time $t_r\\approx2\\pi\\sqrt{\\bar n}/g$ read from panel i change?",
-"choices": [
-"It quadruples",
-"It halves",
-"It stays the same",
-"It becomes four times shorter",
-"It doubles"
-],
-"answer": 4,
-"why": "$t_r\\propto\\sqrt{\\bar n}$, because neighbouring frequencies differ by $\\approx g/\\sqrt{\\bar n}$. Panel i with $\\bar n=16$ revives near $gt\\approx8\\pi$; $\\bar n=64$ would revive near $16\\pi$. The collapse time is what stays constant.",
-"t": "One atom, three cavity fields · Longer revival time",
-"s": "Probability $P_e$ that an atom entering a resonant cavity in $\\ket e$ is still excited after the time $t$ (Jaynes–Cummings, coupling $g$, no losses). The panels belong to three different initial field states: a vacuum, a Fock state $\\ket n$, and a coherent state with $\\bar n\\gg1$.",
-"src": "fig-jc-fields#3",
-"fig": [
-{
-"f": "quiz_c_jc_fields.svg",
-"w": 343,
-"h": 372
-}
-]
-},
-{
-"id": "L13-046",
+"id": "L13-016",
 "lec": "L13",
 "type": "concept",
 "level": 1,
@@ -17053,7 +5817,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L13-047",
+"id": "L13-017",
 "lec": "L13",
 "type": "concept",
 "level": 1,
@@ -17079,7 +5843,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L13-048",
+"id": "L13-018",
 "lec": "L13",
 "type": "concept",
 "level": 1,
@@ -17109,44 +5873,6 @@ window.QUESTIONS = [
 "lec": "L14",
 "type": "concept",
 "level": 1,
-"q": "Which sequence gives the list of lines?",
-"choices": [
-"Compute the radial matrix elements of $2s\\to2p$ for every $m$ and keep the largest ones",
-"Zeeman energies $g_Jm_J\\mu_BB$ of $2s,2p_{1/2},2p_{3/2}$, then E1 rules $\\Delta\\ell=\\pm1$, $\\Delta m_J=0,\\pm1$, then differences of the Zeeman terms",
-"Use the M1 rule $\\Delta\\ell=0$ because the microwave field is magnetic",
-"Diagonalise the full Breit–Rabi matrix first, then look for crossings",
-"Use $\\Delta m_J$ unrestricted, since $\\Delta\\ell=\\pm1$ already guarantees an allowed transition"
-],
-"answer": 1,
-"why": "The pattern is fixed by symmetry: Zeeman terms (Chapter 10) plus the dipole selection rules; strengths are not needed to list the lines. (A) is unnecessary; (C) the drive is electric (E1), not M1; (D) is not needed at low field; (E) forgets the rank-1 rule on $m_J$.",
-"t": "From a Zeeman diagram to the list of microwave lines · Choose the route",
-"s": "In a Lamb–Retherford-type experiment the metastable atoms populate the sublevel $2s_{1/2}$, $m_J=-\\frac12$.\nA weak magnetic field $B\\hat z$ is applied ($\\mu_BB\\ll$ fine structure) and the microwave electric field is polarised in an arbitrary direction.\nYou want the list of lines $f(B)$ that this sublevel can show and their slopes, with $f=E_{2p}-E_{2s}$.\nWeak-field Zeeman energies are $g_Jm_J\\mu_BB$ with $g_J=2,\\ \\frac23,\\ \\frac43$ for $2s_{1/2},\\,2p_{1/2},\\,2p_{3/2}$.",
-"src": "lr-route-lines#0"
-},
-{
-"id": "L14-002",
-"lec": "L14",
-"type": "concept",
-"level": 1,
-"q": "Steps: (1) list $g_J$ and the energies $g_Jm_J\\mu_BB$; (2) fix the initial sublevel ($2s$, $m_J=-\\frac12$, energy $-\\mu_BB$); (3) apply the E1 rule ($\\Delta m_J\\in\\{0,\\pm1\\}$, parity) to find the allowed final sublevels; (4) subtract: slope $=g_Jm_J-(-1)$ in units of $\\mu_B/h$; (5) check the zero-field intercepts ($\\simeq9.9$ GHz for $2p_{3/2}$, $\\simeq1.06$ GHz for $2p_{1/2}$). Which order is most sensible?",
-"choices": [
-"4 → 3 → 2 → 1 → 5",
-"1 → 2 → 3 → 4 → 5",
-"3 → 1 → 2 → 5 → 4",
-"2 → 4 → 1 → 3 → 5",
-"5 → 1 → 2 → 3 → 4"
-],
-"answer": 1,
-"why": "Energies, initial state, final states by the rules, then slopes; the zero-field intercepts (Lamb shift) are the final check. (A) subtracts before the energies exist; (C), (D) take slopes or rules before their inputs are fixed; (E) checks before computing.",
-"t": "From a Zeeman diagram to the list of microwave lines · Order the steps",
-"s": "In a Lamb–Retherford-type experiment the metastable atoms populate the sublevel $2s_{1/2}$, $m_J=-\\frac12$.\nA weak magnetic field $B\\hat z$ is applied ($\\mu_BB\\ll$ fine structure) and the microwave electric field is polarised in an arbitrary direction.\nYou want the list of lines $f(B)$ that this sublevel can show and their slopes, with $f=E_{2p}-E_{2s}$.\nWeak-field Zeeman energies are $g_Jm_J\\mu_BB$ with $g_J=2,\\ \\frac23,\\ \\frac43$ for $2s_{1/2},\\,2p_{1/2},\\,2p_{3/2}$.",
-"src": "lr-route-lines#1"
-},
-{
-"id": "L14-003",
-"lec": "L14",
-"type": "concept",
-"level": 1,
 "q": "Which of these lines from $2s(m_J=-\\frac12)$ is NOT E1-allowed?",
 "choices": [
 "$2p_{3/2}(+\\frac12)$, slope $+\\frac53\\,\\mu_B/h$",
@@ -17162,178 +5888,7 @@ window.QUESTIONS = [
 "src": "lr-route-lines#2"
 },
 {
-"id": "L14-004",
-"lec": "L14",
-"type": "concept",
-"level": 1,
-"q": "What is the slope $\\dd f/\\dd B$ of the line to $2p_{3/2}(m_J=+\\frac12)$? Use $\\mu_B/h\\approx1.4$ MHz/G.",
-"choices": [
-"$\\approx2.3$ MHz/G",
-"$\\approx1.4$ MHz/G",
-"$\\approx0.23$ MHz/G",
-"$\\approx4.2$ MHz/G",
-"$\\approx23$ MHz/G"
-],
-"answer": 0,
-"why": "$\\frac53\\mu_B/h=\\frac53\\times1.4\\approx2.3$ MHz/G. (B) is one $\\mu_B$ (a missing $\\frac23$); (D) is the $\\Delta m_J=+2$ slope $3\\mu_B/h$; (C), (E) are off by 10.",
-"t": "From a Zeeman diagram to the list of microwave lines · Slope of the first line",
-"s": "In a Lamb–Retherford-type experiment the metastable atoms populate the sublevel $2s_{1/2}$, $m_J=-\\frac12$.\nA weak magnetic field $B\\hat z$ is applied ($\\mu_BB\\ll$ fine structure) and the microwave electric field is polarised in an arbitrary direction.\nYou want the list of lines $f(B)$ that this sublevel can show and their slopes, with $f=E_{2p}-E_{2s}$.\nWeak-field Zeeman energies are $g_Jm_J\\mu_BB$ with $g_J=2,\\ \\frac23,\\ \\frac43$ for $2s_{1/2},\\,2p_{1/2},\\,2p_{3/2}$.",
-"src": "lr-route-lines#3"
-},
-{
-"id": "L14-005",
-"lec": "L14",
-"type": "calc",
-"level": 2,
-"q": "What is the rms speed of the atoms?",
-"choices": [
-"$\\approx0.5$ km/s",
-"$\\approx1.6$ km/s",
-"$\\approx50$ km/s",
-"$\\approx16$ km/s",
-"$\\approx5$ km/s"
-],
-"answer": 4,
-"why": "$v^2=3\\cdot2.8\\times10^{-20}/3.3\\times10^{-27}=2.5\\times10^7\\ \\mathrm{m^2/s^2}$, so $v\\approx5$ km/s ($7$ km/s for hydrogen). (A), (B), (D), (C) are factors of $\\sqrt{10}$ or $10$ off (slips in the exponent of $k_BT/m$).",
-"t": "Transit time of a thermal beam vs lifetime and microwave period · Speed",
-"s": "Metastable deuterium atoms (mass $2\\,\\mathrm u$, $2s$ lifetime $\\approx0.12$ s) leave an oven at $T=2000$ K and\ncross a microwave resonator of length $L=3$ cm driven at $f=9.9$ GHz. The $2p$ lifetime is $\\tau=1.6$ ns. Use $v=\\sqrt{3k_BT/m}$.\nUseful: $k_BT(2000\\ \\mathrm K)=2.8\\times10^{-20}$ J, $\\mathrm u=1.66\\times10^{-27}$ kg.",
-"src": "lr-transit-time#0"
-},
-{
-"id": "L14-006",
-"lec": "L14",
-"type": "calc",
-"level": 2,
-"q": "How long does an atom take to cross the resonator?",
-"choices": [
-"$\\approx6$ ns",
-"$\\approx60$ ns",
-"$\\approx0.6\\ \\mu$s",
-"$\\approx6\\ \\mu$s",
-"$\\approx6$ ms"
-],
-"answer": 3,
-"why": "$t=L/v=0.03\\ \\mathrm m/5000\\ \\mathrm{m/s}=6\\ \\mu$s: microseconds, not nanoseconds. (A), (B) come from a cm/m unit slip; (C), (E) from other prefactor slips.",
-"t": "Transit time of a thermal beam vs lifetime and microwave period · Transit time",
-"s": "Metastable deuterium atoms (mass $2\\,\\mathrm u$, $2s$ lifetime $\\approx0.12$ s) leave an oven at $T=2000$ K and\ncross a microwave resonator of length $L=3$ cm driven at $f=9.9$ GHz. The $2p$ lifetime is $\\tau=1.6$ ns. Use $v=\\sqrt{3k_BT/m}$.\nUseful: $k_BT(2000\\ \\mathrm K)=2.8\\times10^{-20}$ J, $\\mathrm u=1.66\\times10^{-27}$ kg.",
-"src": "lr-transit-time#1"
-},
-{
-"id": "L14-007",
-"lec": "L14",
-"type": "calc",
-"level": 2,
-"q": "What is the ratio $t/\\tau_{2p}$?",
-"choices": [
-"$\\approx4$",
-"$\\approx40$",
-"$\\approx4\\times10^{2}$",
-"$\\approx4\\times10^{3}$",
-"$\\approx4\\times10^{6}$"
-],
-"answer": 3,
-"why": "$6\\ \\mu\\mathrm s/1.6\\ \\mathrm{ns}\\approx4\\times10^3$: an atom excited to $2p$ decays to $1s$ (not detected) long before it leaves the resonator, so one absorption suffices to quench it. (A)–(C) would give an atom that may leave before decaying.",
-"t": "Transit time of a thermal beam vs lifetime and microwave period · Compare with the $2p$ lifetime",
-"s": "Metastable deuterium atoms (mass $2\\,\\mathrm u$, $2s$ lifetime $\\approx0.12$ s) leave an oven at $T=2000$ K and\ncross a microwave resonator of length $L=3$ cm driven at $f=9.9$ GHz. The $2p$ lifetime is $\\tau=1.6$ ns. Use $v=\\sqrt{3k_BT/m}$.\nUseful: $k_BT(2000\\ \\mathrm K)=2.8\\times10^{-20}$ J, $\\mathrm u=1.66\\times10^{-27}$ kg.",
-"src": "lr-transit-time#2"
-},
-{
-"id": "L14-008",
-"lec": "L14",
-"type": "calc",
-"level": 2,
-"q": "How many oscillation periods of the field occur during the transit, $tf$?",
-"choices": [
-"$\\approx6\\times10^{4}$",
-"$\\approx6\\times10^{3}$",
-"$\\approx6\\times10^{2}$",
-"$\\approx6\\times10^{6}$",
-"$\\approx6\\times10^{8}$"
-],
-"answer": 0,
-"why": "$6\\ \\mu\\mathrm s\\times9.9$ GHz $\\approx6\\times10^4$: the field is quasi-monochromatic; transit broadening $\\sim1/t\\sim0.2$ MHz is far below the natural width $100$ MHz. (D), (E) confuse $\\mu$s with ns or ms.",
-"t": "Transit time of a thermal beam vs lifetime and microwave period · Number of microwave cycles",
-"s": "Metastable deuterium atoms (mass $2\\,\\mathrm u$, $2s$ lifetime $\\approx0.12$ s) leave an oven at $T=2000$ K and\ncross a microwave resonator of length $L=3$ cm driven at $f=9.9$ GHz. The $2p$ lifetime is $\\tau=1.6$ ns. Use $v=\\sqrt{3k_BT/m}$.\nUseful: $k_BT(2000\\ \\mathrm K)=2.8\\times10^{-20}$ J, $\\mathrm u=1.66\\times10^{-27}$ kg.",
-"src": "lr-transit-time#3"
-},
-{
-"id": "L14-009",
-"lec": "L14",
-"type": "calc",
-"level": 2,
-"q": "Why is a resonator used, given that the transit time is much longer than both the microwave period and $\\tau_{2p}$?",
-"choices": [
-"The atoms must stay in the field for several lifetimes of $2s$",
-"A resonator is needed because the transit time is shorter than one microwave period",
-"It makes the $2p$ lifetime longer so that the atoms can be detected",
-"The resonator slows the atoms down below $1$ m/s",
-"The quench rate $\\Omega^2/\\Gamma$ is small, so a strong, well-defined standing-wave field at a fixed frequency is built up by the cavity"
-],
-"answer": 4,
-"why": "What is missing is field strength (tens of V/m) and a single well-defined mode. (A) is wrong, the transit is $\\ll0.12$ s; (B) is the opposite of the numbers above; (D), (C) are not what a cavity does.",
-"t": "Transit time of a thermal beam vs lifetime and microwave period · Why a resonator?",
-"s": "Metastable deuterium atoms (mass $2\\,\\mathrm u$, $2s$ lifetime $\\approx0.12$ s) leave an oven at $T=2000$ K and\ncross a microwave resonator of length $L=3$ cm driven at $f=9.9$ GHz. The $2p$ lifetime is $\\tau=1.6$ ns. Use $v=\\sqrt{3k_BT/m}$.\nUseful: $k_BT(2000\\ \\mathrm K)=2.8\\times10^{-20}$ J, $\\mathrm u=1.66\\times10^{-27}$ kg.",
-"src": "lr-transit-time#4"
-},
-{
-"id": "L14-010",
-"lec": "L14",
-"type": "calc",
-"level": 1,
-"q": "Can an isolated He$^*$ atom ionise spontaneously, or ionise a ground-state He atom?",
-"choices": [
-"No: $19.82<24.59$ eV, the stored energy is below the ionisation threshold",
-"Yes, because $E^*>\\phi$",
-"Yes: any excited atom ionises",
-"Yes, because $E^*>k_BT$",
-"No, because the work function forbids ionisation of free atoms"
-],
-"answer": 0,
-"why": "The work function matters only at the surface; the free atom is stable (that is what metastable means). (B) and (D) compare with the wrong quantities; (E) misuses the work function.",
-"t": "Can a metastable atom eject an electron from a metal? · Ionisation in flight?",
-"s": "Metastable helium He$(2\\,{}^3S)$ has an excitation energy $E^*=19.82$ eV; the ionisation energy of ground-state He is $24.59$ eV.\nThe detector foil has a work function $\\phi=5.1$ eV. The beam has temperature $T=1000$ K ($k_B\\approx8.6\\times10^{-5}$ eV/K).\n(Same logic as the metastable $2s$ hydrogen atoms of Sheet 8.)",
-"src": "lr-metastable-energy#0"
-},
-{
-"id": "L14-011",
-"lec": "L14",
-"type": "calc",
-"level": 1,
-"q": "Auger de-excitation: a metal electron fills the atom’s $1s$ hole and the excited electron is emitted. What is the maximum kinetic energy of the ejected electron?",
-"choices": [
-"$\\approx5$ eV",
-"$\\approx10$ eV",
-"$\\approx25$ eV",
-"$\\approx20$ eV",
-"$\\approx15$ eV"
-],
-"answer": 4,
-"why": "$E_{\\rm kin}^{\\max}=E^*-\\phi\\approx19.8-5.1\\approx15$ eV (the binding of the ejected electron and of the metal electron cancel: $(E_{\\rm ion}-\\phi)-(E_{\\rm ion}-E^*)$). (D) forgets $\\phi$; (C) uses $E_{\\rm ion}$; (A) is $\\phi$ itself.",
-"t": "Can a metastable atom eject an electron from a metal? · Maximum electron energy",
-"s": "Metastable helium He$(2\\,{}^3S)$ has an excitation energy $E^*=19.82$ eV; the ionisation energy of ground-state He is $24.59$ eV.\nThe detector foil has a work function $\\phi=5.1$ eV. The beam has temperature $T=1000$ K ($k_B\\approx8.6\\times10^{-5}$ eV/K).\n(Same logic as the metastable $2s$ hydrogen atoms of Sheet 8.)",
-"src": "lr-metastable-energy#1"
-},
-{
-"id": "L14-012",
-"lec": "L14",
-"type": "calc",
-"level": 1,
-"q": "What is the mean thermal kinetic energy $\\frac32k_BT$ of a ground-state atom in the beam?",
-"choices": [
-"$\\approx0.013$ eV",
-"$\\approx0.13$ eV",
-"$\\approx1.3$ eV",
-"$\\approx13$ eV",
-"$\\approx130$ eV"
-],
-"answer": 1,
-"why": "$1.5\\times8.6\\times10^{-5}\\times1000\\approx0.13$ eV, $\\ll\\phi$: ground-state atoms cannot eject electrons, so the current counts only excited atoms. (C)–(E) put the decimal wrongly (e.g. $T$ in units of 10 K).",
-"t": "Can a metastable atom eject an electron from a metal? · Ground-state atoms",
-"s": "Metastable helium He$(2\\,{}^3S)$ has an excitation energy $E^*=19.82$ eV; the ionisation energy of ground-state He is $24.59$ eV.\nThe detector foil has a work function $\\phi=5.1$ eV. The beam has temperature $T=1000$ K ($k_B\\approx8.6\\times10^{-5}$ eV/K).\n(Same logic as the metastable $2s$ hydrogen atoms of Sheet 8.)",
-"src": "lr-metastable-energy#2"
-},
-{
-"id": "L14-013",
+"id": "L14-002",
 "lec": "L14",
 "type": "calc",
 "level": 1,
@@ -17352,83 +5907,7 @@ window.QUESTIONS = [
 "src": "lr-metastable-energy#3"
 },
 {
-"id": "L14-014",
-"lec": "L14",
-"type": "calc",
-"level": 1,
-"q": "A line goes from $2s_{1/2}(m_J=m_s)$ to a $2p$ level with $g_J^{\\rm up}$, $m_J^{\\rm up}$. Which expression gives the slope $\\dd f/\\dd B$ in units of $\\mu_B/h$?",
-"choices": [
-"$g_J^{\\rm up}m_J^{\\rm up}+2m_s$",
-"$2m_s-g_J^{\\rm up}m_J^{\\rm up}$",
-"$g_J^{\\rm up}\\,(m_J^{\\rm up}-m_s)$",
-"$g_J^{\\rm up}m_J^{\\rm up}-2m_s$",
-"$\\tfrac12\\,(g_J^{\\rm up}m_J^{\\rm up}-2m_s)$"
-],
-"answer": 3,
-"why": "Each level moves by $g_Jm_J\\mu_BB$; the line frequency $E_{2p}-E_{2s}$ is the difference with $g_J=2$ for $2s$. (A) adds; (B) has the opposite sign; (C) uses one $g_J$ for both; (E) has a spurious $\\frac12$.",
-"t": "Slope of a Lamb–Retherford line in MHz per gauss · Slope in units of $\\mu_B/h$",
-"s": "The line from $2s_{1/2}(m_J=+\\frac12)$ to $2p_{3/2}(m_J=+\\frac12)$ is measured as $f=E_{2p}-E_{2s}$ in the weak-field regime with\n$g_J(2s_{1/2})=2$, $g_J(2p_{3/2})=\\frac43$, $g_J(2p_{1/2})=\\frac23$ and $E=g_Jm_J\\mu_BB$. Take $B=800$ G and $\\mu_B/h\\approx1.4$ MHz/G.",
-"src": "lr-zeeman-slope#0"
-},
-{
-"id": "L14-015",
-"lec": "L14",
-"type": "calc",
-"level": 1,
-"q": "What is the slope $\\dd f/\\dd B$ (signed) of the stated line, in MHz per gauss?",
-"choices": [
-"$-1.4$ MHz/G",
-"$-0.47$ MHz/G",
-"$+0.47$ MHz/G",
-"$+1.4$ MHz/G",
-"$-2.3$ MHz/G"
-],
-"answer": 1,
-"why": "$(\\frac43\\cdot\\frac12-1)\\mu_B/h=-\\frac13\\times1.4=-0.47$ MHz/G. (C) has the wrong sign; (A) is $-\\mu_B/h$ (forgetting the $2p$ term); (D) is $+\\mu_B/h$ (wrong sign, $2p$ term missing); (E) is the slope of the $m_J=-\\frac12$ line, $-\\frac53\\mu_B/h$.",
-"t": "Slope of a Lamb–Retherford line in MHz per gauss · Slope in MHz/G",
-"s": "The line from $2s_{1/2}(m_J=+\\frac12)$ to $2p_{3/2}(m_J=+\\frac12)$ is measured as $f=E_{2p}-E_{2s}$ in the weak-field regime with\n$g_J(2s_{1/2})=2$, $g_J(2p_{3/2})=\\frac43$, $g_J(2p_{1/2})=\\frac23$ and $E=g_Jm_J\\mu_BB$. Take $B=800$ G and $\\mu_B/h\\approx1.4$ MHz/G.",
-"src": "lr-zeeman-slope#1"
-},
-{
-"id": "L14-016",
-"lec": "L14",
-"type": "calc",
-"level": 1,
-"q": "By how much does the frequency of this line change between $B=0$ and $B=800$ G?",
-"choices": [
-"$-37$ MHz",
-"$-0.37$ GHz",
-"$-3.7$ GHz",
-"$+0.37$ GHz",
-"$-1.1$ GHz"
-],
-"answer": 1,
-"why": "Slope times $B$: $-0.47\\ \\mathrm{MHz/G}\\times800\\ \\mathrm G=-0.37$ GHz (weak-field result, $\\mu_BB\\ll$ fine structure $10.97$ GHz). (A), (C) are decimal slips; (D) has the wrong sign; (E) uses $-1.4$ MHz/G.",
-"t": "Slope of a Lamb–Retherford line in MHz per gauss · Frequency change",
-"s": "The line from $2s_{1/2}(m_J=+\\frac12)$ to $2p_{3/2}(m_J=+\\frac12)$ is measured as $f=E_{2p}-E_{2s}$ in the weak-field regime with\n$g_J(2s_{1/2})=2$, $g_J(2p_{3/2})=\\frac43$, $g_J(2p_{1/2})=\\frac23$ and $E=g_Jm_J\\mu_BB$. Take $B=800$ G and $\\mu_B/h\\approx1.4$ MHz/G.",
-"src": "lr-zeeman-slope#2"
-},
-{
-"id": "L14-017",
-"lec": "L14",
-"type": "calc",
-"level": 1,
-"q": "What is the slope of the line $f=E_{2s}-E_{2p_{1/2}}$ between $2s(m_J=+\\frac12)$ and $2p_{1/2}(m_J=-\\frac12)$?",
-"choices": [
-"$\\approx0.47$ MHz/G",
-"$\\approx0.93$ MHz/G",
-"$\\approx1.4$ MHz/G",
-"$\\approx1.9$ MHz/G",
-"$\\approx2.8$ MHz/G"
-],
-"answer": 3,
-"why": "$E_{2s}-E_{2p_{1/2}}=(+1)-(-\\frac13)=\\frac43\\,\\mu_B$ because $2s$ lies above $2p_{1/2}$ (Lamb shift), so $\\frac43\\times1.4\\approx1.9$ MHz/G. (B) is $\\frac23\\mu_B$, (C) forgets the $2p$ Zeeman term, (E) doubles.",
-"t": "Slope of a Lamb–Retherford line in MHz per gauss · A line to $2p_{1/2}$",
-"s": "The line from $2s_{1/2}(m_J=+\\frac12)$ to $2p_{3/2}(m_J=+\\frac12)$ is measured as $f=E_{2p}-E_{2s}$ in the weak-field regime with\n$g_J(2s_{1/2})=2$, $g_J(2p_{3/2})=\\frac43$, $g_J(2p_{1/2})=\\frac23$ and $E=g_Jm_J\\mu_BB$. Take $B=800$ G and $\\mu_B/h\\approx1.4$ MHz/G.",
-"src": "lr-zeeman-slope#3"
-},
-{
-"id": "L14-018",
+"id": "L14-003",
 "lec": "L14",
 "type": "calc",
 "level": 1,
@@ -17447,197 +5926,7 @@ window.QUESTIONS = [
 "src": "lr-zeeman-slope#4"
 },
 {
-"id": "L14-019",
-"lec": "L14",
-"type": "estimate",
-"level": 2,
-"q": "What is the slope of $f(B)$ for this line?",
-"choices": [
-"$+\\frac23\\,\\mu_B/h$",
-"$+\\frac43\\,\\mu_B/h$",
-"$-\\frac23\\,\\mu_B/h$",
-"$2\\,\\mu_B/h$",
-"$+\\frac13\\,\\mu_B/h$"
-],
-"answer": 0,
-"why": "$E_{2s}-E_{2p_{1/2}}$ has Zeeman part $(+1)-(+\\frac13)=+\\frac23$ in units of $\\mu_B/h$. (B) is the $m_J=-\\frac12$ target; (D) forgets $2p$; (C) has the wrong sign; (E) forgets $2s$.",
-"t": "Lamb shift from a single resonance at small field · Slope of this line",
-"s": "(Hypothetical data.) At a field $B=400$ G the resonance of the line $2s_{1/2}(m_J=+\\frac12)\\to2p_{1/2}(m_J=+\\frac12)$ is found at\n$f=1431$ MHz, where $f=E_{2s}-E_{2p_{1/2}}$. At this low field use the weak-field Zeeman energies $g_Jm_J\\mu_BB$\nwith $g_J=2$ for $2s$ and $\\frac23$ for $2p_{1/2}$; $\\mu_B/h\\approx1.4$ MHz/G.",
-"src": "lr-lamb-extrapolation#0"
-},
-{
-"id": "L14-020",
-"lec": "L14",
-"type": "estimate",
-"level": 2,
-"q": "What is the zero-field splitting $E_{2s}-E_{2p_{1/2}}$?",
-"choices": [
-"$\\approx310$ MHz",
-"$\\approx680$ MHz",
-"$\\approx1800$ MHz",
-"$\\approx1430$ MHz",
-"$\\approx1060$ MHz"
-],
-"answer": 4,
-"why": "Subtract the Zeeman part: $f(0)=1431-\\frac23\\cdot1.4\\cdot400\\approx1431-373\\approx1060$ MHz. (D) does not extrapolate; (C) adds instead of subtracting; (B) uses slope $\\frac43$; (A) uses slope $2$.",
-"t": "Lamb shift from a single resonance at small field · Extrapolate to $B=0$",
-"s": "(Hypothetical data.) At a field $B=400$ G the resonance of the line $2s_{1/2}(m_J=+\\frac12)\\to2p_{1/2}(m_J=+\\frac12)$ is found at\n$f=1431$ MHz, where $f=E_{2s}-E_{2p_{1/2}}$. At this low field use the weak-field Zeeman energies $g_Jm_J\\mu_BB$\nwith $g_J=2$ for $2s$ and $\\frac23$ for $2p_{1/2}$; $\\mu_B/h\\approx1.4$ MHz/G.",
-"src": "lr-lamb-extrapolation#1"
-},
-{
-"id": "L14-021",
-"lec": "L14",
-"type": "estimate",
-"level": 2,
-"q": "Express this splitting in energy units. Use $h\\approx4.14\\times10^{-15}$ eV s (so $1$ GHz $\\approx4.1\\ \\mu$eV).",
-"choices": [
-"$\\approx0.44\\ \\mu$eV",
-"$\\approx4.4\\ \\mu$eV",
-"$\\approx44\\ \\mu$eV",
-"$\\approx440\\ \\mu$eV",
-"$\\approx4.4$ meV"
-],
-"answer": 1,
-"why": "$1.06$ GHz $\\times4.1\\ \\mu\\mathrm{eV/GHz}=4.4\\ \\mu$eV. The other options differ by powers of ten.",
-"t": "Lamb shift from a single resonance at small field · In energy units",
-"s": "(Hypothetical data.) At a field $B=400$ G the resonance of the line $2s_{1/2}(m_J=+\\frac12)\\to2p_{1/2}(m_J=+\\frac12)$ is found at\n$f=1431$ MHz, where $f=E_{2s}-E_{2p_{1/2}}$. At this low field use the weak-field Zeeman energies $g_Jm_J\\mu_BB$\nwith $g_J=2$ for $2s$ and $\\frac23$ for $2p_{1/2}$; $\\mu_B/h\\approx1.4$ MHz/G.",
-"src": "lr-lamb-extrapolation#2"
-},
-{
-"id": "L14-022",
-"lec": "L14",
-"type": "estimate",
-"level": 2,
-"q": "What is the ratio of this splitting to $\\Delta E_{\\rm FS}(2p_{3/2}-2p_{1/2})/h=10.97$ GHz?",
-"choices": [
-"$\\approx10^{-1}$",
-"$\\approx10^{-2}$",
-"$\\approx10^{-3}$",
-"$\\approx1$",
-"$\\approx10$"
-],
-"answer": 0,
-"why": "$1.06/10.97\\approx0.1$: about $10\\,\\%$ (of order $\\alpha\\ln\\alpha^{-1}$ times the fine structure, enhanced by the number $\\sim2$ from the logarithm); Dirac theory predicts zero.",
-"t": "Lamb shift from a single resonance at small field · Compare with the fine structure",
-"s": "(Hypothetical data.) At a field $B=400$ G the resonance of the line $2s_{1/2}(m_J=+\\frac12)\\to2p_{1/2}(m_J=+\\frac12)$ is found at\n$f=1431$ MHz, where $f=E_{2s}-E_{2p_{1/2}}$. At this low field use the weak-field Zeeman energies $g_Jm_J\\mu_BB$\nwith $g_J=2$ for $2s$ and $\\frac23$ for $2p_{1/2}$; $\\mu_B/h\\approx1.4$ MHz/G.",
-"src": "lr-lamb-extrapolation#3"
-},
-{
-"id": "L14-023",
-"lec": "L14",
-"type": "estimate",
-"level": 2,
-"q": "What does a non-zero intercept at $B=0$ show?",
-"choices": [
-"The microwave frequency is miscalibrated",
-"The magnetic field is not along $\\hat z$",
-"The Zeeman slope was computed with the wrong $g_J$",
-"$2p_{1/2}$ and $2p_{3/2}$ mix at this field",
-"$2s_{1/2}$ is not degenerate with $2p_{1/2}$: a shift not contained in the Dirac equation (the Lamb shift of QED)"
-],
-"answer": 4,
-"why": "Dirac: $E_{nj}$ only, so $2s_{1/2}=2p_{1/2}$. The shift is the coupling of the electron to the vacuum (Chapter 14 Part A). (A)–(D) are instrumental or low-field effects that are already removed by the extrapolation.",
-"t": "Lamb shift from a single resonance at small field · Interpretation",
-"s": "(Hypothetical data.) At a field $B=400$ G the resonance of the line $2s_{1/2}(m_J=+\\frac12)\\to2p_{1/2}(m_J=+\\frac12)$ is found at\n$f=1431$ MHz, where $f=E_{2s}-E_{2p_{1/2}}$. At this low field use the weak-field Zeeman energies $g_Jm_J\\mu_BB$\nwith $g_J=2$ for $2s$ and $\\frac23$ for $2p_{1/2}$; $\\mu_B/h\\approx1.4$ MHz/G.",
-"src": "lr-lamb-extrapolation#4"
-},
-{
-"id": "L14-024",
-"lec": "L14",
-"type": "debug",
-"level": 2,
-"q": "Exactly one numbered line of the argument is wrong. Which?",
-"choices": [
-"Line 1: the selection rules of E1",
-"Line 2: the list of allowed targets",
-"Line 3: the extra line to $2p_{3/2}(+\\frac32)$",
-"Line 4: the count of five lines",
-"None: every line is correct"
-],
-"answer": 2,
-"why": "$\\Delta\\ell=\\pm1$ restricts $\\ell$ only; the magnetic quantum number must still satisfy $\\Delta m_J=q\\in\\{0,\\pm1\\}$, because the dipole operator is rank 1. $\\Delta m_J=+2$ is forbidden. Lines 1, 2 and 4 are right (the count $3+2=5$ only uses line 2).",
-"t": "Spot the false selection rule · Find the wrong line",
-"s": "A student assigns the E1 lines that start from $2s_{1/2}(m_J=-\\frac12)$ in a weak magnetic field.\n\n1. E1 is an operator of rank 1 and odd parity: $\\Delta\\ell=\\pm1$, $\\Delta J=0,\\pm1$, $\\Delta m_J=0,\\pm1$.\n2. From $2s_{1/2}(-\\frac12)$ the allowed $2p_{3/2}$ targets are $m_J=-\\frac32,-\\frac12,+\\frac12$, and $2p_{1/2}$ targets $m_J=\\pm\\frac12$.\n3. Since $\\Delta\\ell=1$ is all that is required, $2s(-\\frac12)\\to2p_{3/2}(+\\frac32)$ is also seen, with slope $2-(-1)=+3\\,\\mu_B/h$.\n4. So there are $3+2=5$ lines, like for the other sublevel $m_J=+\\frac12$.",
-"src": "lr-spot-selection#0"
-},
-{
-"id": "L14-025",
-"lec": "L14",
-"type": "debug",
-"level": 2,
-"q": "How many E1 lines start from $2s_{1/2}(m_J=-\\frac12)$ in total?",
-"choices": [
-"2",
-"3",
-"4",
-"5",
-"6"
-],
-"answer": 3,
-"why": "Three final $m_J$ values in $2p_{3/2}$ and two in $2p_{1/2}$: five lines. (E) would include the forbidden $\\Delta m_J=2$ line from line 3.",
-"t": "Spot the false selection rule · Count the lines",
-"s": "A student assigns the E1 lines that start from $2s_{1/2}(m_J=-\\frac12)$ in a weak magnetic field.\n\n1. E1 is an operator of rank 1 and odd parity: $\\Delta\\ell=\\pm1$, $\\Delta J=0,\\pm1$, $\\Delta m_J=0,\\pm1$.\n2. From $2s_{1/2}(-\\frac12)$ the allowed $2p_{3/2}$ targets are $m_J=-\\frac32,-\\frac12,+\\frac12$, and $2p_{1/2}$ targets $m_J=\\pm\\frac12$.\n3. Since $\\Delta\\ell=1$ is all that is required, $2s(-\\frac12)\\to2p_{3/2}(+\\frac32)$ is also seen, with slope $2-(-1)=+3\\,\\mu_B/h$.\n4. So there are $3+2=5$ lines, like for the other sublevel $m_J=+\\frac12$.",
-"src": "lr-spot-selection#1"
-},
-{
-"id": "L14-026",
-"lec": "L14",
-"type": "debug",
-"level": 2,
-"q": "Why is $2s(-\\frac12)\\to2p_{3/2}(+\\frac32)$ forbidden for one photon?",
-"choices": [
-"Parity does not change in this transition",
-"The dipole operator is a rank-1 tensor, which changes $m_J$ by at most one unit; $\\Delta m_J=2$ would need two photons",
-"Because $2p_{3/2}$ lies above $2s$ in energy",
-"Because $g_J$ differs between the two levels",
-"Because the radial matrix element vanishes for $m_J=\\frac32$"
-],
-"answer": 1,
-"why": "Wigner–Eckart: $\\langle J^\\prime m^\\prime|T^1_q|J m\\rangle\\ne0$ only for $m^\\prime=m+q$, $q\\in\\{0,\\pm1\\}$. (A) is false (parity does change); (C), (D), (E) are not selection-rule reasons.",
-"t": "Spot the false selection rule · Why $\\Delta m_J=+2$ fails",
-"s": "A student assigns the E1 lines that start from $2s_{1/2}(m_J=-\\frac12)$ in a weak magnetic field.\n\n1. E1 is an operator of rank 1 and odd parity: $\\Delta\\ell=\\pm1$, $\\Delta J=0,\\pm1$, $\\Delta m_J=0,\\pm1$.\n2. From $2s_{1/2}(-\\frac12)$ the allowed $2p_{3/2}$ targets are $m_J=-\\frac32,-\\frac12,+\\frac12$, and $2p_{1/2}$ targets $m_J=\\pm\\frac12$.\n3. Since $\\Delta\\ell=1$ is all that is required, $2s(-\\frac12)\\to2p_{3/2}(+\\frac32)$ is also seen, with slope $2-(-1)=+3\\,\\mu_B/h$.\n4. So there are $3+2=5$ lines, like for the other sublevel $m_J=+\\frac12$.",
-"src": "lr-spot-selection#2"
-},
-{
-"id": "L14-027",
-"lec": "L14",
-"type": "exam",
-"level": 3,
-"q": "What is $\\Delta E_{\\rm FS}(2p_{3/2}-2p_{1/2})/h$ of the ion?",
-"choices": [
-"$\\approx44$ GHz",
-"$\\approx88$ GHz",
-"$\\approx2.8$ THz",
-"$\\approx700$ GHz",
-"$\\approx175$ GHz"
-],
-"answer": 4,
-"why": "$\\Delta E_{\\rm FS}\\propto\\alpha^2Z^4\\,\\mathrm{Ry}$ (Chapter 8): $11\\times16\\approx175$ GHz. (A) is $Z^2$, (B) is $Z^3$, (D) is $Z^6$.",
-"t": "A Lamb–Retherford experiment for a hydrogen-like ion · Fine-structure splitting",
-"s": "You plan to repeat the Lamb–Retherford measurement for a hydrogen-like ion of charge $Z=2$ with metastable $2s$ ions of speed\n$v=20$ km/s crossing a resonator of length $L=1$ cm. Scalings for hydrogen-like ions (infinite nuclear mass, non-relativistic\nscaling of the logarithm neglected): $E_n\\propto Z^2$, fine structure $\\propto Z^4$, $2p$ lifetime from $\\Gamma\\propto\\omega_0^3d^2$.\nHydrogen reference values: $\\Delta E_{\\rm FS}(2p)/h\\approx11$ GHz, $\\Gamma_{2p}=2\\pi\\times100$ MHz ($\\tau=1.6$ ns), Lamb shift $\\approx1058$ MHz, $\\mu_B/h\\approx1.4$ MHz/G.",
-"src": "lr-exam-ion#0"
-},
-{
-"id": "L14-028",
-"lec": "L14",
-"type": "exam",
-"level": 3,
-"q": "At what field $B$ does $\\mu_BB/h$ equal this fine-structure splitting (above this the weak-field slopes fail)?",
-"choices": [
-"$\\approx125$ kG",
-"$\\approx12.5$ kG",
-"$\\approx1.25$ kG",
-"$\\approx1.25$ MG",
-"$\\approx12.5$ MG"
-],
-"answer": 0,
-"why": "$B=175\\ \\mathrm{GHz}/1.4\\ \\mathrm{MHz/G}=1.25\\times10^5$ G; for hydrogen $7.8$ kG, here $Z^4$ larger: the weak-field analysis holds to much higher fields. (B) is the $Z^2$ value; (D), (E) slip by factors of ten.",
-"t": "A Lamb–Retherford experiment for a hydrogen-like ion · Which field makes Zeeman comparable?",
-"s": "You plan to repeat the Lamb–Retherford measurement for a hydrogen-like ion of charge $Z=2$ with metastable $2s$ ions of speed\n$v=20$ km/s crossing a resonator of length $L=1$ cm. Scalings for hydrogen-like ions (infinite nuclear mass, non-relativistic\nscaling of the logarithm neglected): $E_n\\propto Z^2$, fine structure $\\propto Z^4$, $2p$ lifetime from $\\Gamma\\propto\\omega_0^3d^2$.\nHydrogen reference values: $\\Delta E_{\\rm FS}(2p)/h\\approx11$ GHz, $\\Gamma_{2p}=2\\pi\\times100$ MHz ($\\tau=1.6$ ns), Lamb shift $\\approx1058$ MHz, $\\mu_B/h\\approx1.4$ MHz/G.",
-"src": "lr-exam-ion#1"
-},
-{
-"id": "L14-029",
+"id": "L14-004",
 "lec": "L14",
 "type": "exam",
 "level": 3,
@@ -17650,89 +5939,13 @@ window.QUESTIONS = [
 "$Z^8$"
 ],
 "answer": 3,
-"why": "$\\omega_0\\propto Z^2$ and the dipole $d\\propto a_0/Z$, so $\\Gamma\\propto\\omega_0^3d^2\\propto Z^6/Z^2=Z^4$. (C) forgets that the dipole shrinks as $1/Z$; (A) forgets the $\\omega^3$; (E) uses $d\\propto Z$.",
+"why": "$\\omega_0\\propto Z^2$ and the dipole $d\\propto a_0/Z$, so $\\Gamma\\propto\\omega_0^3d^2\\propto Z^6/Z^2=Z^4$. (C) forgets that the dipole shrinks as $1/Z$; (E) uses $d\\propto Z$.",
 "t": "A Lamb–Retherford experiment for a hydrogen-like ion · Scaling of the decay rate",
 "s": "You plan to repeat the Lamb–Retherford measurement for a hydrogen-like ion of charge $Z=2$ with metastable $2s$ ions of speed\n$v=20$ km/s crossing a resonator of length $L=1$ cm. Scalings for hydrogen-like ions (infinite nuclear mass, non-relativistic\nscaling of the logarithm neglected): $E_n\\propto Z^2$, fine structure $\\propto Z^4$, $2p$ lifetime from $\\Gamma\\propto\\omega_0^3d^2$.\nHydrogen reference values: $\\Delta E_{\\rm FS}(2p)/h\\approx11$ GHz, $\\Gamma_{2p}=2\\pi\\times100$ MHz ($\\tau=1.6$ ns), Lamb shift $\\approx1058$ MHz, $\\mu_B/h\\approx1.4$ MHz/G.",
 "src": "lr-exam-ion#2"
 },
 {
-"id": "L14-030",
-"lec": "L14",
-"type": "exam",
-"level": 3,
-"q": "What is the $2p$ lifetime of the ion?",
-"choices": [
-"$\\approx6$ ps",
-"$\\approx25$ ps",
-"$\\approx400$ ps",
-"$\\approx100$ ps",
-"$\\approx1.6$ ns"
-],
-"answer": 3,
-"why": "$\\tau=1.6\\ \\mathrm{ns}/Z^4=100$ ps. (C) is $1/Z^2$; (E) applies no scaling; (A) is $1/Z^6$; (B) would be $1/Z^{3}$.",
-"t": "A Lamb–Retherford experiment for a hydrogen-like ion · $2p$ lifetime",
-"s": "You plan to repeat the Lamb–Retherford measurement for a hydrogen-like ion of charge $Z=2$ with metastable $2s$ ions of speed\n$v=20$ km/s crossing a resonator of length $L=1$ cm. Scalings for hydrogen-like ions (infinite nuclear mass, non-relativistic\nscaling of the logarithm neglected): $E_n\\propto Z^2$, fine structure $\\propto Z^4$, $2p$ lifetime from $\\Gamma\\propto\\omega_0^3d^2$.\nHydrogen reference values: $\\Delta E_{\\rm FS}(2p)/h\\approx11$ GHz, $\\Gamma_{2p}=2\\pi\\times100$ MHz ($\\tau=1.6$ ns), Lamb shift $\\approx1058$ MHz, $\\mu_B/h\\approx1.4$ MHz/G.",
-"src": "lr-exam-ion#3"
-},
-{
-"id": "L14-031",
-"lec": "L14",
-"type": "exam",
-"level": 3,
-"q": "What is the ratio of the transit time $L/v$ to $\\tau_{2p}$ of the ion?",
-"choices": [
-"$\\approx5$",
-"$\\approx50$",
-"$\\approx5\\times10^{2}$",
-"$\\approx5\\times10^{3}$",
-"$\\approx5\\times10^{5}$"
-],
-"answer": 3,
-"why": "$L/v=0.01/20000=0.5\\ \\mu$s; divided by $100$ ps gives $5\\times10^3$: an ion excited to $2p$ decays inside the resonator, so the quench works as for hydrogen. Others are powers of ten off.",
-"t": "A Lamb–Retherford experiment for a hydrogen-like ion · Transit time vs lifetime",
-"s": "You plan to repeat the Lamb–Retherford measurement for a hydrogen-like ion of charge $Z=2$ with metastable $2s$ ions of speed\n$v=20$ km/s crossing a resonator of length $L=1$ cm. Scalings for hydrogen-like ions (infinite nuclear mass, non-relativistic\nscaling of the logarithm neglected): $E_n\\propto Z^2$, fine structure $\\propto Z^4$, $2p$ lifetime from $\\Gamma\\propto\\omega_0^3d^2$.\nHydrogen reference values: $\\Delta E_{\\rm FS}(2p)/h\\approx11$ GHz, $\\Gamma_{2p}=2\\pi\\times100$ MHz ($\\tau=1.6$ ns), Lamb shift $\\approx1058$ MHz, $\\mu_B/h\\approx1.4$ MHz/G.",
-"src": "lr-exam-ion#4"
-},
-{
-"id": "L14-032",
-"lec": "L14",
-"type": "exam",
-"level": 3,
-"q": "Estimate the $2s_{1/2}-2p_{1/2}$ splitting from $\\Delta E_{\\rm Lamb}\\propto Z^4$.",
-"choices": [
-"$\\approx2$ GHz",
-"$\\approx4$ GHz",
-"$\\approx8$ GHz",
-"$\\approx17$ GHz",
-"$\\approx34$ GHz"
-],
-"answer": 3,
-"why": "Bethe: $\\propto Z^4/n^3$ times a logarithm; $1.06\\times16\\approx17$ GHz. The logarithm decreases with $Z$, so the true He$^+$ value ($\\approx14$ GHz) is somewhat smaller; the scaling is a first estimate only. (B) is $Z^2$, (C) $Z^3$, (E) $Z^5$.",
-"t": "A Lamb–Retherford experiment for a hydrogen-like ion · Lamb shift (naive scaling)",
-"s": "You plan to repeat the Lamb–Retherford measurement for a hydrogen-like ion of charge $Z=2$ with metastable $2s$ ions of speed\n$v=20$ km/s crossing a resonator of length $L=1$ cm. Scalings for hydrogen-like ions (infinite nuclear mass, non-relativistic\nscaling of the logarithm neglected): $E_n\\propto Z^2$, fine structure $\\propto Z^4$, $2p$ lifetime from $\\Gamma\\propto\\omega_0^3d^2$.\nHydrogen reference values: $\\Delta E_{\\rm FS}(2p)/h\\approx11$ GHz, $\\Gamma_{2p}=2\\pi\\times100$ MHz ($\\tau=1.6$ ns), Lamb shift $\\approx1058$ MHz, $\\mu_B/h\\approx1.4$ MHz/G.",
-"src": "lr-exam-ion#5"
-},
-{
-"id": "L14-033",
-"lec": "L14",
-"type": "exam",
-"level": 3,
-"q": "Is the Lamb shift easier or harder to resolve against the natural linewidth than in hydrogen?",
-"choices": [
-"Easier by a factor $Z$",
-"Harder by a factor $Z^2$",
-"Easier by a factor $Z^4$",
-"Harder by a factor $Z^4$",
-"Same: both the shift and $\\Gamma_{2p}/2\\pi$ scale as $Z^4$, their ratio is $\\approx10$ for every $Z$"
-],
-"answer": 4,
-"why": "The ratio $1058/100\\approx10$ is $Z$-independent in this scaling; what changes is the microwave frequency (hundreds of GHz) and the field range. (A)–(D) assume different scalings of one of the two quantities.",
-"t": "A Lamb–Retherford experiment for a hydrogen-like ion · Resolvability",
-"s": "You plan to repeat the Lamb–Retherford measurement for a hydrogen-like ion of charge $Z=2$ with metastable $2s$ ions of speed\n$v=20$ km/s crossing a resonator of length $L=1$ cm. Scalings for hydrogen-like ions (infinite nuclear mass, non-relativistic\nscaling of the logarithm neglected): $E_n\\propto Z^2$, fine structure $\\propto Z^4$, $2p$ lifetime from $\\Gamma\\propto\\omega_0^3d^2$.\nHydrogen reference values: $\\Delta E_{\\rm FS}(2p)/h\\approx11$ GHz, $\\Gamma_{2p}=2\\pi\\times100$ MHz ($\\tau=1.6$ ns), Lamb shift $\\approx1058$ MHz, $\\mu_B/h\\approx1.4$ MHz/G.",
-"src": "lr-exam-ion#6"
-},
-{
-"id": "L14-034",
+"id": "L14-005",
 "lec": "L14",
 "type": "calc",
 "level": 1,
@@ -17751,45 +5964,7 @@ window.QUESTIONS = [
 "src": "ld-gamma-scaling#0"
 },
 {
-"id": "L14-035",
-"lec": "L14",
-"type": "calc",
-"level": 1,
-"q": "What is $\\Gamma/2\\pi$ of the second transition?",
-"choices": [
-"$\\approx0.75$ MHz",
-"$\\approx3$ MHz",
-"$\\approx6$ MHz",
-"$\\approx12$ MHz",
-"$\\approx48$ MHz"
-],
-"answer": 3,
-"why": "$\\Gamma\\propto\\omega_0^3d^2$: $\\omega_0$ is doubled ($\\times8$), $d^2$ is divided by 4: net $\\times2$, i.e. $12$ MHz. (E) forgets $d^2$; (A) divides by 8 (the $\\omega_0^3$ factor inverted); (B) halves instead of doubling.",
-"t": "Decay rate from wavelength and dipole moment · Natural linewidth",
-"s": "A reference transition has $\\lambda=780$ nm and total dipole matrix element $\\abs{\\vb d_{eg}}=3\\,ea_0$ (summed over all components,\n$\\abs{\\vb d_{eg}}^2=\\sum_q\\abs{d_q}^2$ for the given excited sublevel); its decay rate is $\\Gamma/2\\pi\\approx6$ MHz.\nA second transition has $\\lambda=390$ nm and $\\abs{\\vb d_{eg}}=1.5\\,ea_0$.",
-"src": "ld-gamma-scaling#1"
-},
-{
-"id": "L14-036",
-"lec": "L14",
-"type": "calc",
-"level": 1,
-"q": "What is the excited-state lifetime $\\tau=1/\\Gamma$ of the second transition?",
-"choices": [
-"$\\approx1.3$ ns",
-"$\\approx13$ ns",
-"$\\approx83$ ns",
-"$\\approx130$ ns",
-"$\\approx1.3\\ \\mu$s"
-],
-"answer": 1,
-"why": "$\\Gamma=2\\pi\\times12\\ \\mathrm{MHz}=7.5\\times10^7\\ \\mathrm s^{-1}$, so $\\tau\\approx13$ ns. (C) is $1/(12\\ \\mathrm{MHz})$, forgetting the $2\\pi$ between $\\Gamma/2\\pi$ and $\\Gamma$.",
-"t": "Decay rate from wavelength and dipole moment · Lifetime",
-"s": "A reference transition has $\\lambda=780$ nm and total dipole matrix element $\\abs{\\vb d_{eg}}=3\\,ea_0$ (summed over all components,\n$\\abs{\\vb d_{eg}}^2=\\sum_q\\abs{d_q}^2$ for the given excited sublevel); its decay rate is $\\Gamma/2\\pi\\approx6$ MHz.\nA second transition has $\\lambda=390$ nm and $\\abs{\\vb d_{eg}}=1.5\\,ea_0$.",
-"src": "ld-gamma-scaling#2"
-},
-{
-"id": "L14-037",
+"id": "L14-006",
 "lec": "L14",
 "type": "calc",
 "level": 1,
@@ -17808,45 +5983,7 @@ window.QUESTIONS = [
 "src": "ld-gamma-scaling#3"
 },
 {
-"id": "L14-038",
-"lec": "L14",
-"type": "concept",
-"level": 2,
-"q": "With $\\sigma^+$ light, $\\Delta m=q=+1$. Which excited sublevel is reached from $m=-\\frac12$?",
-"choices": [
-"$m^\\prime=-\\frac32$",
-"$m^\\prime=-\\frac12$",
-"$m^\\prime=+\\frac32$",
-"$m^\\prime=+\\frac12$",
-"None: forbidden"
-],
-"answer": 3,
-"why": "$m^\\prime=m+1=+\\frac12$. (C) would be reached only from $m=+\\frac12$ (the stretched state); (A) would need $\\sigma^-$ light on $m=-\\frac12$, which is impossible; (B) is the $\\pi$ target.",
-"t": "Zeeman components of an alkali D line from Clebsch–Gordan squares · Which sublevel is reached?",
-"s": "An alkali atom (nuclear spin neglected) is in $\\ket{nS_{1/2},m_J=-\\frac12}$ and is illuminated with $\\sigma^+$ light (quantisation axis along $\\vb B$)\nresonant with D2 ($nS_{1/2}\\to nP_{3/2}$). Use $\\langle\\frac12m;1q|J^\\prime m^\\prime\\rangle^2$.",
-"src": "ld-cg-branching#0"
-},
-{
-"id": "L14-039",
-"lec": "L14",
-"type": "concept",
-"level": 2,
-"q": "What is the Clebsch–Gordan square $\\langle\\frac12,-\\frac12;1,1|\\frac32,\\frac12\\rangle^2$ for this transition?",
-"choices": [
-"$\\frac13$",
-"$\\frac12$",
-"$\\frac16$",
-"$\\frac23$",
-"$1$"
-],
-"answer": 0,
-"why": "$m=+\\frac12\\to\\frac32$ has strength $1$; $m=-\\frac12\\to+\\frac12$ has $\\frac13$ (since $\\ket{\\frac32,\\frac12}=\\sqrt{\\frac13}\\ket{1,1}\\ket{\\frac12,-\\frac12}+\\sqrt{\\frac23}\\ket{1,0}\\ket{\\frac12,\\frac12}$). (D) is the $\\pi$ weight; (E) is the stretched state.",
-"t": "Zeeman components of an alkali D line from Clebsch–Gordan squares · Relative strength",
-"s": "An alkali atom (nuclear spin neglected) is in $\\ket{nS_{1/2},m_J=-\\frac12}$ and is illuminated with $\\sigma^+$ light (quantisation axis along $\\vb B$)\nresonant with D2 ($nS_{1/2}\\to nP_{3/2}$). Use $\\langle\\frac12m;1q|J^\\prime m^\\prime\\rangle^2$.",
-"src": "ld-cg-branching#1"
-},
-{
-"id": "L14-040",
+"id": "L14-007",
 "lec": "L14",
 "type": "concept",
 "level": 2,
@@ -17865,7 +6002,7 @@ window.QUESTIONS = [
 "src": "ld-cg-branching#2"
 },
 {
-"id": "L14-041",
+"id": "L14-008",
 "lec": "L14",
 "type": "concept",
 "level": 2,
@@ -17878,13 +6015,13 @@ window.QUESTIONS = [
 "$2$"
 ],
 "answer": 4,
-"why": "Sum rule: $\\sum_{q,m^\\prime}\\mathrm{CG}^2=(2J^\\prime+1)/(2J+1)$: $2$ for D2 and $1$ for D1, ratio $2$. (B) would be equal strengths; (A) inverts; (D) is $(2J^\\prime+1)$ without normalising.",
+"why": "Sum rule: $\\sum_{q,m^\\prime}\\mathrm{CG}^2=(2J^\\prime+1)/(2J+1)$: $2$ for D2 and $1$ for D1, ratio $2$. (B) would be equal strengths; (A) inverts.",
 "t": "Zeeman components of an alkali D line from Clebsch–Gordan squares · Total strength, D2 over D1",
 "s": "An alkali atom (nuclear spin neglected) is in $\\ket{nS_{1/2},m_J=-\\frac12}$ and is illuminated with $\\sigma^+$ light (quantisation axis along $\\vb B$)\nresonant with D2 ($nS_{1/2}\\to nP_{3/2}$). Use $\\langle\\frac12m;1q|J^\\prime m^\\prime\\rangle^2$.",
 "src": "ld-cg-branching#3"
 },
 {
-"id": "L14-042",
+"id": "L14-009",
 "lec": "L14",
 "type": "concept",
 "level": 2,
@@ -17903,140 +6040,7 @@ window.QUESTIONS = [
 "src": "ld-cg-branching#4"
 },
 {
-"id": "L14-043",
-"lec": "L14",
-"type": "estimate",
-"level": 2,
-"q": "Steps for the number of photons scattered before an atom is lost: (1) the stretched pair $\\ket{2,2}\\to\\ket{3,3}$ is closed (no decay path to $F=1$); (2) off-resonant excitation of $F^\\prime=2$: strength ratio $S_{22}/S_{23}$ times the Lorentzian suppression; (3) decay of $F^\\prime=2$ into the dark $F=1$ with probability $\\frac12$; (4) leak probability per scattering $p$ and mean number of photons $N=1/p$. Which order is logical?",
-"choices": [
-"2 → 1 → 3 → 4",
-"1 → 3 → 2 → 4",
-"4 → 1 → 2 → 3",
-"1 → 2 → 3 → 4",
-"3 → 2 → 1 → 4"
-],
-"answer": 3,
-"why": "Closed ideal case first, then the leak channel in the order excitation (2), decay (3), and finally the inverse of the loss probability. (A) starts from the leak; (B) decays before it is excited; (C) divides before there is a probability; (E) reverses cause and effect.",
-"t": "How closed is the cycling transition of Rb-87? · Order the argument",
-"s": "$^{87}$Rb D2 ($I=\\frac32$): the cooling laser is resonant with $F=2\\to F^\\prime=3$ ($\\sigma^+$). The level $F^\\prime=2$ lies $\\Delta/2\\pi=270$ MHz lower;\n$\\Gamma/2\\pi=6$ MHz. Relative hyperfine strengths from $F=2$: $S_{23}=\\frac7{10}$, $S_{22}=\\frac14$, $S_{21}=\\frac1{20}$.\nThe excited level $F^\\prime=2$ decays to $F=2$ and $F=1$ with probability $\\frac12$ each; $F=1$ is $6.8$ GHz away (dark).",
-"src": "ld-closed-leak#0"
-},
-{
-"id": "L14-044",
-"lec": "L14",
-"type": "estimate",
-"level": 2,
-"q": "What is the factor $1/(1+(2\\Delta/\\Gamma)^2)$ for the off-resonant excitation of $F^\\prime=2$?",
-"choices": [
-"$\\approx10^{-4}$",
-"$\\approx10^{-3}$",
-"$\\approx10^{-2}$",
-"$\\approx10^{-6}$",
-"$\\approx10^{-8}$"
-],
-"answer": 0,
-"why": "$2\\Delta/\\Gamma=90$, so the factor is $1/8100\\approx1.2\\times10^{-4}$. (C), (B) forget to square the ratio $2\\Delta/\\Gamma$; (D), (E) overshoot.",
-"t": "How closed is the cycling transition of Rb-87? · Lorentzian suppression",
-"s": "$^{87}$Rb D2 ($I=\\frac32$): the cooling laser is resonant with $F=2\\to F^\\prime=3$ ($\\sigma^+$). The level $F^\\prime=2$ lies $\\Delta/2\\pi=270$ MHz lower;\n$\\Gamma/2\\pi=6$ MHz. Relative hyperfine strengths from $F=2$: $S_{23}=\\frac7{10}$, $S_{22}=\\frac14$, $S_{21}=\\frac1{20}$.\nThe excited level $F^\\prime=2$ decays to $F=2$ and $F=1$ with probability $\\frac12$ each; $F=1$ is $6.8$ GHz away (dark).",
-"src": "ld-closed-leak#1"
-},
-{
-"id": "L14-045",
-"lec": "L14",
-"type": "estimate",
-"level": 2,
-"q": "The leak probability per scattering is $p=\\frac{S_{22}}{S_{23}}\\cdot\\frac{1}{1+(2\\Delta/\\Gamma)^2}\\cdot\\frac12$ ($S_{22}/S_{23}=\\frac5{14}$). What is $N=1/p$?",
-"choices": [
-"$\\approx4.5\\times10^{2}$",
-"$\\approx4.5\\times10^{3}$",
-"$\\approx4.5\\times10^{5}$",
-"$\\approx4.5\\times10^{4}$",
-"$\\approx4.5\\times10^{6}$"
-],
-"answer": 3,
-"why": "$p\\approx0.36\\times1.2\\times10^{-4}\\times0.5\\approx2.2\\times10^{-5}$, so $N\\approx4.5\\times10^4$: a repumper on $F=1\\to F^\\prime=2$ is essential for laser cooling. The other options are powers of ten off.",
-"t": "How closed is the cycling transition of Rb-87? · Photons before a leak",
-"s": "$^{87}$Rb D2 ($I=\\frac32$): the cooling laser is resonant with $F=2\\to F^\\prime=3$ ($\\sigma^+$). The level $F^\\prime=2$ lies $\\Delta/2\\pi=270$ MHz lower;\n$\\Gamma/2\\pi=6$ MHz. Relative hyperfine strengths from $F=2$: $S_{23}=\\frac7{10}$, $S_{22}=\\frac14$, $S_{21}=\\frac1{20}$.\nThe excited level $F^\\prime=2$ decays to $F=2$ and $F=1$ with probability $\\frac12$ each; $F=1$ is $6.8$ GHz away (dark).",
-"src": "ld-closed-leak#2"
-},
-{
-"id": "L14-046",
-"lec": "L14",
-"type": "estimate",
-"level": 2,
-"q": "For $F=2\\to F^\\prime=1$ on D1, what is the minimum number of ground-state superpositions that no polarisation can excite?",
-"choices": [
-"0",
-"5",
-"1",
-"3",
-"2 (since $5-3=2$)"
-],
-"answer": 4,
-"why": "Five ground sublevels couple to only three excited sublevels: at least $2F+1-(2F^\\prime+1)=2$ superpositions are decoupled (dark). (A) would need as many excited as ground sublevels; (B), (D) count sublevels rather than the difference.",
-"t": "How closed is the cycling transition of Rb-87? · Dark states on D1",
-"s": "$^{87}$Rb D2 ($I=\\frac32$): the cooling laser is resonant with $F=2\\to F^\\prime=3$ ($\\sigma^+$). The level $F^\\prime=2$ lies $\\Delta/2\\pi=270$ MHz lower;\n$\\Gamma/2\\pi=6$ MHz. Relative hyperfine strengths from $F=2$: $S_{23}=\\frac7{10}$, $S_{22}=\\frac14$, $S_{21}=\\frac1{20}$.\nThe excited level $F^\\prime=2$ decays to $F=2$ and $F=1$ with probability $\\frac12$ each; $F=1$ is $6.8$ GHz away (dark).",
-"src": "ld-closed-leak#3"
-},
-{
-"id": "L14-047",
-"lec": "L14",
-"type": "estimate",
-"level": 2,
-"q": "What is the prefactor $\\frac{4\\alpha^5Z^4mc^2}{3\\pi n^3}$?",
-"choices": [
-"$\\approx0.056\\ \\mu$eV",
-"$\\approx0.56\\ \\mu$eV",
-"$\\approx5.6\\ \\mu$eV",
-"$\\approx56\\ \\mu$eV",
-"$\\approx560\\ \\mu$eV"
-],
-"answer": 1,
-"why": "$\\frac{4}{3\\pi\\cdot8}\\approx\\frac1{19}$, times $10.6\\ \\mu$eV gives $0.56\\ \\mu$eV ($\\approx136$ MHz). The other options differ by powers of ten.",
-"t": "Bethe estimate of the Lamb shift of ns states · The prefactor",
-"s": "Bethe's non-relativistic estimate for an $ns$ state of a hydrogen-like ion,\n$\\Delta E=\\frac{4\\alpha(Z\\alpha)^4mc^2}{3\\pi n^3}\\ln\\frac{mc^2}{\\ev{\\Delta E}}$, with the average excitation energy\n$\\ev{\\Delta E}=K\\,Z^2\\,\\mathrm{Ry}$, $K=18$, for $n=2$, $Z=1$. Useful: $\\alpha^5mc^2\\approx10.6\\ \\mu$eV, $mc^2\\approx3.8\\times10^4\\ \\mathrm{Ry}$,\n$\\ln2000\\approx7.6$, $1\\ \\mu\\mathrm{eV}\\approx240$ MHz.",
-"src": "ld-bethe-estimate#0"
-},
-{
-"id": "L14-048",
-"lec": "L14",
-"type": "estimate",
-"level": 2,
-"q": "What is $\\ln(mc^2/\\ev{\\Delta E})$?",
-"choices": [
-"$\\approx2$",
-"$\\approx4$",
-"$\\approx12$",
-"$\\approx7.6$",
-"$\\approx21$"
-],
-"answer": 3,
-"why": "$mc^2/\\ev{\\Delta E}\\approx3.8\\times10^4/18\\approx2.1\\times10^3$ and $\\ln(2100)\\approx7.6$. (A), (B) would need $K$ of order $10^4$; (C), (E) put $mc^2$ and $\\mathrm{Ry}$ in mismatched units.",
-"t": "Bethe estimate of the Lamb shift of ns states · The logarithm",
-"s": "Bethe's non-relativistic estimate for an $ns$ state of a hydrogen-like ion,\n$\\Delta E=\\frac{4\\alpha(Z\\alpha)^4mc^2}{3\\pi n^3}\\ln\\frac{mc^2}{\\ev{\\Delta E}}$, with the average excitation energy\n$\\ev{\\Delta E}=K\\,Z^2\\,\\mathrm{Ry}$, $K=18$, for $n=2$, $Z=1$. Useful: $\\alpha^5mc^2\\approx10.6\\ \\mu$eV, $mc^2\\approx3.8\\times10^4\\ \\mathrm{Ry}$,\n$\\ln2000\\approx7.6$, $1\\ \\mu\\mathrm{eV}\\approx240$ MHz.",
-"src": "ld-bethe-estimate#1"
-},
-{
-"id": "L14-049",
-"lec": "L14",
-"type": "estimate",
-"level": 2,
-"q": "What is the Lamb shift of the $2s$ level in this estimate?",
-"choices": [
-"$\\approx10$ MHz",
-"$\\approx100$ MHz",
-"$\\approx100$ GHz",
-"$\\approx10$ GHz",
-"$\\approx1$ GHz"
-],
-"answer": 4,
-"why": "$0.56\\ \\mu\\mathrm{eV}\\times7.6\\approx4.3\\ \\mu\\mathrm{eV}\\approx1.0$ GHz, to be compared with $1058$ MHz measured ($2s-2p_{1/2}$); Bethe (1947) got $\\approx1040$ MHz. (B) forgets the logarithm; (D) would apply for $Z=2$ scaling.",
-"t": "Bethe estimate of the Lamb shift of ns states · The shift",
-"s": "Bethe's non-relativistic estimate for an $ns$ state of a hydrogen-like ion,\n$\\Delta E=\\frac{4\\alpha(Z\\alpha)^4mc^2}{3\\pi n^3}\\ln\\frac{mc^2}{\\ev{\\Delta E}}$, with the average excitation energy\n$\\ev{\\Delta E}=K\\,Z^2\\,\\mathrm{Ry}$, $K=18$, for $n=2$, $Z=1$. Useful: $\\alpha^5mc^2\\approx10.6\\ \\mu$eV, $mc^2\\approx3.8\\times10^4\\ \\mathrm{Ry}$,\n$\\ln2000\\approx7.6$, $1\\ \\mu\\mathrm{eV}\\approx240$ MHz.",
-"src": "ld-bethe-estimate#2"
-},
-{
-"id": "L14-050",
+"id": "L14-010",
 "lec": "L14",
 "type": "estimate",
 "level": 2,
@@ -18055,26 +6059,7 @@ window.QUESTIONS = [
 "src": "ld-bethe-estimate#3"
 },
 {
-"id": "L14-051",
-"lec": "L14",
-"type": "exam",
-"level": 3,
-"q": "For two E1 transitions with the same dipole matrix element, how do the decay rates compare?",
-"choices": [
-"The higher frequency has the larger rate, $\\Gamma\\propto\\omega^3|d|^2$",
-"They are equal, since $|d|$ is equal",
-"The rate scales as $\\omega^2$ from the mode density only",
-"The rate scales as $\\omega^4$",
-"The lower frequency has the larger rate"
-],
-"answer": 0,
-"why": "Mode density $\\propto\\omega^2$ times field coupling $\\propto\\omega$. (D) forgets the coupling strength; (A) is the classical Larmor $\\omega^4$ of a driven dipole at fixed amplitude, not the rate at fixed $|d|$.",
-"t": "Decay cascade of a hydrogen-like $3p$ state — channels, $\\omega^3$, polarisation · $\\omega^3$ scaling",
-"s": "A hydrogen-like ion of charge $Z=2$ (He$^+$) is in the state $3p$ (neglect fine structure; energies $-Z^2\\mathrm{Ry}/n^2$).\nFor hydrogen the E1 rates are $A(3p\\to1s)=1.67\\times10^8\\,\\mathrm{s^{-1}}$ and $A(3p\\to2s)=2.2\\times10^7\\,\\mathrm{s^{-1}}$.\nUse $\\mathrm{Ry}\\approx13.6$ eV, $hc\\approx1240$ eV nm.",
-"src": "pe-exam-spont-omega3#0"
-},
-{
-"id": "L14-052",
+"id": "L14-011",
 "lec": "L14",
 "type": "exam",
 "level": 3,
@@ -18093,26 +6078,7 @@ window.QUESTIONS = [
 "src": "pe-exam-spont-omega3#1"
 },
 {
-"id": "L14-053",
-"lec": "L14",
-"type": "exam",
-"level": 3,
-"q": "What polarisation does the light from $\\ket{3p,m=0}\\to\\ket{1s}$ have?",
-"choices": [
-"Linear, along the quantisation axis ($\\pi$ light); no emission along $z$",
-"Circular, $\\sigma^+$",
-"Circular, $\\sigma^-$",
-"Linear, perpendicular to the quantisation axis",
-"Unpolarised, isotropic"
-],
-"answer": 0,
-"why": "$\\Delta m=0$ is a dipole oscillating along $z$, radiating $\\propto\\sin^2\\theta$ with $\\vb E$ in the plane containing $\\hat z$.",
-"t": "Decay cascade of a hydrogen-like $3p$ state — channels, $\\omega^3$, polarisation · Polarisation of $\\Delta m=0$ light",
-"s": "A hydrogen-like ion of charge $Z=2$ (He$^+$) is in the state $3p$ (neglect fine structure; energies $-Z^2\\mathrm{Ry}/n^2$).\nFor hydrogen the E1 rates are $A(3p\\to1s)=1.67\\times10^8\\,\\mathrm{s^{-1}}$ and $A(3p\\to2s)=2.2\\times10^7\\,\\mathrm{s^{-1}}$.\nUse $\\mathrm{Ry}\\approx13.6$ eV, $hc\\approx1240$ eV nm.",
-"src": "pe-exam-spont-omega3#2"
-},
-{
-"id": "L14-054",
+"id": "L14-012",
 "lec": "L14",
 "type": "exam",
 "level": 3,
@@ -18131,140 +6097,7 @@ window.QUESTIONS = [
 "src": "pe-exam-spont-omega3#3"
 },
 {
-"id": "L14-055",
-"lec": "L14",
-"type": "exam",
-"level": 3,
-"q": "What does the photon from $\\ket{3p,m=+1}\\to\\ket{1s,m=0}$ carry?",
-"choices": [
-"Linear polarisation along $z$",
-"Helicity $+1$ along $z$ ($\\sigma^+$), taking away $+\\hbar$",
-"Helicity $-1$ along $z$ ($\\sigma^-$)",
-"No angular momentum",
-"Helicity $+2$"
-],
-"answer": 1,
-"why": "The atom loses $\\hbar$ of $J_z$, which must be carried by the photon.",
-"t": "Decay cascade of a hydrogen-like $3p$ state — channels, $\\omega^3$, polarisation · Polarisation of $\\Delta m=-1$ decay",
-"s": "A hydrogen-like ion of charge $Z=2$ (He$^+$) is in the state $3p$ (neglect fine structure; energies $-Z^2\\mathrm{Ry}/n^2$).\nFor hydrogen the E1 rates are $A(3p\\to1s)=1.67\\times10^8\\,\\mathrm{s^{-1}}$ and $A(3p\\to2s)=2.2\\times10^7\\,\\mathrm{s^{-1}}$.\nUse $\\mathrm{Ry}\\approx13.6$ eV, $hc\\approx1240$ eV nm.",
-"src": "pe-exam-spont-omega3#4"
-},
-{
-"id": "L14-056",
-"lec": "L14",
-"type": "exam",
-"level": 3,
-"q": "What is the wavelength of the $3\\to1$ line of He$^+$?",
-"choices": [
-"$\\approx6.4$ nm",
-"$\\approx13$ nm",
-"$\\approx26$ nm",
-"$\\approx102$ nm",
-"$\\approx51$ nm"
-],
-"answer": 2,
-"why": "$E=4\\times13.6\\times\\frac89=48.4$ eV, $\\lambda=1240/48.4=25.6$ nm; hydrogen gives $102.6$ nm (C), i.e. $\\lambda\\propto1/Z^2$.",
-"t": "Decay cascade of a hydrogen-like $3p$ state — channels, $\\omega^3$, polarisation · Wavelength of the $3\\to1$ line",
-"s": "A hydrogen-like ion of charge $Z=2$ (He$^+$) is in the state $3p$ (neglect fine structure; energies $-Z^2\\mathrm{Ry}/n^2$).\nFor hydrogen the E1 rates are $A(3p\\to1s)=1.67\\times10^8\\,\\mathrm{s^{-1}}$ and $A(3p\\to2s)=2.2\\times10^7\\,\\mathrm{s^{-1}}$.\nUse $\\mathrm{Ry}\\approx13.6$ eV, $hc\\approx1240$ eV nm.",
-"src": "pe-exam-spont-omega3#5"
-},
-{
-"id": "L14-057",
-"lec": "L14",
-"type": "exam",
-"level": 3,
-"q": "What is the wavelength of the $3\\to2$ line of He$^+$?",
-"choices": [
-"$\\approx41$ nm",
-"$\\approx82$ nm",
-"$\\approx656$ nm",
-"$\\approx328$ nm",
-"$\\approx164$ nm"
-],
-"answer": 4,
-"why": "$E=4\\times13.6\\times\\frac5{36}=7.6$ eV, $\\lambda=164$ nm; hydrogen H-$\\alpha$ is $656$ nm (C).",
-"t": "Decay cascade of a hydrogen-like $3p$ state — channels, $\\omega^3$, polarisation · Wavelength of the $3\\to2$ line",
-"s": "A hydrogen-like ion of charge $Z=2$ (He$^+$) is in the state $3p$ (neglect fine structure; energies $-Z^2\\mathrm{Ry}/n^2$).\nFor hydrogen the E1 rates are $A(3p\\to1s)=1.67\\times10^8\\,\\mathrm{s^{-1}}$ and $A(3p\\to2s)=2.2\\times10^7\\,\\mathrm{s^{-1}}$.\nUse $\\mathrm{Ry}\\approx13.6$ eV, $hc\\approx1240$ eV nm.",
-"src": "pe-exam-spont-omega3#6"
-},
-{
-"id": "L14-058",
-"lec": "L14",
-"type": "exam",
-"level": 3,
-"q": "What is the lifetime of $3p$ in He$^+$, given $\\tau_{\\rm H}(3p)=5.3$ ns and $A\\propto Z^4$?",
-"choices": [
-"$\\approx5.3$ ns",
-"$\\approx1.3$ ns",
-"$\\approx0.33$ ns",
-"$\\approx21$ ns",
-"$\\approx83$ ps"
-],
-"answer": 2,
-"why": "$\\omega^3\\propto Z^6$, $|d|^2\\propto Z^{-2}$, so $A\\propto Z^4=16$: $\\tau=5.3/16$. (E) uses $Z^2$; (D) uses $Z^6$.",
-"t": "Decay cascade of a hydrogen-like $3p$ state — channels, $\\omega^3$, polarisation · Lifetime of $3p$ in He$^+$",
-"s": "A hydrogen-like ion of charge $Z=2$ (He$^+$) is in the state $3p$ (neglect fine structure; energies $-Z^2\\mathrm{Ry}/n^2$).\nFor hydrogen the E1 rates are $A(3p\\to1s)=1.67\\times10^8\\,\\mathrm{s^{-1}}$ and $A(3p\\to2s)=2.2\\times10^7\\,\\mathrm{s^{-1}}$.\nUse $\\mathrm{Ry}\\approx13.6$ eV, $hc\\approx1240$ eV nm.",
-"src": "pe-exam-spont-omega3#7"
-},
-{
-"id": "L14-059",
-"lec": "L14",
-"type": "exam",
-"level": 3,
-"q": "What fraction of $3p$ atoms of He$^+$ decays to $1s$?",
-"choices": [
-"$\\approx$ a larger fraction than in hydrogen",
-"$\\approx50\\,\\%$",
-"$\\approx12\\,\\%$",
-"$\\approx98\\,\\%$",
-"$\\approx88\\,\\%$, the same as in hydrogen"
-],
-"answer": 4,
-"why": "$1.67/(1.67+0.22)=0.88$; both rates scale as $Z^4$, so the ratio is $Z$-independent.",
-"t": "Decay cascade of a hydrogen-like $3p$ state — channels, $\\omega^3$, polarisation · Branching ratio to $1s$",
-"s": "A hydrogen-like ion of charge $Z=2$ (He$^+$) is in the state $3p$ (neglect fine structure; energies $-Z^2\\mathrm{Ry}/n^2$).\nFor hydrogen the E1 rates are $A(3p\\to1s)=1.67\\times10^8\\,\\mathrm{s^{-1}}$ and $A(3p\\to2s)=2.2\\times10^7\\,\\mathrm{s^{-1}}$.\nUse $\\mathrm{Ry}\\approx13.6$ eV, $hc\\approx1240$ eV nm.",
-"src": "pe-exam-spont-omega3#8"
-},
-{
-"id": "L14-060",
-"lec": "L14",
-"type": "exam",
-"level": 3,
-"q": "Is the spontaneous decay of the $\\Delta m=\\pm1$ (in-plane dipole, $\\sigma^\\pm$) transition at 589 nm suppressed for $d=250$ nm?",
-"choices": [
-"Yes: modes with $\\vb E$ parallel to the plates need $d\\ge\\lambda/2=294$ nm, so none exist",
-"Yes, but only by a factor of 2",
-"No: $d<\\lambda$ so the light leaves easily",
-"No, the mirrors only change the polarisation",
-"Yes, because the mirrors absorb the light"
-],
-"answer": 0,
-"why": "The cut-off for in-plane polarisation is $\\lambda_c=2d=500$ nm; $589>500$ so the density of final states is zero.",
-"t": "Decay between mirrors — $\\omega^3$ and mode suppression for different $\\Delta m$ · $\\Delta m=\\pm1$ between mirrors",
-"s": "The sodium $3p\\to3s$ line ($\\lambda_1=589$ nm, lifetime $\\tau_1=16.3$ ns) is compared with a second transition of wavelength $\\lambda_2\\approx1180$ nm ($\\approx2\\lambda_1$) and the **same** dipole matrix element.\nSodium atoms are then placed between two plane parallel mirrors separated by $d=250$ nm, with the quantisation axis along the mirror normal.",
-"src": "pe-exam-cavity-decay#0"
-},
-{
-"id": "L14-061",
-"lec": "L14",
-"type": "exam",
-"level": 3,
-"q": "Is the $\\Delta m=0$ ($\\pi$, dipole normal to the plates) decay suppressed?",
-"choices": [
-"Yes, equally strongly",
-"Yes, because $d<\\lambda$",
-"No: the mode with $\\vb E$ normal to the plates has no cut-off",
-"No, and it is exactly the free-space rate",
-"Yes, but only by half"
-],
-"answer": 2,
-"why": "The TEM mode survives at any spacing; the rate can be modified (even slightly enhanced), so (D) is too strong.",
-"t": "Decay between mirrors — $\\omega^3$ and mode suppression for different $\\Delta m$ · $\\Delta m=0$ between mirrors",
-"s": "The sodium $3p\\to3s$ line ($\\lambda_1=589$ nm, lifetime $\\tau_1=16.3$ ns) is compared with a second transition of wavelength $\\lambda_2\\approx1180$ nm ($\\approx2\\lambda_1$) and the **same** dipole matrix element.\nSodium atoms are then placed between two plane parallel mirrors separated by $d=250$ nm, with the quantisation axis along the mirror normal.",
-"src": "pe-exam-cavity-decay#1"
-},
-{
-"id": "L14-062",
+"id": "L14-013",
 "lec": "L14",
 "type": "exam",
 "level": 3,
@@ -18277,108 +6110,13 @@ window.QUESTIONS = [
 "The mirrors add a classical driving field"
 ],
 "answer": 3,
-"why": "The golden rule with a modified $\\rho$. (D) is the (much smaller) Casimir–Polder shift; (C) is the common misconception.",
+"why": "The golden rule with a modified $\\rho$. (C) is the (much smaller) Casimir–Polder shift; (B) is the common misconception.",
 "t": "Decay between mirrors — $\\omega^3$ and mode suppression for different $\\Delta m$ · Role of the mode density",
 "s": "The sodium $3p\\to3s$ line ($\\lambda_1=589$ nm, lifetime $\\tau_1=16.3$ ns) is compared with a second transition of wavelength $\\lambda_2\\approx1180$ nm ($\\approx2\\lambda_1$) and the **same** dipole matrix element.\nSodium atoms are then placed between two plane parallel mirrors separated by $d=250$ nm, with the quantisation axis along the mirror normal.",
 "src": "pe-exam-cavity-decay#2"
 },
 {
-"id": "L14-063",
-"lec": "L14",
-"type": "exam",
-"level": 3,
-"q": "What is the natural linewidth $\\Gamma/2\\pi=1/(2\\pi\\tau_1)$ of the 589 nm line?",
-"choices": [
-"$\\approx1$ MHz",
-"$\\approx10$ MHz",
-"$\\approx100$ MHz",
-"$\\approx61$ MHz",
-"$\\approx0.16$ MHz"
-],
-"answer": 1,
-"why": "$1/(2\\pi\\times16.3\\,\\mathrm{ns})=9.8$ MHz. (B) is $\\Gamma$ in s$^{-1}$ without the $2\\pi$.",
-"t": "Decay between mirrors — $\\omega^3$ and mode suppression for different $\\Delta m$ · Natural linewidth",
-"s": "The sodium $3p\\to3s$ line ($\\lambda_1=589$ nm, lifetime $\\tau_1=16.3$ ns) is compared with a second transition of wavelength $\\lambda_2\\approx1180$ nm ($\\approx2\\lambda_1$) and the **same** dipole matrix element.\nSodium atoms are then placed between two plane parallel mirrors separated by $d=250$ nm, with the quantisation axis along the mirror normal.",
-"src": "pe-exam-cavity-decay#3"
-},
-{
-"id": "L14-064",
-"lec": "L14",
-"type": "exam",
-"level": 3,
-"q": "What is $\\Gamma_2/\\Gamma_1$ for $\\lambda_2=2\\lambda_1$ and equal dipole elements?",
-"choices": [
-"$\\frac14$",
-"$\\frac12$",
-"$\\frac18$",
-"$2$",
-"$\\frac1{16}$"
-],
-"answer": 2,
-"why": "$\\Gamma\\propto\\omega^3\\propto\\lambda^{-3}$, so a factor $2^3$. (C) and (B) have the wrong power; (E) uses $\\omega^4$.",
-"t": "Decay between mirrors — $\\omega^3$ and mode suppression for different $\\Delta m$ · Rate ratio of the two lines",
-"s": "The sodium $3p\\to3s$ line ($\\lambda_1=589$ nm, lifetime $\\tau_1=16.3$ ns) is compared with a second transition of wavelength $\\lambda_2\\approx1180$ nm ($\\approx2\\lambda_1$) and the **same** dipole matrix element.\nSodium atoms are then placed between two plane parallel mirrors separated by $d=250$ nm, with the quantisation axis along the mirror normal.",
-"src": "pe-exam-cavity-decay#4"
-},
-{
-"id": "L14-065",
-"lec": "L14",
-"type": "exam",
-"level": 3,
-"q": "What is the lifetime $\\tau_2$ of the second transition?",
-"choices": [
-"$\\approx130$ ns",
-"$\\approx65$ ns",
-"$\\approx260$ ns",
-"$\\approx2$ ns",
-"$\\approx16$ ns"
-],
-"answer": 0,
-"why": "$\\tau_2=\\tau_1\\Gamma_1/\\Gamma_2=8\\times16.3$ ns. A longer wavelength means a lower rate and a longer lifetime.",
-"t": "Decay between mirrors — $\\omega^3$ and mode suppression for different $\\Delta m$ · Lifetime of the second transition",
-"s": "The sodium $3p\\to3s$ line ($\\lambda_1=589$ nm, lifetime $\\tau_1=16.3$ ns) is compared with a second transition of wavelength $\\lambda_2\\approx1180$ nm ($\\approx2\\lambda_1$) and the **same** dipole matrix element.\nSodium atoms are then placed between two plane parallel mirrors separated by $d=250$ nm, with the quantisation axis along the mirror normal.",
-"src": "pe-exam-cavity-decay#5"
-},
-{
-"id": "L14-066",
-"lec": "L14",
-"type": "exam",
-"level": 3,
-"q": "What is the largest wavelength that can propagate between the plates with $\\vb E$ parallel to them?",
-"choices": [
-"$125$ nm",
-"$250$ nm",
-"$1000$ nm",
-"$589$ nm",
-"$\\lambda_c=2d=500$ nm"
-],
-"answer": 4,
-"why": "The in-plane mode needs $d=\\lambda/2$ at cut-off. (B) is $d$ itself; (C) is $4d$.",
-"t": "Decay between mirrors — $\\omega^3$ and mode suppression for different $\\Delta m$ · Cut-off wavelength",
-"s": "The sodium $3p\\to3s$ line ($\\lambda_1=589$ nm, lifetime $\\tau_1=16.3$ ns) is compared with a second transition of wavelength $\\lambda_2\\approx1180$ nm ($\\approx2\\lambda_1$) and the **same** dipole matrix element.\nSodium atoms are then placed between two plane parallel mirrors separated by $d=250$ nm, with the quantisation axis along the mirror normal.",
-"src": "pe-exam-cavity-decay#6"
-},
-{
-"id": "L14-067",
-"lec": "L14",
-"type": "exam",
-"level": 3,
-"q": "What happens to an atom pumped into the $\\Delta m=\\pm1$ sublevels between these plates?",
-"choices": [
-"It decays twice as fast",
-"It decays faster into the $\\pi$ channel only",
-"It decays as in free space, since $\\lambda>d$ does not matter",
-"It lives much longer than in free space, since the only decay channel of the $\\sigma$ transition is removed",
-"It is expelled from the cavity"
-],
-"answer": 3,
-"why": "Only other channels limit the lifetime. (A) is true for a resonant cavity, not for a cut-off.",
-"t": "Decay between mirrors — $\\omega^3$ and mode suppression for different $\\Delta m$ · Consequence for a pumped atom",
-"s": "The sodium $3p\\to3s$ line ($\\lambda_1=589$ nm, lifetime $\\tau_1=16.3$ ns) is compared with a second transition of wavelength $\\lambda_2\\approx1180$ nm ($\\approx2\\lambda_1$) and the **same** dipole matrix element.\nSodium atoms are then placed between two plane parallel mirrors separated by $d=250$ nm, with the quantisation axis along the mirror normal.",
-"src": "pe-exam-cavity-decay#7"
-},
-{
-"id": "L14-068",
+"id": "L14-014",
 "lec": "L14",
 "type": "concept",
 "level": 1,
@@ -18404,7 +6142,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L14-069",
+"id": "L14-015",
 "lec": "L14",
 "type": "concept",
 "level": 1,
@@ -18430,7 +6168,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L14-070",
+"id": "L14-016",
 "lec": "L14",
 "type": "concept",
 "level": 1,
@@ -18456,7 +6194,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L14-071",
+"id": "L14-017",
 "lec": "L14",
 "type": "concept",
 "level": 1,
@@ -18482,7 +6220,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L14-072",
+"id": "L14-018",
 "lec": "L14",
 "type": "concept",
 "level": 1,
@@ -18508,7 +6246,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L14-073",
+"id": "L14-019",
 "lec": "L14",
 "type": "concept",
 "level": 1,
@@ -18557,25 +6295,6 @@ window.QUESTIONS = [
 "lec": "L15",
 "type": "concept",
 "level": 1,
-"q": "Which sequence of steps leads from $H(x)$ to the force on the atom that started in $\\ket g$?",
-"choices": [
-"Diagonalise $H(x)$ → pick the branch that tends to $\\ket g$ for $\\Omega\\to0$ (sign of $\\Delta$) → differentiate with the chain rule → expand for $\\Omega\\ll\\abs\\Delta$ and check red attracts, blue repels",
-"Set $\\Omega=0$ → differentiate the bare energy $\\hbar\\Delta/2$ → multiply by $\\Omega(x)$",
-"Differentiate $\\Omega(x)$ only → average over the two branches → drop the square root",
-"Diagonalise $H(x)$ → pick the lower branch $E_-$ for both signs of $\\Delta$ → differentiate",
-"Expand for $\\Omega\\gg\\abs\\Delta$ → differentiate → pick the branch afterwards by comparing with the excited state"
-],
-"answer": 0,
-"why": "Diagonalise first, then label the branch connected to $\\ket g$, differentiate, and use the far-detuned limit as a sign check. (D) is the classic trap: for $\\Delta>0$ the branch connected to $\\ket g$ is $E_+$. (B) gives zero force; (C) and (E) do not follow the adiabatic branch.",
-"t": "From the dressed states to the dipole force — the route · Which sequence is correct?",
-"s": "A two-level atom crosses a red- or blue-detuned focused laser beam very slowly. In the rotating frame (RWA, $\\Delta=\\omega_L-\\omega_0$)\n$H(x)=\\frac\\hbar2\\begin{pmatrix}\\Delta&\\Omega(x)\\\\\\Omega(x)&-\\Delta\\end{pmatrix}$ in the basis $(\\ket g,\\ket e)$. You want the force on an atom that starts in $\\ket g$ far outside the beam.",
-"src": "dip-dressed-route#1"
-},
-{
-"id": "L15-003",
-"lec": "L15",
-"type": "concept",
-"level": 1,
 "q": "In this convention ($\\ket g$ is the first basis state), which dressed state connects to $\\ket g$ for $\\Delta>0$?",
 "choices": [
 "$\\ket-$, the lower-energy dressed state, as for the ground state of any atom",
@@ -18591,349 +6310,7 @@ window.QUESTIONS = [
 "src": "dip-dressed-route#2"
 },
 {
-"id": "L15-004",
-"lec": "L15",
-"type": "calc",
-"level": 2,
-"q": "Which expression gives the exact shift $[E_g(\\Omega_0)-E_g(0)]/h$ for $\\Delta<0$ (with $\\Omega,\\Delta$ in ordinary frequency units)?",
-"choices": [
-"$-\\frac12\\big(\\sqrt{\\Delta^2+\\Omega^2}-\\abs\\Delta\\big)$",
-"$-\\frac12\\sqrt{\\Delta^2+\\Omega^2}$",
-"$+\\frac12\\big(\\sqrt{\\Delta^2+\\Omega^2}-\\abs\\Delta\\big)$",
-"$-\\big(\\sqrt{\\Delta^2+\\Omega^2}-\\abs\\Delta\\big)$",
-"$-\\frac12\\big(\\Omega-\\abs\\Delta\\big)$"
-],
-"answer": 0,
-"why": "For $\\Delta<0$, $E_g=-\\frac\\hbar2\\sqrt{\\Delta^2+\\Omega^2}$ and $E_g(0)=-\\frac\\hbar2\\abs\\Delta$; the difference is negative (red detuning lowers the energy). (C) has the wrong sign; (B) forgets to subtract the offset; (D) loses the factor $\\frac12$; (E) is not the square root.",
-"t": "Light shift and trap depth for a red-detuned beam · Exact shift, formula",
-"s": "A focused laser with peak Rabi frequency $\\Omega_0/2\\pi=200$ MHz and detuning $\\Delta/2\\pi=-2$ GHz ($=-2000$ MHz) acts on atoms in $\\ket g$.\nThe dressed energy connected to $\\ket g$ is $E_g=\\frac{\\hbar\\Delta}2\\sqrt{1+\\Omega^2/\\Delta^2}$ (rotating frame). Use $h/k_B\\approx48\\ \\mu$K/MHz.",
-"src": "dip-lightshift-numbers#0"
-},
-{
-"id": "L15-005",
-"lec": "L15",
-"type": "calc",
-"level": 2,
-"q": "With $\\delta E=\\hbar\\Omega^2/4\\Delta$, what is $\\delta E/h$ at the beam centre?",
-"choices": [
-"$+5$ MHz",
-"$-10$ MHz",
-"$-2.5$ MHz",
-"$-5$ MHz",
-"$-0.5$ MHz"
-],
-"answer": 3,
-"why": "$\\Omega_f^2/4\\Delta_f=40000/(4\\cdot(-2000))=-5$ MHz (the exact value is $-4.99$ MHz). (A) forgets the sign; (B) is $\\Omega^2/2\\Delta$ (factor 2 too large); (C) is $\\Omega^2/8\\Delta$; (E) is a power-of-ten slip.",
-"t": "Light shift and trap depth for a red-detuned beam · Far-detuned shift",
-"s": "A focused laser with peak Rabi frequency $\\Omega_0/2\\pi=200$ MHz and detuning $\\Delta/2\\pi=-2$ GHz ($=-2000$ MHz) acts on atoms in $\\ket g$.\nThe dressed energy connected to $\\ket g$ is $E_g=\\frac{\\hbar\\Delta}2\\sqrt{1+\\Omega^2/\\Delta^2}$ (rotating frame). Use $h/k_B\\approx48\\ \\mu$K/MHz.",
-"src": "dip-lightshift-numbers#1"
-},
-{
-"id": "L15-006",
-"lec": "L15",
-"type": "calc",
-"level": 2,
-"q": "What is the depth $\\abs{\\delta E}/k_B$ of the potential at the beam centre?",
-"choices": [
-"$24\\ \\mu$K",
-"$240\\ \\mu$K",
-"$120\\ \\mu$K",
-"$480\\ \\mu$K",
-"$2.4$ mK"
-],
-"answer": 1,
-"why": "$5\\ \\mathrm{MHz}\\times48\\ \\mu\\mathrm{K/MHz}=240\\ \\mu$K. (C) results from the factor-2 error $\\Omega^2/8\\Delta$, (D) from $\\Omega^2/2\\Delta$; (A) and (E) are slips by a factor 10.",
-"t": "Light shift and trap depth for a red-detuned beam · Trap depth in µK",
-"s": "A focused laser with peak Rabi frequency $\\Omega_0/2\\pi=200$ MHz and detuning $\\Delta/2\\pi=-2$ GHz ($=-2000$ MHz) acts on atoms in $\\ket g$.\nThe dressed energy connected to $\\ket g$ is $E_g=\\frac{\\hbar\\Delta}2\\sqrt{1+\\Omega^2/\\Delta^2}$ (rotating frame). Use $h/k_B\\approx48\\ \\mu$K/MHz.",
-"src": "dip-lightshift-numbers#2"
-},
-{
-"id": "L15-007",
-"lec": "L15",
-"type": "calc",
-"level": 2,
-"q": "By what relative amount does the exact shift differ from $\\hbar\\Omega^2/4\\Delta$ for these numbers?",
-"choices": [
-"$10\\ \\%$, of order $\\Omega/\\abs\\Delta$",
-"$2.5\\ \\%$",
-"$1\\ \\%$, of order $\\Omega^2/\\Delta^2$",
-"$0.25\\ \\%$, of order $\\Omega^2/4\\Delta^2$",
-"$0.01\\ \\%$"
-],
-"answer": 3,
-"why": "$\\sqrt{1+\\epsilon}=1+\\epsilon/2-\\epsilon^2/8+\\dots$ with $\\epsilon=\\Omega^2/\\Delta^2=0.01$: the relative correction is $\\epsilon/4=2.5\\times10^{-3}$. (A) is first order in $\\Omega/\\Delta$, but there is no such term; (C) forgets the factor $\\frac14$.",
-"t": "Light shift and trap depth for a red-detuned beam · Size of the correction",
-"s": "A focused laser with peak Rabi frequency $\\Omega_0/2\\pi=200$ MHz and detuning $\\Delta/2\\pi=-2$ GHz ($=-2000$ MHz) acts on atoms in $\\ket g$.\nThe dressed energy connected to $\\ket g$ is $E_g=\\frac{\\hbar\\Delta}2\\sqrt{1+\\Omega^2/\\Delta^2}$ (rotating frame). Use $h/k_B\\approx48\\ \\mu$K/MHz.",
-"src": "dip-lightshift-numbers#3"
-},
-{
-"id": "L15-008",
-"lec": "L15",
-"type": "calc",
-"level": 2,
-"q": "For $\\Delta<0$, which expression is $F_g$ as a function of $u=x/w$ and $W=\\Omega_0/\\abs\\Delta$ (positive means $+x$)?",
-"choices": [
-"$F_g=+\\frac{\\hbar\\abs\\Delta}{w}\\,\\frac{u\\,W^2e^{-2u^2}}{\\sqrt{1+W^2e^{-2u^2}}}$",
-"$F_g=-\\frac{\\hbar\\abs\\Delta}{w}\\,\\frac{2u\\,W^2e^{-2u^2}}{\\sqrt{1+W^2e^{-2u^2}}}$",
-"$F_g=-\\frac{\\hbar\\abs\\Delta}{w}\\,\\frac{u\\,W^2e^{-u^2}}{\\sqrt{1+W^2e^{-u^2}}}$",
-"$F_g=-\\frac{\\hbar\\abs\\Delta}{w}\\,\\frac{u\\,W^2e^{-2u^2}}{\\sqrt{1+W^2e^{-2u^2}}}$",
-"$F_g=-\\frac{\\hbar\\abs\\Delta}{w}\\,\\frac{u\\,W^2e^{-2u^2}}{1+W^2e^{-2u^2}}$"
-],
-"answer": 3,
-"why": "$E_g=-\\frac\\hbar2\\sqrt{\\Delta^2+\\Omega^2}$, $F=-\\partial_xE_g=-\\hbar x\\Omega^2/(w^2\\sqrt{\\Delta^2+\\Omega^2})$: the 2 from $\\partial_xe^{-x^2/w^2}$ cancels the $\\frac12$. (A) points away from the axis; (B) double-counts the 2; (C) forgets that $\\Omega^2$ carries $e^{-2u^2}$; (E) drops the square root.",
-"t": "Force on the dressed state in a Gaussian beam · Dimensionless force",
-"s": "$^{87}$Rb atoms ($m\\approx1.4\\times10^{-25}$ kg) in $\\ket g$ cross a Gaussian beam $\\Omega(x)=\\Omega_0e^{-x^2/w^2}$ with waist $w=20\\ \\mu$m,\n$\\Omega_0/2\\pi=100$ MHz and $\\Delta/2\\pi=-1.5$ GHz (red). They follow the dressed state that connects to $\\ket g$. Use $\\hbar\\approx1.05\\times10^{-34}$ J s, $g\\approx10$ m/s², $2\\pi\\approx6.3$.",
-"src": "dip-force-gaussian#0"
-},
-{
-"id": "L15-009",
-"lec": "L15",
-"type": "calc",
-"level": 2,
-"q": "At $x=w/\\sqrt2$ (where $\\Omega^2=\\Omega_0^2/e$), roughly how large is $\\abs F/mg$? Use $\\abs F\\approx\\hbar x\\Omega^2/(w^2\\abs\\Delta)$.",
-"choices": [
-"$0.4$",
-"$4$",
-"$40$",
-"$400$",
-"$4000$"
-],
-"answer": 2,
-"why": "$x/w^2=1/(\\sqrt2w)\\approx3.5\\times10^4$ m$^{-1}$; $\\Omega_0^2/e\\abs\\Delta\\approx(6.3\\times10^8)^2/(2.7\\times9.4\\times10^9)\\approx1.6\\times10^7$ s$^{-1}$; so $F\\approx1.05\\times10^{-34}\\times3.5\\times10^4\\times1.6\\times10^7\\approx6\\times10^{-23}$ N, and $mg\\approx1.4\\times10^{-24}$ N: ratio $\\approx40$.",
-"t": "Force on the dressed state in a Gaussian beam · Force in units of gravity",
-"s": "$^{87}$Rb atoms ($m\\approx1.4\\times10^{-25}$ kg) in $\\ket g$ cross a Gaussian beam $\\Omega(x)=\\Omega_0e^{-x^2/w^2}$ with waist $w=20\\ \\mu$m,\n$\\Omega_0/2\\pi=100$ MHz and $\\Delta/2\\pi=-1.5$ GHz (red). They follow the dressed state that connects to $\\ket g$. Use $\\hbar\\approx1.05\\times10^{-34}$ J s, $g\\approx10$ m/s², $2\\pi\\approx6.3$.",
-"src": "dip-force-gaussian#1"
-},
-{
-"id": "L15-010",
-"lec": "L15",
-"type": "calc",
-"level": 2,
-"q": "For $\\Omega_0\\ll\\abs\\Delta$ the force is $\\propto x\\,e^{-2x^2/w^2}$. At which $x/w$ is it maximal?",
-"choices": [
-"$1/4$",
-"$1/\\sqrt2\\approx0.71$",
-"$1$",
-"$1/2$",
-"$2$"
-],
-"answer": 3,
-"why": "$\\partial_x(xe^{-2x^2/w^2})=(1-4x^2/w^2)e^{-2x^2/w^2}=0\\Rightarrow x=w/2$ (the inflection point of the potential). (B) is where $\\Omega^2=\\Omega_0^2/e$, not where the force peaks; (C) is the $1/e^2$ radius of the intensity.",
-"t": "Force on the dressed state in a Gaussian beam · Position of maximum force",
-"s": "$^{87}$Rb atoms ($m\\approx1.4\\times10^{-25}$ kg) in $\\ket g$ cross a Gaussian beam $\\Omega(x)=\\Omega_0e^{-x^2/w^2}$ with waist $w=20\\ \\mu$m,\n$\\Omega_0/2\\pi=100$ MHz and $\\Delta/2\\pi=-1.5$ GHz (red). They follow the dressed state that connects to $\\ket g$. Use $\\hbar\\approx1.05\\times10^{-34}$ J s, $g\\approx10$ m/s², $2\\pi\\approx6.3$.",
-"src": "dip-force-gaussian#2"
-},
-{
-"id": "L15-011",
-"lec": "L15",
-"type": "calc",
-"level": 2,
-"q": "For the same beam but $\\Delta>0$ the dressed state connected to $\\ket g$ is $\\ket+$. Its force at $x>0$ points …",
-"choices": [
-"towards the axis",
-"away from the axis",
-"along the beam, not transverse",
-"towards the axis for $x<w/2$ and away outside",
-"nowhere; it vanishes"
-],
-"answer": 1,
-"why": "$F_+=+\\hbar x\\Omega^2/(w^2\\sqrt{\\Delta^2+\\Omega^2})$: blue-detuned light repels atoms in $\\ket g$ from the intensity maximum. (A) is the red-detuned case; (D) would need a sign change of $\\partial_x\\Omega^2$ at $w/2$, but $\\Omega^2$ decreases monotonically for $x>0$.",
-"t": "Force on the dressed state in a Gaussian beam · Direction for blue detuning",
-"s": "$^{87}$Rb atoms ($m\\approx1.4\\times10^{-25}$ kg) in $\\ket g$ cross a Gaussian beam $\\Omega(x)=\\Omega_0e^{-x^2/w^2}$ with waist $w=20\\ \\mu$m,\n$\\Omega_0/2\\pi=100$ MHz and $\\Delta/2\\pi=-1.5$ GHz (red). They follow the dressed state that connects to $\\ket g$. Use $\\hbar\\approx1.05\\times10^{-34}$ J s, $g\\approx10$ m/s², $2\\pi\\approx6.3$.",
-"src": "dip-force-gaussian#3"
-},
-{
-"id": "L15-012",
-"lec": "L15",
-"type": "debug",
-"level": 2,
-"q": "Which line of the derivation contains the error?",
-"choices": [
-"Line (1), the dressed energies",
-"Line (2), the chain rule",
-"Line (3), the derivative of the Gaussian",
-"Line (4), the sign of $F_\\pm$",
-"Line (5), the directions of the forces"
-],
-"answer": 2,
-"why": "$\\partial_xe^{-x^2/w^2}=-\\frac{2x}{w^2}e^{-x^2/w^2}$: the factor 2 is missing in line (3). Lines (1), (2) are correct; the sign in (4) follows from (2) and the directions in (5) are right.",
-"t": "Spot the error in the force derivation · Which line is wrong?",
-"s": "A student derives the force on the dressed states in a Gaussian beam $\\Omega(x)=\\Omega_0e^{-x^2/w^2}$. Exactly one line is wrong.\n\n(1) $E_\\pm=\\pm\\frac\\hbar2\\sqrt{\\Delta^2+\\Omega^2}$\n(2) $\\partial_xE_\\pm=\\pm\\frac\\hbar2\\,\\frac{\\Omega\\,\\partial_x\\Omega}{\\sqrt{\\Delta^2+\\Omega^2}}$\n(3) $\\partial_x\\Omega=-\\frac{x}{w^2}\\,\\Omega$\n(4) $F_\\pm=-\\partial_xE_\\pm=\\pm\\frac{\\hbar x\\Omega^2}{2w^2\\sqrt{\\Delta^2+\\Omega^2}}$\n(5) $F_+$ points away from the beam axis, $F_-$ towards it",
-"src": "dip-spot-force#0"
-},
-{
-"id": "L15-013",
-"lec": "L15",
-"type": "debug",
-"level": 2,
-"q": "Which expression is the correct far-detuned force ($\\Omega_0\\ll\\abs\\Delta$) on the state connected to $\\ket g$?",
-"choices": [
-"$F=\\hbar\\Omega_0^2x\\,e^{-2x^2/w^2}/(2\\Delta w^2)$",
-"$F=\\hbar\\Omega_0^2x\\,e^{-x^2/w^2}/(\\Delta w^2)$",
-"$F=4\\hbar\\Omega_0^2x\\,e^{-2x^2/w^2}/(\\Delta w^2)$",
-"$F=-\\hbar\\Omega_0^2x\\,e^{-2x^2/w^2}/(\\Delta w^2)$",
-"$F=\\hbar\\Omega_0^2x\\,e^{-2x^2/w^2}/(\\Delta w^2)$"
-],
-"answer": 4,
-"why": "$E_g\\simeq\\hbar\\Omega^2/4\\Delta$ with $\\Omega^2=\\Omega_0^2e^{-2x^2/w^2}$, so $F=-\\partial_xE_g=\\hbar\\Omega_0^2x\\,e^{-2x^2/w^2}/(\\Delta w^2)$: the 4 from $\\partial_x\\Omega^2$ cancels the $\\frac14$. (A) is the student result, too small by 2; (B) forgets that $\\Omega^2$ has $e^{-2x^2/w^2}$; (D) has the wrong sign.",
-"t": "Spot the error in the force derivation · Correct far-detuned force",
-"s": "A student derives the force on the dressed states in a Gaussian beam $\\Omega(x)=\\Omega_0e^{-x^2/w^2}$. Exactly one line is wrong.\n\n(1) $E_\\pm=\\pm\\frac\\hbar2\\sqrt{\\Delta^2+\\Omega^2}$\n(2) $\\partial_xE_\\pm=\\pm\\frac\\hbar2\\,\\frac{\\Omega\\,\\partial_x\\Omega}{\\sqrt{\\Delta^2+\\Omega^2}}$\n(3) $\\partial_x\\Omega=-\\frac{x}{w^2}\\,\\Omega$\n(4) $F_\\pm=-\\partial_xE_\\pm=\\pm\\frac{\\hbar x\\Omega^2}{2w^2\\sqrt{\\Delta^2+\\Omega^2}}$\n(5) $F_+$ points away from the beam axis, $F_-$ towards it",
-"src": "dip-spot-force#1"
-},
-{
-"id": "L15-014",
-"lec": "L15",
-"type": "debug",
-"level": 2,
-"q": "By what factor is the student final force wrong?",
-"choices": [
-"a factor 2 too small",
-"a factor 2 too large",
-"a factor 4 too small",
-"the sign is wrong",
-"it is correct up to higher orders in $\\Omega/\\Delta$"
-],
-"answer": 0,
-"why": "Line (3) has $x/w^2$ instead of $2x/w^2$, so $F$ is halved. The sign and the $\\Omega/\\Delta$ dependence are right.",
-"t": "Spot the error in the force derivation · Size of the mistake",
-"s": "A student derives the force on the dressed states in a Gaussian beam $\\Omega(x)=\\Omega_0e^{-x^2/w^2}$. Exactly one line is wrong.\n\n(1) $E_\\pm=\\pm\\frac\\hbar2\\sqrt{\\Delta^2+\\Omega^2}$\n(2) $\\partial_xE_\\pm=\\pm\\frac\\hbar2\\,\\frac{\\Omega\\,\\partial_x\\Omega}{\\sqrt{\\Delta^2+\\Omega^2}}$\n(3) $\\partial_x\\Omega=-\\frac{x}{w^2}\\,\\Omega$\n(4) $F_\\pm=-\\partial_xE_\\pm=\\pm\\frac{\\hbar x\\Omega^2}{2w^2\\sqrt{\\Delta^2+\\Omega^2}}$\n(5) $F_+$ points away from the beam axis, $F_-$ towards it",
-"src": "dip-spot-force#2"
-},
-{
-"id": "L15-015",
-"lec": "L15",
-"type": "exam",
-"level": 3,
-"q": "Far from any light (say at a node, $\\Omega\\to0$), which dressed state connects to $\\ket g$?",
-"choices": [
-"$\\ket-$, the lower one",
-"$\\ket+$, with energy $+\\hbar\\Delta/2$",
-"Both, in equal superposition",
-"$\\ket+$ at the antinodes but $\\ket-$ at the nodes",
-"None; $\\ket g$ is not a dressed state"
-],
-"answer": 1,
-"why": "$\\ket g$ has rotating-frame energy $+\\hbar\\Delta/2>0$: this is the branch $E_+$. (A) is the red-detuned answer; (C) and (D) contradict the adiabatic following; (E) every state far outside is a dressed state.",
-"t": "Exam — a blue-detuned standing wave for sodium · Which dressed state?",
-"s": "$^{23}$Na atoms in $\\ket g$ ($\\lambda=589$ nm) are placed in a standing light wave along $x$, where the Rabi frequency is $\\Omega(x)=\\Omega_0\\cos kx$.\nThe light is **blue** detuned, $\\Delta/2\\pi=+4$ GHz, and $\\Omega_0/2\\pi=200$ MHz. Use $H=\\frac\\hbar2\\begin{pmatrix}\\Delta&\\Omega\\\\\\Omega&-\\Delta\\end{pmatrix}$ in $(\\ket g,\\ket e)$,\n$h/k_B\\approx48\\ \\mu$K/MHz and the recoil energy $E_R/h=\\hbar k^2/4\\pi m\\approx25$ kHz.",
-"src": "dip-exam-blue-lattice#0"
-},
-{
-"id": "L15-016",
-"lec": "L15",
-"type": "exam",
-"level": 3,
-"q": "Which expression is $E_+(x)$ in the standing wave?",
-"choices": [
-"$E_+=\\frac\\hbar2\\sqrt{\\Delta^2+\\Omega_0^2\\cos^2kx}$",
-"$E_+=\\frac\\hbar2\\sqrt{\\Delta^2+\\Omega_0^2\\cos kx}$",
-"$E_+=\\frac\\hbar2\\sqrt{\\Delta^2+\\Omega_0^2}\\,\\cos kx$",
-"$E_+=-\\frac\\hbar2\\sqrt{\\Delta^2+\\Omega_0^2\\cos^2kx}$",
-"$E_+=\\frac\\hbar2\\big(\\Delta+\\Omega_0\\cos kx\\big)$"
-],
-"answer": 0,
-"why": "Insert $\\Omega(x)=\\Omega_0\\cos kx$ in $E_+=\\frac\\hbar2\\sqrt{\\Delta^2+\\Omega^2}$: the square of the cosine appears. (B) forgets to square; (D) is $E_-$; (E) is first order in $\\Omega$, which only holds on resonance.",
-"t": "Exam — a blue-detuned standing wave for sodium · Dressed energy",
-"s": "$^{23}$Na atoms in $\\ket g$ ($\\lambda=589$ nm) are placed in a standing light wave along $x$, where the Rabi frequency is $\\Omega(x)=\\Omega_0\\cos kx$.\nThe light is **blue** detuned, $\\Delta/2\\pi=+4$ GHz, and $\\Omega_0/2\\pi=200$ MHz. Use $H=\\frac\\hbar2\\begin{pmatrix}\\Delta&\\Omega\\\\\\Omega&-\\Delta\\end{pmatrix}$ in $(\\ket g,\\ket e)$,\n$h/k_B\\approx48\\ \\mu$K/MHz and the recoil energy $E_R/h=\\hbar k^2/4\\pi m\\approx25$ kHz.",
-"src": "dip-exam-blue-lattice#1"
-},
-{
-"id": "L15-017",
-"lec": "L15",
-"type": "exam",
-"level": 3,
-"q": "For $\\Omega_0\\ll\\Delta$, which expression is the force on the state connected to $\\ket g$?",
-"choices": [
-"$F=-\\frac{\\hbar\\Omega_0^2k}{4\\Delta}\\sin2kx$",
-"$F=\\frac{\\hbar\\Omega_0^2k}{4\\Delta}\\sin kx$",
-"$F=\\frac{\\hbar\\Omega_0^2k}{2\\Delta}\\sin2kx$",
-"$F=\\frac{\\hbar\\Omega_0^2k}{4\\Delta}\\sin2kx$",
-"$F=\\frac{\\hbar\\Omega_0^2}{4\\Delta}\\cos2kx$"
-],
-"answer": 3,
-"why": "$E_+\\simeq\\frac{\\hbar\\Delta}2+U_0\\cos^2kx$ with $U_0=\\hbar\\Omega_0^2/4\\Delta$; $F=-\\partial_xE_+=2kU_0\\cos kx\\sin kx=kU_0\\sin2kx$. (A) has the wrong sign; (B) misses the double angle; (C) a factor 2; (E) is the potential-like term, not its derivative.",
-"t": "Exam — a blue-detuned standing wave for sodium · Far-detuned force",
-"s": "$^{23}$Na atoms in $\\ket g$ ($\\lambda=589$ nm) are placed in a standing light wave along $x$, where the Rabi frequency is $\\Omega(x)=\\Omega_0\\cos kx$.\nThe light is **blue** detuned, $\\Delta/2\\pi=+4$ GHz, and $\\Omega_0/2\\pi=200$ MHz. Use $H=\\frac\\hbar2\\begin{pmatrix}\\Delta&\\Omega\\\\\\Omega&-\\Delta\\end{pmatrix}$ in $(\\ket g,\\ket e)$,\n$h/k_B\\approx48\\ \\mu$K/MHz and the recoil energy $E_R/h=\\hbar k^2/4\\pi m\\approx25$ kHz.",
-"src": "dip-exam-blue-lattice#2"
-},
-{
-"id": "L15-018",
-"lec": "L15",
-"type": "exam",
-"level": 3,
-"q": "At which positions is the equilibrium stable for $\\Delta>0$?",
-"choices": [
-"at the antinodes, $kx=0$",
-"at the nodes, $kx=\\pi/2$",
-"at $kx=\\pi/4$, where the force is maximal",
-"at both nodes and antinodes",
-"nowhere; the force has no zeros"
-],
-"answer": 1,
-"why": "The energy of $\\ket g$ is raised by the light, so atoms go to the minimum $\\Omega=0$. Near $kx=\\pi/2$, $\\sin2kx\\simeq-2k\\,\\delta x$, a restoring force. (A) is a potential maximum (unstable); (C) is where $\\abs F$ is maximal.",
-"t": "Exam — a blue-detuned standing wave for sodium · Where are atoms trapped?",
-"s": "$^{23}$Na atoms in $\\ket g$ ($\\lambda=589$ nm) are placed in a standing light wave along $x$, where the Rabi frequency is $\\Omega(x)=\\Omega_0\\cos kx$.\nThe light is **blue** detuned, $\\Delta/2\\pi=+4$ GHz, and $\\Omega_0/2\\pi=200$ MHz. Use $H=\\frac\\hbar2\\begin{pmatrix}\\Delta&\\Omega\\\\\\Omega&-\\Delta\\end{pmatrix}$ in $(\\ket g,\\ket e)$,\n$h/k_B\\approx48\\ \\mu$K/MHz and the recoil energy $E_R/h=\\hbar k^2/4\\pi m\\approx25$ kHz.",
-"src": "dip-exam-blue-lattice#3"
-},
-{
-"id": "L15-019",
-"lec": "L15",
-"type": "exam",
-"level": 3,
-"q": "What is the depth $U_0=\\hbar\\Omega_0^2/4\\Delta$ of the lattice in temperature units?",
-"choices": [
-"$12\\ \\mu$K",
-"$60\\ \\mu$K",
-"$120\\ \\mu$K",
-"$240\\ \\mu$K",
-"$1.2$ mK"
-],
-"answer": 2,
-"why": "$U_0/h=\\Omega_f^2/4\\Delta_f=40000/16000=2.5$ MHz, and $2.5\\times48\\approx120\\ \\mu$K. (D) comes from $\\Omega^2/2\\Delta$; (B) from $\\Omega^2/8\\Delta$.",
-"t": "Exam — a blue-detuned standing wave for sodium · Lattice depth",
-"s": "$^{23}$Na atoms in $\\ket g$ ($\\lambda=589$ nm) are placed in a standing light wave along $x$, where the Rabi frequency is $\\Omega(x)=\\Omega_0\\cos kx$.\nThe light is **blue** detuned, $\\Delta/2\\pi=+4$ GHz, and $\\Omega_0/2\\pi=200$ MHz. Use $H=\\frac\\hbar2\\begin{pmatrix}\\Delta&\\Omega\\\\\\Omega&-\\Delta\\end{pmatrix}$ in $(\\ket g,\\ket e)$,\n$h/k_B\\approx48\\ \\mu$K/MHz and the recoil energy $E_R/h=\\hbar k^2/4\\pi m\\approx25$ kHz.",
-"src": "dip-exam-blue-lattice#4"
-},
-{
-"id": "L15-020",
-"lec": "L15",
-"type": "exam",
-"level": 3,
-"q": "Near a node $U\\simeq U_0k^2x^2$, so $\\omega=2\\sqrt{U_0E_R}/\\hbar$. What is $\\omega/2\\pi$?",
-"choices": [
-"$5$ kHz",
-"$50$ kHz",
-"$150$ kHz",
-"$500$ kHz",
-"$5$ MHz"
-],
-"answer": 3,
-"why": "$\\frac12m\\omega^2=U_0k^2\\Rightarrow\\omega^2=4U_0E_R/\\hbar^2$ (using $E_R=\\hbar^2k^2/2m$), so $\\omega/2\\pi=2\\sqrt{2.5\\ \\mathrm{MHz}\\times25\\ \\mathrm{kHz}}=2\\times250$ kHz $=500$ kHz. (B), (E) are slips by 10; (C) is off by a factor 3; omitting the prefactor 2 would give 250 kHz.",
-"t": "Exam — a blue-detuned standing wave for sodium · Trap frequency at a node",
-"s": "$^{23}$Na atoms in $\\ket g$ ($\\lambda=589$ nm) are placed in a standing light wave along $x$, where the Rabi frequency is $\\Omega(x)=\\Omega_0\\cos kx$.\nThe light is **blue** detuned, $\\Delta/2\\pi=+4$ GHz, and $\\Omega_0/2\\pi=200$ MHz. Use $H=\\frac\\hbar2\\begin{pmatrix}\\Delta&\\Omega\\\\\\Omega&-\\Delta\\end{pmatrix}$ in $(\\ket g,\\ket e)$,\n$h/k_B\\approx48\\ \\mu$K/MHz and the recoil energy $E_R/h=\\hbar k^2/4\\pi m\\approx25$ kHz.",
-"src": "dip-exam-blue-lattice#5"
-},
-{
-"id": "L15-021",
-"lec": "L15",
-"type": "exam",
-"level": 3,
-"q": "What is the main advantage of trapping at the nodes of a blue-detuned lattice compared with the antinodes of a red one?",
-"choices": [
-"The potential is deeper for the same laser power",
-"The atoms sit where the intensity is zero, so photon scattering and heating are strongly suppressed",
-"The atoms are transferred to the excited state, which has a longer lifetime",
-"The dipole force is stronger because $\\Delta>0$",
-"The recoil energy is smaller for blue photons"
-],
-"answer": 1,
-"why": "Scattering is $\\propto I$ and vanishes at the nodes; the atom follows $\\ket g$ adiabatically for $\\Omega\\ll\\Delta$. (A) and (D) are not true: depth and force depend on $\\abs\\Delta$ only; (C) there is no excitation; (E) $E_R$ is the same.",
-"t": "Exam — a blue-detuned standing wave for sodium · Why blue?",
-"s": "$^{23}$Na atoms in $\\ket g$ ($\\lambda=589$ nm) are placed in a standing light wave along $x$, where the Rabi frequency is $\\Omega(x)=\\Omega_0\\cos kx$.\nThe light is **blue** detuned, $\\Delta/2\\pi=+4$ GHz, and $\\Omega_0/2\\pi=200$ MHz. Use $H=\\frac\\hbar2\\begin{pmatrix}\\Delta&\\Omega\\\\\\Omega&-\\Delta\\end{pmatrix}$ in $(\\ket g,\\ket e)$,\n$h/k_B\\approx48\\ \\mu$K/MHz and the recoil energy $E_R/h=\\hbar k^2/4\\pi m\\approx25$ kHz.",
-"src": "dip-exam-blue-lattice#6"
-},
-{
-"id": "L15-022",
+"id": "L15-003",
 "lec": "L15",
 "type": "lab",
 "level": 2,
@@ -18952,45 +6329,7 @@ window.QUESTIONS = [
 "src": "lc-friction-cs#0"
 },
 {
-"id": "L15-023",
-"lec": "L15",
-"type": "lab",
-"level": 2,
-"q": "Which expression is the low-$s$ two-beam friction coefficient $\\alpha$ (with $d=\\Delta/\\Gamma$)?",
-"choices": [
-"$\\alpha=8\\hbar k^2\\,s\\,\\dfrac{d}{(1+s+4d^2)^2}$",
-"$\\alpha=8\\hbar k^2\\,s\\,\\dfrac{-d}{(1+s+4d^2)^2}$",
-"$\\alpha=8\\hbar k^2\\,s\\,\\dfrac{-d}{1+s+4d^2}$",
-"$\\alpha=2\\hbar k^2\\,s\\,\\dfrac{-d}{(1+s+4d^2)^2}$",
-"$\\alpha=8\\hbar k^2\\,s\\,\\dfrac{-d}{(1+s+d^2)^2}$"
-],
-"answer": 1,
-"why": "Expand $F=\\hbar k[R(\\Delta-kv)-R(\\Delta+kv)]\\simeq-2\\hbar k^2vR^\\prime(\\Delta)$ and differentiate the Lorentzian: the denominator is squared, and $-d>0$ for red detuning. (A) is negative (heating) for red detuning; (C) forgets the square; (D) has a wrong prefactor; (E) the Lorentzian has $4d^2$.",
-"t": "Friction coefficient of a caesium molasses · Friction coefficient",
-"s": "Cs D2 line ($\\lambda=852.3$ nm, $\\Gamma/2\\pi=5.22$ MHz, $m=132.9$ u), two counter-propagating beams, saturation parameter $s$ **per beam**,\ndetuning $\\Delta/\\Gamma$. The recoil rate is $\\hbar k^2/m\\approx2.6\\times10^4\\ \\mathrm{s^{-1}}$. Use the app (`laser-cooling.html`, atom: Cs) to see $F(v)$.",
-"src": "lc-friction-cs#1"
-},
-{
-"id": "L15-024",
-"lec": "L15",
-"type": "lab",
-"level": 2,
-"q": "At $\\Delta=-\\Gamma/2$ and $s=0.1$ the low-$s$ result is $\\alpha\\approx s\\,\\hbar k^2$. What is the damping time $\\tau=m/\\alpha$?",
-"choices": [
-"$40\\ \\mu$s",
-"$0.4$ ms",
-"$4$ ms",
-"$40$ ms",
-"$4\\ \\mu$s"
-],
-"answer": 1,
-"why": "$\\tau=1/(s\\,\\hbar k^2/m)=1/(0.1\\times2.6\\times10^4\\ \\mathrm{s^{-1}})\\approx0.4$ ms (the exact $\\alpha=4s/(2+s)^2\\,\\hbar k^2$ gives $0.43$ ms). (A) is $s=1$; (C), (D) are slips by powers of ten; (E) forgets $s$.",
-"t": "Friction coefficient of a caesium molasses · Damping time",
-"s": "Cs D2 line ($\\lambda=852.3$ nm, $\\Gamma/2\\pi=5.22$ MHz, $m=132.9$ u), two counter-propagating beams, saturation parameter $s$ **per beam**,\ndetuning $\\Delta/\\Gamma$. The recoil rate is $\\hbar k^2/m\\approx2.6\\times10^4\\ \\mathrm{s^{-1}}$. Use the app (`laser-cooling.html`, atom: Cs) to see $F(v)$.",
-"src": "lc-friction-cs#2"
-},
-{
-"id": "L15-025",
+"id": "L15-004",
 "lec": "L15",
 "type": "lab",
 "level": 2,
@@ -19009,197 +6348,7 @@ window.QUESTIONS = [
 "src": "lc-friction-cs#3"
 },
 {
-"id": "L15-026",
-"lec": "L15",
-"type": "estimate",
-"level": 1,
-"q": "What is $T_D=\\hbar\\Gamma/2k_B$ for Li?",
-"choices": [
-"$14\\ \\mu$K",
-"$70\\ \\mu$K",
-"$140\\ \\mu$K",
-"$280\\ \\mu$K",
-"$1.4$ mK"
-],
-"answer": 2,
-"why": "$\\hbar\\Gamma/2k_B=\\frac12(h/k_B)(\\Gamma/2\\pi)=24\\ \\mu\\mathrm{K/MHz}\\times5.9$ MHz $\\approx140\\ \\mu$K. (D) is $h\\Gamma/2\\pi k_B$ without the $\\frac12$; (B) would be $\\hbar\\Gamma/4k_B$; (A), (E) are slips by 10.",
-"t": "Doppler limit and recoil limit of $^6$Li · Doppler temperature",
-"s": "$^6$Li D2 line: $\\lambda=671$ nm, $\\Gamma/2\\pi=5.9$ MHz, $m=6$ u, recoil velocity $\\hbar k/m\\approx10$ cm/s. Two-level Doppler theory at the optimal detuning.\nUse $h/k_B\\approx48\\ \\mu$K/MHz and $m\\approx10^{-26}$ kg, $k_B\\approx1.4\\times10^{-23}$ J/K.",
-"src": "lc-doppler-limit-li#0"
-},
-{
-"id": "L15-027",
-"lec": "L15",
-"type": "estimate",
-"level": 1,
-"q": "With the convention $T_{\\rm rec}=mv_{\\rm rec}^2/k_B=\\hbar^2k^2/mk_B$, what is $T_{\\rm rec}$ of Li?",
-"choices": [
-"$0.7\\ \\mu$K",
-"$3.5\\ \\mu$K",
-"$7\\ \\mu$K",
-"$70\\ \\mu$K",
-"$700\\ \\mu$K"
-],
-"answer": 2,
-"why": "$mv_{\\rm rec}^2/k_B=10^{-26}\\times10^{-2}/1.4\\times10^{-23}\\approx7\\times10^{-6}$ K. (B) is the other convention $\\hbar^2k^2/2mk_B$, which the stem excludes; (A), (D), (E) are slips by powers of 10.",
-"t": "Doppler limit and recoil limit of $^6$Li · Recoil temperature",
-"s": "$^6$Li D2 line: $\\lambda=671$ nm, $\\Gamma/2\\pi=5.9$ MHz, $m=6$ u, recoil velocity $\\hbar k/m\\approx10$ cm/s. Two-level Doppler theory at the optimal detuning.\nUse $h/k_B\\approx48\\ \\mu$K/MHz and $m\\approx10^{-26}$ kg, $k_B\\approx1.4\\times10^{-23}$ J/K.",
-"src": "lc-doppler-limit-li#1"
-},
-{
-"id": "L15-028",
-"lec": "L15",
-"type": "estimate",
-"level": 1,
-"q": "With $T_D/T_{\\rm rec}\\approx20$, how large is the r.m.s. velocity at the Doppler limit compared with the recoil velocity?",
-"choices": [
-"about the same, $v_{\\rm rms}\\approx v_{\\rm rec}$",
-"about $2v_{\\rm rec}$",
-"about $400\\,v_{\\rm rec}$",
-"about $20\\,v_{\\rm rec}$",
-"about $4.5\\,v_{\\rm rec}$"
-],
-"answer": 4,
-"why": "$k_BT_D=mv_{\\rm rms}^2$ and $k_BT_{\\rm rec}=mv_{\\rm rec}^2$, so $v_{\\rm rms}/v_{\\rm rec}=\\sqrt{T_D/T_{\\rm rec}}=\\sqrt{20}\\approx4.5$. (D) forgets the square root; (C) squares instead.",
-"t": "Doppler limit and recoil limit of $^6$Li · Velocity ratio",
-"s": "$^6$Li D2 line: $\\lambda=671$ nm, $\\Gamma/2\\pi=5.9$ MHz, $m=6$ u, recoil velocity $\\hbar k/m\\approx10$ cm/s. Two-level Doppler theory at the optimal detuning.\nUse $h/k_B\\approx48\\ \\mu$K/MHz and $m\\approx10^{-26}$ kg, $k_B\\approx1.4\\times10^{-23}$ J/K.",
-"src": "lc-doppler-limit-li#2"
-},
-{
-"id": "L15-029",
-"lec": "L15",
-"type": "estimate",
-"level": 1,
-"q": "For $^6$Li ($T_D/T_{\\rm rec}\\approx20$) and for Rb ($\\approx400$), what sets the lowest temperature of ordinary Doppler cooling?",
-"choices": [
-"the natural linewidth $\\Gamma$, through $D_p/\\alpha$, whatever the mass",
-"the laser linewidth",
-"the photon recoil $\\hbar^2k^2/m$, because the atoms are light",
-"the Zeeman splitting of the sublevels",
-"the trap depth"
-],
-"answer": 0,
-"why": "Doppler theory gives $\\hbar\\Gamma/2$ whatever the mass; the recoil only sets the floor of sub-Doppler and Raman cooling. (C) would hold only if $T_D<T_{\\rm rec}$.",
-"t": "Doppler limit and recoil limit of $^6$Li · Which limit matters?",
-"s": "$^6$Li D2 line: $\\lambda=671$ nm, $\\Gamma/2\\pi=5.9$ MHz, $m=6$ u, recoil velocity $\\hbar k/m\\approx10$ cm/s. Two-level Doppler theory at the optimal detuning.\nUse $h/k_B\\approx48\\ \\mu$K/MHz and $m\\approx10^{-26}$ kg, $k_B\\approx1.4\\times10^{-23}$ J/K.",
-"src": "lc-doppler-limit-li#3"
-},
-{
-"id": "L15-030",
-"lec": "L15",
-"type": "estimate",
-"level": 1,
-"q": "Rb has $\\Gamma/2\\pi\\approx6$ MHz, almost the same as Li, but a 14 times larger mass. How does its Doppler temperature compare?",
-"choices": [
-"about 14 times lower",
-"about 14 times higher",
-"about $\\sqrt{14}$ times lower",
-"about the same",
-"about 14 times higher, since heavier atoms are harder to cool"
-],
-"answer": 3,
-"why": "$T_D=\\hbar\\Gamma/2k_B$ contains no mass: Rb gives $\\approx146\\ \\mu$K like Li. The mass only enters the velocity $v_{\\rm rms}\\propto m^{-1/2}$ and $T_{\\rm rec}\\propto1/m$.",
-"t": "Doppler limit and recoil limit of $^6$Li · Rb versus Li",
-"s": "$^6$Li D2 line: $\\lambda=671$ nm, $\\Gamma/2\\pi=5.9$ MHz, $m=6$ u, recoil velocity $\\hbar k/m\\approx10$ cm/s. Two-level Doppler theory at the optimal detuning.\nUse $h/k_B\\approx48\\ \\mu$K/MHz and $m\\approx10^{-26}$ kg, $k_B\\approx1.4\\times10^{-23}$ J/K.",
-"src": "lc-doppler-limit-li#4"
-},
-{
-"id": "L15-031",
-"lec": "L15",
-"type": "calc",
-"level": 2,
-"q": "In which order are the design steps carried out?",
-"choices": [
-"choose $a=\\epsilon a_{\\max}$ → length $L=v_0^2/2a$ and profile $v(z)$ → resonance condition $\\Delta_L+kv(z)=\\mu B(z)/\\hbar$ → solve for $B(z)$",
-"resonance condition → solve for $B(z)$ → choose $a$ → length $L$",
-"length $L$ from the oven geometry → resonance condition → choose $a$ → $B(z)$",
-"choose $a=\\epsilon a_{\\max}$ → solve for $B(z)$ → resonance condition → length $L$",
-"choose $B(z)$ → compute $a$ from the resonance condition → length $L$ = oven distance"
-],
-"answer": 0,
-"why": "Deceleration first (it fixes $L$ and $v(z)$), then the resonance condition along the path, and finally $B(z)=B_{\\rm bias}+B_0\\sqrt{1-z/L}$. In the other orders $B(z)$ or $L$ is requested before the velocity profile exists.",
-"t": "A Zeeman slower for caesium · Which sequence is correct?",
-"s": "Cs atoms leave the oven at $v_0=250$ m/s and are to be stopped by a $\\sigma^+$ beam on the stretched transition\n($\\mu_{\\rm eff}=\\mu_B$; $\\lambda=852$ nm). Design the slower for a deceleration $a=\\epsilon\\,a_{\\max}$ with $\\epsilon=0.5$.\nUseful numbers: $a_{\\max}=\\hbar k\\Gamma/2m\\approx6\\times10^4$ m/s², $v_{\\rm rec}\\approx3.5$ mm/s, $v_0/\\lambda\\approx290$ MHz, $\\mu_B/h\\approx1.4$ MHz/G.",
-"src": "lc-slower-cs#0"
-},
-{
-"id": "L15-032",
-"lec": "L15",
-"type": "calc",
-"level": 2,
-"q": "What is the length $L=v_0^2/2\\epsilon a_{\\max}$?",
-"choices": [
-"$0.1$ m",
-"$0.3$ m",
-"$1$ m",
-"$3$ m",
-"$10$ m"
-],
-"answer": 2,
-"why": "$L=250^2/(2\\times0.5\\times6\\times10^4)=62500/6\\times10^4\\approx1$ m. (A), (E) are slips by 10; (B), (D) are off by a factor 3.",
-"t": "A Zeeman slower for caesium · Slower length",
-"s": "Cs atoms leave the oven at $v_0=250$ m/s and are to be stopped by a $\\sigma^+$ beam on the stretched transition\n($\\mu_{\\rm eff}=\\mu_B$; $\\lambda=852$ nm). Design the slower for a deceleration $a=\\epsilon\\,a_{\\max}$ with $\\epsilon=0.5$.\nUseful numbers: $a_{\\max}=\\hbar k\\Gamma/2m\\approx6\\times10^4$ m/s², $v_{\\rm rec}\\approx3.5$ mm/s, $v_0/\\lambda\\approx290$ MHz, $\\mu_B/h\\approx1.4$ MHz/G.",
-"src": "lc-slower-cs#1"
-},
-{
-"id": "L15-033",
-"lec": "L15",
-"type": "calc",
-"level": 2,
-"q": "What is the peak field $B_0=\\hbar kv_0/\\mu_B$?",
-"choices": [
-"$21$ G",
-"$70$ G",
-"$600$ G",
-"$210$ G",
-"$2100$ G"
-],
-"answer": 3,
-"why": "$kv_0/2\\pi=v_0/\\lambda\\approx290$ MHz, divided by $1.4$ MHz/G gives $\\approx210$ G. (B) and (C) correspond to wrong Zeeman coefficients (4 MHz/G, 0.5 MHz/G); (A), (E) are slips by 10.",
-"t": "A Zeeman slower for caesium · Peak field",
-"s": "Cs atoms leave the oven at $v_0=250$ m/s and are to be stopped by a $\\sigma^+$ beam on the stretched transition\n($\\mu_{\\rm eff}=\\mu_B$; $\\lambda=852$ nm). Design the slower for a deceleration $a=\\epsilon\\,a_{\\max}$ with $\\epsilon=0.5$.\nUseful numbers: $a_{\\max}=\\hbar k\\Gamma/2m\\approx6\\times10^4$ m/s², $v_{\\rm rec}\\approx3.5$ mm/s, $v_0/\\lambda\\approx290$ MHz, $\\mu_B/h\\approx1.4$ MHz/G.",
-"src": "lc-slower-cs#2"
-},
-{
-"id": "L15-034",
-"lec": "L15",
-"type": "calc",
-"level": 2,
-"q": "About how many photons must an atom scatter to be stopped, $N=v_0/v_{\\rm rec}$?",
-"choices": [
-"$7\\times10^{2}$",
-"$7\\times10^{3}$",
-"$7\\times10^{4}$",
-"$7\\times10^{5}$",
-"$7\\times10^{6}$"
-],
-"answer": 2,
-"why": "$N=250/0.0035\\approx7\\times10^4$. At $R\\approx\\epsilon\\Gamma/2$ this takes a few ms.",
-"t": "A Zeeman slower for caesium · Photons scattered",
-"s": "Cs atoms leave the oven at $v_0=250$ m/s and are to be stopped by a $\\sigma^+$ beam on the stretched transition\n($\\mu_{\\rm eff}=\\mu_B$; $\\lambda=852$ nm). Design the slower for a deceleration $a=\\epsilon\\,a_{\\max}$ with $\\epsilon=0.5$.\nUseful numbers: $a_{\\max}=\\hbar k\\Gamma/2m\\approx6\\times10^4$ m/s², $v_{\\rm rec}\\approx3.5$ mm/s, $v_0/\\lambda\\approx290$ MHz, $\\mu_B/h\\approx1.4$ MHz/G.",
-"src": "lc-slower-cs#3"
-},
-{
-"id": "L15-035",
-"lec": "L15",
-"type": "calc",
-"level": 2,
-"q": "Why is the slower designed with $\\epsilon\\approx0.5$ and not with $a=a_{\\max}$?",
-"choices": [
-"Imperfections (intensity, field ripple) would otherwise make atoms fall out of resonance and be lost from the slowing",
-"Because $a_{\\max}$ requires infinite laser intensity",
-"Because atoms with $\\epsilon=1$ would be accelerated",
-"Because the Zeeman shift is only $\\epsilon\\mu_B$",
-"Because the photon recoil changes with $\\epsilon$"
-],
-"answer": 0,
-"why": "At $\\epsilon=1$ the atom has no margin: any shortfall of the scattering rate leaves the atom behind the field profile and out of resonance. (B) is true only asymptotically, but is not the design reason; (C), (D), (E) are false.",
-"t": "A Zeeman slower for caesium · Why $\\epsilon<1$?",
-"s": "Cs atoms leave the oven at $v_0=250$ m/s and are to be stopped by a $\\sigma^+$ beam on the stretched transition\n($\\mu_{\\rm eff}=\\mu_B$; $\\lambda=852$ nm). Design the slower for a deceleration $a=\\epsilon\\,a_{\\max}$ with $\\epsilon=0.5$.\nUseful numbers: $a_{\\max}=\\hbar k\\Gamma/2m\\approx6\\times10^4$ m/s², $v_{\\rm rec}\\approx3.5$ mm/s, $v_0/\\lambda\\approx290$ MHz, $\\mu_B/h\\approx1.4$ MHz/G.",
-"src": "lc-slower-cs#4"
-},
-{
-"id": "L15-036",
+"id": "L15-005",
 "lec": "L15",
 "type": "calc",
 "level": 2,
@@ -19218,83 +6367,7 @@ window.QUESTIONS = [
 "src": "lc-slower-cs#5"
 },
 {
-"id": "L15-037",
-"lec": "L15",
-"type": "estimate",
-"level": 2,
-"q": "Which expression is the radial trap frequency?",
-"choices": [
-"$\\omega_r=\\sqrt{2U_0/mw_0^2}$",
-"$\\omega_r=\\sqrt{U_0/mw_0^2}$",
-"$\\omega_r=\\sqrt{4U_0/mz_R^2}$",
-"$\\omega_r=4U_0/mw_0^2$",
-"$\\omega_r=\\sqrt{4U_0/mw_0^2}$"
-],
-"answer": 4,
-"why": "$\\frac12m\\omega_r^2r^2=2U_0r^2/w_0^2$ gives $\\omega_r^2=4U_0/mw_0^2$. (A), (B) lose factors in $\\frac12m\\omega^2$; (D) has no square root; (C) uses the Rayleigh length, which is the axial scale.",
-"t": "Trap frequencies of a focused-beam dipole trap · Radial frequency, formula",
-"s": "$^{87}$Rb in a single-beam trap: $\\lambda=1064$ nm, waist $w_0=40\\ \\mu$m, depth $U_0/k_B\\approx100\\ \\mu$K, i.e. $U_0/m\\approx10^{-2}\\ \\mathrm{m^2/s^2}$.\nNear the focus $U\\simeq-U_0+2U_0r^2/w_0^2+U_0z^2/z_R^2$ with $z_R=\\pi w_0^2/\\lambda$.",
-"src": "lc-odt-frequencies#0"
-},
-{
-"id": "L15-038",
-"lec": "L15",
-"type": "estimate",
-"level": 2,
-"q": "How large is $\\omega_r/2\\pi$?",
-"choices": [
-"$8$ Hz",
-"$80$ Hz",
-"$800$ Hz",
-"$8$ kHz",
-"$80$ kHz"
-],
-"answer": 2,
-"why": "$\\omega_r=\\sqrt{4\\times10^{-2}}/(4\\times10^{-5}\\ \\mathrm{m})=0.2/4\\times10^{-5}=5000$ s$^{-1}$, so $\\omega_r/2\\pi\\approx800$ Hz.",
-"t": "Trap frequencies of a focused-beam dipole trap · Radial frequency, number",
-"s": "$^{87}$Rb in a single-beam trap: $\\lambda=1064$ nm, waist $w_0=40\\ \\mu$m, depth $U_0/k_B\\approx100\\ \\mu$K, i.e. $U_0/m\\approx10^{-2}\\ \\mathrm{m^2/s^2}$.\nNear the focus $U\\simeq-U_0+2U_0r^2/w_0^2+U_0z^2/z_R^2$ with $z_R=\\pi w_0^2/\\lambda$.",
-"src": "lc-odt-frequencies#1"
-},
-{
-"id": "L15-039",
-"lec": "L15",
-"type": "estimate",
-"level": 2,
-"q": "Which expression is the axial trap frequency?",
-"choices": [
-"$\\omega_z=\\sqrt{2U_0/mz_R^2}$",
-"$\\omega_z=\\sqrt{4U_0/mz_R^2}$",
-"$\\omega_z=\\sqrt{2U_0/mw_0^2}$",
-"$\\omega_z=\\sqrt{U_0/mz_R^2}$",
-"$\\omega_z=2U_0/mz_R^2$"
-],
-"answer": 0,
-"why": "$\\frac12m\\omega_z^2=U_0/z_R^2$ gives $\\omega_z=\\sqrt{2U_0/mz_R^2}$. (B) is the radial prefactor; (C) uses the waist instead of $z_R$; (D) loses the 2; (E) has no square root.",
-"t": "Trap frequencies of a focused-beam dipole trap · Axial frequency, formula",
-"s": "$^{87}$Rb in a single-beam trap: $\\lambda=1064$ nm, waist $w_0=40\\ \\mu$m, depth $U_0/k_B\\approx100\\ \\mu$K, i.e. $U_0/m\\approx10^{-2}\\ \\mathrm{m^2/s^2}$.\nNear the focus $U\\simeq-U_0+2U_0r^2/w_0^2+U_0z^2/z_R^2$ with $z_R=\\pi w_0^2/\\lambda$.",
-"src": "lc-odt-frequencies#2"
-},
-{
-"id": "L15-040",
-"lec": "L15",
-"type": "estimate",
-"level": 2,
-"q": "What is the aspect ratio $\\omega_r/\\omega_z$ of this trap?",
-"choices": [
-"$1.7$",
-"$17$",
-"$170$",
-"$1700$",
-"$17000$"
-],
-"answer": 2,
-"why": "$\\omega_r/\\omega_z=\\sqrt2\\,z_R/w_0=\\sqrt2\\pi w_0/\\lambda\\approx4.4\\times37.6\\approx170$, a cigar-shaped trap ($\\omega_z/2\\pi\\approx5$ Hz). Without the $\\sqrt2$ one would get $\\pi w_0/\\lambda\\approx120$.",
-"t": "Trap frequencies of a focused-beam dipole trap · Aspect ratio",
-"s": "$^{87}$Rb in a single-beam trap: $\\lambda=1064$ nm, waist $w_0=40\\ \\mu$m, depth $U_0/k_B\\approx100\\ \\mu$K, i.e. $U_0/m\\approx10^{-2}\\ \\mathrm{m^2/s^2}$.\nNear the focus $U\\simeq-U_0+2U_0r^2/w_0^2+U_0z^2/z_R^2$ with $z_R=\\pi w_0^2/\\lambda$.",
-"src": "lc-odt-frequencies#3"
-},
-{
-"id": "L15-041",
+"id": "L15-006",
 "lec": "L15",
 "type": "estimate",
 "level": 2,
@@ -19313,7 +6386,7 @@ window.QUESTIONS = [
 "src": "lc-odt-frequencies#4"
 },
 {
-"id": "L15-042",
+"id": "L15-007",
 "lec": "L15",
 "type": "calc",
 "level": 2,
@@ -19332,159 +6405,7 @@ window.QUESTIONS = [
 "src": "lc-mot-spring-na#0"
 },
 {
-"id": "L15-043",
-"lec": "L15",
-"type": "calc",
-"level": 2,
-"q": "What is $\\alpha/\\hbar k^2$ for $s=1$ and $\\Delta=-\\Gamma$?",
-"choices": [
-"$1/9$",
-"$2/9$",
-"$8/25$",
-"$4/3$",
-"$2$"
-],
-"answer": 1,
-"why": "$\\alpha/\\hbar k^2=8\\cdot1\\cdot1/(1+1+4)^2=8/36=2/9$. (C) forgets $s$ in the denominator ($8/25$); (D) forgets the square ($8/6$); (E) drops the detuning term; (A) loses a factor 2.",
-"t": "Spring constant and damping of a sodium MOT · Friction coefficient",
-"s": "Na MOT ($m\\approx3.8\\times10^{-26}$ kg, $\\Gamma/2\\pi=9.79$ MHz), $\\mu_{\\rm eff}=\\mu_B$, axial gradient $B^\\prime=15$ G/cm, detuning $\\Delta=-\\Gamma$, $s=1$ per beam.\n1D model $F=-\\alpha v-\\kappa x$ with $\\kappa=\\mu_{\\rm eff}B^\\prime\\alpha/\\hbar k$ and the molasses coefficient\n$\\alpha=8\\hbar k^2s(-\\Delta/\\Gamma)/(1+s+4\\Delta^2/\\Gamma^2)^2$.",
-"src": "lc-mot-spring-na#1"
-},
-{
-"id": "L15-044",
-"lec": "L15",
-"type": "calc",
-"level": 2,
-"q": "Doubling the gradient $B^\\prime$ at fixed beams, by which factor does the ratio $\\gamma/2\\omega_0=\\alpha/2\\sqrt{m\\kappa}$ change?",
-"choices": [
-"$\\sqrt2$ larger",
-"$2$ larger",
-"$1/2$",
-"unchanged",
-"$1/\\sqrt2$"
-],
-"answer": 4,
-"why": "$\\kappa\\propto B^\\prime$ while $\\alpha$ does not depend on the gradient, so $\\gamma/2\\omega_0\\propto\\kappa^{-1/2}\\propto B^{\\prime-1/2}$. (C) is the result for $\\kappa^{-1}$.",
-"t": "Spring constant and damping of a sodium MOT · Damping versus spring",
-"s": "Na MOT ($m\\approx3.8\\times10^{-26}$ kg, $\\Gamma/2\\pi=9.79$ MHz), $\\mu_{\\rm eff}=\\mu_B$, axial gradient $B^\\prime=15$ G/cm, detuning $\\Delta=-\\Gamma$, $s=1$ per beam.\n1D model $F=-\\alpha v-\\kappa x$ with $\\kappa=\\mu_{\\rm eff}B^\\prime\\alpha/\\hbar k$ and the molasses coefficient\n$\\alpha=8\\hbar k^2s(-\\Delta/\\Gamma)/(1+s+4\\Delta^2/\\Gamma^2)^2$.",
-"src": "lc-mot-spring-na#2"
-},
-{
-"id": "L15-045",
-"lec": "L15",
-"type": "calc",
-"level": 2,
-"q": "With $\\alpha\\approx2.7\\times10^{-21}$ kg/s and $\\kappa\\approx3.3\\times10^{-18}$ N/m, roughly how large is $\\gamma/2\\omega_0$ ($\\gamma=\\alpha/m$, $\\omega_0=\\sqrt{\\kappa/m}$)?",
-"choices": [
-"$0.04$",
-"$0.4$",
-"$4$",
-"$40$",
-"$400$"
-],
-"answer": 2,
-"why": "$\\gamma=\\alpha/m\\approx7\\times10^4$ s$^{-1}$ and $\\omega_0=\\sqrt{\\kappa/m}\\approx9\\times10^3$ s$^{-1}$, so $\\gamma/2\\omega_0\\approx3.7\\approx4$.",
-"t": "Spring constant and damping of a sodium MOT · Overdamping ratio",
-"s": "Na MOT ($m\\approx3.8\\times10^{-26}$ kg, $\\Gamma/2\\pi=9.79$ MHz), $\\mu_{\\rm eff}=\\mu_B$, axial gradient $B^\\prime=15$ G/cm, detuning $\\Delta=-\\Gamma$, $s=1$ per beam.\n1D model $F=-\\alpha v-\\kappa x$ with $\\kappa=\\mu_{\\rm eff}B^\\prime\\alpha/\\hbar k$ and the molasses coefficient\n$\\alpha=8\\hbar k^2s(-\\Delta/\\Gamma)/(1+s+4\\Delta^2/\\Gamma^2)^2$.",
-"src": "lc-mot-spring-na#3"
-},
-{
-"id": "L15-046",
-"lec": "L15",
-"type": "calc",
-"level": 2,
-"q": "Since $\\gamma/2\\omega_0>1$, how do the atoms in this MOT move?",
-"choices": [
-"they oscillate through the centre many times",
-"they creep monotonically to the centre (viscous well)",
-"they are heated out of the trap",
-"they orbit the centre on circles",
-"they stay at rest where they were captured"
-],
-"answer": 1,
-"why": "Overdamped oscillator (Appendix A.12): no oscillation, the slow relaxation rate is $\\omega_0^2/\\gamma=\\kappa/\\alpha$. (A) holds for $\\gamma/2\\omega_0<1$.",
-"t": "Spring constant and damping of a sodium MOT · Which regime?",
-"s": "Na MOT ($m\\approx3.8\\times10^{-26}$ kg, $\\Gamma/2\\pi=9.79$ MHz), $\\mu_{\\rm eff}=\\mu_B$, axial gradient $B^\\prime=15$ G/cm, detuning $\\Delta=-\\Gamma$, $s=1$ per beam.\n1D model $F=-\\alpha v-\\kappa x$ with $\\kappa=\\mu_{\\rm eff}B^\\prime\\alpha/\\hbar k$ and the molasses coefficient\n$\\alpha=8\\hbar k^2s(-\\Delta/\\Gamma)/(1+s+4\\Delta^2/\\Gamma^2)^2$.",
-"src": "lc-mot-spring-na#4"
-},
-{
-"id": "L15-047",
-"lec": "L15",
-"type": "calc",
-"level": 2,
-"q": "The slow rate is $\\kappa/\\alpha\\approx3.3\\times10^{-18}/2.7\\times10^{-21}\\ \\mathrm{s^{-1}}$. Which time scale does this give?",
-"choices": [
-"$8\\ \\mu$s",
-"$80\\ \\mu$s",
-"$0.8$ ms",
-"$8$ ms",
-"$80$ ms"
-],
-"answer": 2,
-"why": "$\\kappa/\\alpha\\approx1.2\\times10^3$ s$^{-1}$, so $\\alpha/\\kappa\\approx0.8$ ms: the cloud relaxes in about a millisecond.",
-"t": "Spring constant and damping of a sodium MOT · Relaxation time",
-"s": "Na MOT ($m\\approx3.8\\times10^{-26}$ kg, $\\Gamma/2\\pi=9.79$ MHz), $\\mu_{\\rm eff}=\\mu_B$, axial gradient $B^\\prime=15$ G/cm, detuning $\\Delta=-\\Gamma$, $s=1$ per beam.\n1D model $F=-\\alpha v-\\kappa x$ with $\\kappa=\\mu_{\\rm eff}B^\\prime\\alpha/\\hbar k$ and the molasses coefficient\n$\\alpha=8\\hbar k^2s(-\\Delta/\\Gamma)/(1+s+4\\Delta^2/\\Gamma^2)^2$.",
-"src": "lc-mot-spring-na#5"
-},
-{
-"id": "L15-048",
-"lec": "L15",
-"type": "exam",
-"level": 3,
-"q": "What is $\\lambda_T$ at $T=100\\ \\mu$K?",
-"choices": [
-"$1.9$ nm",
-"$190$ nm",
-"$19$ nm",
-"$1.9\\ \\mu$m",
-"$19\\ \\mu$m"
-],
-"answer": 2,
-"why": "$190\\ \\mathrm{nm}/\\sqrt{100}=19$ nm, much smaller than the spacing $n^{-1/3}\\approx2\\ \\mu$m: the gas is classical.",
-"t": "Exam — from a MOT to quantum degeneracy · Thermal wavelength",
-"s": "A $^{87}$Rb MOT has temperature $T=100\\ \\mu$K and density $n=10^{11}$ cm$^{-3}$ ($=10^{17}$ m$^{-3}$). You want to reach BEC, $n\\lambda_T^3=\\zeta(3/2)\\approx2.6$,\nby evaporation in a harmonic trap. For Rb, $\\lambda_T=h/\\sqrt{2\\pi mk_BT}\\approx190\\ \\mathrm{nm}/\\sqrt{T/\\mu\\mathrm{K}}$.",
-"src": "lc-exam-psd-path#0"
-},
-{
-"id": "L15-049",
-"lec": "L15",
-"type": "exam",
-"level": 3,
-"q": "What is the phase-space density $n\\lambda_T^3$ of the MOT?",
-"choices": [
-"$7\\times10^{-9}$",
-"$7\\times10^{-8}$",
-"$7\\times10^{-7}$",
-"$7\\times10^{-6}$",
-"$7\\times10^{-5}$"
-],
-"answer": 2,
-"why": "$10^{17}\\ \\mathrm{m^{-3}}\\times(1.9\\times10^{-8}\\ \\mathrm m)^3=10^{17}\\times6.9\\times10^{-24}\\approx7\\times10^{-7}$, typical for a MOT.",
-"t": "Exam — from a MOT to quantum degeneracy · Phase-space density",
-"s": "A $^{87}$Rb MOT has temperature $T=100\\ \\mu$K and density $n=10^{11}$ cm$^{-3}$ ($=10^{17}$ m$^{-3}$). You want to reach BEC, $n\\lambda_T^3=\\zeta(3/2)\\approx2.6$,\nby evaporation in a harmonic trap. For Rb, $\\lambda_T=h/\\sqrt{2\\pi mk_BT}\\approx190\\ \\mathrm{nm}/\\sqrt{T/\\mu\\mathrm{K}}$.",
-"src": "lc-exam-psd-path#1"
-},
-{
-"id": "L15-050",
-"lec": "L15",
-"type": "exam",
-"level": 3,
-"q": "By which factor must the PSD rise to reach $2.6$?",
-"choices": [
-"$4\\times10^{4}$",
-"$4\\times10^{5}$",
-"$4\\times10^{6}$",
-"$4\\times10^{7}$",
-"$4\\times10^{8}$"
-],
-"answer": 2,
-"why": "$2.6/7\\times10^{-7}\\approx4\\times10^6$.",
-"t": "Exam — from a MOT to quantum degeneracy · Required gain",
-"s": "A $^{87}$Rb MOT has temperature $T=100\\ \\mu$K and density $n=10^{11}$ cm$^{-3}$ ($=10^{17}$ m$^{-3}$). You want to reach BEC, $n\\lambda_T^3=\\zeta(3/2)\\approx2.6$,\nby evaporation in a harmonic trap. For Rb, $\\lambda_T=h/\\sqrt{2\\pi mk_BT}\\approx190\\ \\mathrm{nm}/\\sqrt{T/\\mu\\mathrm{K}}$.",
-"src": "lc-exam-psd-path#2"
-},
-{
-"id": "L15-051",
+"id": "L15-008",
 "lec": "L15",
 "type": "exam",
 "level": 3,
@@ -19503,26 +6424,7 @@ window.QUESTIONS = [
 "src": "lc-exam-psd-path#3"
 },
 {
-"id": "L15-052",
-"lec": "L15",
-"type": "exam",
-"level": 3,
-"q": "If evaporation loses a factor $10^3$ in atom number, by which factor must $T$ fall to gain a factor $4\\times10^6$ in PSD?",
-"choices": [
-"$15$",
-"$150$",
-"$1500$",
-"$15\\,000$",
-"$1.5\\times10^{6}$"
-],
-"answer": 2,
-"why": "$T_i/T_f=(\\mathrm{gain}\\times N_i/N_f)^{1/3}=(4\\times10^6\\times10^3)^{1/3}\\approx1.6\\times10^3$. (B) ignores the atom loss; (D) is the cube root taken wrongly.",
-"t": "Exam — from a MOT to quantum degeneracy · Temperature reduction",
-"s": "A $^{87}$Rb MOT has temperature $T=100\\ \\mu$K and density $n=10^{11}$ cm$^{-3}$ ($=10^{17}$ m$^{-3}$). You want to reach BEC, $n\\lambda_T^3=\\zeta(3/2)\\approx2.6$,\nby evaporation in a harmonic trap. For Rb, $\\lambda_T=h/\\sqrt{2\\pi mk_BT}\\approx190\\ \\mathrm{nm}/\\sqrt{T/\\mu\\mathrm{K}}$.",
-"src": "lc-exam-psd-path#4"
-},
-{
-"id": "L15-053",
+"id": "L15-009",
 "lec": "L15",
 "type": "exam",
 "level": 3,
@@ -19541,7 +6443,7 @@ window.QUESTIONS = [
 "src": "lc-exam-psd-path#5"
 },
 {
-"id": "L15-054",
+"id": "L15-010",
 "lec": "L15",
 "type": "exam",
 "level": 3,
@@ -19560,7 +6462,7 @@ window.QUESTIONS = [
 "src": "lc-exam-psd-path#6"
 },
 {
-"id": "L15-055",
+"id": "L15-011",
 "lec": "L15",
 "type": "exam",
 "level": 3,
@@ -19573,13 +6475,13 @@ window.QUESTIONS = [
 "No: the force depends on velocity, not position; a MOT adds a position-dependent force"
 ],
 "answer": 4,
-"why": "Friction without a restoring force; atoms diffuse out slowly. (D) is wrong: the force is non-zero away from $v=0$.",
+"why": "Friction without a restoring force; atoms diffuse out slowly. (C) is wrong: the force is non-zero away from $v=0$.",
 "t": "Laser slowing, Doppler limit and BEC transition — numbers and concepts · Does a molasses confine?",
 "s": "Sodium atoms ($m=23$ u) leave an oven with $v_0=600$ m/s and are slowed on the D$_2$ line ($\\lambda=589$ nm, $\\Gamma/2\\pi\\approx9.8$ MHz, $\\Gamma\\approx6\\times10^7\\,\\mathrm{s^{-1}}$).\nThe slowed atoms are later trapped in a harmonic trap of mean frequency $\\bar\\nu=100$ Hz holding $N=10^5$ atoms.\nUse $h\\times1\\,\\mathrm{MHz}/k_B\\approx48\\,\\mu$K, $h\\times100\\,\\mathrm{Hz}/k_B\\approx4.8$ nK, recoil velocity $v_r=\\hbar k/m\\approx3$ cm/s, $\\zeta(3)\\approx1.2$.",
 "src": "pe-exam-cooling-bec#0"
 },
 {
-"id": "L15-056",
+"id": "L15-012",
 "lec": "L15",
 "type": "exam",
 "level": 3,
@@ -19598,7 +6500,7 @@ window.QUESTIONS = [
 "src": "pe-exam-cooling-bec#1"
 },
 {
-"id": "L15-057",
+"id": "L15-013",
 "lec": "L15",
 "type": "exam",
 "level": 3,
@@ -19611,108 +6513,13 @@ window.QUESTIONS = [
 "$s$-wave scattering is forbidden by antisymmetry; evaporation needs a spin mixture or a second species"
 ],
 "answer": 4,
-"why": "Only odd partial waves survive and are frozen out at low $T$. (C) overstates: fermions interact, but not in the $s$ wave.",
+"why": "Only odd partial waves survive and are frozen out at low $T$. (D) overstates: fermions interact, but not in the $s$ wave.",
 "t": "Laser slowing, Doppler limit and BEC transition — numbers and concepts · Identical fermions",
 "s": "Sodium atoms ($m=23$ u) leave an oven with $v_0=600$ m/s and are slowed on the D$_2$ line ($\\lambda=589$ nm, $\\Gamma/2\\pi\\approx9.8$ MHz, $\\Gamma\\approx6\\times10^7\\,\\mathrm{s^{-1}}$).\nThe slowed atoms are later trapped in a harmonic trap of mean frequency $\\bar\\nu=100$ Hz holding $N=10^5$ atoms.\nUse $h\\times1\\,\\mathrm{MHz}/k_B\\approx48\\,\\mu$K, $h\\times100\\,\\mathrm{Hz}/k_B\\approx4.8$ nK, recoil velocity $v_r=\\hbar k/m\\approx3$ cm/s, $\\zeta(3)\\approx1.2$.",
 "src": "pe-exam-cooling-bec#2"
 },
 {
-"id": "L15-058",
-"lec": "L15",
-"type": "exam",
-"level": 3,
-"q": "Why are atoms attracted to the intensity maximum of a red-detuned far-off-resonant beam?",
-"choices": [
-"The ground-state light shift $\\hbar\\Omega^2/4\\Delta<0$ is deepest at the highest intensity",
-"The light shift is positive and proportional to $1/I$",
-"The scattering force pushes them there",
-"Red light has less momentum",
-"The excited state is repelled and the atom follows it"
-],
-"answer": 0,
-"why": "The dipole force follows the gradient of the light shift. (C) confuses dipole and scattering force.",
-"t": "Laser slowing, Doppler limit and BEC transition — numbers and concepts · Red-detuned dipole trap",
-"s": "Sodium atoms ($m=23$ u) leave an oven with $v_0=600$ m/s and are slowed on the D$_2$ line ($\\lambda=589$ nm, $\\Gamma/2\\pi\\approx9.8$ MHz, $\\Gamma\\approx6\\times10^7\\,\\mathrm{s^{-1}}$).\nThe slowed atoms are later trapped in a harmonic trap of mean frequency $\\bar\\nu=100$ Hz holding $N=10^5$ atoms.\nUse $h\\times1\\,\\mathrm{MHz}/k_B\\approx48\\,\\mu$K, $h\\times100\\,\\mathrm{Hz}/k_B\\approx4.8$ nK, recoil velocity $v_r=\\hbar k/m\\approx3$ cm/s, $\\zeta(3)\\approx1.2$.",
-"src": "pe-exam-cooling-bec#3"
-},
-{
-"id": "L15-059",
-"lec": "L15",
-"type": "exam",
-"level": 3,
-"q": "What is $T_D=\\hbar\\Gamma/2k_B$ for Na?",
-"choices": [
-"$\\approx2.4\\,\\mu$K",
-"$\\approx24\\,\\mu$K",
-"$\\approx240\\,\\mu$K",
-"$\\approx2.4$ mK",
-"$\\approx480\\,\\mu$K"
-],
-"answer": 2,
-"why": "$\\frac12\\times9.8\\times48\\,\\mu\\mathrm{K}\\approx235\\,\\mu$K. (E) forgets the $\\frac12$.",
-"t": "Laser slowing, Doppler limit and BEC transition — numbers and concepts · Doppler temperature",
-"s": "Sodium atoms ($m=23$ u) leave an oven with $v_0=600$ m/s and are slowed on the D$_2$ line ($\\lambda=589$ nm, $\\Gamma/2\\pi\\approx9.8$ MHz, $\\Gamma\\approx6\\times10^7\\,\\mathrm{s^{-1}}$).\nThe slowed atoms are later trapped in a harmonic trap of mean frequency $\\bar\\nu=100$ Hz holding $N=10^5$ atoms.\nUse $h\\times1\\,\\mathrm{MHz}/k_B\\approx48\\,\\mu$K, $h\\times100\\,\\mathrm{Hz}/k_B\\approx4.8$ nK, recoil velocity $v_r=\\hbar k/m\\approx3$ cm/s, $\\zeta(3)\\approx1.2$.",
-"src": "pe-exam-cooling-bec#4"
-},
-{
-"id": "L15-060",
-"lec": "L15",
-"type": "exam",
-"level": 3,
-"q": "How many photons must be scattered to stop an atom with $v_0=600$ m/s?",
-"choices": [
-"$\\approx2\\times10^2$",
-"$\\approx2\\times10^5$",
-"$\\approx2\\times10^3$",
-"$\\approx2\\times10^4$",
-"$\\approx2\\times10^6$"
-],
-"answer": 3,
-"why": "$v_0/v_r=600/0.03=2\\times10^4$; each photon removes $\\hbar k$.",
-"t": "Laser slowing, Doppler limit and BEC transition — numbers and concepts · Photons needed to stop",
-"s": "Sodium atoms ($m=23$ u) leave an oven with $v_0=600$ m/s and are slowed on the D$_2$ line ($\\lambda=589$ nm, $\\Gamma/2\\pi\\approx9.8$ MHz, $\\Gamma\\approx6\\times10^7\\,\\mathrm{s^{-1}}$).\nThe slowed atoms are later trapped in a harmonic trap of mean frequency $\\bar\\nu=100$ Hz holding $N=10^5$ atoms.\nUse $h\\times1\\,\\mathrm{MHz}/k_B\\approx48\\,\\mu$K, $h\\times100\\,\\mathrm{Hz}/k_B\\approx4.8$ nK, recoil velocity $v_r=\\hbar k/m\\approx3$ cm/s, $\\zeta(3)\\approx1.2$.",
-"src": "pe-exam-cooling-bec#5"
-},
-{
-"id": "L15-061",
-"lec": "L15",
-"type": "exam",
-"level": 3,
-"q": "With $a_{\\max}=v_r\\Gamma/2$, what is the stopping distance $L=v_0^2/2a_{\\max}$?",
-"choices": [
-"$\\approx2$ cm",
-"$\\approx20$ cm",
-"$\\approx10$ cm",
-"$\\approx40$ cm",
-"$\\approx2$ m"
-],
-"answer": 1,
-"why": "$a_{\\max}=0.03\\times3\\times10^7=9\\times10^5\\,\\mathrm{m/s^2}$, $L=3.6\\times10^5/1.8\\times10^6=0.2$ m. (C) results from using $\\Gamma$ instead of $\\Gamma/2$.",
-"t": "Laser slowing, Doppler limit and BEC transition — numbers and concepts · Stopping distance",
-"s": "Sodium atoms ($m=23$ u) leave an oven with $v_0=600$ m/s and are slowed on the D$_2$ line ($\\lambda=589$ nm, $\\Gamma/2\\pi\\approx9.8$ MHz, $\\Gamma\\approx6\\times10^7\\,\\mathrm{s^{-1}}$).\nThe slowed atoms are later trapped in a harmonic trap of mean frequency $\\bar\\nu=100$ Hz holding $N=10^5$ atoms.\nUse $h\\times1\\,\\mathrm{MHz}/k_B\\approx48\\,\\mu$K, $h\\times100\\,\\mathrm{Hz}/k_B\\approx4.8$ nK, recoil velocity $v_r=\\hbar k/m\\approx3$ cm/s, $\\zeta(3)\\approx1.2$.",
-"src": "pe-exam-cooling-bec#6"
-},
-{
-"id": "L15-062",
-"lec": "L15",
-"type": "exam",
-"level": 3,
-"q": "What is $T_c$ from $k_BT_c=\\hbar\\bar\\omega(N/\\zeta(3))^{1/3}$?",
-"choices": [
-"$\\approx2.1\\,\\mu$K",
-"$\\approx21$ nK",
-"$\\approx210$ nK",
-"$\\approx21\\,\\mu$K",
-"$\\approx4.8$ nK"
-],
-"answer": 2,
-"why": "$4.8\\,\\mathrm{nK}\\times(10^5/1.2)^{1/3}\\approx4.8\\times44=210$ nK. (E) is $\\hbar\\bar\\omega/k_B$ alone.",
-"t": "Laser slowing, Doppler limit and BEC transition — numbers and concepts · Critical temperature",
-"s": "Sodium atoms ($m=23$ u) leave an oven with $v_0=600$ m/s and are slowed on the D$_2$ line ($\\lambda=589$ nm, $\\Gamma/2\\pi\\approx9.8$ MHz, $\\Gamma\\approx6\\times10^7\\,\\mathrm{s^{-1}}$).\nThe slowed atoms are later trapped in a harmonic trap of mean frequency $\\bar\\nu=100$ Hz holding $N=10^5$ atoms.\nUse $h\\times1\\,\\mathrm{MHz}/k_B\\approx48\\,\\mu$K, $h\\times100\\,\\mathrm{Hz}/k_B\\approx4.8$ nK, recoil velocity $v_r=\\hbar k/m\\approx3$ cm/s, $\\zeta(3)\\approx1.2$.",
-"src": "pe-exam-cooling-bec#7"
-},
-{
-"id": "L15-063",
+"id": "L15-014",
 "lec": "L15",
 "type": "exam",
 "level": 3,
@@ -19731,45 +6538,7 @@ window.QUESTIONS = [
 "src": "pe-exam-cooling-bec#8"
 },
 {
-"id": "L15-064",
-"lec": "L15",
-"type": "concept",
-"level": 1,
-"q": "How do the $\\sigma^+$ and $\\sigma^-$ intensities depend on $z$?",
-"choices": [
-"$I_+\\propto\\cos^2kz$ and $I_-\\propto\\sin^2kz$",
-"$I_+\\propto\\cos^22kz$ and $I_-\\propto\\sin^22kz$",
-"$I_+\\propto\\cos kz$ and $I_-\\propto\\sin kz$",
-"$I_+\\propto\\sin^2kz$ and $I_-\\propto\\cos^2kz$",
-"Both are constant"
-],
-"answer": 0,
-"why": "The coefficient of $\\vb\\epsilon_+$ is $-\\cos kz$ and of $\\vb\\epsilon_-$ is $\\ii\\sin kz$; intensities are the squares. (E) is the case of equal circular components in a non-modulated field; (C) forgets the square; (D) swaps; (B) doubles the period.",
-"t": "Lin⊥lin field in the circular basis · Intensities",
-"s": "Two counter-propagating beams with orthogonal linear polarisations give $\\vb E=\\mathrm{Re}\\left[E_0\\left(-\\cos kz\\,\\vb\\epsilon_++\\ii\\sin kz\\,\\vb\\epsilon_-\\right)\\ee^{-\\ii\\omega t}\\right]$,\nwith circular unit vectors $\\vb\\epsilon_\\pm$.",
-"src": "t8-circular-basis#0"
-},
-{
-"id": "L15-065",
-"lec": "L15",
-"type": "concept",
-"level": 1,
-"q": "What is the polarisation of the light at $z=0$?",
-"choices": [
-"Linear along $x$",
-"Pure $\\sigma^+$",
-"Pure $\\sigma^-$",
-"Linear along $y$",
-"Unpolarised"
-],
-"answer": 1,
-"why": "$\\sin0=0$ removes the $\\sigma^-$ part. (C) is the result at $kz=\\pi/2$; (A) and (D) occur at $kz=\\pi/4$ (equal components); (E) never.",
-"t": "Lin⊥lin field in the circular basis · Polarisation at z = 0",
-"s": "Two counter-propagating beams with orthogonal linear polarisations give $\\vb E=\\mathrm{Re}\\left[E_0\\left(-\\cos kz\\,\\vb\\epsilon_++\\ii\\sin kz\\,\\vb\\epsilon_-\\right)\\ee^{-\\ii\\omega t}\\right]$,\nwith circular unit vectors $\\vb\\epsilon_\\pm$.",
-"src": "t8-circular-basis#1"
-},
-{
-"id": "L15-066",
+"id": "L15-015",
 "lec": "L15",
 "type": "concept",
 "level": 1,
@@ -19788,45 +6557,7 @@ window.QUESTIONS = [
 "src": "t8-circular-basis#2"
 },
 {
-"id": "L15-067",
-"lec": "L15",
-"type": "concept",
-"level": 1,
-"q": "What is the spatial period of the polarisation pattern (the distance between two identical $\\sigma^+$ points)?",
-"choices": [
-"$\\lambda$",
-"$2\\lambda$",
-"$\\lambda/4$",
-"$\\lambda/8$",
-"$\\lambda/2$"
-],
-"answer": 4,
-"why": "$\\cos^2kz$ has period $\\pi/k=\\lambda/2$. (A) is the period of the field itself; (C) is the distance between $\\sigma^+$ and $\\sigma^-$; (B) and (D) are wrong.",
-"t": "Lin⊥lin field in the circular basis · Spatial period",
-"s": "Two counter-propagating beams with orthogonal linear polarisations give $\\vb E=\\mathrm{Re}\\left[E_0\\left(-\\cos kz\\,\\vb\\epsilon_++\\ii\\sin kz\\,\\vb\\epsilon_-\\right)\\ee^{-\\ii\\omega t}\\right]$,\nwith circular unit vectors $\\vb\\epsilon_\\pm$.",
-"src": "t8-circular-basis#3"
-},
-{
-"id": "L15-068",
-"lec": "L15",
-"type": "concept",
-"level": 2,
-"q": "Which transition is driven by $\\sigma^+$ light?",
-"choices": [
-"$g_+\\to e_-$",
-"Both $g_-\\to e_+$ and $g_+\\to e_+$",
-"$g_+\\to e_+$",
-"$g_-\\to e_+$ only, since $g_+$ would need $m=+\\frac32$",
-"None, since $J$ does not change"
-],
-"answer": 3,
-"why": "$\\Delta m=+1$ starting from $m=-\\frac12$ reaches $+\\frac12$; from $m=+\\frac12$ it would reach $\\frac32$, which does not exist in $J_e=\\frac12$. (A) is $\\sigma^-$; (C) is $\\pi$; (B) forgets the missing state; (E) is false.",
-"t": "Level scheme of a J=1/2 → J=1/2 transition · Which transitions does σ+ drive?",
-"s": "Ground $J_g=\\frac12$ with states $g_\\pm$ ($m=\\pm\\frac12$) and excited $J_e=\\frac12$ with $e_\\pm$. $\\sigma^\\pm$ light changes $m$ by $\\pm1$, $\\pi$ light leaves it unchanged.\nThe squared Clebsch–Gordan coefficients are $\\frac23$ for $g_-\\leftrightarrow e_+$ and $g_+\\leftrightarrow e_-$, and $\\frac13$ for $g_\\pm\\leftrightarrow e_\\pm$ ($\\pi$).",
-"src": "t8-level-scheme#0"
-},
-{
-"id": "L15-069",
+"id": "L15-016",
 "lec": "L15",
 "type": "concept",
 "level": 2,
@@ -19845,26 +6576,7 @@ window.QUESTIONS = [
 "src": "t8-level-scheme#1"
 },
 {
-"id": "L15-070",
-"lec": "L15",
-"type": "concept",
-"level": 2,
-"q": "Into which ground states does $e_+$ decay and with which probabilities?",
-"choices": [
-"$\\frac23$ into $g_-$ ($\\sigma^+$ photon) and $\\frac13$ into $g_+$ ($\\pi$ photon)",
-"All into $g_+$",
-"$\\frac13$ into $g_-$ and $\\frac23$ into $g_+$",
-"$\\frac12$ each",
-"All into $g_-$"
-],
-"answer": 0,
-"why": "The decay branching equals the squared CG coefficients. (E) and (B) neglect one channel; (C) swaps the weights; (D) ignores the CG.",
-"t": "Level scheme of a J=1/2 → J=1/2 transition · Decay branching of e+",
-"s": "Ground $J_g=\\frac12$ with states $g_\\pm$ ($m=\\pm\\frac12$) and excited $J_e=\\frac12$ with $e_\\pm$. $\\sigma^\\pm$ light changes $m$ by $\\pm1$, $\\pi$ light leaves it unchanged.\nThe squared Clebsch–Gordan coefficients are $\\frac23$ for $g_-\\leftrightarrow e_+$ and $g_+\\leftrightarrow e_-$, and $\\frac13$ for $g_\\pm\\leftrightarrow e_\\pm$ ($\\pi$).",
-"src": "t8-level-scheme#2"
-},
-{
-"id": "L15-071",
+"id": "L15-017",
 "lec": "L15",
 "type": "concept",
 "level": 2,
@@ -19883,52 +6595,7 @@ window.QUESTIONS = [
 "src": "t8-level-scheme#3"
 },
 {
-"id": "L15-072",
-"lec": "L15",
-"type": "concept",
-"level": 2,
-"q": "After an excitation $g_-\\to e_+$, what is the probability that the atom ends in $g_+$?",
-"choices": [
-"$1$",
-"$\\frac23$",
-"$0$",
-"$\\frac12$",
-"$\\frac13$"
-],
-"answer": 4,
-"why": "It decays to $g_+$ with the $\\pi$ branching of $\\frac13$; otherwise it returns to $g_-$. (B) is the return probability; (A) and (C) neglect one channel.",
-"t": "Level scheme of a J=1/2 → J=1/2 transition · Pumping rate",
-"s": "Ground $J_g=\\frac12$ with states $g_\\pm$ ($m=\\pm\\frac12$) and excited $J_e=\\frac12$ with $e_\\pm$. $\\sigma^\\pm$ light changes $m$ by $\\pm1$, $\\pi$ light leaves it unchanged.\nThe squared Clebsch–Gordan coefficients are $\\frac23$ for $g_-\\leftrightarrow e_+$ and $g_+\\leftrightarrow e_-$, and $\\frac13$ for $g_\\pm\\leftrightarrow e_\\pm$ ($\\pi$).",
-"src": "t8-level-scheme#4"
-},
-{
-"id": "L15-073",
-"lec": "L15",
-"type": "concept",
-"level": 2,
-"q": "What happens when the atom in $g_+$ moves from $z=0$ towards $z=\\lambda/4$?",
-"choices": [
-"It gains kinetic energy",
-"It is optically pumped immediately",
-"Nothing happens",
-"It climbs the potential hill and loses kinetic energy up to $U_0$",
-"It is expelled from the beam"
-],
-"answer": 3,
-"why": "$U_+$ rises from 0 to $U_0$. (A) would hold for $g_-$; (C) neglects the force; (B) pumping rate is smallest at $z=0$; (E) there is no expulsion.",
-"t": "The Sisyphus cycle in gray molasses · Motion in the potential",
-"s": "Blue detuning ($\\Delta>0$): light shifts of the two ground states along the lattice, amplitude $U_0>0$. An atom starts in $g_+$ near $z=0$ with some kinetic energy.",
-"src": "t8-sisyphus-cycle#0",
-"fig": [
-{
-"f": "quiz_c_sisyphus.svg",
-"w": 343,
-"h": 228
-}
-]
-},
-{
-"id": "L15-074",
+"id": "L15-018",
 "lec": "L15",
 "type": "concept",
 "level": 2,
@@ -19954,33 +6621,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L15-075",
-"lec": "L15",
-"type": "concept",
-"level": 2,
-"q": "After the optical pumping $g_+\\to g_-$ near $z=\\lambda/4$, what is its potential energy?",
-"choices": [
-"$U_0$",
-"$2U_0$",
-"$0$ (bottom of $U_-$), so the potential energy dropped by $U_0$",
-"$-U_0$",
-"It stays at $U_0$"
-],
-"answer": 2,
-"why": "$U_-(\\lambda/4)=U_0\\cos^2(\\pi/2)=0$. The kinetic energy lost on the hill is not returned. (A) and (E) ignore the change of state; (D) sign; (B) wrong.",
-"t": "The Sisyphus cycle in gray molasses · Where does the atom land?",
-"s": "Blue detuning ($\\Delta>0$): light shifts of the two ground states along the lattice, amplitude $U_0>0$. An atom starts in $g_+$ near $z=0$ with some kinetic energy.",
-"src": "t8-sisyphus-cycle#2",
-"fig": [
-{
-"f": "quiz_c_sisyphus.svg",
-"w": 343,
-"h": 228
-}
-]
-},
-{
-"id": "L15-076",
+"id": "L15-019",
 "lec": "L15",
 "type": "concept",
 "level": 2,
@@ -20006,71 +6647,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L15-077",
-"lec": "L15",
-"type": "concept",
-"level": 2,
-"q": "How many excitations are needed on average per transfer $g_+\\to g_-$, if each excitation leads to a transfer with probability $\\frac13$?",
-"choices": [
-"1",
-"2",
-"1/3",
-"6",
-"3"
-],
-"answer": 4,
-"why": "The mean number is $1/p=3$. (A) assumes certainty; (C) is the probability itself; (B) and (D) are miscounts.",
-"t": "The Sisyphus cycle in gray molasses · Pumping probability",
-"s": "Blue detuning ($\\Delta>0$): light shifts of the two ground states along the lattice, amplitude $U_0>0$. An atom starts in $g_+$ near $z=0$ with some kinetic energy.",
-"src": "t8-sisyphus-cycle#4",
-"fig": [
-{
-"f": "quiz_c_sisyphus.svg",
-"w": 343,
-"h": 228
-}
-]
-},
-{
-"id": "L15-078",
-"lec": "L15",
-"type": "concept",
-"level": 2,
-"q": "For $\\Delta<0$, at which point of the potential of its current state is an atom pumped?",
-"choices": [
-"At the top of the potential hill",
-"At the bottom of the potential, where the coupling is strongest",
-"At $z=0$ only",
-"It is never pumped",
-"At the node of the light"
-],
-"answer": 1,
-"why": "For $\\Delta<0$ the potential is attractive and deepest where the coupling is strongest, hence pumping occurs at the minima. (A) is the blue case; (C) is arbitrary; (D) and (E) are false.",
-"t": "Blue versus red detuning · Where is the atom pumped (red)?",
-"s": "In the lin⊥lin geometry the dipole potentials are $U_\\mp\\propto\\frac{\\hbar\\Omega^2}{4\\Delta}\\times\\{\\cos^2kz,\\sin^2kz\\}$ and the pumping is strongest where the light coupling to the state is strongest.",
-"src": "t8-detuning-sign#0"
-},
-{
-"id": "L15-079",
-"lec": "L15",
-"type": "concept",
-"level": 2,
-"q": "What happens to the kinetic energy of an atom in red-detuned lin⊥lin light?",
-"choices": [
-"It is increased on average, because pumping brings it to the top of the other potential",
-"It is cooled by $U_0$ each cycle",
-"It is not changed",
-"It is cooled by $2U_0$",
-"It is randomised but unchanged on average"
-],
-"answer": 0,
-"why": "It is pumped from the bottom of one potential to the top of the other. (B) and (D) are blue; (C) and (E) ignore the net energy flow.",
-"t": "Blue versus red detuning · Energy change per cycle (red)",
-"s": "In the lin⊥lin geometry the dipole potentials are $U_\\mp\\propto\\frac{\\hbar\\Omega^2}{4\\Delta}\\times\\{\\cos^2kz,\\sin^2kz\\}$ and the pumping is strongest where the light coupling to the state is strongest.",
-"src": "t8-detuning-sign#1"
-},
-{
-"id": "L15-080",
+"id": "L15-020",
 "lec": "L15",
 "type": "concept",
 "level": 2,
@@ -20089,173 +6666,7 @@ window.QUESTIONS = [
 "src": "t8-detuning-sign#2"
 },
 {
-"id": "L15-081",
-"lec": "L15",
-"type": "concept",
-"level": 2,
-"q": "By flipping $\\Delta\\to-\\Delta$ at fixed intensity, what changes?",
-"choices": [
-"Nothing",
-"The CG coefficients change",
-"The pumping rate vanishes",
-"Only the intensity changes",
-"The potentials $U_\\pm$ change sign and the pumping positions then lie at the potential minima"
-],
-"answer": 4,
-"why": "$U_0\\to-U_0$ turns hills into valleys. (A), (D) are false; (B) the CGs are geometric; (C) the scattering rate stays similar.",
-"t": "Blue versus red detuning · Equal and opposite",
-"s": "In the lin⊥lin geometry the dipole potentials are $U_\\mp\\propto\\frac{\\hbar\\Omega^2}{4\\Delta}\\times\\{\\cos^2kz,\\sin^2kz\\}$ and the pumping is strongest where the light coupling to the state is strongest.",
-"src": "t8-detuning-sign#3"
-},
-{
-"id": "L15-082",
-"lec": "L15",
-"type": "exam",
-"level": 3,
-"q": "At which positions is the light purely circular?",
-"choices": [
-"Everywhere",
-"Only at $z=\\lambda/8$",
-"At multiples of $\\lambda/4$ ($\\sigma^+$ at $z=0$, $\\sigma^-$ at $\\lambda/4$)",
-"Only at $z=\\lambda/2$",
-"Nowhere"
-],
-"answer": 2,
-"why": "One component vanishes at multiples of $\\lambda/4$. (B) is linear; (A) and (E) are false; (D) is only one of the points.",
-"t": "Gray molasses — the full cycle · Pure circular points",
-"s": "Atoms with $J_g=\\frac12\\to J_e=\\frac12$ in two counter-propagating, orthogonally linearly polarised beams, detuned by $\\Delta>0$ (blue).\nThe $\\sigma^+$ intensity is $\\propto\\cos^2kz$, the $\\sigma^-$ intensity $\\propto\\sin^2kz$.",
-"src": "t8-exam-gray-molasses#0"
-},
-{
-"id": "L15-083",
-"lec": "L15",
-"type": "exam",
-"level": 3,
-"q": "Which coupling pairs occur?",
-"choices": [
-"$\\pi$ couples $g_+\\to e_-$",
-"$\\sigma^+:g_+\\to e_-$ and $\\sigma^-:g_-\\to e_+$",
-"$\\sigma^\\pm$ couple both ground states",
-"$\\sigma^+:g_-\\to e_+$ and $\\sigma^-:g_+\\to e_-$",
-"No couplings, since $J_e=J_g$"
-],
-"answer": 3,
-"why": "$\\Delta m=\\pm1$ from $-\\frac12$ to $+\\frac12$ and vice versa. (B) swaps; (C) ignores the missing $m=\\pm\\frac32$; (A) $\\pi$ keeps $m$; (E) wrong.",
-"t": "Gray molasses — the full cycle · Couplings",
-"s": "Atoms with $J_g=\\frac12\\to J_e=\\frac12$ in two counter-propagating, orthogonally linearly polarised beams, detuned by $\\Delta>0$ (blue).\nThe $\\sigma^+$ intensity is $\\propto\\cos^2kz$, the $\\sigma^-$ intensity $\\propto\\sin^2kz$.",
-"src": "t8-exam-gray-molasses#1"
-},
-{
-"id": "L15-084",
-"lec": "L15",
-"type": "exam",
-"level": 3,
-"q": "Which potentials result for blue detuning?",
-"choices": [
-"$U_-=U_0\\cos^2kz$ and $U_+=U_0\\sin^2kz$ with $U_0>0$",
-"$U_-=U_0\\sin^2kz$ and $U_+=U_0\\cos^2kz$ with $U_0<0$",
-"$U_\\pm=U_0$ with $U_0>0$",
-"$U_-=U_0\\cos^2kz$ and $U_+=U_0\\sin^2kz$ with $U_0<0$",
-"$U_\\pm=-U_0\\sin^2kz$ with $U_0>0$"
-],
-"answer": 0,
-"why": "$g_-$ is shifted by the $\\sigma^+$ intensity and $g_+$ by the $\\sigma^-$ intensity, repulsively for $\\Delta>0$. (D) is the red case; (B) swaps the states; (C) has no modulation; (E) no.",
-"t": "Gray molasses — the full cycle · Potentials",
-"s": "Atoms with $J_g=\\frac12\\to J_e=\\frac12$ in two counter-propagating, orthogonally linearly polarised beams, detuned by $\\Delta>0$ (blue).\nThe $\\sigma^+$ intensity is $\\propto\\cos^2kz$, the $\\sigma^-$ intensity $\\propto\\sin^2kz$.",
-"src": "t8-exam-gray-molasses#2"
-},
-{
-"id": "L15-085",
-"lec": "L15",
-"type": "exam",
-"level": 3,
-"q": "Which is the state of an atom sitting at a potential minimum at $z=0$, and what about its photon scattering?",
-"choices": [
-"$g_-$, scattering a lot",
-"$g_+$, it is dark there (no $\\sigma^-$ light) and scatters little",
-"$g_+$, scattering a lot",
-"$g_-$, completely dark",
-"Any state, there is no minimum"
-],
-"answer": 1,
-"why": "$U_+(0)=0$ and $\\sigma^-$ vanishes at $z=0$. (A) $g_-$ is at the top there; (C) and (D) are wrong.",
-"t": "Gray molasses — the full cycle · Start of the cycle",
-"s": "Atoms with $J_g=\\frac12\\to J_e=\\frac12$ in two counter-propagating, orthogonally linearly polarised beams, detuned by $\\Delta>0$ (blue).\nThe $\\sigma^+$ intensity is $\\propto\\cos^2kz$, the $\\sigma^-$ intensity $\\propto\\sin^2kz$.",
-"src": "t8-exam-gray-molasses#3"
-},
-{
-"id": "L15-086",
-"lec": "L15",
-"type": "exam",
-"level": 3,
-"q": "An atom in $g_+$ starts at $z=0$ (see figure) and moves towards $+z$. What happens next?",
-"choices": [
-"The atom accelerates to $\\lambda/4$ and is pumped to $g_+$ again",
-"The atom gains energy $U_0$ from the pumping",
-"The atom climbs towards $\\lambda/4$, loses kinetic energy, is pumped to $g_-$ (bottom of $U_-$), and the process repeats",
-"The atom stays at $z=0$",
-"The atom is pumped immediately at $z=0$"
-],
-"answer": 2,
-"why": "This is the Sisyphus cycle. (A) misses the climbing; (E) and (D) neglect the motion; (B) is the red case.",
-"t": "Gray molasses — the full cycle · Climbing and pumping",
-"s": "Atoms with $J_g=\\frac12\\to J_e=\\frac12$ in two counter-propagating, orthogonally linearly polarised beams, detuned by $\\Delta>0$ (blue).\nThe $\\sigma^+$ intensity is $\\propto\\cos^2kz$, the $\\sigma^-$ intensity $\\propto\\sin^2kz$.",
-"src": "t8-exam-gray-molasses#4",
-"fig": [
-{
-"f": "quiz_c_sisyphus.svg",
-"w": 343,
-"h": 228
-}
-]
-},
-{
-"id": "L15-087",
-"lec": "L15",
-"type": "exam",
-"level": 3,
-"q": "What is the energy removed per half-cycle, roughly?",
-"choices": [
-"$0$",
-"$\\hbar\\omega_0$",
-"$2U_0$",
-"$U_0/3$, the pumping probability",
-"$U_0$, carried away by the photon"
-],
-"answer": 4,
-"why": "The atom drops by the potential difference $U_0$. (C) is two half-cycles; (D) confuses the probability with the energy; (A) is wrong; (B) is the full photon energy.",
-"t": "Gray molasses — the full cycle · Energy balance",
-"s": "Atoms with $J_g=\\frac12\\to J_e=\\frac12$ in two counter-propagating, orthogonally linearly polarised beams, detuned by $\\Delta>0$ (blue).\nThe $\\sigma^+$ intensity is $\\propto\\cos^2kz$, the $\\sigma^-$ intensity $\\propto\\sin^2kz$.",
-"src": "t8-exam-gray-molasses#5",
-"fig": [
-{
-"f": "quiz_c_sisyphus.svg",
-"w": 343,
-"h": 228
-}
-]
-},
-{
-"id": "L15-088",
-"lec": "L15",
-"type": "exam",
-"level": 3,
-"q": "What happens for $\\Delta<0$?",
-"choices": [
-"Only the $\\pi$ transition works",
-"The same cooling",
-"No light shift",
-"The atoms stop",
-"Heating, since pumping happens at minima, taking the atom to the top of the other potential"
-],
-"answer": 4,
-"why": "$U_0<0$ turns the potentials into valleys at the pumping positions. (B) ignores the sign; (C) is false; (D) and (A) are unrelated.",
-"t": "Gray molasses — the full cycle · Red detuning",
-"s": "Atoms with $J_g=\\frac12\\to J_e=\\frac12$ in two counter-propagating, orthogonally linearly polarised beams, detuned by $\\Delta>0$ (blue).\nThe $\\sigma^+$ intensity is $\\propto\\cos^2kz$, the $\\sigma^-$ intensity $\\propto\\sin^2kz$.",
-"src": "t8-exam-gray-molasses#6"
-},
-{
-"id": "L15-089",
+"id": "L15-021",
 "lec": "L15",
 "type": "concept",
 "level": 2,
@@ -20281,7 +6692,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L15-090",
+"id": "L15-022",
 "lec": "L15",
 "type": "concept",
 "level": 2,
@@ -20307,7 +6718,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L15-091",
+"id": "L15-023",
 "lec": "L15",
 "type": "concept",
 "level": 2,
@@ -20333,33 +6744,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L15-092",
-"lec": "L15",
-"type": "concept",
-"level": 2,
-"q": "Rb: $\\Gamma/k\\approx5$ m/s. Up to roughly which speed is curve 3 effective?",
-"choices": [
-"0.15 m/s",
-"1.5 m/s",
-"5 m/s",
-"15 m/s",
-"150 m/s"
-],
-"answer": 3,
-"why": "The force peaks near $kv\\approx3\\Gamma$, i.e. $v\\approx3\\times5=15$ m/s. 5 m/s uses only one linewidth (curve 1 range).",
-"t": "Force curves in a 1D optical molasses · Capture velocity",
-"s": "Total force on a two-level atom in two counter-propagating beams of equal intensity and frequency, for three detunings (same $s=1$ per beam).",
-"src": "fig-doppler-force#3",
-"fig": [
-{
-"f": "quiz_c_doppler_force.svg",
-"w": 343,
-"h": 267
-}
-]
-},
-{
-"id": "L15-093",
+"id": "L15-024",
 "lec": "L15",
 "type": "concept",
 "level": 1,
@@ -20385,7 +6770,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L15-094",
+"id": "L15-025",
 "lec": "L15",
 "type": "concept",
 "level": 1,
@@ -20411,7 +6796,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L15-095",
+"id": "L15-026",
 "lec": "L15",
 "type": "concept",
 "level": 1,
@@ -20437,7 +6822,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L15-096",
+"id": "L15-027",
 "lec": "L15",
 "type": "estimate",
 "level": 1,
@@ -20463,59 +6848,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L15-097",
-"lec": "L15",
-"type": "estimate",
-"level": 1,
-"q": "What is the temperature of cloud 2?",
-"choices": [
-"1 µK",
-"10 µK",
-"100 µK",
-"400 µK",
-"1 mK"
-],
-"answer": 2,
-"why": "The late slope is about $1$ mm per 10 ms $=0.1$ m/s, so $T=mv^2/k_B\\approx1.4\\times10^{-25}\\times10^{-2}/1.4\\times10^{-23}=10^{-4}$ K. 400 µK is cloud 1.",
-"t": "Temperature from time of flight · Read the temperature",
-"s": "Rms radius of three $^{87}$Rb clouds ($m\\approx1.4\\times10^{-25}$ kg, $k_B\\approx1.4\\times10^{-23}$ J/K) after release from the trap.",
-"src": "fig-tof-expansion#1",
-"fig": [
-{
-"f": "quiz_c_tof.svg",
-"w": 343,
-"h": 267
-}
-]
-},
-{
-"id": "L15-098",
-"lec": "L15",
-"type": "estimate",
-"level": 1,
-"q": "Cloud 1 has about twice the late slope of cloud 2. What is $T_1/T_2$?",
-"choices": [
-"$2$",
-"$\\sqrt2$",
-"$4$",
-"$8$",
-"$16$"
-],
-"answer": 2,
-"why": "$v_{\\rm rms}=\\sqrt{k_BT/m}$, so $T\\propto v^2$: a factor 4. $2$ forgets the square.",
-"t": "Temperature from time of flight · Ratio of temperatures",
-"s": "Rms radius of three $^{87}$Rb clouds ($m\\approx1.4\\times10^{-25}$ kg, $k_B\\approx1.4\\times10^{-23}$ J/K) after release from the trap.",
-"src": "fig-tof-expansion#2",
-"fig": [
-{
-"f": "quiz_c_tof.svg",
-"w": 343,
-"h": 267
-}
-]
-},
-{
-"id": "L15-099",
+"id": "L15-028",
 "lec": "L15",
 "type": "concept",
 "level": 1,
@@ -20541,33 +6874,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L15-100",
-"lec": "L15",
-"type": "concept",
-"level": 1,
-"q": "What is the laser wavelength?",
-"choices": [
-"266 nm",
-"532 nm",
-"800 nm",
-"1064 nm",
-"2128 nm"
-],
-"answer": 3,
-"why": "Neighbouring intensity maxima are about 530 nm apart, and the lattice period is $\\lambda/2$, so $\\lambda\\approx1064$ nm. 532 nm takes the period for the wavelength.",
-"t": "Red and blue optical lattices · Laser wavelength",
-"s": "Intensity of a standing light wave and the dipole potential of a ground-state atom for two laser detunings of equal size.",
-"src": "fig-lattice-red-blue#1",
-"fig": [
-{
-"f": "quiz_c_lattice.svg",
-"w": 343,
-"h": 343
-}
-]
-},
-{
-"id": "L15-101",
+"id": "L15-029",
 "lec": "L15",
 "type": "concept",
 "level": 1,
@@ -20593,7 +6900,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L15-102",
+"id": "L15-030",
 "lec": "L15",
 "type": "concept",
 "level": 1,
@@ -20619,7 +6926,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L15-103",
+"id": "L15-031",
 "lec": "L15",
 "type": "concept",
 "level": 1,
@@ -20645,71 +6952,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L15-104",
-"lec": "L15",
-"type": "concept",
-"level": 1,
-"q": "For an ideal gas in a 3D harmonic trap, what condensate fraction is expected at $T=0.7\\,T_c$?",
-"choices": [
-"0 %",
-"30 %",
-"50 %",
-"65 %",
-"90 %"
-],
-"answer": 3,
-"why": "$N_0/N=1-(T/T_c)^3=1-0.34\\approx0.65$. $30\\%$ is $1-T/T_c$ and $50\\%$ is $1-(T/T_c)^2$, the powers for other dimensions or traps.",
-"t": "Images across the BEC transition · Condensate fraction",
-"s": "Density profiles after time of flight of three clouds with the same atom number, released from the same trap at different temperatures.",
-"src": "fig-bec-bimodal#2",
-"fig": [
-{
-"f": "quiz_c_bec.svg",
-"w": 343,
-"h": 343
-}
-]
-},
-{
 "id": "L16-001",
-"lec": "L16",
-"type": "concept",
-"level": 1,
-"q": "Why is the degeneracy of states with the same $n$ but different $\\ell$ lifted in alkali atoms even without relativistic corrections?",
-"choices": [
-"The centrifugal term $\\hbar^2\\ell(\\ell+1)/2mr^2$ is present only in alkali atoms",
-"Spin–orbit coupling splits the levels with different $\\ell$",
-"The effective potential is no longer spherically symmetric",
-"The valence electron moves in a central potential that deviates from $-\\kappa/r$ (core screening and penetration), and only the pure Coulomb potential has the accidental degeneracy",
-"$\\vb L$ of the valence electron is no longer conserved"
-],
-"answer": 3,
-"why": "(A) The centrifugal term is also present in hydrogen, where the levels stay degenerate. (B) Spin–orbit is a relativistic correction, $\\sim10^{-4}$ eV, excluded by the question. (C) $V_{\\rm eff}$ stays spherical in the central-field approximation. (E) $\\vb L$ is conserved in any central potential.",
-"t": "Why questions — screening, penetration, Hartree versus Hartree–Fock · Lifting of the $\\ell$ degeneracy",
-"s": "Conceptual questions in the style of the Christmas quiz (many-electron atoms, alkali spectra, mean-field methods). No numbers: decide by the mechanism.",
-"src": "me-why-concepts#0"
-},
-{
-"id": "L16-002",
-"lec": "L16",
-"type": "concept",
-"level": 1,
-"q": "Why is the quantum defect generally larger for $s$ states than for high-$\\ell$ states of an alkali atom?",
-"choices": [
-"The $s$ electron penetrates the ionic core more strongly, where the nuclear charge is poorly screened",
-"High-$\\ell$ states feel a stronger nuclear attraction at short distance",
-"The centrifugal barrier increases the overlap of high-$\\ell$ orbitals with the core",
-"The $s$ electron experiences stronger screening",
-"The quantum defect accounts for the orbital kinetic energy that is absent for $s$ states"
-],
-"answer": 0,
-"why": "(C) is the opposite: the barrier keeps high-$\\ell$ electrons away from the core. (B) High-$\\ell$ states see the weaker short-range attraction. (D) It is the reduced screening of the penetrating electron that lowers its energy. (E) The defect measures a short-range phase shift, not a kinetic-energy term.",
-"t": "Why questions — screening, penetration, Hartree versus Hartree–Fock · Large quantum defect for $s$",
-"s": "Conceptual questions in the style of the Christmas quiz (many-electron atoms, alkali spectra, mean-field methods). No numbers: decide by the mechanism.",
-"src": "me-why-concepts#1"
-},
-{
-"id": "L16-003",
 "lec": "L16",
 "type": "concept",
 "level": 1,
@@ -20728,26 +6971,7 @@ window.QUESTIONS = [
 "src": "me-why-concepts#2"
 },
 {
-"id": "L16-004",
-"lec": "L16",
-"type": "concept",
-"level": 1,
-"q": "What is the essential improvement of Hartree–Fock over the Hartree product ansatz?",
-"choices": [
-"Each electron feels the mean Coulomb field of the others",
-"It includes the electron–electron correlation exactly",
-"It adds relativistic corrections to the orbitals",
-"It includes spin–spin interactions between the electrons",
-"The wave function is an antisymmetrised Slater determinant, which adds the exchange term (Fermi hole)"
-],
-"answer": 4,
-"why": "(A) Hartree already has the mean Coulomb field. (B) HF is still a mean-field method: correlation is missing. (C) There is no relativity in either. (D) Spin–spin interactions are in neither.",
-"t": "Why questions — screening, penetration, Hartree versus Hartree–Fock · Hartree–Fock versus Hartree",
-"s": "Conceptual questions in the style of the Christmas quiz (many-electron atoms, alkali spectra, mean-field methods). No numbers: decide by the mechanism.",
-"src": "me-why-concepts#3"
-},
-{
-"id": "L16-005",
+"id": "L16-002",
 "lec": "L16",
 "type": "concept",
 "level": 1,
@@ -20766,45 +6990,7 @@ window.QUESTIONS = [
 "src": "me-why-concepts#4"
 },
 {
-"id": "L16-006",
-"lec": "L16",
-"type": "concept",
-"level": 1,
-"q": "What is still missing in the Hartree–Fock energy compared with the exact one?",
-"choices": [
-"The Pauli principle",
-"The kinetic energy of the nucleus",
-"The exchange energy",
-"Electron correlation: the electrons avoid each other beyond what one Slater determinant in a mean field describes",
-"The Coulomb attraction by the nucleus"
-],
-"answer": 3,
-"why": "By definition the correlation energy is $E_{\\rm exact}-E_{\\rm HF}$ (about $-1.1$ eV for He). (A) and (C) are included by the determinant; (B), (E) are not what is missing.",
-"t": "Why questions — screening, penetration, Hartree versus Hartree–Fock · What Hartree–Fock misses",
-"s": "Conceptual questions in the style of the Christmas quiz (many-electron atoms, alkali spectra, mean-field methods). No numbers: decide by the mechanism.",
-"src": "me-why-concepts#5"
-},
-{
-"id": "L16-007",
-"lec": "L16",
-"type": "concept",
-"level": 1,
-"q": "What are the limits of $Z_{\\rm eff}(r)$ for a neutral atom of atomic number $Z$ as $r\\to0$ and $r\\to\\infty$?",
-"choices": [
-"$1$ and $Z$",
-"$Z$ and $1$",
-"$Z$ and $0$",
-"$Z$ and $Z-1$",
-"$N$ and $Z$"
-],
-"answer": 1,
-"why": "At the nucleus no screening: $Z_{\\rm eff}\\to Z$; far outside the other $N-1=Z-1$ electrons screen: $Z_{\\rm eff}\\to Z-N+1=1$. (A) reverses the limits; (D) holds for a neutral atom only if one confuses the screened charge with $Z_{\\rm eff}$.",
-"t": "Why questions — screening, penetration, Hartree versus Hartree–Fock · Limits of $Z_{\\rm eff}(r)$",
-"s": "Conceptual questions in the style of the Christmas quiz (many-electron atoms, alkali spectra, mean-field methods). No numbers: decide by the mechanism.",
-"src": "me-why-concepts#6"
-},
-{
-"id": "L16-008",
+"id": "L16-003",
 "lec": "L16",
 "type": "calc",
 "level": 1,
@@ -20823,26 +7009,7 @@ window.QUESTIONS = [
 "src": "me-hartree-scf-order#0"
 },
 {
-"id": "L16-009",
-"lec": "L16",
-"type": "calc",
-"level": 1,
-"q": "Which is the correct sequence of one iteration of the self-consistent loop?",
-"choices": [
-"Solve the radial equations → guess the orbitals → compute the density → compare → repeat",
-"Guess orbitals (or $V_{\\rm eff}^{(0)}$) → compute density and mean-field potential → solve the radial equations for all occupied $(n\\ell)$ → compare with the old orbitals → repeat until input = output",
-"Compute the density → compare → guess orbitals → solve the radial equations → stop",
-"Guess orbitals → solve the radial equations → stop after one pass since the orbitals are eigenfunctions",
-"Guess the total energy → derive the orbitals from it → compare with the experimental ionisation energy"
-],
-"answer": 1,
-"why": "The potential must exist before the equations can be solved, and the loop closes only when input and output agree. (A) and (C) solve before there is a potential; (D) stops without testing consistency; (E) is not the Hartree scheme.",
-"t": "The Hartree self-consistent loop · Which sequence is correct?",
-"s": "You want the orbitals $\\phi_i$ of a many-electron atom in the central-field approximation without knowing $V_{\\rm eff}$ in advance.",
-"src": "me-hartree-scf-order#1"
-},
-{
-"id": "L16-010",
+"id": "L16-004",
 "lec": "L16",
 "type": "calc",
 "level": 1,
@@ -20861,311 +7028,7 @@ window.QUESTIONS = [
 "src": "me-hartree-scf-order#2"
 },
 {
-"id": "L16-011",
-"lec": "L16",
-"type": "calc",
-"level": 2,
-"q": "What do you need before you can get the wavelength of the $3s\\to3p$ line?",
-"choices": [
-"Only the difference $\\delta_p-\\delta_s$",
-"The binding energies of both levels from $n^*=n-\\delta_\\ell$, then $hc/\\lambda=E_b(3s)-E_b(3p)$",
-"$E_{3p}-E_{3s}$ with $n=3$ (not $n^*$) in the denominator",
-"The ionisation energy and the Rydberg constant only",
-"The fine-structure splitting of $3p$"
-],
-"answer": 1,
-"why": "Energies depend on $n^*=n-\\delta_\\ell$; the photon carries the difference of the two binding energies. (A) and (D) lack the individual energies; (C) uses hydrogen-like $n$ and would give no defect dependence; (E) is a 0.002 eV effect.",
-"t": "First resonance line from quantum defects · Choose the quantities",
-"s": "A sodium-like atom has the valence electron in $3s$ (ground state) with quantum defect $\\delta_s=1.4$ and in $3p$ with $\\delta_p=0.9$.\nUse $E_{n\\ell}=-\\Ry/(n-\\delta_\\ell)^2$ with $\\Ry\\approx13.6$ eV and $hc\\approx1240$ eV nm.",
-"src": "me-qd-wavelength#0"
-},
-{
-"id": "L16-012",
-"lec": "L16",
-"type": "calc",
-"level": 2,
-"q": "With $n^*=3-1.4=1.6$, what is $\\abs{E_{3s}}$?",
-"choices": [
-"$1.5$ eV",
-"$3.4$ eV",
-"$8.5$ eV",
-"$5.3$ eV",
-"$13.6$ eV"
-],
-"answer": 3,
-"why": "$13.6/1.6^2=13.6/2.56\\approx5.3$ eV. (A) uses $n=3$; (B) uses $n^*=2$; (C) forgets the square; (E) is hydrogen.",
-"t": "First resonance line from quantum defects · Binding energy of 3s",
-"s": "A sodium-like atom has the valence electron in $3s$ (ground state) with quantum defect $\\delta_s=1.4$ and in $3p$ with $\\delta_p=0.9$.\nUse $E_{n\\ell}=-\\Ry/(n-\\delta_\\ell)^2$ with $\\Ry\\approx13.6$ eV and $hc\\approx1240$ eV nm.",
-"src": "me-qd-wavelength#1"
-},
-{
-"id": "L16-013",
-"lec": "L16",
-"type": "calc",
-"level": 2,
-"q": "With $n^*=3-0.9=2.1$, what is $\\abs{E_{3p}}$?",
-"choices": [
-"$0.8$ eV",
-"$1.5$ eV",
-"$3.1$ eV",
-"$6.5$ eV",
-"$13.6$ eV"
-],
-"answer": 2,
-"why": "$13.6/2.1^2=13.6/4.41\\approx3.1$ eV. (B) uses $n=3$; (D) forgets the square; (A) is a slip by 4.",
-"t": "First resonance line from quantum defects · Binding energy of 3p",
-"s": "A sodium-like atom has the valence electron in $3s$ (ground state) with quantum defect $\\delta_s=1.4$ and in $3p$ with $\\delta_p=0.9$.\nUse $E_{n\\ell}=-\\Ry/(n-\\delta_\\ell)^2$ with $\\Ry\\approx13.6$ eV and $hc\\approx1240$ eV nm.",
-"src": "me-qd-wavelength#2"
-},
-{
-"id": "L16-014",
-"lec": "L16",
-"type": "calc",
-"level": 2,
-"q": "What is the wavelength of the $3s\\to3p$ line?",
-"choices": [
-"$280$ nm",
-"$400$ nm",
-"$560$ nm",
-"$800$ nm",
-"$1100$ nm"
-],
-"answer": 2,
-"why": "$\\Delta E=5.3-3.1=2.2$ eV, $\\lambda=1240/2.2\\approx560$ nm (with the real defects $1.373$, $0.883$ this is the Na D line at 589 nm). (A) is $1240/4.4$; (D) is $1240/1.5$ (the wrong $n$ for $3p$).",
-"t": "First resonance line from quantum defects · Wavelength",
-"s": "A sodium-like atom has the valence electron in $3s$ (ground state) with quantum defect $\\delta_s=1.4$ and in $3p$ with $\\delta_p=0.9$.\nUse $E_{n\\ell}=-\\Ry/(n-\\delta_\\ell)^2$ with $\\Ry\\approx13.6$ eV and $hc\\approx1240$ eV nm.",
-"src": "me-qd-wavelength#3"
-},
-{
-"id": "L16-015",
-"lec": "L16",
-"type": "calc",
-"level": 2,
-"q": "Changing $\\delta_p$ by only $0.01$ (about 1 %) changes the wavelength by about",
-"choices": [
-"$0.01\\ \\%$",
-"$0.1\\ \\%$",
-"$1\\ \\%$",
-"$10\\ \\%$",
-"$30\\ \\%$"
-],
-"answer": 2,
-"why": "$E_{3p}$ moves by $\\approx2E_{3p}\\,\\delta(\\delta_p)/n^*\\approx0.03$ eV out of a 2.2 eV transition energy: about 1 % — a small difference of two large energies amplifies relative errors. (A), (B) assume the shift does not matter; (D), (E) overstate it.",
-"t": "First resonance line from quantum defects · Sensitivity",
-"s": "A sodium-like atom has the valence electron in $3s$ (ground state) with quantum defect $\\delta_s=1.4$ and in $3p$ with $\\delta_p=0.9$.\nUse $E_{n\\ell}=-\\Ry/(n-\\delta_\\ell)^2$ with $\\Ry\\approx13.6$ eV and $hc\\approx1240$ eV nm.",
-"src": "me-qd-wavelength#4"
-},
-{
-"id": "L16-016",
-"lec": "L16",
-"type": "calc",
-"level": 1,
-"q": "Which expression gives $Z_{\\rm eff}$?",
-"choices": [
-"$Z_{\\rm eff}=n\\,E_{\\rm IP}/\\mathrm{Ry}$",
-"$Z_{\\rm eff}=\\sqrt{n\\,E_{\\rm IP}/\\mathrm{Ry}}$",
-"$Z_{\\rm eff}=n^2\\sqrt{E_{\\rm IP}/\\mathrm{Ry}}$",
-"$Z_{\\rm eff}=\\sqrt{E_{\\rm IP}/\\mathrm{Ry}}/n$",
-"$Z_{\\rm eff}=n\\sqrt{E_{\\rm IP}/\\mathrm{Ry}}$"
-],
-"answer": 4,
-"why": "Rearranging $E_{\\rm IP}=\\mathrm{Ry}Z_{\\rm eff}^2/n^2$ gives $Z_{\\rm eff}^2=n^2E_{\\rm IP}/\\mathrm{Ry}$. (A) forgets the square root; (B) puts $n$ under it; (D) inverts $n$; (C) has the wrong power of $n$.",
-"t": "Effective charge from an ionisation energy · Solve for $Z_{\\rm eff}$",
-"s": "The valence electron of an alkali-like atom is in $3s$ ($n=3$) and the ionisation energy is $E_{\\rm IP}=3.4$ eV.\nModel it as hydrogen-like with a constant effective charge, $E_{\\rm IP}=\\Ry\\,Z_{\\rm eff}^2/n^2$, with $\\Ry\\approx13.6$ eV.",
-"src": "me-zeff-ionisation#0"
-},
-{
-"id": "L16-017",
-"lec": "L16",
-"type": "calc",
-"level": 1,
-"q": "What is $Z_{\\rm eff}$ for $n=3$ and $E_{\\rm IP}=3.4$ eV?",
-"choices": [
-"$0.75$",
-"$1$",
-"$1.5$",
-"$3$",
-"$6$"
-],
-"answer": 2,
-"why": "$E_{\\rm IP}/\\mathrm{Ry}=0.25$, square root $0.5$, times $n=3$: $Z_{\\rm eff}=1.5$. For Na $3s$ (5.14 eV) the same formula gives 1.84.",
-"t": "Effective charge from an ionisation energy · Value of $Z_{\\rm eff}$",
-"s": "The valence electron of an alkali-like atom is in $3s$ ($n=3$) and the ionisation energy is $E_{\\rm IP}=3.4$ eV.\nModel it as hydrogen-like with a constant effective charge, $E_{\\rm IP}=\\Ry\\,Z_{\\rm eff}^2/n^2$, with $\\Ry\\approx13.6$ eV.",
-"src": "me-zeff-ionisation#1"
-},
-{
-"id": "L16-018",
-"lec": "L16",
-"type": "calc",
-"level": 1,
-"q": "What is the equivalent effective quantum number $n^*=\\sqrt{\\Ry/E_{\\rm IP}}$?",
-"choices": [
-"$1$",
-"$1.5$",
-"$2$",
-"$3$",
-"$4$"
-],
-"answer": 2,
-"why": "$\\sqrt{13.6/3.4}=\\sqrt4=2=n/Z_{\\rm eff}$, so the quantum defect is $\\delta=n-n^*=1$.",
-"t": "Effective charge from an ionisation energy · Effective quantum number",
-"s": "The valence electron of an alkali-like atom is in $3s$ ($n=3$) and the ionisation energy is $E_{\\rm IP}=3.4$ eV.\nModel it as hydrogen-like with a constant effective charge, $E_{\\rm IP}=\\Ry\\,Z_{\\rm eff}^2/n^2$, with $\\Ry\\approx13.6$ eV.",
-"src": "me-zeff-ionisation#2"
-},
-{
-"id": "L16-019",
-"lec": "L16",
-"type": "calc",
-"level": 1,
-"q": "In what range must the orbit-averaged $Z_{\\rm eff}$ of a valence electron lie for a neutral atom?",
-"choices": [
-"$0<Z_{\\rm eff}<1$",
-"$1\\le Z_{\\rm eff}\\le Z$",
-"$Z_{\\rm eff}>Z$, because of the other electrons",
-"$Z_{\\rm eff}=Z-1$ exactly",
-"$Z_{\\rm eff}<0$"
-],
-"answer": 1,
-"why": "$Z_{\\rm eff}(r)$ goes from $Z$ at the nucleus to $1$ far out; the orbit average lies in between. (A) and (E) would mean the electron is not bound; (C) would mean anti-screening.",
-"t": "Effective charge from an ionisation energy · Sanity check",
-"s": "The valence electron of an alkali-like atom is in $3s$ ($n=3$) and the ionisation energy is $E_{\\rm IP}=3.4$ eV.\nModel it as hydrogen-like with a constant effective charge, $E_{\\rm IP}=\\Ry\\,Z_{\\rm eff}^2/n^2$, with $\\Ry\\approx13.6$ eV.",
-"src": "me-zeff-ionisation#3"
-},
-{
-"id": "L16-020",
-"lec": "L16",
-"type": "calc",
-"level": 1,
-"q": "Why is $Z_{\\rm eff}$ (from the ionisation energy) larger for the $3s$ than for the $3p$ level of Na?",
-"choices": [
-"The $3s$ electron penetrates the core more, where the charge is less screened",
-"The $3s$ electron has more nodes and a smaller mean radius than $3p$",
-"The $3p$ electron is shielded by the $3s$ electron",
-"The $3p$ electron has the larger spin–orbit coupling",
-"The $3s$ state has the larger statistical weight"
-],
-"answer": 0,
-"why": "Both have the same $n$; the lower-$\\ell$ orbit spends more time inside the core where $Z_{\\rm eff}>1$. (C) is not the mechanism; (B) $3s$ is actually not nearer on average; (D) $\\sim10^{-3}$ eV; (E) degeneracy does not enter.",
-"t": "Effective charge from an ionisation energy · $3s$ versus $3p$",
-"s": "The valence electron of an alkali-like atom is in $3s$ ($n=3$) and the ionisation energy is $E_{\\rm IP}=3.4$ eV.\nModel it as hydrogen-like with a constant effective charge, $E_{\\rm IP}=\\Ry\\,Z_{\\rm eff}^2/n^2$, with $\\Ry\\approx13.6$ eV.",
-"src": "me-zeff-ionisation#4"
-},
-{
-"id": "L16-021",
-"lec": "L16",
-"type": "calc",
-"level": 1,
-"q": "What is the binding energy of $3p$ in eV?",
-"choices": [
-"$0.34$ eV",
-"$1.7$ eV",
-"$3.4$ eV",
-"$6.8$ eV",
-"$34$ eV"
-],
-"answer": 2,
-"why": "$27\\,400\\times1.24\\times10^{-4}=3.4$ eV. (A), (E) are slips by 10; (B), (D) by a factor 2.",
-"t": "Effective quantum number from a term value · Binding energy",
-"s": "The $3p$ level of an alkali atom lies $T=27\\,400\\ \\mathrm{cm^{-1}}$ below the ionisation limit (term value). Use $R_\\infty\\to\\Ry/hc\\approx109\\,700\\ \\mathrm{cm^{-1}}$\nand $1\\ \\mathrm{cm^{-1}}\\leftrightarrow1.24\\times10^{-4}$ eV.",
-"src": "me-nstar-term#0"
-},
-{
-"id": "L16-022",
-"lec": "L16",
-"type": "calc",
-"level": 1,
-"q": "What is $n^*=\\sqrt{\\Ry/E_b}=\\sqrt{109\\,700/T}$?",
-"choices": [
-"$1$",
-"$1.5$",
-"$2$",
-"$3$",
-"$4$"
-],
-"answer": 2,
-"why": "$109\\,700/27\\,400=4$, so $n^*=2$. (D) is the hydrogen value $n=3$; (E) forgets the square root.",
-"t": "Effective quantum number from a term value · Effective quantum number",
-"s": "The $3p$ level of an alkali atom lies $T=27\\,400\\ \\mathrm{cm^{-1}}$ below the ionisation limit (term value). Use $R_\\infty\\to\\Ry/hc\\approx109\\,700\\ \\mathrm{cm^{-1}}$\nand $1\\ \\mathrm{cm^{-1}}\\leftrightarrow1.24\\times10^{-4}$ eV.",
-"src": "me-nstar-term#1"
-},
-{
-"id": "L16-023",
-"lec": "L16",
-"type": "calc",
-"level": 1,
-"q": "What is the quantum defect $\\delta_p=3-n^*$?",
-"choices": [
-"$0$",
-"$0.5$",
-"$1$",
-"$2$",
-"$3$"
-],
-"answer": 2,
-"why": "The lowest $p$ level of Na is $3p$ ($n=3$), so $\\delta_p=3-2=1$ (for real Na, $T=24\\,490$ gives $\\delta_p=0.88$). (A) would be hydrogen.",
-"t": "Effective quantum number from a term value · Quantum defect",
-"s": "The $3p$ level of an alkali atom lies $T=27\\,400\\ \\mathrm{cm^{-1}}$ below the ionisation limit (term value). Use $R_\\infty\\to\\Ry/hc\\approx109\\,700\\ \\mathrm{cm^{-1}}$\nand $1\\ \\mathrm{cm^{-1}}\\leftrightarrow1.24\\times10^{-4}$ eV.",
-"src": "me-nstar-term#2"
-},
-{
-"id": "L16-024",
-"lec": "L16",
-"type": "calc",
-"level": 1,
-"q": "The lowest $d$ level of Rb has $n^*=2.65$. Which $n$ and $\\delta_d$ follow?",
-"choices": [
-"$n=3$, $\\delta_d=0.35$",
-"$n=2$, $\\delta_d=-0.65$",
-"$n=5$, $\\delta_d=2.35$",
-"$n=4$, $\\delta_d=1.35$ ($3d$ is already occupied in the Kr core)",
-"$n=3$, $\\delta_d=-0.35$"
-],
-"answer": 3,
-"why": "$n$ is the first shell in which that $\\ell$ is not occupied by the core: $4d$ for Rb. The large $\\delta_d$ shows that even the $d$ orbit penetrates the Rb core. (A) ignores the core; (B), (E) give negative defects; (C) is the second $d$ level.",
-"t": "Effective quantum number from a term value · Which $n$?",
-"s": "The $3p$ level of an alkali atom lies $T=27\\,400\\ \\mathrm{cm^{-1}}$ below the ionisation limit (term value). Use $R_\\infty\\to\\Ry/hc\\approx109\\,700\\ \\mathrm{cm^{-1}}$\nand $1\\ \\mathrm{cm^{-1}}\\leftrightarrow1.24\\times10^{-4}$ eV.",
-"src": "me-nstar-term#3"
-},
-{
-"id": "L16-025",
-"lec": "L16",
-"type": "debug",
-"level": 2,
-"q": "Which line contains the error?",
-"choices": [
-"Line (1), the hydrogenic form outside the core",
-"Line (2), the choice of the quantum defect",
-"Line (3), the energy formula",
-"Line (4), the arithmetic",
-"none, the result is right"
-],
-"answer": 1,
-"why": "The defect belongs to the angular momentum of the level, $\\ell=1$ for $4p$, so $n^*=4-0.86=3.14$, not $4-\\delta_s$. Lines (1) and (3) are the right formula, and (4) is correct arithmetic for the wrong $n^*$.",
-"t": "Spot the wrong quantum defect · Which line is wrong?",
-"s": "A student computes the binding energy of the $4p$ level of sodium ($\\delta_s=1.35$, $\\delta_p=0.86$, $\\delta_d=0.01$; $\\Ry\\approx13.6$ eV). Exactly one line is wrong.\n\n(1) Outside the core the potential is $-\\kappa/r$, so the radial solution is hydrogenic with $E=-\\Ry/{n^*}^2$.\n(2) $n^*=n-\\delta_s=4-1.35=2.65$\n(3) $E_{4p}=-\\Ry/{n^*}^2$\n(4) $E_{4p}=-13.6/2.65^2\\approx-1.94$ eV",
-"src": "me-spot-wrong-defect#0"
-},
-{
-"id": "L16-026",
-"lec": "L16",
-"type": "debug",
-"level": 2,
-"q": "What is the binding energy of $4p$?",
-"choices": [
-"$0.6$ eV",
-"$1.4$ eV",
-"$1.9$ eV",
-"$3.4$ eV",
-"$5.9$ eV"
-],
-"answer": 1,
-"why": "$13.6/3.14^2\\approx13.6/9.9\\approx1.4$ eV (measured 1.39 eV). (C) is the student result; (D) corresponds to $n^*=2$; (A) to $n^*\\approx4.8$.",
-"t": "Spot the wrong quantum defect · Correct value",
-"s": "A student computes the binding energy of the $4p$ level of sodium ($\\delta_s=1.35$, $\\delta_p=0.86$, $\\delta_d=0.01$; $\\Ry\\approx13.6$ eV). Exactly one line is wrong.\n\n(1) Outside the core the potential is $-\\kappa/r$, so the radial solution is hydrogenic with $E=-\\Ry/{n^*}^2$.\n(2) $n^*=n-\\delta_s=4-1.35=2.65$\n(3) $E_{4p}=-\\Ry/{n^*}^2$\n(4) $E_{4p}=-13.6/2.65^2\\approx-1.94$ eV",
-"src": "me-spot-wrong-defect#1"
-},
-{
-"id": "L16-027",
+"id": "L16-005",
 "lec": "L16",
 "type": "debug",
 "level": 2,
@@ -21184,26 +7047,7 @@ window.QUESTIONS = [
 "src": "me-spot-wrong-defect#2"
 },
 {
-"id": "L16-028",
-"lec": "L16",
-"type": "concept",
-"level": 1,
-"q": "What is the ground configuration of potassium ($Z=19$)?",
-"choices": [
-"$1s^22s^22p^63s^23p^63d^1$",
-"$1s^22s^22p^63s^23p^54s^2$",
-"$1s^22s^22p^63s^23p^64s^1$",
-"$1s^22s^22p^63s^23p^6\\,4p^1$",
-"$1s^22s^22p^63s^13p^64s^2$"
-],
-"answer": 2,
-"why": "$4s$ ($n+\\ell=4$) fills before $3d$ ($n+\\ell=5$); K is a closed Ar core plus one $4s$ electron, ${}^2S_{1/2}$. (A) is the hydrogen order; (B), (E) break the closed $3p^6$/$3s^2$ shell; (D) puts the electron in a higher level.",
-"t": "Configurations and the $4s$–$3d$ order · Ground configuration of K",
-"s": "Use the central-field picture and the $n+\\ell$ filling rule.",
-"src": "me-config-4s-3d#0"
-},
-{
-"id": "L16-029",
+"id": "L16-006",
 "lec": "L16",
 "type": "concept",
 "level": 1,
@@ -21222,159 +7066,7 @@ window.QUESTIONS = [
 "src": "me-config-4s-3d#1"
 },
 {
-"id": "L16-030",
-"lec": "L16",
-"type": "concept",
-"level": 1,
-"q": "How many electrons fit into a closed $\\ell=2$ subshell ($2(2\\ell+1)$)?",
-"choices": [
-"$2$",
-"$6$",
-"$8$",
-"$10$",
-"$14$"
-],
-"answer": 3,
-"why": "$2(2\\cdot2+1)=10$, i.e. $d^{10}$. (B) is $p$, (E) is $f$.",
-"t": "Configurations and the $4s$–$3d$ order · Capacity of a subshell",
-"s": "Use the central-field picture and the $n+\\ell$ filling rule.",
-"src": "me-config-4s-3d#2"
-},
-{
-"id": "L16-031",
-"lec": "L16",
-"type": "concept",
-"level": 1,
-"q": "What are $L$, $S$ and the term of a closed subshell?",
-"choices": [
-"$L=0$, $S=\\frac12$",
-"$L=\\ell$, $S=0$",
-"$L=2\\ell$, $S=1$",
-"$L=\\ell$, $S=\\frac12$",
-"$L=0$, $S=0$, ${}^1S_0$, spherical density (Unsöld)"
-],
-"answer": 4,
-"why": "All $m_\\ell,m_s$ occupied $\\Rightarrow\\sum m_\\ell=\\sum m_s=0$; $\\sum_m\\abs{Y_{\\ell m}}^2=(2\\ell+1)/4\\pi$ is isotropic. The others leave a net angular momentum or spin.",
-"t": "Configurations and the $4s$–$3d$ order · Closed subshell",
-"s": "Use the central-field picture and the $n+\\ell$ filling rule.",
-"src": "me-config-4s-3d#3"
-},
-{
-"id": "L16-032",
-"lec": "L16",
-"type": "concept",
-"level": 1,
-"q": "Cr ($Z=24$) has the ground configuration $[{\\rm Ar}]3d^54s^1$ and not $3d^44s^2$. What is the reason?",
-"choices": [
-"The $3d$ level lies below $4s$ for all elements beyond Ca",
-"Exchange energy: five parallel-spin electrons in different $d$ orbitals avoid each other, which outweighs the cost of promoting one $4s$ electron",
-"Spin–orbit coupling is larger in $3d^5$",
-"The Madelung rule is exact and Cr is an experimental error",
-"Because $4s$ can hold only one electron in the presence of $3d$"
-],
-"answer": 1,
-"why": "The half-filled $d$ shell has $S=\\frac52$ and maximal exchange stabilisation (Hund’s first rule / Fermi hole); the $3d$–$4s$ gap is small, so the Madelung rule is only empirical. (A) is false for Ca and K; (C) is $\\sim$ meV; (D), (E) are not true.",
-"t": "Configurations and the $4s$–$3d$ order · The case of chromium",
-"s": "Use the central-field picture and the $n+\\ell$ filling rule.",
-"src": "me-config-4s-3d#4"
-},
-{
-"id": "L16-033",
-"lec": "L16",
-"type": "exam",
-"level": 3,
-"q": "How do you obtain $\\delta_p$ from the $3s\\to4p$ line?",
-"choices": [
-"$E_b(4p)=E_b(3s)-hc/\\lambda$, then $n^*=\\sqrt{\\Ry/E_b}$ and $\\delta_p=4-n^*$",
-"$E_b(4p)=hc/\\lambda$, then $\\delta_p=4-n^*$",
-"$\\delta_p=\\lambda_{4p}/\\lambda_D$",
-"$E_b(4p)=E_b(3s)+hc/\\lambda$, then $n^*=\\sqrt{\\Ry/E_b}$",
-"$\\delta_p=E_{\\rm IP}/hc\\lambda$"
-],
-"answer": 0,
-"why": "The photon takes the atom from $E_b(3s)$ (below the limit) up to $E_b(4p)$, i.e. less bound by $hc/\\lambda$. (B) uses the photon energy as binding energy (the classic trap); (D) has the wrong sign.",
-"t": "Sodium principal series · Route",
-"s": "The ionisation energy of the Na ground state ($3s$) is $E_{\\rm IP}=5.14$ eV. The principal series $3s\\to n\\,p$ contains a line at\n$\\lambda_{4p}=330$ nm ($3s\\to4p$). Use $hc\\approx1240$ eV nm, $\\Ry\\approx13.6$ eV.",
-"src": "me-exam-na-principal#0"
-},
-{
-"id": "L16-034",
-"lec": "L16",
-"type": "exam",
-"level": 3,
-"q": "What is $E_b(4p)$?",
-"choices": [
-"$0.14$ eV",
-"$1.4$ eV",
-"$3.8$ eV",
-"$5.1$ eV",
-"$8.9$ eV"
-],
-"answer": 1,
-"why": "$hc/\\lambda=1240/330\\approx3.76$ eV, so $E_b=5.14-3.76\\approx1.4$ eV. (C) is the photon energy itself; (E) is the sum.",
-"t": "Sodium principal series · Binding energy of 4p",
-"s": "The ionisation energy of the Na ground state ($3s$) is $E_{\\rm IP}=5.14$ eV. The principal series $3s\\to n\\,p$ contains a line at\n$\\lambda_{4p}=330$ nm ($3s\\to4p$). Use $hc\\approx1240$ eV nm, $\\Ry\\approx13.6$ eV.",
-"src": "me-exam-na-principal#1"
-},
-{
-"id": "L16-035",
-"lec": "L16",
-"type": "exam",
-"level": 3,
-"q": "What is $\\delta_p=4-\\sqrt{\\Ry/E_b(4p)}$?",
-"choices": [
-"$0.14$",
-"$0.45$",
-"$0.86$",
-"$1.35$",
-"$3.1$"
-],
-"answer": 2,
-"why": "$n^*=\\sqrt{13.6/1.38}=\\sqrt{9.9}\\approx3.14$, $\\delta_p=0.86$. (E) is $n^*$ itself; (D) is $\\delta_s$.",
-"t": "Sodium principal series · Quantum defect",
-"s": "The ionisation energy of the Na ground state ($3s$) is $E_{\\rm IP}=5.14$ eV. The principal series $3s\\to n\\,p$ contains a line at\n$\\lambda_{4p}=330$ nm ($3s\\to4p$). Use $hc\\approx1240$ eV nm, $\\Ry\\approx13.6$ eV.",
-"src": "me-exam-na-principal#2"
-},
-{
-"id": "L16-036",
-"lec": "L16",
-"type": "exam",
-"level": 3,
-"q": "With the same $\\delta_p$, what is the wavelength of the $3s\\to5p$ line?",
-"choices": [
-"$241$ nm",
-"$285$ nm",
-"$330$ nm",
-"$410$ nm",
-"$589$ nm"
-],
-"answer": 1,
-"why": "$E_b(5p)=13.6/(5-0.86)^2=13.6/17.1\\approx0.8$ eV, photon $5.14-0.8=4.35$ eV, $\\lambda=1240/4.35\\approx285$ nm (measured 285.3 nm). (A) is the series limit, (C) the 4p line, (E) the D line.",
-"t": "Sodium principal series · Predict the $3s\\to5p$ line",
-"s": "The ionisation energy of the Na ground state ($3s$) is $E_{\\rm IP}=5.14$ eV. The principal series $3s\\to n\\,p$ contains a line at\n$\\lambda_{4p}=330$ nm ($3s\\to4p$). Use $hc\\approx1240$ eV nm, $\\Ry\\approx13.6$ eV.",
-"src": "me-exam-na-principal#3"
-},
-{
-"id": "L16-037",
-"lec": "L16",
-"type": "exam",
-"level": 3,
-"q": "What is the wavelength of the series limit ($3s\\to$ continuum)?",
-"choices": [
-"$120$ nm",
-"$190$ nm",
-"$241$ nm",
-"$330$ nm",
-"$485$ nm"
-],
-"answer": 2,
-"why": "$\\lambda_\\infty=1240/5.14\\approx241$ nm. (A) is $E_{\\rm IP}$ doubled; (D) is the 4p line, lying above the limit in wavelength.",
-"t": "Sodium principal series · Series limit",
-"s": "The ionisation energy of the Na ground state ($3s$) is $E_{\\rm IP}=5.14$ eV. The principal series $3s\\to n\\,p$ contains a line at\n$\\lambda_{4p}=330$ nm ($3s\\to4p$). Use $hc\\approx1240$ eV nm, $\\Ry\\approx13.6$ eV.",
-"src": "me-exam-na-principal#4"
-},
-{
-"id": "L16-038",
+"id": "L16-007",
 "lec": "L16",
 "type": "exam",
 "level": 3,
@@ -21393,26 +7085,7 @@ window.QUESTIONS = [
 "src": "me-exam-na-principal#5"
 },
 {
-"id": "L16-039",
-"lec": "L16",
-"type": "exam",
-"level": 3,
-"q": "Why is $\\delta_p<\\delta_s$ for Na?",
-"choices": [
-"$p$ electrons have spin–orbit coupling, $s$ electrons do not",
-"The $p$ electron is closer to the nucleus on average",
-"The centrifugal barrier pulls $p$ electrons into the core",
-"The $s$ electron is more strongly screened",
-"The $s$ electron penetrates the $1s2s2p$ core more than the $p$ electron, sees a larger $Z_{\\rm eff}$ there and is more strongly bound"
-],
-"answer": 4,
-"why": "$\\delta_\\ell$ measures core penetration, which falls with the centrifugal barrier $\\ell(\\ell+1)/2r^2$. (D) is the screening-versus-penetration confusion; (C) is the opposite of the barrier effect; (B) is false on average.",
-"t": "Sodium principal series · Why $\\delta_p<\\delta_s$?",
-"s": "The ionisation energy of the Na ground state ($3s$) is $E_{\\rm IP}=5.14$ eV. The principal series $3s\\to n\\,p$ contains a line at\n$\\lambda_{4p}=330$ nm ($3s\\to4p$). Use $hc\\approx1240$ eV nm, $\\Ry\\approx13.6$ eV.",
-"src": "me-exam-na-principal#6"
-},
-{
-"id": "L16-040",
+"id": "L16-008",
 "lec": "L16",
 "type": "quiz",
 "level": 1,
@@ -21431,45 +7104,7 @@ window.QUESTIONS = [
 "src": "qz3-q9-alkali-l-degeneracy#0"
 },
 {
-"id": "L16-041",
-"lec": "L16",
-"type": "quiz",
-"level": 1,
-"q": "Which $\\ell$ state has the lowest energy for a given $n$ in an alkali atom?",
-"choices": [
-"$p$, because of spin-orbit coupling",
-"$s$, which penetrates the core most strongly",
-"The state with the largest $\\ell$, where the centrifugal barrier is largest",
-"All of them, the energies stay degenerate",
-"$s$, because it has no centrifugal term"
-],
-"answer": 1,
-"why": "Low-$\\ell$ states penetrate the core and see the almost unscreened nuclear charge, so they are more tightly bound ($\\mathrm{Na}$: $3s$ below $3p$ below $3d$). Absence of the centrifugal term alone would not lower the energy relative to hydrogen; the penetration does.",
-"t": "Christmas quiz · Q9 — lifting of the $\\ell$ degeneracy in alkalis · Lowest state of a shell",
-"s": "Valence electron of an alkali atom in the central-field approximation (no relativistic corrections).",
-"src": "qz3-q9-alkali-l-degeneracy#1"
-},
-{
-"id": "L16-042",
-"lec": "L16",
-"type": "quiz",
-"level": 1,
-"q": "For which alkali Rydberg states are the energies closest to hydrogen?",
-"choices": [
-"$s$ states, because they have the largest density at the nucleus",
-"Low $\\ell$, which penetrate the core",
-"High $\\ell$, which stay outside the core",
-"States with $m=0$",
-"States with the smallest $n$"
-],
-"answer": 2,
-"why": "A high-$\\ell$ electron is kept away from the core by the centrifugal barrier, so it sees an effective charge $+e$ (pure $1/r$) and the quantum defect vanishes. $s$ states have the largest deviation.",
-"t": "Christmas quiz · Q9 — lifting of the $\\ell$ degeneracy in alkalis · Hydrogen-like limit",
-"s": "Valence electron of an alkali atom in the central-field approximation (no relativistic corrections).",
-"src": "qz3-q9-alkali-l-degeneracy#2"
-},
-{
-"id": "L16-043",
+"id": "L16-009",
 "lec": "L16",
 "type": "quiz",
 "level": 1,
@@ -21488,7 +7123,7 @@ window.QUESTIONS = [
 "src": "qz3-q9-alkali-l-degeneracy#3"
 },
 {
-"id": "L16-044",
+"id": "L16-010",
 "lec": "L16",
 "type": "quiz",
 "level": 1,
@@ -21507,45 +7142,7 @@ window.QUESTIONS = [
 "src": "qz3-q10-quantum-defect#0"
 },
 {
-"id": "L16-045",
-"lec": "L16",
-"type": "quiz",
-"level": 1,
-"q": "A level with $n=3$ and $\\delta=1$ has a binding energy of about (Ry $\\approx13.6$ eV)",
-"choices": [
-"$3.4$ eV",
-"$1.5$ eV",
-"$6.8$ eV",
-"$13.6$ eV",
-"$0.85$ eV"
-],
-"answer": 0,
-"why": "$n^*=n-\\delta=2$, so $E=\\mathrm{Ry}/n^{*2}=13.6/4=3.4$ eV. $1.5$ eV would use $n=3$ (the hydrogen value, ignoring the defect).",
-"t": "Christmas quiz · Q10 — quantum defect · Energy of a level",
-"s": "Alkali energies $E_{n\\ell}=-\\mathrm{Ry}/(n-\\delta_\\ell)^2$ with quantum defect $\\delta_\\ell$.",
-"src": "qz3-q10-quantum-defect#1"
-},
-{
-"id": "L16-046",
-"lec": "L16",
-"type": "quiz",
-"level": 1,
-"q": "Which of $s,p,d,f$ has the smallest quantum defect in an alkali atom?",
-"choices": [
-"$s$",
-"$p$",
-"$d$",
-"$f$, whose orbit stays outside the core",
-"All the same"
-],
-"answer": 3,
-"why": "$\\delta_\\ell$ decreases rapidly with $\\ell$ (Na: $\\delta_s\\approx1.35$, $\\delta_p\\approx0.86$, $\\delta_d\\approx0.01$, $\\delta_f\\approx0$): the larger $\\ell$, the weaker the penetration.",
-"t": "Christmas quiz · Q10 — quantum defect · Which $\\ell$ has the smallest $\\delta$?",
-"s": "Alkali energies $E_{n\\ell}=-\\mathrm{Ry}/(n-\\delta_\\ell)^2$ with quantum defect $\\delta_\\ell$.",
-"src": "qz3-q10-quantum-defect#2"
-},
-{
-"id": "L16-047",
+"id": "L16-011",
 "lec": "L16",
 "type": "quiz",
 "level": 1,
@@ -21564,7 +7161,7 @@ window.QUESTIONS = [
 "src": "qz3-q10-quantum-defect#3"
 },
 {
-"id": "L16-048",
+"id": "L16-012",
 "lec": "L16",
 "type": "quiz",
 "level": 1,
@@ -21583,26 +7180,7 @@ window.QUESTIONS = [
 "src": "qz3-q13-hartree-fock#0"
 },
 {
-"id": "L16-049",
-"lec": "L16",
-"type": "quiz",
-"level": 1,
-"q": "Which term is new in the Fock operator compared with the Hartree operator?",
-"choices": [
-"A spin–orbit term",
-"The direct Coulomb potential of the other electrons",
-"The kinetic energy",
-"The nuclear attraction",
-"The exchange operator (non-local, only between equal-spin electrons)"
-],
-"answer": 4,
-"why": "Kinetic energy, nuclear attraction and the direct (Hartree) Coulomb potential are all present in the Hartree equation. The exchange term arises from the antisymmetrisation and acts only between parallel spins (Fermi hole).",
-"t": "Christmas quiz · Q13 — Hartree versus Hartree–Fock · New term",
-"s": "Mean-field methods for many-electron atoms.",
-"src": "qz3-q13-hartree-fock#1"
-},
-{
-"id": "L16-050",
+"id": "L16-013",
 "lec": "L16",
 "type": "quiz",
 "level": 1,
@@ -21621,7 +7199,7 @@ window.QUESTIONS = [
 "src": "qz3-q13-hartree-fock#2"
 },
 {
-"id": "L16-051",
+"id": "L16-014",
 "lec": "L16",
 "type": "quiz",
 "level": 1,
@@ -21640,185 +7218,7 @@ window.QUESTIONS = [
 "src": "qz3-q13-hartree-fock#3"
 },
 {
-"id": "L16-052",
-"lec": "L16",
-"type": "concept",
-"level": 1,
-"q": "Why are the $3s$, $3p$ and $3d$ levels of sodium not degenerate, unlike hydrogen?",
-"choices": [
-"The core electrons make the potential deviate from $-e^2/4\\pi\\epsilon_0r$ at short distance, so the energy depends on $\\ell$",
-"The nucleus has a magnetic moment",
-"The relativistic correction depends on $\\ell$",
-"The valence electron has a larger mass",
-"The electron has spin"
-],
-"answer": 0,
-"why": "The accidental degeneracy belongs to the pure Coulomb potential. (E) and (C) give much smaller (fine-structure) splittings; (B) is hyperfine; (D) is false.",
-"t": "Alkali spectra — core penetration and quantum defects · Why does l-degeneracy disappear?",
-"s": "Sodium: $E_{n\\ell}=-\\Ry/(n-\\delta_\\ell)^2$ with $\\delta_s\\approx1.35$, $\\delta_p\\approx0.86$, $\\delta_d\\approx0.01$.",
-"src": "q3-alkali-penetration#0"
-},
-{
-"id": "L16-053",
-"lec": "L16",
-"type": "concept",
-"level": 1,
-"q": "Why does $3s$ lie lower than $3p$ in sodium?",
-"choices": [
-"The $s$ electron is not screened at all",
-"The $p$ electron has a larger centrifugal barrier and thus lower kinetic energy",
-"The $s$ electron has no spin–orbit coupling",
-"The $s$ electron has the smallest orbital radius at large distance",
-"The $s$ electron penetrates the core more, and so experiences a larger effective charge"
-],
-"answer": 4,
-"why": "A smaller centrifugal barrier lets $s$ go close to the nucleus, where the potential is deeper. (A) is false; (B) has the wrong direction of the energy effect; (D) is wrong; (C) does not set the level order.",
-"t": "Alkali spectra — core penetration and quantum defects · Which level lies lowest?",
-"s": "Sodium: $E_{n\\ell}=-\\Ry/(n-\\delta_\\ell)^2$ with $\\delta_s\\approx1.35$, $\\delta_p\\approx0.86$, $\\delta_d\\approx0.01$.",
-"src": "q3-alkali-penetration#1"
-},
-{
-"id": "L16-054",
-"lec": "L16",
-"type": "concept",
-"level": 1,
-"q": "What is the $3s$ energy with $\\delta_s=1.35$? (Use $1.65^2\\approx2.7$, $\\Ry=13.6$ eV.)",
-"choices": [
-"About $-1.5$ eV",
-"About $-0.5$ eV",
-"About $-5$ eV",
-"About $-13.6$ eV",
-"About $-27$ eV"
-],
-"answer": 2,
-"why": "$-13.6/2.7\\approx-5.0$ eV (ionisation energy of Na: 5.14 eV). (A) is the hydrogen $n=3$ value; (D) the $n=1$ one; (B) too low; (E) is $-2\\Ry$.",
-"t": "Alkali spectra — core penetration and quantum defects · Energy of 3s",
-"s": "Sodium: $E_{n\\ell}=-\\Ry/(n-\\delta_\\ell)^2$ with $\\delta_s\\approx1.35$, $\\delta_p\\approx0.86$, $\\delta_d\\approx0.01$.",
-"src": "q3-alkali-penetration#2"
-},
-{
-"id": "L16-055",
-"lec": "L16",
-"type": "concept",
-"level": 1,
-"q": "Why does the quantum defect decrease with increasing $\\ell$?",
-"choices": [
-"The nuclear charge decreases with $\\ell$",
-"The spin–orbit coupling grows with $\\ell$",
-"The kinetic energy increases with $\\ell$",
-"The $\\ell(\\ell+1)/r^2$ barrier keeps high-$\\ell$ electrons outside the core",
-"High-$\\ell$ states are more strongly screened"
-],
-"answer": 3,
-"why": "Large $\\ell$ means the electron stays far out where the potential is Coulombic, so $\\delta_\\ell\\to0$ (here $\\delta_d\\approx0.01$). (A) is false; (C) is true but not the reason; (B) is a minor effect; (E) is the opposite (screening is complete, giving hydrogenic energy).",
-"t": "Alkali spectra — core penetration and quantum defects · Trend with l",
-"s": "Sodium: $E_{n\\ell}=-\\Ry/(n-\\delta_\\ell)^2$ with $\\delta_s\\approx1.35$, $\\delta_p\\approx0.86$, $\\delta_d\\approx0.01$.",
-"src": "q3-alkali-penetration#3"
-},
-{
-"id": "L16-056",
-"lec": "L16",
-"type": "concept",
-"level": 2,
-"q": "What does using a Slater determinant (instead of a simple product) ensure?",
-"choices": [
-"The electrons do not repel",
-"The orbitals are all hydrogenic",
-"The wave function is antisymmetric under exchange of two electrons, which introduces the exchange term",
-"The energy is exact",
-"The spin is zero"
-],
-"answer": 2,
-"why": "Antisymmetrisation gives the Pauli principle and an exchange contribution to the energy. (A) is false; (D) is false (correlation is missing); (B) and (E) are unrelated.",
-"t": "Hartree–Fock and antisymmetrisation · What does the determinant ensure?",
-"s": "The Hartree–Fock method approximates the many-electron wave function by a single Slater determinant of orbitals.",
-"src": "q3-hartree-fock#0"
-},
-{
-"id": "L16-057",
-"lec": "L16",
-"type": "concept",
-"level": 2,
-"q": "How many terms does the determinant of 4 electrons contain?",
-"choices": [
-"24",
-"8",
-"16",
-"4",
-"64"
-],
-"answer": 0,
-"why": "$N!=24$ permutations. (D) is $N$; (C) is $N^2$; (E) is $N^3$; (B) is $2N$.",
-"t": "Hartree–Fock and antisymmetrisation · Number of terms",
-"s": "The Hartree–Fock method approximates the many-electron wave function by a single Slater determinant of orbitals.",
-"src": "q3-hartree-fock#1"
-},
-{
-"id": "L16-058",
-"lec": "L16",
-"type": "concept",
-"level": 2,
-"q": "Which effect is not contained in Hartree–Fock?",
-"choices": [
-"The Pauli principle",
-"The exchange energy",
-"The direct electron repulsion",
-"The instantaneous correlation of electron positions beyond the exchange hole",
-"The kinetic energy"
-],
-"answer": 3,
-"why": "The correlation energy is by definition what HF lacks. (A), (B), (C) and (E) are included.",
-"t": "Hartree–Fock and antisymmetrisation · What is missing?",
-"s": "The Hartree–Fock method approximates the many-electron wave function by a single Slater determinant of orbitals.",
-"src": "q3-hartree-fock#2"
-},
-{
-"id": "L16-059",
-"lec": "L16",
-"type": "concept",
-"level": 2,
-"q": "Why is the HF equation called self-consistent?",
-"choices": [
-"The wave function is time independent",
-"The orbitals are determined by the mean field they themselves create, so one iterates until input and output agree",
-"The electrons repel themselves",
-"The orbitals do not depend on the nucleus",
-"The energy is constant in time"
-],
-"answer": 1,
-"why": "Each orbital moves in the mean field of the others. (E) and (A) confuse it with stationarity; (C) is self-interaction, which HF cancels; (D) is false.",
-"t": "Hartree–Fock and antisymmetrisation · Self-consistency",
-"s": "The Hartree–Fock method approximates the many-electron wave function by a single Slater determinant of orbitals.",
-"src": "q3-hartree-fock#3"
-},
-{
-"id": "L16-060",
-"lec": "L16",
-"type": "concept",
-"level": 1,
-"q": "Which panel is the $3d$ orbital?",
-"choices": [
-"Panel ii: no radial node",
-"Panel i: one radial node",
-"Panel iii: two radial nodes",
-"Panel iii: its outermost maximum is farthest out",
-"Panel i: its density starts most slowly"
-],
-"answer": 0,
-"why": "The number of radial nodes is $n-\\ell-1$: 0 for $d$, 1 for $p$ (panel i), 2 for $s$ (panel iii).",
-"t": "Valence orbitals and the core · Find the 3d orbital",
-"s": "Hydrogenic radial densities of three orbitals with $n=3$. The shaded region marks the closed-shell core of sodium (schematic).",
-"src": "fig-radial-penetration#0",
-"fig": [
-{
-"f": "quiz_c_radial.svg",
-"w": 343,
-"h": 372
-}
-]
-},
-{
-"id": "L16-061",
+"id": "L16-015",
 "lec": "L16",
 "type": "concept",
 "level": 1,
@@ -21844,33 +7244,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L16-062",
-"lec": "L16",
-"type": "concept",
-"level": 1,
-"q": "What is the resulting energy order of the sodium levels?",
-"choices": [
-"$E(\\text{ii})<E(\\text{i})<E(\\text{iii})$",
-"$E(\\text{iii})<E(\\text{i})<E(\\text{ii})$",
-"$E(\\text{i})<E(\\text{iii})<E(\\text{ii})$",
-"All three are degenerate",
-"$E(\\text{ii})<E(\\text{iii})<E(\\text{i})$"
-],
-"answer": 1,
-"why": "More penetration means stronger binding: $3s$ (iii) lies below $3p$ (i) below $3d$ (ii). Degeneracy in $\\ell$ holds only for a pure $1/r$ potential.",
-"t": "Valence orbitals and the core · Energy order",
-"s": "Hydrogenic radial densities of three orbitals with $n=3$. The shaded region marks the closed-shell core of sodium (schematic).",
-"src": "fig-radial-penetration#2",
-"fig": [
-{
-"f": "quiz_c_radial.svg",
-"w": 343,
-"h": 372
-}
-]
-},
-{
-"id": "L16-063",
+"id": "L16-016",
 "lec": "L16",
 "type": "concept",
 "level": 1,
@@ -21896,7 +7270,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L16-064",
+"id": "L16-017",
 "lec": "L16",
 "type": "concept",
 "level": 1,
@@ -21922,7 +7296,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L16-065",
+"id": "L16-018",
 "lec": "L16",
 "type": "concept",
 "level": 1,
@@ -21948,7 +7322,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L16-066",
+"id": "L16-019",
 "lec": "L16",
 "type": "estimate",
 "level": 1,
@@ -21974,33 +7348,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L16-067",
-"lec": "L16",
-"type": "estimate",
-"level": 1,
-"q": "The lowest level of column Y lies at about $-5.0$ eV. What is its quantum defect? (Ry $\\approx13.6$ eV)",
-"choices": [
-"0.01",
-"0.35",
-"0.86",
-"1.35",
-"2.65"
-],
-"answer": 3,
-"why": "$n^*=\\sqrt{13.6/5.0}\\approx1.65$, so $\\delta=3-1.65=1.35$. 0.86 is the $p$ value and $1.65$ would be $n^*$ itself.",
-"t": "Reading an alkali level scheme · Quantum defect",
-"s": "Lowest valence levels of sodium for three values of $\\ell$ (columns X, Y, Z) next to hydrogen.",
-"src": "fig-alkali-columns#1",
-"fig": [
-{
-"f": "quiz_c_alkali_levels.svg",
-"w": 343,
-"h": 343
-}
-]
-},
-{
-"id": "L16-068",
+"id": "L16-020",
 "lec": "L16",
 "type": "estimate",
 "level": 1,
@@ -22030,82 +7378,6 @@ window.QUESTIONS = [
 "lec": "L17",
 "type": "calc",
 "level": 2,
-"q": "What is $E^{(0)}$ in units of $E_h$ when the electron–electron repulsion is dropped?",
-"choices": [
-"$-1$",
-"$-2$",
-"$-2.75$",
-"$-4$",
-"$-8$"
-],
-"answer": 3,
-"why": "Two hydrogen-like $1s$ electrons: $2\\times(-Z^2/2)=-Z^2=-4\\,E_h$. (B) is a single electron; (C) already contains the repulsion; (E) uses $Z^3$.",
-"t": "Helium-like ions — perturbation theory versus variation · Zeroth-order energy",
-"s": "Helium ($Z=2$), both electrons in $1s$. $H=h_1+h_2+1/r_{12}$ in atomic units ($E_h\\approx27$ eV). You may use $\\ev{1/r_{12}}=\\frac58Z$ for the unperturbed $1s^2$ state.\nThe exact ground-state energy is $-2.90\\,E_h$.",
-"src": "he-first-order-variational#0"
-},
-{
-"id": "L17-002",
-"lec": "L17",
-"type": "calc",
-"level": 2,
-"q": "What is $E^{(1)}=\\ev{1/r_{12}}$ in units of $E_h$?",
-"choices": [
-"$5/16$",
-"$5/8$",
-"$5/4$",
-"$5/2$",
-"$2$"
-],
-"answer": 2,
-"why": "$\\frac58Z=\\frac54\\,E_h\\approx34$ eV, positive since the repulsion raises the energy. (B) is the value for $Z=1$; (D) is $5Z/4$.",
-"t": "Helium-like ions — perturbation theory versus variation · First-order shift",
-"s": "Helium ($Z=2$), both electrons in $1s$. $H=h_1+h_2+1/r_{12}$ in atomic units ($E_h\\approx27$ eV). You may use $\\ev{1/r_{12}}=\\frac58Z$ for the unperturbed $1s^2$ state.\nThe exact ground-state energy is $-2.90\\,E_h$.",
-"src": "he-first-order-variational#1"
-},
-{
-"id": "L17-003",
-"lec": "L17",
-"type": "calc",
-"level": 2,
-"q": "Minimising $E(\\zeta)=\\zeta^2-2Z\\zeta+\\frac58\\zeta$, which $\\zeta$ do you get?",
-"choices": [
-"$1.375$",
-"$1.5$",
-"$27/16\\approx1.69$",
-"$2$",
-"$3.375$"
-],
-"answer": 2,
-"why": "$2\\zeta-2Z+\\frac58=0$ gives $\\zeta=Z-\\frac5{16}=1.69$: each electron screens $\\frac5{16}$ of the nuclear charge from the other. (D) means no screening; (E) is $2Z-\\frac58$ (lost factor 2 in the derivative); (A) subtracts $\\frac58$.",
-"t": "Helium-like ions — perturbation theory versus variation · Optimal charge",
-"s": "Helium ($Z=2$), both electrons in $1s$. $H=h_1+h_2+1/r_{12}$ in atomic units ($E_h\\approx27$ eV). You may use $\\ev{1/r_{12}}=\\frac58Z$ for the unperturbed $1s^2$ state.\nThe exact ground-state energy is $-2.90\\,E_h$.",
-"src": "he-first-order-variational#2"
-},
-{
-"id": "L17-004",
-"lec": "L17",
-"type": "calc",
-"level": 2,
-"q": "What is $E_{\\rm var}=-(Z-\\frac5{16})^2$ in units of $E_h$?",
-"choices": [
-"$-1.7$",
-"$-2$",
-"$-2.85$",
-"$-3.4$",
-"$-4$"
-],
-"answer": 2,
-"why": "$1.69^2=2.85$, i.e. $-77.5$ eV. (E) is the unperturbed energy; (A), (B) under-bind; (D) over-binds.",
-"t": "Helium-like ions — perturbation theory versus variation · Variational energy",
-"s": "Helium ($Z=2$), both electrons in $1s$. $H=h_1+h_2+1/r_{12}$ in atomic units ($E_h\\approx27$ eV). You may use $\\ev{1/r_{12}}=\\frac58Z$ for the unperturbed $1s^2$ state.\nThe exact ground-state energy is $-2.90\\,E_h$.",
-"src": "he-first-order-variational#3"
-},
-{
-"id": "L17-005",
-"lec": "L17",
-"type": "calc",
-"level": 2,
 "q": "Compare $E^{(0)}+E^{(1)}=-2.75\\,E_h$ and $E_{\\rm var}$ with the exact $-2.90\\,E_h$. Which statement is right?",
 "choices": [
 "First order is better than the variational value",
@@ -22121,197 +7393,7 @@ window.QUESTIONS = [
 "src": "he-first-order-variational#4"
 },
 {
-"id": "L17-006",
-"lec": "L17",
-"type": "calc",
-"level": 1,
-"q": "Which known result gives $\\ev T$ and $\\ev{1/r}$ of an orbital with charge $Z_{\\rm eff}$ for free?",
-"choices": [
-"The Wigner–Eckart theorem",
-"Second-order perturbation theory in $1/r_{12}$",
-"The Pauli principle",
-"The virial theorem for the hydrogen-like orbital of charge $Z_{\\rm eff}$ ($\\ev T=Z_{\\rm eff}^2/2$, $\\ev{1/r}=Z_{\\rm eff}$)",
-"The Hellmann–Feynman theorem applied to the nuclear mass"
-],
-"answer": 3,
-"why": "The orbital is the exact ground state of $T-Z_{\\rm eff}/r$, so its energy and the virial theorem fix $\\ev T$ and $\\ev{1/r}$. (A) concerns matrix elements of tensor operators; (B), (C) do not give single-orbital expectation values.",
-"t": "Route of the variational helium calculation · Choose the trick",
-"s": "You want $E_0[Z_{\\rm eff}]$ for the trial state $\\phi_{1s}^{(Z_{\\rm eff})}(r_1)\\phi_{1s}^{(Z_{\\rm eff})}(r_2)$ in helium-like ions of charge $Z$ without evaluating any new integral.",
-"src": "he-variational-route#0"
-},
-{
-"id": "L17-007",
-"lec": "L17",
-"type": "calc",
-"level": 1,
-"q": "Which sequence gives $E[Z_{\\rm eff}]$ and its minimum?",
-"choices": [
-"$\\ev T$ and $\\ev{1/r}$ from the virial theorem → true $Z$ in the attraction, $-ZZ_{\\rm eff}$ → add $\\frac58Z_{\\rm eff}$ → sum for two electrons → minimise",
-"minimise the nuclear attraction → add $\\ev T$ → add $\\ev{1/r_{12}}$ → sum",
-"$\\ev T$ and $\\ev{1/r}$ with the true $Z$ → add $\\frac58Z$ → minimise over $Z$",
-"$\\ev{1/r_{12}}$ first → virial theorem → replace $Z$ by $Z_{\\rm eff}$ in the attraction → sum",
-"sum the orbital energies $-Z_{\\rm eff}^2$ → minimise"
-],
-"answer": 0,
-"why": "Orbital quantities first, then the true $Z$ in the attraction (the orbital is not an eigenstate of the true Hamiltonian), then the repulsion with $Z\\to Z_{\\rm eff}$, then the sum $Z_{\\rm eff}^2-2ZZ_{\\rm eff}+\\frac58Z_{\\rm eff}$, then $\\dd E/\\dd Z_{\\rm eff}=0$. (E) forgets the true $Z$; (C) has nothing to vary.",
-"t": "Route of the variational helium calculation · Which sequence is correct?",
-"s": "You want $E_0[Z_{\\rm eff}]$ for the trial state $\\phi_{1s}^{(Z_{\\rm eff})}(r_1)\\phi_{1s}^{(Z_{\\rm eff})}(r_2)$ in helium-like ions of charge $Z$ without evaluating any new integral.",
-"src": "he-variational-route#1"
-},
-{
-"id": "L17-008",
-"lec": "L17",
-"type": "calc",
-"level": 1,
-"q": "What is $E_{\\min}$ in terms of $Z_{\\rm eff}$?",
-"choices": [
-"$-Z_{\\rm eff}^2E_h$",
-"$-2Z_{\\rm eff}^2E_h$",
-"$-\\tfrac12Z_{\\rm eff}^2E_h$",
-"$+Z_{\\rm eff}^2E_h$",
-"$-\\tfrac14Z_{\\rm eff}^2E_h$"
-],
-"answer": 0,
-"why": "At the minimum $2Z_{\\rm eff}=2Z-\\frac58$, so $E=Z_{\\rm eff}^2-2Z_{\\rm eff}^2=-Z_{\\rm eff}^2$ (and $\\ev T=-E$, the virial theorem for the whole atom). (C) is a single electron; (D) is the kinetic energy.",
-"t": "Route of the variational helium calculation · Value at the minimum",
-"s": "You want $E_0[Z_{\\rm eff}]$ for the trial state $\\phi_{1s}^{(Z_{\\rm eff})}(r_1)\\phi_{1s}^{(Z_{\\rm eff})}(r_2)$ in helium-like ions of charge $Z$ without evaluating any new integral.",
-"src": "he-variational-route#2"
-},
-{
-"id": "L17-009",
-"lec": "L17",
-"type": "calc",
-"level": 2,
-"q": "What is $E[\\zeta]=\\zeta^2-2Z\\zeta+\\frac58\\zeta$ in units of $E_h$?",
-"choices": [
-"$-2.75$",
-"$-6.75$",
-"$-8$",
-"$-9.25$",
-"$+1.25$"
-],
-"answer": 1,
-"why": "$4-12+1.25=-6.75$. (A) uses $\\zeta$ instead of $Z$ in the attraction; (C) forgets the repulsion; (D) has the wrong sign of the repulsion; (E) forgets the attraction.",
-"t": "Variational energy of a He-like ion · Energy at the trial charge",
-"s": "Ion of nuclear charge $Z=3$ (Li$^+$) with two electrons in $1s$. Trial charge $\\zeta=2$ (atomic units).",
-"src": "he-variational-drill#0"
-},
-{
-"id": "L17-010",
-"lec": "L17",
-"type": "calc",
-"level": 2,
-"q": "Which $\\zeta$ minimises $E[\\zeta]$ for $Z=3$?",
-"choices": [
-"$2$",
-"$43/16\\approx2.69$",
-"$3$",
-"$3.31$",
-"$5.375$"
-],
-"answer": 1,
-"why": "$2\\zeta-2Z+\\frac58=0$ gives $\\zeta=Z-\\frac5{16}=2.69$. (C) means no screening; (D) adds $\\frac5{16}$; (E) is $2Z-\\frac58$ (factor 2 lost).",
-"t": "Variational energy of a He-like ion · Optimal charge",
-"s": "Ion of nuclear charge $Z=3$ (Li$^+$) with two electrons in $1s$. Trial charge $\\zeta=2$ (atomic units).",
-"src": "he-variational-drill#1"
-},
-{
-"id": "L17-011",
-"lec": "L17",
-"type": "calc",
-"level": 2,
-"q": "What is $E_{\\min}=-(Z-\\frac5{16})^2$ in units of $E_h$?",
-"choices": [
-"$-6.75$",
-"$-7.2$",
-"$-8$",
-"$-9$",
-"$-10.9$"
-],
-"answer": 1,
-"why": "$2.69^2\\approx7.2$. (A) is the energy at $\\zeta=2$, above the minimum; (E) would be $-(Z+\\frac5{16})^2$.",
-"t": "Variational energy of a He-like ion · Minimum energy",
-"s": "Ion of nuclear charge $Z=3$ (Li$^+$) with two electrons in $1s$. Trial charge $\\zeta=2$ (atomic units).",
-"src": "he-variational-drill#2"
-},
-{
-"id": "L17-012",
-"lec": "L17",
-"type": "calc",
-"level": 2,
-"q": "How does $E[\\zeta]$ at your trial value compare with $E_{\\min}$?",
-"choices": [
-"It can be lower if the trial value is far from the optimum",
-"It must be higher or equal (variational principle)",
-"It equals $E_{\\min}$ for any $\\zeta$",
-"It is lower for $\\zeta<Z-\\frac5{16}$",
-"It is lower for $\\zeta>Z$"
-],
-"answer": 1,
-"why": "$E[\\zeta]\\ge E_{\\min}$ for every $\\zeta$ since $E_{\\min}$ is the minimum of the parabola $E[\\zeta]$; and $E_{\\min}\\ge E_{\\rm exact}$ by the variational principle. (A), (D), (E) contradict this.",
-"t": "Variational energy of a He-like ion · Sanity check",
-"s": "Ion of nuclear charge $Z=3$ (Li$^+$) with two electrons in $1s$. Trial charge $\\zeta=2$ (atomic units).",
-"src": "he-variational-drill#3"
-},
-{
-"id": "L17-013",
-"lec": "L17",
-"type": "calc",
-"level": 2,
-"q": "What is $\\mathrm{IE}^{(0)}=E({\\rm ion})-E^{(0)}$ in units of $E_h$, with $E^{(0)}=-Z^2E_h$?",
-"choices": [
-"$0.5$",
-"$1$",
-"$2$",
-"$4$",
-"$8$"
-],
-"answer": 2,
-"why": "$\\mathrm{IE}^{(0)}=-2-(-4)=2\\,E_h=54$ eV — far too large (the electron–electron repulsion is missing). (A) and (B) are the hydrogen values; (D) is the total energy.",
-"t": "Ionisation energy from the energy of the atom · Zeroth-order ionisation energy",
-"s": "Helium ($Z=2$, two $1s$ electrons). Removing one electron leaves He$^+$ with exact energy $-Z^2E_h/2=-2\\,E_h$. ($E_h\\approx27$ eV; measured IE $=24.6$ eV $\\approx0.90\\,E_h$.)",
-"src": "he-ionisation-energy-drill#0"
-},
-{
-"id": "L17-014",
-"lec": "L17",
-"type": "calc",
-"level": 2,
-"q": "Using $E=-Z^2+\\frac58Z=-2.75\\,E_h$, what is $\\mathrm{IE}^{(1)}$ in units of $E_h$?",
-"choices": [
-"$0.375$",
-"$0.75$",
-"$1.25$",
-"$2$",
-"$3.25$"
-],
-"answer": 1,
-"why": "$\\mathrm{IE}^{(1)}=-2-(-2.75)=0.75\\,E_h=20.4$ eV, too small by 17 %. (C) is $E^{(1)}$ alone; (E) adds instead of subtracting.",
-"t": "Ionisation energy from the energy of the atom · First-order ionisation energy",
-"s": "Helium ($Z=2$, two $1s$ electrons). Removing one electron leaves He$^+$ with exact energy $-Z^2E_h/2=-2\\,E_h$. ($E_h\\approx27$ eV; measured IE $=24.6$ eV $\\approx0.90\\,E_h$.)",
-"src": "he-ionisation-energy-drill#1"
-},
-{
-"id": "L17-015",
-"lec": "L17",
-"type": "calc",
-"level": 2,
-"q": "Which expression is the variational ionisation energy in units of $E_h$?",
-"choices": [
-"$\\frac12Z^2-(Z-\\frac5{16})^2$",
-"$(Z-\\frac5{16})^2$",
-"$\\frac12Z^2$",
-"$(Z-\\frac5{16})^2+\\frac12Z^2$",
-"$(Z-\\frac5{16})^2-\\frac12Z^2$"
-],
-"answer": 4,
-"why": "IE $=E({\\rm ion})-E({\\rm atom})=-\\frac12Z^2+(Z-\\frac5{16})^2$; for He this is $0.85\\,E_h=23.1$ eV against 24.6 eV measured. (A) has the wrong sign; (B) is the total energy; (C) is the zeroth-order-like value.",
-"t": "Ionisation energy from the energy of the atom · Variational ionisation energy",
-"s": "Helium ($Z=2$, two $1s$ electrons). Removing one electron leaves He$^+$ with exact energy $-Z^2E_h/2=-2\\,E_h$. ($E_h\\approx27$ eV; measured IE $=24.6$ eV $\\approx0.90\\,E_h$.)",
-"src": "he-ionisation-energy-drill#2"
-},
-{
-"id": "L17-016",
+"id": "L17-002",
 "lec": "L17",
 "type": "calc",
 "level": 2,
@@ -22330,368 +7412,7 @@ window.QUESTIONS = [
 "src": "he-ionisation-energy-drill#3"
 },
 {
-"id": "L17-017",
-"lec": "L17",
-"type": "debug",
-"level": 2,
-"q": "Which line of block 1 is wrong?",
-"choices": [
-"Line (1), the energy functional",
-"Line (2), the derivative",
-"Line (3), solving for $\\zeta$",
-"Line (4), inserting $Z=2$",
-"none"
-],
-"answer": 1,
-"why": "The derivative of $\\zeta^2$ is $2\\zeta$. The later lines follow consistently from the wrong derivative; the result $\\zeta=2Z-\\frac58>Z$ (no screening) should have raised an alarm. The correct result is $\\zeta=Z-\\frac5{16}=1.6875$.",
-"t": "Spot the error in the variational helium solution · Block 1, which line?",
-"s": "A student treats He ($Z=2$) with the trial charge $\\zeta$. In each block exactly one line is wrong.\n\n**Block 1 — minimisation**\n(1) $E[\\zeta]=\\zeta^2-2Z\\zeta+\\frac58\\zeta$\n(2) $\\dd E/\\dd\\zeta=\\zeta-2Z+\\frac58$\n(3) Setting it to zero: $\\zeta=2Z-\\frac58$\n(4) For $Z=2$: $\\zeta=3.375$\n\n**Block 2 — comparison with experiment**\n(5) $E_{\\rm var}=-(27/16)^2E_h=-2.848\\,E_h=-77.5$ eV\n(6) Measured ionisation energy of He: $24.59$ eV\n(7) Compare $77.5$ eV with $24.59$ eV: error of 215 %\n(8) Correct comparison would use $E({\\rm He}^+)-E_{\\rm var}=-54.4+77.5=23.1$ eV",
-"src": "he-spot-variational#0"
-},
-{
-"id": "L17-018",
-"lec": "L17",
-"type": "debug",
-"level": 2,
-"q": "Which line of block 2 is wrong?",
-"choices": [
-"Line (5), the variational energy",
-"Line (6), the measured IE",
-"Line (7), the comparison",
-"Line (8), the corrected comparison",
-"none"
-],
-"answer": 2,
-"why": "Line (7) compares a total energy with an ionisation energy. The proper comparison is IE $=23.1$ eV against $24.59$ eV (6 % low), as in line (8).",
-"t": "Spot the error in the variational helium solution · Block 2, which line?",
-"s": "A student treats He ($Z=2$) with the trial charge $\\zeta$. In each block exactly one line is wrong.\n\n**Block 1 — minimisation**\n(1) $E[\\zeta]=\\zeta^2-2Z\\zeta+\\frac58\\zeta$\n(2) $\\dd E/\\dd\\zeta=\\zeta-2Z+\\frac58$\n(3) Setting it to zero: $\\zeta=2Z-\\frac58$\n(4) For $Z=2$: $\\zeta=3.375$\n\n**Block 2 — comparison with experiment**\n(5) $E_{\\rm var}=-(27/16)^2E_h=-2.848\\,E_h=-77.5$ eV\n(6) Measured ionisation energy of He: $24.59$ eV\n(7) Compare $77.5$ eV with $24.59$ eV: error of 215 %\n(8) Correct comparison would use $E({\\rm He}^+)-E_{\\rm var}=-54.4+77.5=23.1$ eV",
-"src": "he-spot-variational#1"
-},
-{
-"id": "L17-019",
-"lec": "L17",
-"type": "debug",
-"level": 2,
-"q": "Which is the correct optimal $\\zeta$ for He?",
-"choices": [
-"$3.375$",
-"$2$",
-"$1.6875$",
-"$1.375$",
-"$1$"
-],
-"answer": 2,
-"why": "$\\zeta=Z-\\frac5{16}=27/16$. (A) is the student value with the lost factor 2; (B) would mean no screening; (D) is $Z-\\frac58$.",
-"t": "Spot the error in the variational helium solution · Correct optimal charge",
-"s": "A student treats He ($Z=2$) with the trial charge $\\zeta$. In each block exactly one line is wrong.\n\n**Block 1 — minimisation**\n(1) $E[\\zeta]=\\zeta^2-2Z\\zeta+\\frac58\\zeta$\n(2) $\\dd E/\\dd\\zeta=\\zeta-2Z+\\frac58$\n(3) Setting it to zero: $\\zeta=2Z-\\frac58$\n(4) For $Z=2$: $\\zeta=3.375$\n\n**Block 2 — comparison with experiment**\n(5) $E_{\\rm var}=-(27/16)^2E_h=-2.848\\,E_h=-77.5$ eV\n(6) Measured ionisation energy of He: $24.59$ eV\n(7) Compare $77.5$ eV with $24.59$ eV: error of 215 %\n(8) Correct comparison would use $E({\\rm He}^+)-E_{\\rm var}=-54.4+77.5=23.1$ eV",
-"src": "he-spot-variational#2"
-},
-{
-"id": "L17-020",
-"lec": "L17",
-"type": "exam",
-"level": 3,
-"q": "What is $E_{\\rm 1st}=-Z^2+\\frac58Z$ for H$^-$ in units of $E_h$?",
-"choices": [
-"$-1$",
-"$-0.5$",
-"$-0.375$",
-"$-0.125$",
-"$+0.625$"
-],
-"answer": 2,
-"why": "$-1+\\frac58=-0.375\\,E_h$. (A) is the zeroth order; (B) is H $+e^-$; (E) has the wrong sign of the attraction.",
-"t": "Is H$^-$ bound? Variational estimate · First-order energy",
-"s": "The hydrogen anion H$^-$ is the two-electron system with $Z=1$. It is stable against H$(1s)+e^-$ if its energy is below $-\\frac12E_h$. Use the methods of the helium sheet (atomic units, $E_h\\approx27$ eV, $1/\\sqrt2\\approx0.71$).",
-"src": "he-exam-hminus#0"
-},
-{
-"id": "L17-021",
-"lec": "L17",
-"type": "exam",
-"level": 3,
-"q": "What does the first-order energy say about H$^-$ relative to H $+e^-$ ($-0.5\\,E_h$)?",
-"choices": [
-"H$^-$ is bound by $0.125\\,E_h\\approx3.4$ eV",
-"H$^-$ is unbound: its energy lies $0.125\\,E_h\\approx3.4$ eV above H $+e^-$",
-"H$^-$ is bound by $0.375\\,E_h$",
-"H$^-$ is exactly at threshold",
-"No conclusion is possible at first order"
-],
-"answer": 1,
-"why": "$-0.375>-0.5$, so the energy is higher than the dissociation channel. (A) reads the sign backwards; (C) compares with zero instead of with $-0.5\\,E_h$.",
-"t": "Is H$^-$ bound? Variational estimate · Bound at first order?",
-"s": "The hydrogen anion H$^-$ is the two-electron system with $Z=1$. It is stable against H$(1s)+e^-$ if its energy is below $-\\frac12E_h$. Use the methods of the helium sheet (atomic units, $E_h\\approx27$ eV, $1/\\sqrt2\\approx0.71$).",
-"src": "he-exam-hminus#1"
-},
-{
-"id": "L17-022",
-"lec": "L17",
-"type": "exam",
-"level": 3,
-"q": "What is $Z_{\\rm eff}=Z-\\frac5{16}$ for H$^-$?",
-"choices": [
-"$0.31$",
-"$0.5$",
-"$0.69$",
-"$1$",
-"$1.31$"
-],
-"answer": 2,
-"why": "$\\frac{11}{16}\\approx0.69$: each electron sees a strongly reduced charge. (D) means no screening; (E) would be an anti-screening.",
-"t": "Is H$^-$ bound? Variational estimate · Optimal charge",
-"s": "The hydrogen anion H$^-$ is the two-electron system with $Z=1$. It is stable against H$(1s)+e^-$ if its energy is below $-\\frac12E_h$. Use the methods of the helium sheet (atomic units, $E_h\\approx27$ eV, $1/\\sqrt2\\approx0.71$).",
-"src": "he-exam-hminus#2"
-},
-{
-"id": "L17-023",
-"lec": "L17",
-"type": "exam",
-"level": 3,
-"q": "What is $E_{\\rm var}=-(11/16)^2$ in units of $E_h$?",
-"choices": [
-"$-0.25$",
-"$-0.37$",
-"$-0.47$",
-"$-0.53$",
-"$-1.0$"
-],
-"answer": 2,
-"why": "$0.69^2\\approx0.47$: above $-0.5\\,E_h$ by $\\approx0.03\\,E_h\\approx0.7$ eV. (B) is the first-order value; (D) is the exact energy $-0.5277\\,E_h$.",
-"t": "Is H$^-$ bound? Variational estimate · Variational energy",
-"s": "The hydrogen anion H$^-$ is the two-electron system with $Z=1$. It is stable against H$(1s)+e^-$ if its energy is below $-\\frac12E_h$. Use the methods of the helium sheet (atomic units, $E_h\\approx27$ eV, $1/\\sqrt2\\approx0.71$).",
-"src": "he-exam-hminus#3"
-},
-{
-"id": "L17-024",
-"lec": "L17",
-"type": "exam",
-"level": 3,
-"q": "What does the single-$Z_{\\rm eff}$ variational result say about H$^-$?",
-"choices": [
-"H$^-$ is predicted bound by 0.74 eV",
-"The method cannot be applied for $Z=1$",
-"H$^-$ is predicted unbound (energy above H $+e^-$), although the real ion is bound by 0.754 eV",
-"H$^-$ is predicted exactly at threshold",
-"H$^-$ is predicted bound, because $E_{\\rm var}<E_{\\rm 1st}$"
-],
-"answer": 2,
-"why": "The trial function is too rigid. The exact energy is $-0.5277\\,E_h$, which lies 0.754 eV below H $+e^-$ (the electron affinity). (A), (E) misread the sign; (D) is not a result.",
-"t": "Is H$^-$ bound? Variational estimate · Conclusion",
-"s": "The hydrogen anion H$^-$ is the two-electron system with $Z=1$. It is stable against H$(1s)+e^-$ if its energy is below $-\\frac12E_h$. Use the methods of the helium sheet (atomic units, $E_h\\approx27$ eV, $1/\\sqrt2\\approx0.71$).",
-"src": "he-exam-hminus#4"
-},
-{
-"id": "L17-025",
-"lec": "L17",
-"type": "exam",
-"level": 3,
-"q": "Which improvement is physically needed for H$^-$?",
-"choices": [
-"Relativistic corrections",
-"A larger nuclear charge",
-"Spin–orbit coupling",
-"A finite nuclear size",
-"Radial and angular correlation (different radii for the two electrons, explicit $r_{12}$ dependence); the extra electron is held by the polarised H atom"
-],
-"answer": 4,
-"why": "The binding is only 0.75 eV, a small difference of large energies. A single common $\\zeta$ and a product form miss the correlation energy ($\\approx1$ eV) that is as large as the binding. (A), (C), (D) are $\\ll1$ eV.",
-"t": "Is H$^-$ bound? Variational estimate · Why does it fail?",
-"s": "The hydrogen anion H$^-$ is the two-electron system with $Z=1$. It is stable against H$(1s)+e^-$ if its energy is below $-\\frac12E_h$. Use the methods of the helium sheet (atomic units, $E_h\\approx27$ eV, $1/\\sqrt2\\approx0.71$).",
-"src": "he-exam-hminus#5"
-},
-{
-"id": "L17-026",
-"lec": "L17",
-"type": "exam",
-"level": 3,
-"q": "For which smallest nuclear charge $Z$ does $-(Z-\\frac5{16})^2$ lie below $-\\frac12Z^2$ (the ion plus a free electron)?",
-"choices": [
-"$Z>0.71$",
-"$Z>1.07$",
-"$Z>1.5$",
-"$Z>2$",
-"$Z>3.2$"
-],
-"answer": 1,
-"why": "$(Z-\\frac5{16})>Z/\\sqrt2\\Rightarrow Z>\\frac5{16}/(1-0.71)\\approx1.07$; so $Z=1$ just fails, and every $Z\\ge2$ ion is predicted bound. (A) forgets the $\\frac5{16}$; (D) is the first ion that works, not the limit.",
-"t": "Is H$^-$ bound? Variational estimate · Where is the limit?",
-"s": "The hydrogen anion H$^-$ is the two-electron system with $Z=1$. It is stable against H$(1s)+e^-$ if its energy is below $-\\frac12E_h$. Use the methods of the helium sheet (atomic units, $E_h\\approx27$ eV, $1/\\sqrt2\\approx0.71$).",
-"src": "he-exam-hminus#6"
-},
-{
-"id": "L17-027",
-"lec": "L17",
-"type": "concept",
-"level": 2,
-"q": "The spatial part of the singlet ($S=0$) is",
-"choices": [
-"antisymmetric, because the spin part is symmetric",
-"arbitrary, because the Hamiltonian does not contain spin",
-"antisymmetric, because electrons must avoid each other",
-"symmetric, because the spin part is antisymmetric",
-"symmetric, because the two orbitals are equal"
-],
-"answer": 3,
-"why": "The total wave function is antisymmetric; the singlet spin $(\\uparrow\\downarrow-\\downarrow\\uparrow)/\\sqrt2$ is antisymmetric, so the spatial part is symmetric ($J+K$). (A) is the triplet; (B) spin enters through the symmetry requirement; (E) the orbitals $1s,2s$ are different.",
-"t": "Singlet–triplet splitting of $1s2s$ · Which spatial symmetry?",
-"s": "For the configuration $1s2s$ of helium the first-order energy under $1/r_{12}$ is $E_\\pm=E^{(0)}+J\\pm K$ with direct integral $J$ and exchange integral $K=0.4$ eV.",
-"src": "he-singlet-triplet-exchange#0"
-},
-{
-"id": "L17-028",
-"lec": "L17",
-"type": "concept",
-"level": 2,
-"q": "Why is the triplet lower than the singlet for two electrons in two distinct orthonormal orbitals?",
-"choices": [
-"The direct integral $J$ is smaller for the triplet",
-"The antisymmetric spatial wave function reduces the probability of the electrons being close, so the Coulomb repulsion is smaller",
-"The triplet has the smaller kinetic energy",
-"The symmetric spin function increases the nuclear attraction",
-"There is a magnetic attraction between parallel spins"
-],
-"answer": 1,
-"why": "$E_{\\rm t}=E^{(0)}+J-K<E_{\\rm s}$ because $K>0$; the antisymmetric spatial function vanishes at $\\vb r_1=\\vb r_2$ (Fermi hole). (A) $J$ is the same for both; (C) the orbitals are the same, so $\\ev T$ is too; (D) spin does not enter the nuclear attraction; (E) magnetic energies are $\\sim10^{-4}$ eV.",
-"t": "Singlet–triplet splitting of $1s2s$ · Why is the triplet lower?",
-"s": "For the configuration $1s2s$ of helium the first-order energy under $1/r_{12}$ is $E_\\pm=E^{(0)}+J\\pm K$ with direct integral $J$ and exchange integral $K=0.4$ eV.",
-"src": "he-singlet-triplet-exchange#1"
-},
-{
-"id": "L17-029",
-"lec": "L17",
-"type": "concept",
-"level": 2,
-"q": "What is $E_{\\rm s}-E_{\\rm t}$ for $K=0.4$ eV?",
-"choices": [
-"$0.2$ eV",
-"$0.4$ eV",
-"$0.8$ eV",
-"$1.6$ eV",
-"$0.04$ eV"
-],
-"answer": 2,
-"why": "$E_{\\rm s}-E_{\\rm t}=(J+K)-(J-K)=2K=0.8$ eV, as measured for He $1s2s$. (B) forgets the factor 2; (D) is $4K$ (confusing with $-\\frac12(1+4\\vb s_1\\cdot\\vb s_2)K$).",
-"t": "Singlet–triplet splitting of $1s2s$ · Splitting",
-"s": "For the configuration $1s2s$ of helium the first-order energy under $1/r_{12}$ is $E_\\pm=E^{(0)}+J\\pm K$ with direct integral $J$ and exchange integral $K=0.4$ eV.",
-"src": "he-singlet-triplet-exchange#2"
-},
-{
-"id": "L17-030",
-"lec": "L17",
-"type": "concept",
-"level": 2,
-"q": "Why is $2^3S_1\\to1^1S_0$ not an allowed E1 transition?",
-"choices": [
-"$\\Delta S=0$ is required (E1 does not act on spin), and $\\Delta\\ell=\\pm1$ forbids $s\\to s$ as well",
-"Because the energy difference is too small",
-"Because the triplet has $J=1$",
-"Because spin–orbit coupling is absent in helium",
-"Because the singlet is lower in energy"
-],
-"answer": 0,
-"why": "Two reasons: $S$ changes by 1 and $\\ell$ does not change; the state is metastable (lifetime $\\sim10^4$ s). (C) $J=1\\to0$ is fine for E1; (B) the gap is 20 eV; (D) spin–orbit coupling exists but is tiny; (E) the triplet is lower.",
-"t": "Singlet–triplet splitting of $1s2s$ · Selection rule",
-"s": "For the configuration $1s2s$ of helium the first-order energy under $1/r_{12}$ is $E_\\pm=E^{(0)}+J\\pm K$ with direct integral $J$ and exchange integral $K=0.4$ eV.",
-"src": "he-singlet-triplet-exchange#3"
-},
-{
-"id": "L17-031",
-"lec": "L17",
-"type": "concept",
-"level": 2,
-"q": "What is the origin of the singlet–triplet splitting of $1s2s$?",
-"choices": [
-"Spin–spin magnetic interaction, $\\sim10^{-4}$ eV",
-"{'Electrostatic': 'the exchange integral $K$, $\\\\sim$ eV'}",
-"Spin–orbit coupling",
-"Hyperfine interaction with the nucleus",
-"The Lamb shift"
-],
-"answer": 1,
-"why": "The splitting is $2K\\approx0.8$ eV, of electrostatic origin and about $10^4$ times larger than any magnetic effect. (A), (C), (D), (E) are far too small.",
-"t": "Singlet–triplet splitting of $1s2s$ · Magnetic or electrostatic?",
-"s": "For the configuration $1s2s$ of helium the first-order energy under $1/r_{12}$ is $E_\\pm=E^{(0)}+J\\pm K$ with direct integral $J$ and exchange integral $K=0.4$ eV.",
-"src": "he-singlet-triplet-exchange#4"
-},
-{
-"id": "L17-032",
-"lec": "L17",
-"type": "exam",
-"level": 2,
-"q": "Which statement about E1 transitions between singlet and triplet levels is correct?",
-"choices": [
-"They are strongly allowed, since E1 couples $S=0$ and $S=1$",
-"They are forbidden for $\\Delta\\ell=0$ only",
-"They are forbidden because triplet levels have no parity",
-"They are allowed for all $\\Delta J=0$",
-"They are forbidden in lowest order, since the E1 operator does not act on spin ($\\Delta S=0$); only weak spin–orbit mixing allows intercombination lines"
-],
-"answer": 4,
-"why": "E1 acts on the orbital part only. (A) contradicts this; (B), (D) mix the rules for $\\ell$ and $J$; (C) triplet levels have a parity like any other.",
-"t": "Helium — which statement is true (exam style) · E1 between spin multiplets",
-"s": "Statements about helium. Orbitals $\\phi_{n\\ell}$ are hydrogen-like and $P_{12}$ exchanges the two electrons.",
-"src": "he-yesno-statements#0"
-},
-{
-"id": "L17-033",
-"lec": "L17",
-"type": "exam",
-"level": 2,
-"q": "Which statement about $\\phi_{1s}(\\vb r_1)\\phi_{2s}(\\vb r_2)$ is correct?",
-"choices": [
-"It is not an eigenstate of $P_{12}$; only the combinations $\\phi_{1s}(\\vb r_1)\\phi_{2s}(\\vb r_2)\\pm\\phi_{1s}(\\vb r_2)\\phi_{2s}(\\vb r_1)$ are",
-"It is an eigenstate of $P_{12}$ with eigenvalue $-1$",
-"It is an eigenstate of $P_{12}$ with eigenvalue $+1$",
-"It is an eigenstate of $P_{12}$ because $H$ commutes with $P_{12}$",
-"It is an eigenstate only if the spin part is a singlet"
-],
-"answer": 0,
-"why": "$P_{12}$ gives $\\phi_{1s}(\\vb r_2)\\phi_{2s}(\\vb r_1)$, a different function. (D) $[H,P_{12}]=0$ means that eigenstates can be chosen as $P_{12}$ eigenstates, not that every state is one.",
-"t": "Helium — which statement is true (exam style) · Product state and $P_{12}$",
-"s": "Statements about helium. Orbitals $\\phi_{n\\ell}$ are hydrogen-like and $P_{12}$ exchanges the two electrons.",
-"src": "he-yesno-statements#1"
-},
-{
-"id": "L17-034",
-"lec": "L17",
-"type": "exam",
-"level": 2,
-"q": "Which statement about $\\phi_{1s}(\\vb r_1)\\phi_{1s}(\\vb r_2)$ is correct?",
-"choices": [
-"It is symmetric ($P_{12}=+1$), so it must be combined with the singlet spin function",
-"It is symmetric, so it is combined with a triplet spin function",
-"It is antisymmetric",
-"It is not an eigenstate of $P_{12}$",
-"It violates the Pauli principle"
-],
-"answer": 0,
-"why": "Eigenvalue $+1$ (symmetric) requires an antisymmetric spin part: the singlet. (B) would give a symmetric total state; (E) the Pauli principle is satisfied by the singlet.",
-"t": "Helium — which statement is true (exam style) · Equal orbitals",
-"s": "Statements about helium. Orbitals $\\phi_{n\\ell}$ are hydrogen-like and $P_{12}$ exchanges the two electrons.",
-"src": "he-yesno-statements#2"
-},
-{
-"id": "L17-035",
-"lec": "L17",
-"type": "exam",
-"level": 2,
-"q": "Why does no $1s^2\\,{}^3S$ state exist?",
-"choices": [
-"The triplet energy would lie above the ionisation limit",
-"The $1s$ orbital has no spin–orbit coupling",
-"The antisymmetric orbital part of two identical orbitals vanishes (Pauli)",
-"$1s^2$ has $L=0$, and $L=0$ is incompatible with $S=1$",
-"The exchange integral is negative for $1s^2$"
-],
-"answer": 2,
-"why": "The triplet needs an antisymmetric spatial function, which is zero for two equal orbitals. (D) ${}^3S$ with $L=0,S=1$ exists for $1s2s$.",
-"t": "Helium — which statement is true (exam style) · No triplet $1s^2$",
-"s": "Statements about helium. Orbitals $\\phi_{n\\ell}$ are hydrogen-like and $P_{12}$ exchanges the two electrons.",
-"src": "he-yesno-statements#3"
-},
-{
-"id": "L17-036",
+"id": "L17-003",
 "lec": "L17",
 "type": "exam",
 "level": 2,
@@ -22710,121 +7431,7 @@ window.QUESTIONS = [
 "src": "he-yesno-statements#4"
 },
 {
-"id": "L17-037",
-"lec": "L17",
-"type": "exam",
-"level": 2,
-"q": "What is the parity of $\\frac1{\\sqrt2}[\\phi_{1s}(\\vb r_1)\\phi_{2p}(\\vb r_2)+\\phi_{2p}(\\vb r_1)\\phi_{1s}(\\vb r_2)]$?",
-"choices": [
-"even, since the state is symmetric",
-"odd, $(-1)^{0+1}=-1$",
-"even, since $1s$ is even",
-"undefined, since the state mixes two orbitals",
-"odd, since it is antisymmetric"
-],
-"answer": 1,
-"why": "Parity is $(-1)^{\\ell_1+\\ell_2}=-1$; exchange symmetry and parity are independent quantum numbers. (A), (E) confuse the two; (D) the state has a definite parity.",
-"t": "Helium — which statement is true (exam style) · Parity",
-"s": "Statements about helium. Orbitals $\\phi_{n\\ell}$ are hydrogen-like and $P_{12}$ exchanges the two electrons.",
-"src": "he-yesno-statements#5"
-},
-{
-"id": "L17-038",
-"lec": "L17",
-"type": "exam",
-"level": 2,
-"q": "Which statement about the Fermi hole is NOT correct?",
-"choices": [
-"It exists for pairs of electrons with parallel spins",
-"It reduces the Coulomb repulsion of a triplet pair",
-"It follows from the antisymmetric spatial wave function vanishing at $\\vb r_1=\\vb r_2$",
-"It is the origin of Hund’s first rule",
-"It is caused by a magnetic attraction between parallel spins"
-],
-"answer": 4,
-"why": "The hole is a consequence of the Pauli principle, not of a magnetic force; the energy gain is electrostatic ($K\\sim$ eV).",
-"t": "Helium — which statement is true (exam style) · Fermi hole",
-"s": "Statements about helium. Orbitals $\\phi_{n\\ell}$ are hydrogen-like and $P_{12}$ exchanges the two electrons.",
-"src": "he-yesno-statements#6"
-},
-{
-"id": "L17-039",
-"lec": "L17",
-"type": "calc",
-"level": 2,
-"q": "What is $E_{\\rm s}=E^{(0)}+J+K$?",
-"choices": [
-"$-68.6$ eV",
-"$-68.2$ eV",
-"$-67.8$ eV",
-"$-67.4$ eV",
-"$-67.2$ eV"
-],
-"answer": 3,
-"why": "The singlet has the symmetric orbital part: $-68+0.4+0.2=-67.4$ eV. (C) is the triplet.",
-"t": "Singlet and triplet energies from J and K · Energy of the singlet",
-"s": "For a $1s\\,n\\ell$ configuration of helium the unperturbed energy is $E^{(0)}=-68$ eV, the direct integral $J=0.4$ eV and the exchange integral $K=0.2$ eV (first order).",
-"src": "he-jk-splitting#0"
-},
-{
-"id": "L17-040",
-"lec": "L17",
-"type": "calc",
-"level": 2,
-"q": "What is $E_{\\rm t}=E^{(0)}+J-K$?",
-"choices": [
-"$-67.8$ eV",
-"$-67.4$ eV",
-"$-68.6$ eV",
-"$-68.2$ eV",
-"$-68.4$ eV"
-],
-"answer": 0,
-"why": "The triplet has the antisymmetric orbital part: $-68+0.4-0.2=-67.8$ eV, lower than the singlet. (B) is the singlet; (C) has $-J-K$.",
-"t": "Singlet and triplet energies from J and K · Energy of the triplet",
-"s": "For a $1s\\,n\\ell$ configuration of helium the unperturbed energy is $E^{(0)}=-68$ eV, the direct integral $J=0.4$ eV and the exchange integral $K=0.2$ eV (first order).",
-"src": "he-jk-splitting#1"
-},
-{
-"id": "L17-041",
-"lec": "L17",
-"type": "calc",
-"level": 2,
-"q": "What is $E_{\\rm s}-E_{\\rm t}$?",
-"choices": [
-"$0.2$ eV",
-"$0.4$ eV",
-"$0.6$ eV",
-"$0.8$ eV",
-"$0.1$ eV"
-],
-"answer": 1,
-"why": "$2K=0.4$ eV, independent of $J$. (A) is $K$; (C) is $J+K$.",
-"t": "Singlet and triplet energies from J and K · Splitting",
-"s": "For a $1s\\,n\\ell$ configuration of helium the unperturbed energy is $E^{(0)}=-68$ eV, the direct integral $J=0.4$ eV and the exchange integral $K=0.2$ eV (first order).",
-"src": "he-jk-splitting#2"
-},
-{
-"id": "L17-042",
-"lec": "L17",
-"type": "calc",
-"level": 2,
-"q": "Which level is lower, and which of the two can be reached from the singlet ground state $1^1S$ by an E1 photon?",
-"choices": [
-"The triplet is lower; both can be reached",
-"The singlet is lower; the triplet can be reached",
-"Both have the same energy",
-"The triplet is lower; only the singlet can be reached (if $\\ell=1$), since $\\Delta S=0$ and $\\Delta\\ell=\\pm1$",
-"The singlet is lower; neither can be reached"
-],
-"answer": 3,
-"why": "Triplet lower ($K>0$). From $1^1S$ only singlet $np$ levels are reached ($\\Delta S=0$, $\\Delta\\ell=\\pm1$). (C) neglects the exchange integral; (A) and (B) allow $\\Delta S\\neq0$.",
-"t": "Singlet and triplet energies from J and K · Which is lower, which connects?",
-"s": "For a $1s\\,n\\ell$ configuration of helium the unperturbed energy is $E^{(0)}=-68$ eV, the direct integral $J=0.4$ eV and the exchange integral $K=0.2$ eV (first order).",
-"src": "he-jk-splitting#3"
-},
-{
-"id": "L17-043",
+"id": "L17-004",
 "lec": "L17",
 "type": "calc",
 "level": 2,
@@ -22843,7 +7450,7 @@ window.QUESTIONS = [
 "src": "he-ls-terms#0"
 },
 {
-"id": "L17-044",
+"id": "L17-005",
 "lec": "L17",
 "type": "calc",
 "level": 2,
@@ -22862,7 +7469,7 @@ window.QUESTIONS = [
 "src": "he-ls-terms#1"
 },
 {
-"id": "L17-045",
+"id": "L17-006",
 "lec": "L17",
 "type": "calc",
 "level": 2,
@@ -22881,45 +7488,7 @@ window.QUESTIONS = [
 "src": "he-ls-terms#2"
 },
 {
-"id": "L17-046",
-"lec": "L17",
-"type": "calc",
-"level": 2,
-"q": "How many states does $p^2$ have, and do the three terms add up?",
-"choices": [
-"$12$; $9+5+1=15$ does not match",
-"$15$; $9+5+1=15$, so the three terms are complete",
-"$36$; terms are incomplete",
-"$15$; $3+9+5=17$, so one term is wrong",
-"$6$; $1+3+5=9$ is too many"
-],
-"answer": 1,
-"why": "$\\binom62=15$ Slater determinants, and $^3P$ (9) $+\\,{}^1D$ (5) $+\\,{}^1S$ (1) $=15$. (C) counts $6\\times6$ (distinguishable electrons).",
-"t": "LS terms of $nsnp$ and $np^2$ · Check by counting",
-"s": "Light atom in $LS$ coupling. Compare the non-equivalent configuration $ns\\,np$ (for example Mg $3s3p$, or $1s2p$ in He) with the equivalent configuration $np^2$ (for example C $2p^2$).",
-"src": "he-ls-terms#3"
-},
-{
-"id": "L17-047",
-"lec": "L17",
-"type": "calc",
-"level": 2,
-"q": "Why does $^3P$ lie below $^1D$ and $^1S$ in $np^2$ (Hund’s first rule)?",
-"choices": [
-"Parallel spins have a symmetric spatial function and sit closer",
-"The triplet has a smaller kinetic energy",
-"The triplet has the larger spin–orbit coupling",
-"Parallel spins in an antisymmetric spatial function avoid each other (Fermi hole), reducing the Coulomb repulsion",
-"$L$ is larger for the triplet"
-],
-"answer": 3,
-"why": "Maximal $S$ means a more antisymmetric spatial function and less electron–electron repulsion. (A) is the opposite; (C) is a small correction; (E) $^1D$ has the larger $L$.",
-"t": "LS terms of $nsnp$ and $np^2$ · Why is $^3P$ lowest?",
-"s": "Light atom in $LS$ coupling. Compare the non-equivalent configuration $ns\\,np$ (for example Mg $3s3p$, or $1s2p$ in He) with the equivalent configuration $np^2$ (for example C $2p^2$).",
-"src": "he-ls-terms#4"
-},
-{
-"id": "L17-048",
+"id": "L17-007",
 "lec": "L17",
 "type": "calc",
 "level": 2,
@@ -22938,7 +7507,7 @@ window.QUESTIONS = [
 "src": "he-ls-terms#5"
 },
 {
-"id": "L17-049",
+"id": "L17-008",
 "lec": "L17",
 "type": "calc",
 "level": 2,
@@ -22957,7 +7526,7 @@ window.QUESTIONS = [
 "src": "he-ls-terms#6"
 },
 {
-"id": "L17-050",
+"id": "L17-009",
 "lec": "L17",
 "type": "concept",
 "level": 1,
@@ -22976,7 +7545,7 @@ window.QUESTIONS = [
 "src": "he-coupling-concepts#0"
 },
 {
-"id": "L17-051",
+"id": "L17-010",
 "lec": "L17",
 "type": "concept",
 "level": 1,
@@ -22995,7 +7564,7 @@ window.QUESTIONS = [
 "src": "he-coupling-concepts#1"
 },
 {
-"id": "L17-052",
+"id": "L17-011",
 "lec": "L17",
 "type": "concept",
 "level": 1,
@@ -23014,7 +7583,7 @@ window.QUESTIONS = [
 "src": "he-coupling-concepts#2"
 },
 {
-"id": "L17-053",
+"id": "L17-012",
 "lec": "L17",
 "type": "concept",
 "level": 1,
@@ -23033,7 +7602,7 @@ window.QUESTIONS = [
 "src": "he-coupling-concepts#3"
 },
 {
-"id": "L17-054",
+"id": "L17-013",
 "lec": "L17",
 "type": "concept",
 "level": 1,
@@ -23052,26 +7621,7 @@ window.QUESTIONS = [
 "src": "he-coupling-concepts#4"
 },
 {
-"id": "L17-055",
-"lec": "L17",
-"type": "concept",
-"level": 1,
-"q": "Why does Hund’s first rule favour the highest spin for equivalent electrons?",
-"choices": [
-"Parallel spins reduce the kinetic energy",
-"Parallel spins attract each other magnetically",
-"Maximal $S$ gives the lowest $J$",
-"Parallel spins increase the nuclear attraction",
-"Parallel spins require an antisymmetric spatial function, so the electrons are kept apart and repel each other less"
-],
-"answer": 4,
-"why": "The same mechanism as for the triplet in helium: exchange (Fermi hole) lowers the Coulomb repulsion. (A), (D) are not what differs; (B) magnetic energies are $\\sim10^{-4}$ eV; (C) is Hund’s third rule at best.",
-"t": "Why questions — Hund’s rules, $LS$ versus $jj$ coupling · Hund’s first rule",
-"s": "Conceptual questions on the structure of two-electron (and light many-electron) atoms in the style of the Christmas quiz.",
-"src": "he-coupling-concepts#5"
-},
-{
-"id": "L17-056",
+"id": "L17-014",
 "lec": "L17",
 "type": "concept",
 "level": 1,
@@ -23090,7 +7640,7 @@ window.QUESTIONS = [
 "src": "he-coupling-concepts#6"
 },
 {
-"id": "L17-057",
+"id": "L17-015",
 "lec": "L17",
 "type": "quiz",
 "level": 1,
@@ -23109,7 +7659,7 @@ window.QUESTIONS = [
 "src": "qz3-q12-triplet-below-singlet#0"
 },
 {
-"id": "L17-058",
+"id": "L17-016",
 "lec": "L17",
 "type": "quiz",
 "level": 1,
@@ -23128,45 +7678,7 @@ window.QUESTIONS = [
 "src": "qz3-q12-triplet-below-singlet#1"
 },
 {
-"id": "L17-059",
-"lec": "L17",
-"type": "quiz",
-"level": 1,
-"q": "Which Coulomb term has opposite sign in the singlet and the triplet?",
-"choices": [
-"The direct integral $J$",
-"The nuclear attraction",
-"The one-electron energies $\\epsilon_a,\\epsilon_b$",
-"The exchange integral $K$",
-"None: they are identical in a non-relativistic theory"
-],
-"answer": 3,
-"why": "$J$ and the one-electron terms appear with the same sign in both states; the exchange integral enters with $+K$ for the symmetric orbital part (singlet) and $-K$ for the antisymmetric one (triplet). The effect has the Coulomb origin, not a magnetic one.",
-"t": "Christmas quiz · Q12 — triplet below singlet · What differs?",
-"s": "Two electrons in two distinct orthonormal spatial orbitals $a\\ne b$ (non-relativistic).",
-"src": "qz3-q12-triplet-below-singlet#2"
-},
-{
-"id": "L17-060",
-"lec": "L17",
-"type": "quiz",
-"level": 1,
-"q": "Which rationale underlies Hund's first rule (maximum total spin lowest)?",
-"choices": [
-"Parallel spins reduce the kinetic energy",
-"Parallel spins imply an antisymmetric orbital part, so the electrons avoid each other and repel less",
-"Parallel spins attract through the spin-spin interaction",
-"Parallel spins repel less because the Pauli principle forbids it",
-"Parallel spins increase the nuclear attraction"
-],
-"answer": 1,
-"why": "Same mechanism as in helium: spin symmetry is tied to orbital symmetry by Pauli, and the orbital part determines the Coulomb energy. The last option misstates the principle (it forbids the same state, not repulsion in general); spin-spin interaction is far too small.",
-"t": "Christmas quiz · Q12 — triplet below singlet · Hund's first rule",
-"s": "Two electrons in two distinct orthonormal spatial orbitals $a\\ne b$ (non-relativistic).",
-"src": "qz3-q12-triplet-below-singlet#3"
-},
-{
-"id": "L17-061",
+"id": "L17-017",
 "lec": "L17",
 "type": "exam",
 "level": 3,
@@ -23185,7 +7697,7 @@ window.QUESTIONS = [
 "src": "pe-exam-he-excited#0"
 },
 {
-"id": "L17-062",
+"id": "L17-018",
 "lec": "L17",
 "type": "exam",
 "level": 3,
@@ -23198,146 +7710,13 @@ window.QUESTIONS = [
 "It is allowed, but weak"
 ],
 "answer": 3,
-"why": "Both the parity rule ($s\\to s$) and $\\Delta S=1$ forbid it, so (D), which blames $\\Delta L$ alone and calls spin irrelevant, is incomplete. Decay is by M1/two-photon/relativistic mixing, very slow.",
+"why": "Both the parity rule ($s\\to s$) and $\\Delta S=1$ forbid it, so (C), which blames $\\Delta L$ alone and calls spin irrelevant, is incomplete. Decay is by M1/two-photon/relativistic mixing, very slow.",
 "t": "$1s2s$ configuration of a helium-like ion — first-order exchange splitting · $1s2s\\,{}^3S_1\\to1s^2\\,{}^1S_0$",
 "s": "For the configuration $1s2s$ of He ($Z=2$) use hydrogenic orbitals and first-order perturbation theory in $1/r_{12}$.\nThe direct and exchange integrals are $J\\approx0.42\\,E_h$ and $K\\approx0.044\\,E_h$ ($E_h\\approx27$ eV); the energies are $E^{(0)}+J\\pm K$.\nThe one-electron ion He$^+$ ($1s$) has energy $-2E_h$.",
 "src": "pe-exam-he-excited#1"
 },
 {
-"id": "L17-063",
-"lec": "L17",
-"type": "exam",
-"level": 3,
-"q": "Is the E1 transition $1s2p\\,{}^3P_{0,1,2}\\to1s2s\\,{}^3S_1$ allowed?",
-"choices": [
-"No: $\\Delta S=1$",
-"Yes: $\\Delta S=0$, $\\Delta L=\\pm1$, parity changes, $\\Delta J=0,\\pm1$ (the 1083 nm line)",
-"No: $J=0$ cannot decay",
-"No: it changes $n$",
-"Only for $J=1$, since $\\Delta J=0$ is forbidden"
-],
-"answer": 1,
-"why": "All rules hold for the three fine-structure components.",
-"t": "$1s2s$ configuration of a helium-like ion — first-order exchange splitting · $1s2p\\,{}^3P\\to1s2s\\,{}^3S$",
-"s": "For the configuration $1s2s$ of He ($Z=2$) use hydrogenic orbitals and first-order perturbation theory in $1/r_{12}$.\nThe direct and exchange integrals are $J\\approx0.42\\,E_h$ and $K\\approx0.044\\,E_h$ ($E_h\\approx27$ eV); the energies are $E^{(0)}+J\\pm K$.\nThe one-electron ion He$^+$ ($1s$) has energy $-2E_h$.",
-"src": "pe-exam-he-excited#2"
-},
-{
-"id": "L17-064",
-"lec": "L17",
-"type": "exam",
-"level": 3,
-"q": "Which spatial symmetry and which energy has the triplet of $1s2s$?",
-"choices": [
-"Antisymmetric spatial function, energy $E^{(0)}+J-K$",
-"Antisymmetric spatial function, energy $E^{(0)}+J+K$",
-"Symmetric spatial function, energy $E^{(0)}+J-K$",
-"Antisymmetric spatial function, energy $E^{(0)}-J-K$",
-"Symmetric spatial function, energy $E^{(0)}+J+K$"
-],
-"answer": 0,
-"why": "Triplet spin is symmetric, so the spatial part must be antisymmetric and the exchange integral enters with a minus sign. (E) is the singlet.",
-"t": "$1s2s$ configuration of a helium-like ion — first-order exchange splitting · Spatial symmetry of the triplet",
-"s": "For the configuration $1s2s$ of He ($Z=2$) use hydrogenic orbitals and first-order perturbation theory in $1/r_{12}$.\nThe direct and exchange integrals are $J\\approx0.42\\,E_h$ and $K\\approx0.044\\,E_h$ ($E_h\\approx27$ eV); the energies are $E^{(0)}+J\\pm K$.\nThe one-electron ion He$^+$ ($1s$) has energy $-2E_h$.",
-"src": "pe-exam-he-excited#3"
-},
-{
-"id": "L17-065",
-"lec": "L17",
-"type": "exam",
-"level": 3,
-"q": "What is $E^{(0)}$ of $1s2s$ with hydrogenic orbitals?",
-"choices": [
-"$-4\\,E_h$",
-"$-2\\,E_h$",
-"$-2.5\\,E_h$, i.e. $-\\frac{Z^2}2(1+\\frac14)E_h$",
-"$-1.25\\,E_h$",
-"$-0.625\\,E_h$"
-],
-"answer": 2,
-"why": "$-\\frac42(1+\\frac14)=-2.5$. (A) is $1s^2$; (B) is the He$^+$ ground state; (C), (D) forget the $Z^2$.",
-"t": "$1s2s$ configuration of a helium-like ion — first-order exchange splitting · Zeroth-order energy",
-"s": "For the configuration $1s2s$ of He ($Z=2$) use hydrogenic orbitals and first-order perturbation theory in $1/r_{12}$.\nThe direct and exchange integrals are $J\\approx0.42\\,E_h$ and $K\\approx0.044\\,E_h$ ($E_h\\approx27$ eV); the energies are $E^{(0)}+J\\pm K$.\nThe one-electron ion He$^+$ ($1s$) has energy $-2E_h$.",
-"src": "pe-exam-he-excited#4"
-},
-{
-"id": "L17-066",
-"lec": "L17",
-"type": "exam",
-"level": 3,
-"q": "How large is $E_{\\rm sing}-E_{\\rm trip}$ in this approximation?",
-"choices": [
-"$\\approx24$ eV",
-"$K\\approx1.2$ eV",
-"$2J\\approx23$ eV",
-"$\\approx0.24$ eV",
-"$2K\\approx2.4$ eV"
-],
-"answer": 4,
-"why": "$E_\\pm=E^{(0)}+J\\pm K$, so the splitting is $2K=0.088\\,E_h\\approx2.4$ eV. (For He the experimental value is $0.8$ eV; hydrogenic orbitals overestimate it.)",
-"t": "$1s2s$ configuration of a helium-like ion — first-order exchange splitting · Singlet–triplet splitting",
-"s": "For the configuration $1s2s$ of He ($Z=2$) use hydrogenic orbitals and first-order perturbation theory in $1/r_{12}$.\nThe direct and exchange integrals are $J\\approx0.42\\,E_h$ and $K\\approx0.044\\,E_h$ ($E_h\\approx27$ eV); the energies are $E^{(0)}+J\\pm K$.\nThe one-electron ion He$^+$ ($1s$) has energy $-2E_h$.",
-"src": "pe-exam-he-excited#5"
-},
-{
-"id": "L17-067",
-"lec": "L17",
-"type": "exam",
-"level": 3,
-"q": "Which is lower, singlet or triplet, and why?",
-"choices": [
-"The triplet: the antisymmetric spatial function keeps the electrons apart (Fermi hole), giving a smaller repulsion $J-K$",
-"They are degenerate, because $H$ has no spin dependence",
-"The triplet, because its spin function has lower magnetic energy",
-"The singlet, because symmetric spatial functions are more strongly bound",
-"The singlet, because it has $S=0$"
-],
-"answer": 0,
-"why": "$K>0$. The splitting is electrostatic (exchange), not magnetic; (C) is a classic confusion.",
-"t": "$1s2s$ configuration of a helium-like ion — first-order exchange splitting · Which is lower and why?",
-"s": "For the configuration $1s2s$ of He ($Z=2$) use hydrogenic orbitals and first-order perturbation theory in $1/r_{12}$.\nThe direct and exchange integrals are $J\\approx0.42\\,E_h$ and $K\\approx0.044\\,E_h$ ($E_h\\approx27$ eV); the energies are $E^{(0)}+J\\pm K$.\nThe one-electron ion He$^+$ ($1s$) has energy $-2E_h$.",
-"src": "pe-exam-he-excited#6"
-},
-{
-"id": "L17-068",
-"lec": "L17",
-"type": "exam",
-"level": 3,
-"q": "Is $1s2s\\,{}^3S$ stable against decay into He$^+(1s)+e^-$, and by how much?",
-"choices": [
-"No: it lies $3.4$ eV above the threshold",
-"Yes: $E_{\\rm trip}\\approx-2.12\\,E_h$ is below $-2E_h$ by $\\approx3.4$ eV",
-"Yes, by $\\approx34$ eV",
-"Yes, by $\\approx0.34$ eV",
-"No: only the singlet is bound"
-],
-"answer": 1,
-"why": "$(2.124-2)\\times27\\,\\mathrm{eV}=3.4$ eV (experiment: $4.77$ eV).",
-"t": "$1s2s$ configuration of a helium-like ion — first-order exchange splitting · Stability against autoionisation",
-"s": "For the configuration $1s2s$ of He ($Z=2$) use hydrogenic orbitals and first-order perturbation theory in $1/r_{12}$.\nThe direct and exchange integrals are $J\\approx0.42\\,E_h$ and $K\\approx0.044\\,E_h$ ($E_h\\approx27$ eV); the energies are $E^{(0)}+J\\pm K$.\nThe one-electron ion He$^+$ ($1s$) has energy $-2E_h$.",
-"src": "pe-exam-he-excited#7"
-},
-{
-"id": "L17-069",
-"lec": "L17",
-"type": "exam",
-"level": 3,
-"q": "Which expression is $E_{\\rm trip}/E_h$ as a function of $Z$?",
-"choices": [
-"$-\\frac58Z^2+Z\\big(\\frac{17}{81}+\\frac{16}{729}\\big)$",
-"$-\\frac58Z^2+Z^2\\big(\\frac{17}{81}-\\frac{16}{729}\\big)$",
-"$-\\frac12Z^2+Z\\big(\\frac{17}{81}-\\frac{16}{729}\\big)$",
-"$-\\frac58Z^2+Z\\big(\\frac{17}{81}-\\frac{16}{729}\\big)$",
-"$-\\frac58Z+Z\\big(\\frac{17}{81}-\\frac{16}{729}\\big)$"
-],
-"answer": 3,
-"why": "$E^{(0)}$ is quadratic in $Z$, the electron repulsion $J-K$ linear. (A) is the singlet.",
-"t": "$1s2s$ configuration of a helium-like ion — first-order exchange splitting · Closed form of the triplet energy",
-"s": "For the configuration $1s2s$ of He ($Z=2$) use hydrogenic orbitals and first-order perturbation theory in $1/r_{12}$.\nThe direct and exchange integrals are $J\\approx0.42\\,E_h$ and $K\\approx0.044\\,E_h$ ($E_h\\approx27$ eV); the energies are $E^{(0)}+J\\pm K$.\nThe one-electron ion He$^+$ ($1s$) has energy $-2E_h$.",
-"src": "pe-exam-he-excited#8"
-},
-{
-"id": "L17-070",
+"id": "L17-019",
 "lec": "L17",
 "type": "concept",
 "level": 2,
@@ -23356,26 +7735,7 @@ window.QUESTIONS = [
 "src": "pe-symmetry-table#0"
 },
 {
-"id": "L17-071",
-"lec": "L17",
-"type": "concept",
-"level": 2,
-"q": "What are the eigenvalues of $[\\psi_0(x_1)\\psi_1(x_2)-\\psi_1(x_1)\\psi_0(x_2)]/\\sqrt2$ under $P_{12}$ and $\\Pi$?",
-"choices": [
-"$P_{12}=+1$ and $\\Pi=-1$",
-"It is not an eigenstate of $\\Pi$",
-"$P_{12}=-1$ and $\\Pi=+1$",
-"$P_{12}=+1$ and $\\Pi=+1$",
-"$P_{12}=-1$ and $\\Pi=-1$"
-],
-"answer": 4,
-"why": "Antisymmetric by construction; each term has parity $-1$.",
-"t": "Symmetry table — exchange and parity eigenvalues · Antisymmetrised oscillator state",
-"s": "$P_{12}$ exchanges the particles (coordinates and spins); $\\Pi$ is the total parity ($\\vb r_i\\to-\\vb r_i$ for all particles).",
-"src": "pe-symmetry-table#1"
-},
-{
-"id": "L17-072",
+"id": "L17-020",
 "lec": "L17",
 "type": "concept",
 "level": 2,
@@ -23394,26 +7754,7 @@ window.QUESTIONS = [
 "src": "pe-symmetry-table#2"
 },
 {
-"id": "L17-073",
-"lec": "L17",
-"type": "concept",
-"level": 2,
-"q": "What are the spatial symmetry and the parity of $1s2s\\,{}^3S_1$?",
-"choices": [
-"Symmetric spatial function, even parity",
-"Symmetric spatial function, odd parity",
-"Antisymmetric spatial function, odd parity",
-"Antisymmetric spatial function, even parity",
-"Antisymmetric spatial function, no definite parity"
-],
-"answer": 3,
-"why": "Triplet spin is symmetric, so the spatial part is antisymmetric; both orbitals are $s$, so $\\Pi=+1$.",
-"t": "Symmetry table — exchange and parity eigenvalues · He $1s2s\\,{}^3S_1$",
-"s": "$P_{12}$ exchanges the particles (coordinates and spins); $\\Pi$ is the total parity ($\\vb r_i\\to-\\vb r_i$ for all particles).",
-"src": "pe-symmetry-table#3"
-},
-{
-"id": "L17-074",
+"id": "L17-021",
 "lec": "L17",
 "type": "concept",
 "level": 2,
@@ -23432,83 +7773,7 @@ window.QUESTIONS = [
 "src": "pe-symmetry-table#4"
 },
 {
-"id": "L17-075",
-"lec": "L17",
-"type": "concept",
-"level": 2,
-"q": "What is the exchange symmetry of the spin function of the $1s^2$ ground state?",
-"choices": [
-"Symmetric (a triplet)",
-"Antisymmetric (the singlet), since the spatial function is symmetric",
-"Either, the Pauli principle does not restrict it",
-"Antisymmetric, since both electrons are in the same orbital as a triplet",
-"Symmetric, with $M_S=0$ only"
-],
-"answer": 1,
-"why": "Total antisymmetry: symmetric $\\times$ antisymmetric $=-1$.",
-"t": "Symmetry table — exchange and parity eigenvalues · He ground state spin function",
-"s": "$P_{12}$ exchanges the particles (coordinates and spins); $\\Pi$ is the total parity ($\\vb r_i\\to-\\vb r_i$ for all particles).",
-"src": "pe-symmetry-table#5"
-},
-{
-"id": "L17-076",
-"lec": "L17",
-"type": "concept",
-"level": 2,
-"q": "Which two-electron state respects the Pauli principle?",
-"choices": [
-"Symmetric spatial function with a triplet spin function",
-"Antisymmetric spatial function with a singlet spin function",
-"Any product of orbital and spin functions",
-"Symmetric spatial function with a symmetric spin function and $S=0$",
-"Antisymmetric spatial function with a triplet spin function"
-],
-"answer": 4,
-"why": "The total wave function must be antisymmetric: spatial $\\times$ spin $=-1$. Product states that are not eigenstates of $P_{12}$ are not physical for fermions (C).",
-"t": "Symmetry table — exchange and parity eigenvalues · Which state is allowed?",
-"s": "$P_{12}$ exchanges the particles (coordinates and spins); $\\Pi$ is the total parity ($\\vb r_i\\to-\\vb r_i$ for all particles).",
-"src": "pe-symmetry-table#6"
-},
-{
-"id": "L17-077",
-"lec": "L17",
-"type": "concept",
-"level": 2,
-"q": "Why does the triplet lie below the singlet?",
-"choices": [
-"The direct integral $J$ is smaller in the triplet",
-"The antisymmetric spatial function suppresses the probability that the electrons are close, so the Coulomb repulsion is reduced",
-"The triplet has more magnetic attraction",
-"The symmetric spin function lowers the kinetic energy",
-"The triplet electrons are in different orbitals"
-],
-"answer": 1,
-"why": "The Fermi hole reduces the repulsion by $K$. (D) and (C) are wrong, the effect is electrostatic; (A) $J$ is the same in both; (E) holds for both.",
-"t": "Helium 1s2s — why the triplet is lower · Why is the triplet lower?",
-"s": "Helium configuration $1s2s$ with orthonormal orbitals: $E_{S,T}=E_0+J\\pm K$ with $J,K>0$ (upper sign: singlet). Experimentally $2\\,{}^3S$ lies $0.8$ eV below $2\\,{}^1S$.",
-"src": "q3-exchange-singlet-triplet#0"
-},
-{
-"id": "L17-078",
-"lec": "L17",
-"type": "concept",
-"level": 2,
-"q": "What is $E_S-E_T$ in terms of $K$?",
-"choices": [
-"$J+K$",
-"$K$",
-"$J$",
-"$2K$",
-"$K/2$"
-],
-"answer": 3,
-"why": "$(E_0+J+K)-(E_0+J-K)=2K$, so $K\\approx0.4$ eV. (B) neglects the factor 2; (C) and (A) involve $J$, which cancels; (E) is wrong.",
-"t": "Helium 1s2s — why the triplet is lower · Size of the splitting",
-"s": "Helium configuration $1s2s$ with orthonormal orbitals: $E_{S,T}=E_0+J\\pm K$ with $J,K>0$ (upper sign: singlet). Experimentally $2\\,{}^3S$ lies $0.8$ eV below $2\\,{}^1S$.",
-"src": "q3-exchange-singlet-triplet#1"
-},
-{
-"id": "L17-079",
+"id": "L17-022",
 "lec": "L17",
 "type": "concept",
 "level": 2,
@@ -23527,7 +7792,7 @@ window.QUESTIONS = [
 "src": "q3-exchange-singlet-triplet#2"
 },
 {
-"id": "L17-080",
+"id": "L17-023",
 "lec": "L17",
 "type": "concept",
 "level": 2,
@@ -23546,7 +7811,7 @@ window.QUESTIONS = [
 "src": "q3-exchange-singlet-triplet#3"
 },
 {
-"id": "L17-081",
+"id": "L17-024",
 "lec": "L17",
 "type": "concept",
 "level": 2,
@@ -23572,7 +7837,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L17-082",
+"id": "L17-025",
 "lec": "L17",
 "type": "concept",
 "level": 2,
@@ -23598,7 +7863,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L17-083",
+"id": "L17-026",
 "lec": "L17",
 "type": "concept",
 "level": 2,
@@ -23624,7 +7889,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L17-084",
+"id": "L17-027",
 "lec": "L17",
 "type": "concept",
 "level": 2,
@@ -23673,44 +7938,6 @@ window.QUESTIONS = [
 "lec": "L18",
 "type": "calc",
 "level": 1,
-"q": "Which sequence of steps describes the Born–Oppenheimer procedure?",
-"choices": [
-"Solve the nuclear problem, then insert the nuclear positions into $H_{\\rm el}$",
-"Fix $R$, solve $H_{\\rm el}(R)\\psi_n=U_n(R)\\psi_n$ for many $R$, then solve the nuclear equation in the potential $U_n(R)$",
-"Solve the electronic problem once at $R_e$ and use that energy for all $R$",
-"Solve electrons and nuclei together as one two-body problem",
-"Fix the electron positions, solve for $R$, then average over the electrons"
-],
-"answer": 1,
-"why": "Electrons first at fixed $R$, giving the curve $U_n(R)$ (including the nuclear repulsion), then the nuclei move in it, with vibration and rotation. (A) and (E) reverse the order; (C) gives a constant, no binding curve; (D) is the exact but unsolvable problem.",
-"t": "The Born–Oppenheimer procedure · Which sequence is correct?",
-"s": "You want the vibrational spectrum of a diatomic molecule starting from the full Hamiltonian of nuclei and electrons.",
-"src": "mol-bo-order#1"
-},
-{
-"id": "L18-003",
-"lec": "L18",
-"type": "calc",
-"level": 1,
-"q": "Where do the nuclear masses appear in the BO scheme?",
-"choices": [
-"In $U(R)$ through the nuclear repulsion",
-"Only in the nuclear kinetic energy through the reduced mass $\\mu$",
-"In the electronic wave function",
-"In the electron–nucleus attraction",
-"In the electronic energy through the Rydberg constant"
-],
-"answer": 1,
-"why": "This is the origin of all isotope effects ($\\omega\\propto\\mu^{-1/2}$, $B\\propto\\mu^{-1}$). (A) the repulsion $e^2/R$ has charges only; (C), (D) and (E) are electronic quantities, mass independent (the infinite-mass Rydberg is used).",
-"t": "The Born–Oppenheimer procedure · Where do nuclear masses enter?",
-"s": "You want the vibrational spectrum of a diatomic molecule starting from the full Hamiltonian of nuclei and electrons.",
-"src": "mol-bo-order#2"
-},
-{
-"id": "L18-004",
-"lec": "L18",
-"type": "calc",
-"level": 1,
 "q": "Roughly how do electronic, vibrational and rotational energies scale with the mass ratio $m/M$?",
 "choices": [
 "$1:(m/M):(m/M)^{1/2}$",
@@ -23726,140 +7953,7 @@ window.QUESTIONS = [
 "src": "mol-bo-order#3"
 },
 {
-"id": "L18-005",
-"lec": "L18",
-"type": "calc",
-"level": 2,
-"q": "What is the order of magnitude of $S=\\braket{\\phi_A}{\\phi_B}$ at $R=2a_0$ from the formula?",
-"choices": [
-"About 0.006",
-"About 0.6",
-"About 0.06",
-"About 1.6",
-"About 6"
-],
-"answer": 1,
-"why": "$\\ee^{-2}(1+2+4/3)\\approx0.135\\times4.3\\approx0.6$. An overlap of two normalised functions lies between 0 and 1, which excludes (D) and (E); (A), (C) come from dropping the polynomial.",
-"t": "LCAO energy of H$_2^+$ · Overlap S",
-"s": "H$_2^+$ at $R=2\\,a_0$ with the $1s$ LCAO orbitals $\\phi_\\pm=(\\phi_A\\pm\\phi_B)/\\sqrt{2(1\\pm S)}$. In atomic units\n$S=\\ee^{-R}(1+R+R^2/3)\\approx0.6$, $J=1/R-\\ee^{-2R}(1+1/R)\\approx0.47$, $K=\\ee^{-R}(1+R)\\approx0.4$ (hartree).\n$1\\ E_h\\approx27$ eV, $\\ee^{-2}\\approx0.135$.",
-"src": "mol-lcao-h2plus#0"
-},
-{
-"id": "L18-006",
-"lec": "L18",
-"type": "calc",
-"level": 2,
-"q": "How does the normalisation constant $1/\\sqrt{2(1+S)}$ of $\\phi_+$ compare with $1/\\sqrt2$?",
-"choices": [
-"It is larger, because the orbitals reinforce each other",
-"It is the same, because $\\phi_A$ and $\\phi_B$ are normalised",
-"It is smaller, because $\\braket{\\phi_+}{\\phi_+}=(2+2S)N^2$ requires $N^2=1/(2+2S)$",
-"It equals $1/\\sqrt2$ only for $S=1$",
-"It is larger by $\\sqrt{1+S}$"
-],
-"answer": 2,
-"why": "$\\braket{\\phi_A+\\phi_B}{\\phi_A+\\phi_B}=2+2S$ is larger than 2, so $N$ must be smaller. (A) and (E) have the wrong direction; (B) forgets the cross term; (D) is false (at $S=1$ the orbitals coincide and $\\phi_-$ cannot be normalised).",
-"t": "LCAO energy of H$_2^+$ · Normalisation of the bonding MO",
-"s": "H$_2^+$ at $R=2\\,a_0$ with the $1s$ LCAO orbitals $\\phi_\\pm=(\\phi_A\\pm\\phi_B)/\\sqrt{2(1\\pm S)}$. In atomic units\n$S=\\ee^{-R}(1+R+R^2/3)\\approx0.6$, $J=1/R-\\ee^{-2R}(1+1/R)\\approx0.47$, $K=\\ee^{-R}(1+R)\\approx0.4$ (hartree).\n$1\\ E_h\\approx27$ eV, $\\ee^{-2}\\approx0.135$.",
-"src": "mol-lcao-h2plus#1"
-},
-{
-"id": "L18-007",
-"lec": "L18",
-"type": "calc",
-"level": 2,
-"q": "Which expression gives $E_+^{\\rm el}$ in terms of $J,K,S$ (hartree, $E_{1s}=-\\tfrac12$)?",
-"choices": [
-"$-\\frac12-\\frac{J-K}{1+S}$",
-"$-\\frac12-\\frac{J+K}{1-S}$",
-"$-\\frac12-(J+K)(1+S)$",
-"$-\\frac12-\\frac{J+K}{1+S}$",
-"$-\\frac12-\\frac{J+K}{2(1+S)}$"
-],
-"answer": 3,
-"why": "$E_\\pm=(H_{AA}\\pm H_{AB})/(1\\pm S)$ with $H_{AA}=-\\frac12-J$ and $H_{AB}=-\\frac12S-K$. (A) has the wrong sign of $K$; (B) is the denominator of the antibonding orbital; (C) multiplies instead of dividing; (E) normalises with an extra factor 2.",
-"t": "LCAO energy of H$_2^+$ · Electronic energy of $\\phi_+$ (hartree)",
-"s": "H$_2^+$ at $R=2\\,a_0$ with the $1s$ LCAO orbitals $\\phi_\\pm=(\\phi_A\\pm\\phi_B)/\\sqrt{2(1\\pm S)}$. In atomic units\n$S=\\ee^{-R}(1+R+R^2/3)\\approx0.6$, $J=1/R-\\ee^{-2R}(1+1/R)\\approx0.47$, $K=\\ee^{-R}(1+R)\\approx0.4$ (hartree).\n$1\\ E_h\\approx27$ eV, $\\ee^{-2}\\approx0.135$.",
-"src": "mol-lcao-h2plus#2"
-},
-{
-"id": "L18-008",
-"lec": "L18",
-"type": "calc",
-"level": 2,
-"q": "Roughly what is $U_+(R)=E_+^{\\rm el}+1/R$ at $R=2a_0$, measured from H(1s)+p (negative = bound)? Use $(J+K)/(1+S)\\approx0.55$.",
-"choices": [
-"About $-15$ eV",
-"About $-0.15$ eV",
-"About $-1.5$ eV",
-"About $+1.5$ eV",
-"About $+15$ eV"
-],
-"answer": 2,
-"why": "$E_+^{\\rm el}+\\frac12\\approx-0.55\\ E_h$ and $1/R=+0.5\\ E_h$, giving $\\approx-0.05\\ E_h\\approx-1.5$ eV. (A) drops the nuclear repulsion partly; (D) takes the wrong sign.",
-"t": "LCAO energy of H$_2^+$ · Binding at this R",
-"s": "H$_2^+$ at $R=2\\,a_0$ with the $1s$ LCAO orbitals $\\phi_\\pm=(\\phi_A\\pm\\phi_B)/\\sqrt{2(1\\pm S)}$. In atomic units\n$S=\\ee^{-R}(1+R+R^2/3)\\approx0.6$, $J=1/R-\\ee^{-2R}(1+1/R)\\approx0.47$, $K=\\ee^{-R}(1+R)\\approx0.4$ (hartree).\n$1\\ E_h\\approx27$ eV, $\\ee^{-2}\\approx0.135$.",
-"src": "mol-lcao-h2plus#3"
-},
-{
-"id": "L18-009",
-"lec": "L18",
-"type": "calc",
-"level": 2,
-"q": "What do both $U_\\pm$ tend to for $R\\to\\infty$?",
-"choices": [
-"$-4\\,\\Ry$ (He$^+$)",
-"$0$",
-"$-\\tfrac12\\,\\Ry$",
-"$-1\\,\\Ry$ (H(1s) + p)",
-"$-2\\,\\Ry$ (two hydrogen atoms)"
-],
-"answer": 3,
-"why": "$S,K,J\\to0$ and the electron sits in a hydrogen $1s$ orbital. (A) would need the electron to be bound to a charge $2$; (B) is the free electron; (E) has two electrons.",
-"t": "LCAO energy of H$_2^+$ · Limit R → ∞",
-"s": "H$_2^+$ at $R=2\\,a_0$ with the $1s$ LCAO orbitals $\\phi_\\pm=(\\phi_A\\pm\\phi_B)/\\sqrt{2(1\\pm S)}$. In atomic units\n$S=\\ee^{-R}(1+R+R^2/3)\\approx0.6$, $J=1/R-\\ee^{-2R}(1+1/R)\\approx0.47$, $K=\\ee^{-R}(1+R)\\approx0.4$ (hartree).\n$1\\ E_h\\approx27$ eV, $\\ee^{-2}\\approx0.135$.",
-"src": "mol-lcao-h2plus#4"
-},
-{
-"id": "L18-010",
-"lec": "L18",
-"type": "concept",
-"level": 1,
-"q": "What is the label of an orbital that is round about the axis but changes sign at the midpoint?",
-"choices": [
-"$\\sigma_g$",
-"$\\sigma_u$",
-"$\\pi_u$",
-"$\\pi_g$",
-"$\\delta_u$"
-],
-"answer": 1,
-"why": "$\\lambda=0$ (no nodal plane containing the axis) gives $\\sigma$; odd under inversion gives $u$ (antibonding). (A) is even; (D), (C) and (E) have $\\lambda\\ne0$.",
-"t": "Term symbols of molecular orbitals · Nodal plane between the nuclei",
-"s": "Orbitals of a homonuclear diatomic (axis $z$, nuclei at $\\pm z$), each holding one electron.",
-"src": "mol-term-symbols#0"
-},
-{
-"id": "L18-011",
-"lec": "L18",
-"type": "concept",
-"level": 1,
-"q": "An orbital has the same sign on both nuclei in the upper half-plane and the opposite sign in the lower half. Which label?",
-"choices": [
-"$\\pi_g$",
-"$\\sigma_g$",
-"$\\sigma_u$",
-"$\\pi_u$",
-"$\\delta_g$"
-],
-"answer": 3,
-"why": "One nodal plane containing the axis gives $\\pi$; inversion maps up to down and flips the sign, so $u$. (A) has the wrong parity; (C) and (B) have no axial node; (E) has two axial nodal planes.",
-"t": "Term symbols of molecular orbitals · Two lobes above, two below the axis",
-"s": "Orbitals of a homonuclear diatomic (axis $z$, nuclei at $\\pm z$), each holding one electron.",
-"src": "mol-term-symbols#1"
-},
-{
-"id": "L18-012",
+"id": "L18-003",
 "lec": "L18",
 "type": "concept",
 "level": 1,
@@ -23878,45 +7972,7 @@ window.QUESTIONS = [
 "src": "mol-term-symbols#2"
 },
 {
-"id": "L18-013",
-"lec": "L18",
-"type": "concept",
-"level": 1,
-"q": "What is the term symbol of the H$_2$ ground state $\\sigma_g^2$?",
-"choices": [
-"${}^3\\Sigma_u^+$",
-"${}^3\\Sigma_g^+$",
-"${}^2\\Sigma_g^+$",
-"${}^1\\Sigma_u^+$",
-"${}^1\\Sigma_g^+$"
-],
-"answer": 4,
-"why": "Closed shell means spin singlet, $\\Lambda=0$ and even parity. (C) is a doublet (odd electron number); (A) and (D) are $u$; (B) is a triplet, which a closed shell cannot be.",
-"t": "Term symbols of molecular orbitals · H$_2$ ground state",
-"s": "Orbitals of a homonuclear diatomic (axis $z$, nuclei at $\\pm z$), each holding one electron.",
-"src": "mol-term-symbols#3"
-},
-{
-"id": "L18-014",
-"lec": "L18",
-"type": "concept",
-"level": 1,
-"q": "With which spin state does the spatially antisymmetric $\\sigma_g\\sigma_u$ combination go, and what is its term?",
-"choices": [
-"The singlet, ${}^1\\Sigma_u^+$",
-"The triplet, ${}^3\\Sigma_u^+$",
-"The singlet, ${}^1\\Sigma_g^+$",
-"The triplet, ${}^3\\Sigma_g^+$",
-"The triplet, ${}^3\\Sigma_u^-$"
-],
-"answer": 1,
-"why": "Total antisymmetry requires antisymmetric space with symmetric spin (triplet); $g\\times u=u$ and $\\Lambda=0$ with a $+$ reflection symmetry. (A) and (C) assign the wrong spin; (D) the wrong parity; (E) the wrong reflection symmetry.",
-"t": "Term symbols of molecular orbitals · Triplet from σgσu",
-"s": "Orbitals of a homonuclear diatomic (axis $z$, nuclei at $\\pm z$), each holding one electron.",
-"src": "mol-term-symbols#4"
-},
-{
-"id": "L18-015",
+"id": "L18-004",
 "lec": "L18",
 "type": "quiz",
 "level": 1,
@@ -23935,33 +7991,7 @@ window.QUESTIONS = [
 "src": "qz3-q14-h2plus-bonding#0"
 },
 {
-"id": "L18-016",
-"lec": "L18",
-"type": "quiz",
-"level": 1,
-"q": "Curves 1 and 2 are the two LCAO orbitals along the molecular axis. Why does an electron in orbital 2 have a higher energy than in orbital 1?",
-"choices": [
-"The electron is shielded from both nuclei",
-"The two nuclei repel more strongly",
-"The electron is excluded from the region around the nuclei by Pauli",
-"The orbital is more localised on one atom",
-"It has a nodal plane between the nuclei: little density in the bond region and higher kinetic energy"
-],
-"answer": 4,
-"why": "The node in the mid-plane forces the density away from where it would attract both nuclei, and extra curvature raises the kinetic energy. Shielding and Pauli are irrelevant for one electron, and $\\sigma_u$ is delocalised over both atoms.",
-"t": "Christmas quiz · Q14 — bonding orbital of $\\mathrm{H}_2^+$ · Antibonding",
-"s": "$\\mathrm{H}_2^+$ with the LCAO orbitals $\\sigma_g\\propto\\phi_A+\\phi_B$ and $\\sigma_u\\propto\\phi_A-\\phi_B$.",
-"src": "qz3-q14-h2plus-bonding#1",
-"fig": [
-{
-"f": "quiz_c_h2plus_orbitals.svg",
-"w": 343,
-"h": 219
-}
-]
-},
-{
-"id": "L18-017",
+"id": "L18-005",
 "lec": "L18",
 "type": "quiz",
 "level": 1,
@@ -23987,7 +8017,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L18-018",
+"id": "L18-006",
 "lec": "L18",
 "type": "quiz",
 "level": 1,
@@ -24006,7 +8036,7 @@ window.QUESTIONS = [
 "src": "qz3-q14-h2plus-bonding#3"
 },
 {
-"id": "L18-019",
+"id": "L18-007",
 "lec": "L18",
 "type": "quiz",
 "level": 1,
@@ -24025,7 +8055,7 @@ window.QUESTIONS = [
 "src": "qz3-q15-heteronuclear-localisation#0"
 },
 {
-"id": "L18-020",
+"id": "L18-008",
 "lec": "L18",
 "type": "quiz",
 "level": 1,
@@ -24044,7 +8074,7 @@ window.QUESTIONS = [
 "src": "qz3-q15-heteronuclear-localisation#1"
 },
 {
-"id": "L18-021",
+"id": "L18-009",
 "lec": "L18",
 "type": "quiz",
 "level": 1,
@@ -24070,33 +8100,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L18-022",
-"lec": "L18",
-"type": "quiz",
-"level": 1,
-"q": "For $|E_a-E_b|\\gg|W|$, which atom does the lower (bonding) eigenstate live on?",
-"choices": [
-"On both atoms equally",
-"Mostly on the atom with the higher energy",
-"It depends on the sign of $W$",
-"The same atom as the antibonding state",
-"Mostly the atom with the lower orbital energy; the antibonding one on the other atom"
-],
-"answer": 4,
-"why": "The lower eigenstate is mostly the lower-energy atomic orbital, the upper eigenstate mostly the higher one. They are localised on different atoms, so \"both on the lower atom\" cannot be right; the sign of $W$ only changes the sign of the small admixture.",
-"t": "Christmas quiz · Q15 — two-orbital model, $|E_a-E_b|\\gg|W|$ · Where is the bonding orbital?",
-"s": "Two orthonormal orbitals with energies $E_a,E_b$ and coupling $W$: $H=\\begin{pmatrix}E_a&W\\\\W&E_b\\end{pmatrix}$.",
-"src": "qz3-q15-heteronuclear-localisation#3",
-"fig": [
-{
-"f": "quiz_c_two_level.svg",
-"w": 343,
-"h": 267
-}
-]
-},
-{
-"id": "L18-023",
+"id": "L18-010",
 "lec": "L18",
 "type": "concept",
 "level": 1,
@@ -24115,102 +8119,7 @@ window.QUESTIONS = [
 "src": "s10-bo-hamiltonian#0"
 },
 {
-"id": "L18-024",
-"lec": "L18",
-"type": "concept",
-"level": 1,
-"q": "What cannot be described by this electronic Hamiltonian alone?",
-"choices": [
-"The potential energy curve",
-"The binding of the molecule",
-"The overlap of the atomic orbitals",
-"Vibration and rotation of the molecule",
-"The electron wave function"
-],
-"answer": 3,
-"why": "With the nuclear kinetic energy removed, $R$ is fixed, so no vibration or rotation. (E), (B) and (A) come out of the electronic problem; (C) is an input.",
-"t": "Born–Oppenheimer Hamiltonian of HD$^+$ · Consequence of dropping it",
-"s": "The BO electronic Hamiltonian of H$_2^+$ at fixed internuclear distance $R$ is\n$H=-\\frac{\\hbar^2}{2m}\\nabla^2-\\frac{e^2}{4\\pi\\epsilon_0}\\left(\\frac1{r_A}+\\frac1{r_B}-\\frac1R\\right)$.\nConsider HD$^+$ (proton plus deuteron plus one electron) in the same approximation.",
-"src": "s10-bo-hamiltonian#1"
-},
-{
-"id": "L18-025",
-"lec": "L18",
-"type": "concept",
-"level": 1,
-"q": "How does the BO potential curve of HD$^+$ differ from that of H$_2^+$?",
-"choices": [
-"It is identical, because the Hamiltonian contains no nuclear mass",
-"It is twice as deep",
-"It is deeper by a factor $\\sqrt2$",
-"It is shallower, because the zero-point energy is larger",
-"It is shifted to larger $R$ by $\\sqrt2$"
-],
-"answer": 0,
-"why": "Masses enter only through the neglected nuclear kinetic energy, so the isotope effect shows up in the vibrational and rotational levels. (E)–(C) change the curve; (D) is the effect on $D_0$, not on the curve.",
-"t": "Born–Oppenheimer Hamiltonian of HD$^+$ · Isotope effect",
-"s": "The BO electronic Hamiltonian of H$_2^+$ at fixed internuclear distance $R$ is\n$H=-\\frac{\\hbar^2}{2m}\\nabla^2-\\frac{e^2}{4\\pi\\epsilon_0}\\left(\\frac1{r_A}+\\frac1{r_B}-\\frac1R\\right)$.\nConsider HD$^+$ (proton plus deuteron plus one electron) in the same approximation.",
-"src": "s10-bo-hamiltonian#2"
-},
-{
-"id": "L18-026",
-"lec": "L18",
-"type": "concept",
-"level": 1,
-"q": "Why can the electron be assumed to follow the nuclei adiabatically?",
-"choices": [
-"The nuclei do not move",
-"The electron is in a bound state, so it is static",
-"The electron has no charge",
-"The proton mass is infinite",
-"The electron mass is a factor $\\approx1/1836$ smaller than the proton mass, so it moves much faster"
-],
-"answer": 4,
-"why": "The time-scale ratio is $\\sim\\sqrt{m/M}$ for vibrations. (A) and (D) are the limit, not the reason; (C) is false; (B) confuses bound with static.",
-"t": "Born–Oppenheimer Hamiltonian of HD$^+$ · Why is the approximation valid?",
-"s": "The BO electronic Hamiltonian of H$_2^+$ at fixed internuclear distance $R$ is\n$H=-\\frac{\\hbar^2}{2m}\\nabla^2-\\frac{e^2}{4\\pi\\epsilon_0}\\left(\\frac1{r_A}+\\frac1{r_B}-\\frac1R\\right)$.\nConsider HD$^+$ (proton plus deuteron plus one electron) in the same approximation.",
-"src": "s10-bo-hamiltonian#3"
-},
-{
-"id": "L18-027",
-"lec": "L18",
-"type": "calc",
-"level": 2,
-"q": "What does the $A\\leftrightarrow B$ symmetry of the problem require for the coefficients?",
-"choices": [
-"$c_A=c_B=0$",
-"$c_B=\\pm c_A$",
-"$c_B=\\pm ic_A$",
-"$c_B=\\pm c_A^2$",
-"$c_A=1$, $c_B$ arbitrary"
-],
-"answer": 1,
-"why": "The Hamiltonian commutes with the exchange of the two centres, so eigenfunctions are even or odd. (C) would be a complex phase; (D) is not linear; (E) breaks the symmetry.",
-"t": "LCAO normalisation with overlap · Symmetry argument",
-"s": "Trial function $\\psi=c_A\\phi_A+c_B\\phi_B$ for an electron shared by two identical atoms, $\\phi_{A,B}$ real and normalised, $S=\\int\\phi_A\\phi_B$,\n$E_{AA}=E_{BB}=\\bra{\\phi_A}H\\ket{\\phi_A}$, $E_{AB}=E_{BA}=\\bra{\\phi_A}H\\ket{\\phi_B}$.",
-"src": "s10-lcao-normalisation#0"
-},
-{
-"id": "L18-028",
-"lec": "L18",
-"type": "calc",
-"level": 2,
-"q": "What is the normalised bonding/antibonding function?",
-"choices": [
-"$\\psi_\\pm=(\\phi_A\\pm\\phi_B)/\\sqrt{2\\pm2S}$",
-"$\\psi_\\pm=(\\phi_A\\pm\\phi_B)/(2\\pm2S)$",
-"$\\psi_\\pm=(\\phi_A\\pm\\phi_B)/\\sqrt2$",
-"$\\psi_\\pm=(\\phi_A\\pm\\phi_B)/\\sqrt{1\\pm S}$",
-"$\\psi_\\pm=(\\phi_A\\pm\\phi_B)/\\sqrt{2\\pm S}$"
-],
-"answer": 0,
-"why": "$\\int(\\phi_A\\pm\\phi_B)^2=2\\pm2S$. (C) neglects the overlap; (B) forgets the square root; (D) and (E) forget a factor 2.",
-"t": "LCAO normalisation with overlap · Normalisation constant",
-"s": "Trial function $\\psi=c_A\\phi_A+c_B\\phi_B$ for an electron shared by two identical atoms, $\\phi_{A,B}$ real and normalised, $S=\\int\\phi_A\\phi_B$,\n$E_{AA}=E_{BB}=\\bra{\\phi_A}H\\ket{\\phi_A}$, $E_{AB}=E_{BA}=\\bra{\\phi_A}H\\ket{\\phi_B}$.",
-"src": "s10-lcao-normalisation#1"
-},
-{
-"id": "L18-029",
+"id": "L18-011",
 "lec": "L18",
 "type": "calc",
 "level": 2,
@@ -24229,97 +8138,7 @@ window.QUESTIONS = [
 "src": "s10-lcao-normalisation#2"
 },
 {
-"id": "L18-030",
-"lec": "L18",
-"type": "calc",
-"level": 2,
-"q": "For $E_{AA}=-1$, $E_{AB}=-0.8$ and $S=0.5$ (arbitrary units), what are $E_g$ and $E_u$?",
-"choices": [
-"$E_g=-1.8$, $E_u=-0.2$",
-"$E_g=-0.6$, $E_u=-1.2$",
-"$E_g=-0.9$, $E_u=-0.1$",
-"$E_g=-1.2$, $E_u=-0.4$",
-"$E_g=-1.2$, $E_u=-1.6$"
-],
-"answer": 3,
-"why": "$E_g=-1.8/1.5=-1.2$, $E_u=-0.2/0.5=-0.4$. (A) forgets the denominator; (C) divides by 2; (E) and (B) pair the wrong signs, giving the lower state as antibonding.",
-"t": "LCAO normalisation with overlap · Numerical check",
-"s": "Trial function $\\psi=c_A\\phi_A+c_B\\phi_B$ for an electron shared by two identical atoms, $\\phi_{A,B}$ real and normalised, $S=\\int\\phi_A\\phi_B$,\n$E_{AA}=E_{BB}=\\bra{\\phi_A}H\\ket{\\phi_A}$, $E_{AB}=E_{BA}=\\bra{\\phi_A}H\\ket{\\phi_B}$.",
-"src": "s10-lcao-normalisation#3"
-},
-{
-"id": "L18-031",
-"lec": "L18",
-"type": "calc",
-"level": 2,
-"q": "Relative to the atomic level $E_{AA}=-1$ in the previous example, which is larger, the lowering of $E_g$ or the raising of $E_u$?",
-"choices": [
-"They are equal, $\\pm|E_{AB}|$",
-"Both are $2|E_{AB}|$",
-"The lowering of $E_g$ is larger",
-"Both vanish for $S\\ne0$",
-"The raising of $E_u$ is larger ($0.6$ versus $0.2$), because of the overlap denominator"
-],
-"answer": 4,
-"why": "Antibonding orbitals are more antibonding than bonding ones are bonding when $S>0$ (denominator $1-S<1$). (A) is the $S=0$ result; (C) has the wrong direction.",
-"t": "LCAO normalisation with overlap · Symmetric about the atomic level?",
-"s": "Trial function $\\psi=c_A\\phi_A+c_B\\phi_B$ for an electron shared by two identical atoms, $\\phi_{A,B}$ real and normalised, $S=\\int\\phi_A\\phi_B$,\n$E_{AA}=E_{BB}=\\bra{\\phi_A}H\\ket{\\phi_A}$, $E_{AB}=E_{BA}=\\bra{\\phi_A}H\\ket{\\phi_B}$.",
-"src": "s10-lcao-normalisation#4"
-},
-{
-"id": "L18-032",
-"lec": "L18",
-"type": "estimate",
-"level": 2,
-"q": "What is the binding energy $D_e$ of the $\\sigma_g$ curve?",
-"choices": [
-"$2.13\\,\\Ry\\approx29$ eV",
-"$1.13\\,\\Ry\\approx15$ eV",
-"$0.013\\,\\Ry\\approx0.18$ eV",
-"$0.13\\,\\Ry\\approx1.8$ eV",
-"$1\\,\\Ry=13.6$ eV"
-],
-"answer": 3,
-"why": "$D_e=1.13-1.00=0.13\\,\\Ry$. (B) forgets to subtract the atomic energy; (E) is the energy of the free atom; (C) is a decimal slip; (A) adds instead of subtracting.",
-"t": "Binding energy and thermal stability from the curve · Binding energy",
-"s": "LCAO potential curves of H$_2^+$ (nuclear repulsion included).\nUse $\\Ry\\approx13.6$ eV and $k_B\\cdot300\\,\\mathrm K\\approx0.026$ eV.",
-"src": "s10-binding-stability#0",
-"fig": [
-{
-"f": "quiz_c_h2plus_ry.svg",
-"w": 343,
-"h": 267
-}
-]
-},
-{
-"id": "L18-033",
-"lec": "L18",
-"type": "estimate",
-"level": 2,
-"q": "How does $D_e$ compare with $k_BT$ at 300 K?",
-"choices": [
-"About equal",
-"$D_e$ is about 70 times larger, so collisions at room temperature do not break the molecule",
-"$D_e$ is about 70 times smaller, so the molecule dissociates",
-"$D_e$ is about 7 times larger",
-"$D_e$ is about 700 times larger"
-],
-"answer": 1,
-"why": "$1.8/0.026\\approx70$, so the Boltzmann factor $\\ee^{-70}$ for dissociation is negligible. (C) has the wrong direction; (D) and (E) are slips of 10.",
-"t": "Binding energy and thermal stability from the curve · Stability at 300 K",
-"s": "LCAO potential curves of H$_2^+$ (nuclear repulsion included).\nUse $\\Ry\\approx13.6$ eV and $k_B\\cdot300\\,\\mathrm K\\approx0.026$ eV.",
-"src": "s10-binding-stability#1",
-"fig": [
-{
-"f": "quiz_c_h2plus_ry.svg",
-"w": 343,
-"h": 267
-}
-]
-},
-{
-"id": "L18-034",
+"id": "L18-012",
 "lec": "L18",
 "type": "estimate",
 "level": 2,
@@ -24345,33 +8164,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L18-035",
-"lec": "L18",
-"type": "estimate",
-"level": 2,
-"q": "At what temperature would $k_BT$ be comparable to $D_e$ (use $1$ eV $\\approx11600$ K)?",
-"choices": [
-"About 300 K",
-"About $2\\times10^{4}$ K",
-"About 2000 K",
-"About $2\\times10^{5}$ K",
-"About 100 K"
-],
-"answer": 1,
-"why": "$1.8\\ \\mathrm{eV}\\times11600\\approx2\\times10^4$ K. (D) is a power of ten too high; (A), (C) and (E) are too low.",
-"t": "Binding energy and thermal stability from the curve · Temperature scale",
-"s": "LCAO potential curves of H$_2^+$ (nuclear repulsion included).\nUse $\\Ry\\approx13.6$ eV and $k_B\\cdot300\\,\\mathrm K\\approx0.026$ eV.",
-"src": "s10-binding-stability#3",
-"fig": [
-{
-"f": "quiz_c_h2plus_ry.svg",
-"w": 343,
-"h": 267
-}
-]
-},
-{
-"id": "L18-036",
+"id": "L18-013",
 "lec": "L18",
 "type": "estimate",
 "level": 2,
@@ -24397,7 +8190,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L18-037",
+"id": "L18-014",
 "lec": "L18",
 "type": "concept",
 "level": 2,
@@ -24416,7 +8209,7 @@ window.QUESTIONS = [
 "src": "s10-improve-lcao#0"
 },
 {
-"id": "L18-038",
+"id": "L18-015",
 "lec": "L18",
 "type": "concept",
 "level": 2,
@@ -24435,204 +8228,7 @@ window.QUESTIONS = [
 "src": "s10-improve-lcao#1"
 },
 {
-"id": "L18-039",
-"lec": "L18",
-"type": "concept",
-"level": 2,
-"q": "What is the effect of enlarging the basis (more orbitals per centre)?",
-"choices": [
-"The energy can only rise",
-"The variational energy can only decrease and converges to the exact one",
-"The variational energy oscillates",
-"It changes the nuclear masses",
-"It has no effect, since $H_2^+$ has only one electron"
-],
-"answer": 1,
-"why": "More variational freedom gives a lower or equal energy (Ritz principle). (A) and (C) are wrong; (D) irrelevant; (E) false, the single electron still needs flexible orbitals.",
-"t": "Improving the LCAO result · Larger basis",
-"s": "The simple LCAO ansatz with fixed hydrogen $1s$ orbitals gives $R_e\\approx2.5a_0$ and $D_e\\approx1.8$ eV, versus $R_e=2.0a_0$ and $D_e=2.79$ eV.",
-"src": "s10-improve-lcao#2"
-},
-{
-"id": "L18-040",
-"lec": "L18",
-"type": "concept",
-"level": 2,
-"q": "Which of these does not improve the electronic energy of H$_2^+$?",
-"choices": [
-"Optimising the coefficients in the full ansatz",
-"Including $p$-orbital admixture",
-"Using a larger basis",
-"Scaling the orbitals",
-"Including the nuclear kinetic energy"
-],
-"answer": 4,
-"why": "The nuclear kinetic energy leaves the electronic problem altogether (it shifts the molecular levels, not $U(R)$). (D), (B), (C) and (A) all lower the variational energy.",
-"t": "Improving the LCAO result · Which is not an improvement?",
-"s": "The simple LCAO ansatz with fixed hydrogen $1s$ orbitals gives $R_e\\approx2.5a_0$ and $D_e\\approx1.8$ eV, versus $R_e=2.0a_0$ and $D_e=2.79$ eV.",
-"src": "s10-improve-lcao#3"
-},
-{
-"id": "L18-041",
-"lec": "L18",
-"type": "exam",
-"level": 3,
-"q": "In the BO treatment, what plays the role of a parameter?",
-"choices": [
-"The internuclear distance $R$",
-"The electron momentum",
-"The overlap $S$",
-"The electron mass",
-"The electron position"
-],
-"answer": 0,
-"why": "The nuclear kinetic energy is dropped and $R$ is fixed. (E) and (B) are the dynamic variables; (D) is a constant; (C) is a function of $R$.",
-"t": "H$_2^+$ LCAO — from Hamiltonian to thermal stability · Which variables are fixed?",
-"s": "Same setting as sheet 10, with the shorthand $\\Ry\\approx13.6$ eV: H$_2^+$, LCAO with the two $1s$ orbitals, nuclei fixed at $R$.",
-"src": "s10-exam-h2plus#0"
-},
-{
-"id": "L18-042",
-"lec": "L18",
-"type": "exam",
-"level": 3,
-"q": "Which expression gives the energy of the symmetric combination?",
-"choices": [
-"$E_g=(E_{AA}-E_{AB})/(1-S)$",
-"$E_g=E_{AA}+E_{AB}$",
-"$E_g=(E_{AA}+E_{AB})/\\sqrt{2+2S}$",
-"$E_g=(E_{AA}+E_{AB})/(2+2S)$",
-"$E_g=(E_{AA}+E_{AB})/(1+S)$"
-],
-"answer": 4,
-"why": "Norm squared $2+2S$ against numerator $2E_{AA}+2E_{AB}$. (A) is $E_u$; (C) and (D) mis-handle the norm; (B) neglects it.",
-"t": "H$_2^+$ LCAO — from Hamiltonian to thermal stability · Expression for $E_g(R)$",
-"s": "Same setting as sheet 10, with the shorthand $\\Ry\\approx13.6$ eV: H$_2^+$, LCAO with the two $1s$ orbitals, nuclei fixed at $R$.",
-"src": "s10-exam-h2plus#1"
-},
-{
-"id": "L18-043",
-"lec": "L18",
-"type": "exam",
-"level": 3,
-"q": "With $E_{AB}<0$ and $S>0$, which curve has a minimum?",
-"choices": [
-"$E_u$",
-"Both",
-"Neither",
-"$E_g$ only, since the coupling lowers the symmetric combination",
-"$E_u$ only, since $1-S$ is small"
-],
-"answer": 3,
-"why": "$E_g<E_{AA}$ because $E_{AB}<0$; $E_u>E_{AA}$. (A) and (E) invert the roles; (B) and (C) ignore the sign of $E_{AB}$.",
-"t": "H$_2^+$ LCAO — from Hamiltonian to thermal stability · Which curve binds?",
-"s": "Same setting as sheet 10, with the shorthand $\\Ry\\approx13.6$ eV: H$_2^+$, LCAO with the two $1s$ orbitals, nuclei fixed at $R$.",
-"src": "s10-exam-h2plus#2"
-},
-{
-"id": "L18-044",
-"lec": "L18",
-"type": "exam",
-"level": 3,
-"q": "Read the $\\sigma_g$ curve of the figure. What is its binding energy $D_e$ in eV?",
-"choices": [
-"About 0.18 eV",
-"About 1.8 eV",
-"About 18 eV",
-"About 15 eV",
-"About 0.013 eV"
-],
-"answer": 1,
-"why": "$0.13\\times13.6\\approx1.8$ eV. (D) is the total energy at the minimum; (A) and (C) are slips of 10.",
-"t": "H$_2^+$ LCAO — from Hamiltonian to thermal stability · Depth",
-"s": "Same setting as sheet 10, with the shorthand $\\Ry\\approx13.6$ eV: H$_2^+$, LCAO with the two $1s$ orbitals, nuclei fixed at $R$.",
-"src": "s10-exam-h2plus#3",
-"fig": [
-{
-"f": "quiz_c_h2plus_ry.svg",
-"w": 343,
-"h": 267
-}
-]
-},
-{
-"id": "L18-045",
-"lec": "L18",
-"type": "exam",
-"level": 3,
-"q": "Compared with $k_B\\cdot300\\,\\mathrm K\\approx0.026$ eV, is the ion stable at room temperature?",
-"choices": [
-"No, $D_e$ is smaller than $k_BT$",
-"Only in vacuum",
-"Yes, $D_e\\approx70\\,k_BT$, so thermal dissociation is negligible",
-"No, because the electron is only weakly bound",
-"Yes, but only if $T<10$ K"
-],
-"answer": 2,
-"why": "Ratio $\\approx70$. (A) and (D) have the wrong direction; (B) and (E) invent additional conditions.",
-"t": "H$_2^+$ LCAO — from Hamiltonian to thermal stability · Thermal stability",
-"s": "Same setting as sheet 10, with the shorthand $\\Ry\\approx13.6$ eV: H$_2^+$, LCAO with the two $1s$ orbitals, nuclei fixed at $R$.",
-"src": "s10-exam-h2plus#4"
-},
-{
-"id": "L18-046",
-"lec": "L18",
-"type": "exam",
-"level": 3,
-"q": "What do $E_g$ and $E_u$ approach for $R\\to\\infty$?",
-"choices": [
-"$E_{AA}$, the energy of an isolated hydrogen atom",
-"$E_{AB}$",
-"$2E_{AA}$",
-"$0$",
-"$-E_{AA}$"
-],
-"answer": 0,
-"why": "$S\\to0$ and $E_{AB}\\to0$, so both tend to $E_{AA}$. (D) is the free electron; (C) would be two atoms; (B) vanishes; (E) has the wrong sign.",
-"t": "H$_2^+$ LCAO — from Hamiltonian to thermal stability · Large-R limit",
-"s": "Same setting as sheet 10, with the shorthand $\\Ry\\approx13.6$ eV: H$_2^+$, LCAO with the two $1s$ orbitals, nuclei fixed at $R$.",
-"src": "s10-exam-h2plus#5"
-},
-{
-"id": "L18-047",
-"lec": "L18",
-"type": "concept",
-"level": 1,
-"q": "Why is $\\phi_A+\\phi_B$ bonding for two $1s$ orbitals?",
-"choices": [
-"It has a node between the nuclei",
-"It has the larger orbital angular momentum",
-"It has higher kinetic energy",
-"It has zero overlap",
-"It has constructive interference between the nuclei and no additional node, so the electron density is enhanced there"
-],
-"answer": 4,
-"why": "No extra node lowers the kinetic energy and piles up charge between the nuclei. (A) describes the antibonding one; (C) is the antibonding trend; (D) is wrong; (B) is irrelevant.",
-"t": "What makes the bonding combination? · Which is bonding?",
-"s": "Two identical atoms with orbitals $\\phi_A,\\phi_B$ form the combinations $\\phi_A\\pm\\phi_B$.",
-"src": "q3-lcao-bonding#0"
-},
-{
-"id": "L18-048",
-"lec": "L18",
-"type": "concept",
-"level": 1,
-"q": "How many nodal planes between the nuclei does $\\phi_A-\\phi_B$ have?",
-"choices": [
-"0",
-"3",
-"2",
-"1",
-"It depends on $R$"
-],
-"answer": 3,
-"why": "A single plane at the midpoint, perpendicular to the axis. (A) is the bonding one; (C) and (B) are too many; (E) the count does not change.",
-"t": "What makes the bonding combination? · Antibonding combination",
-"s": "Two identical atoms with orbitals $\\phi_A,\\phi_B$ form the combinations $\\phi_A\\pm\\phi_B$.",
-"src": "q3-lcao-bonding#1"
-},
-{
-"id": "L18-049",
+"id": "L18-016",
 "lec": "L18",
 "type": "concept",
 "level": 1,
@@ -24651,26 +8247,7 @@ window.QUESTIONS = [
 "src": "q3-lcao-bonding#2"
 },
 {
-"id": "L18-050",
-"lec": "L18",
-"type": "concept",
-"level": 1,
-"q": "For two $p$ orbitals directed perpendicular to the axis, which combination is bonding?",
-"choices": [
-"The one that changes sign across the axis ($\\pi_g^*$)",
-"None, because there is no overlap",
-"The one with equal signs on both nuclei (side-by-side, $\\pi_u$)",
-"Both are bonding",
-"Both are antibonding"
-],
-"answer": 2,
-"why": "Side-by-side in-phase lobes overlap constructively; this is $\\pi_u$. (A) is antibonding; (B) is false, the overlap is smaller but non-zero; (D) and (E) cannot both hold.",
-"t": "What makes the bonding combination? · Strong overlap",
-"s": "Two identical atoms with orbitals $\\phi_A,\\phi_B$ form the combinations $\\phi_A\\pm\\phi_B$.",
-"src": "q3-lcao-bonding#3"
-},
-{
-"id": "L18-051",
+"id": "L18-017",
 "lec": "L18",
 "type": "concept",
 "level": 2,
@@ -24696,199 +8273,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L18-052",
-"lec": "L18",
-"type": "concept",
-"level": 2,
-"q": "What is the exact binding energy $D_e$ and bond length $R_e$?",
-"choices": [
-"1.8 eV, 2.5 $a_0$",
-"2.8 eV, 2.0 $a_0$",
-"4.7 eV, 1.4 $a_0$",
-"2.8 eV, 2.5 $a_0$",
-"13.6 eV, 2.0 $a_0$"
-],
-"answer": 1,
-"why": "The lowest curve has its minimum near $-2.8$ eV at $2a_0$. 1.8 eV at $2.5a_0$ is the LCAO value; 4.7 eV at $1.4a_0$ belongs to neutral H$_2$.",
-"t": "Three potential curves of H$_2^+$ · Binding energy",
-"s": "Born–Oppenheimer potential curves of H$_2^+$ (nuclear repulsion included): two from the simple LCAO ansatz and one from an exact solution of the electronic problem.",
-"src": "fig-h2plus-curves#1",
-"fig": [
-{
-"f": "quiz_c_h2plus_three.svg",
-"w": 343,
-"h": 286
-}
-]
-},
-{
-"id": "L18-053",
-"lec": "L18",
-"type": "concept",
-"level": 2,
-"q": "A photon excites the molecule from the exact minimum vertically to curve 1. Roughly which photon energy is needed?",
-"choices": [
-"3 eV",
-"6 eV",
-"9 eV",
-"12 eV",
-"19 eV"
-],
-"answer": 3,
-"why": "At $R=2a_0$ curve 1 is at about $+9$ eV and the ground state at $-2.8$ eV: about 12 eV. 9 eV forgets the binding energy of the initial state.",
-"t": "Three potential curves of H$_2^+$ · Vertical excitation",
-"s": "Born–Oppenheimer potential curves of H$_2^+$ (nuclear repulsion included): two from the simple LCAO ansatz and one from an exact solution of the electronic problem.",
-"src": "fig-h2plus-curves#2",
-"fig": [
-{
-"f": "quiz_c_h2plus_three.svg",
-"w": 343,
-"h": 286
-}
-]
-},
-{
-"id": "L18-054",
-"lec": "L18",
-"type": "concept",
-"level": 2,
-"q": "What happens after this excitation?",
-"choices": [
-"It vibrates around the minimum of curve 1",
-"It dissociates into p + p + e$^-$",
-"It dissociates into H + p with zero kinetic energy",
-"The molecule dissociates into H + p with about 9 eV of kinetic energy",
-"It stays at $R=2a_0$ and re-emits a photon"
-],
-"answer": 3,
-"why": "Curve 1 is purely repulsive and ends at H(1s)+p (zero), so the energy above the asymptote, about 9 eV, becomes kinetic energy of the fragments. The nuclei move long before fluorescence.",
-"t": "Three potential curves of H$_2^+$ · After excitation",
-"s": "Born–Oppenheimer potential curves of H$_2^+$ (nuclear repulsion included): two from the simple LCAO ansatz and one from an exact solution of the electronic problem.",
-"src": "fig-h2plus-curves#3",
-"fig": [
-{
-"f": "quiz_c_h2plus_three.svg",
-"w": 343,
-"h": 286
-}
-]
-},
-{
 "id": "L19-001",
-"lec": "L19",
-"type": "concept",
-"level": 2,
-"q": "What do you obtain by multiplying out $(\\phi_A(1)+\\phi_B(1))(\\phi_A(2)+\\phi_B(2))$?",
-"choices": [
-"Only the covalent terms $\\phi_A(1)\\phi_B(2)+\\phi_B(1)\\phi_A(2)$",
-"Only the ionic terms $\\phi_A(1)\\phi_A(2)+\\phi_B(1)\\phi_B(2)$",
-"Covalent terms plus ionic terms, with equal weights",
-"Covalent terms with weight $S$ and ionic terms with weight $1-S$",
-"An antisymmetric function, because $\\sigma_g$ is bonding"
-],
-"answer": 2,
-"why": "The four products are the two covalent (one electron on each atom) and the two ionic (both on one atom) terms, each with coefficient 1. (A) is HL; (B) would be the pure ionic state; (D) invents an $R$-dependent weight; (E) confuses the spatial and spin parts.",
-"t": "H$_2$ — molecular-orbital versus Heitler–London wave function · Expand the MO product",
-"s": "Two electrons in H$_2$ with atomic $1s$ orbitals $\\phi_A,\\phi_B$ and $\\sigma_g=(\\phi_A+\\phi_B)/\\sqrt{2(1+S)}$.\nThe MO (Hund–Mulliken) ground state is $\\sigma_g(1)\\sigma_g(2)$ times a singlet spin function.\nHeitler–London (HL) uses $[\\phi_A(1)\\phi_B(2)+\\phi_B(1)\\phi_A(2)]$ times the singlet.",
-"src": "mol2-h2-mo-vs-hl#0"
-},
-{
-"id": "L19-002",
-"lec": "L19",
-"type": "concept",
-"level": 2,
-"q": "What fraction of the MO wave function $\\sigma_g(1)\\sigma_g(2)$ is ionic?",
-"choices": [
-"0 %",
-"50 %",
-"25 %",
-"75 %",
-"100 %"
-],
-"answer": 1,
-"why": "Two of the four terms of equal weight are ionic. (A) is HL; (C) and (D) miscount; (E) would make the bond a pure salt, H$^+$H$^-$.",
-"t": "H$_2$ — molecular-orbital versus Heitler–London wave function · Ionic fraction",
-"s": "Two electrons in H$_2$ with atomic $1s$ orbitals $\\phi_A,\\phi_B$ and $\\sigma_g=(\\phi_A+\\phi_B)/\\sqrt{2(1+S)}$.\nThe MO (Hund–Mulliken) ground state is $\\sigma_g(1)\\sigma_g(2)$ times a singlet spin function.\nHeitler–London (HL) uses $[\\phi_A(1)\\phi_B(2)+\\phi_B(1)\\phi_A(2)]$ times the singlet.",
-"src": "mol2-h2-mo-vs-hl#1"
-},
-{
-"id": "L19-003",
-"lec": "L19",
-"type": "concept",
-"level": 2,
-"q": "Which description is physically correct for the separation $R\\to\\infty$?",
-"choices": [
-"HL, because both electrons must sit on different atoms, giving two neutral H atoms",
-"Both are correct, because they differ only by normalisation",
-"Neither, because $\\sigma_g$ is bonding and the molecule never dissociates",
-"The MO form, because it is a single orbital product",
-"The MO form, because it has the lower energy at every $R$"
-],
-"answer": 0,
-"why": "At large $R$ the ground state is H(1s)+H(1s), which is the covalent HL structure. (D) and (E) wrongly favour the MO form (which keeps 50 % ionic terms); (B) is false, the ionic terms are physical content; (C) is wrong, the potential tends to a constant.",
-"t": "H$_2$ — molecular-orbital versus Heitler–London wave function · Which is better at large R?",
-"s": "Two electrons in H$_2$ with atomic $1s$ orbitals $\\phi_A,\\phi_B$ and $\\sigma_g=(\\phi_A+\\phi_B)/\\sqrt{2(1+S)}$.\nThe MO (Hund–Mulliken) ground state is $\\sigma_g(1)\\sigma_g(2)$ times a singlet spin function.\nHeitler–London (HL) uses $[\\phi_A(1)\\phi_B(2)+\\phi_B(1)\\phi_A(2)]$ times the singlet.",
-"src": "mol2-h2-mo-vs-hl#2"
-},
-{
-"id": "L19-004",
-"lec": "L19",
-"type": "concept",
-"level": 2,
-"q": "Ionic H$^+$+H$^-$ lies $I-A\\approx13.6-0.75\\approx13$ eV above 2 H. Where does the MO energy sit at $R\\to\\infty$ relative to 2 H?",
-"choices": [
-"About 0.6 eV above",
-"About 1.3 eV above",
-"About 6 eV above",
-"About 13 eV above",
-"About 13 eV below"
-],
-"answer": 2,
-"why": "Half covalent (energy 0) and half ionic (energy 13 eV) gives $\\approx6.5$ eV above. (D) would be a pure ionic state; (E) has the wrong sign; (A) and (B) are slips of the weight or a decimal.",
-"t": "H$_2$ — molecular-orbital versus Heitler–London wave function · Energy error of the MO limit",
-"s": "Two electrons in H$_2$ with atomic $1s$ orbitals $\\phi_A,\\phi_B$ and $\\sigma_g=(\\phi_A+\\phi_B)/\\sqrt{2(1+S)}$.\nThe MO (Hund–Mulliken) ground state is $\\sigma_g(1)\\sigma_g(2)$ times a singlet spin function.\nHeitler–London (HL) uses $[\\phi_A(1)\\phi_B(2)+\\phi_B(1)\\phi_A(2)]$ times the singlet.",
-"src": "mol2-h2-mo-vs-hl#3"
-},
-{
-"id": "L19-005",
-"lec": "L19",
-"type": "concept",
-"level": 2,
-"q": "Near $R_e$ the electrons really do spend part of the time on the same atom. What does that say about HL versus MO?",
-"choices": [
-"The ionic weight at $R_e$ is exactly 50 % in the true state",
-"HL is exact at $R_e$",
-"The MO ionic weight of 50 % is too small",
-"The MO form is better at $R_e$ (but wrong at large $R$), and HL misses ionic terms, underestimating them",
-"The ionic weight at $R_e$ is zero in both approximations"
-],
-"answer": 3,
-"why": "The true state has an intermediate ionic weight (HL: 0, MO: 50 %). Each form is accurate in a different region and both can be improved by mixing in the missing terms. (B) and (E) deny the ionic content at $R_e$; (C) has it the wrong way round; (A) is the MO value.",
-"t": "H$_2$ — molecular-orbital versus Heitler–London wave function · Near the equilibrium distance",
-"s": "Two electrons in H$_2$ with atomic $1s$ orbitals $\\phi_A,\\phi_B$ and $\\sigma_g=(\\phi_A+\\phi_B)/\\sqrt{2(1+S)}$.\nThe MO (Hund–Mulliken) ground state is $\\sigma_g(1)\\sigma_g(2)$ times a singlet spin function.\nHeitler–London (HL) uses $[\\phi_A(1)\\phi_B(2)+\\phi_B(1)\\phi_A(2)]$ times the singlet.",
-"src": "mol2-h2-mo-vs-hl#4"
-},
-{
-"id": "L19-006",
-"lec": "L19",
-"type": "concept",
-"level": 2,
-"q": "Why does restricted Hartree–Fock give a wrong H$_2$ dissociation limit?",
-"choices": [
-"It neglects the nuclear repulsion",
-"It neglects the Pauli principle",
-"It uses atomic orbitals that are too small at large $R$",
-"It neglects the exchange interaction between the electrons",
-"The two electrons are forced into the same spatial orbital, so the wave function keeps equal covalent and ionic terms"
-],
-"answer": 4,
-"why": "Both electrons in $\\sigma_g$ means 50 % ionic content at any $R$, so $R\\to\\infty$ is 2 H plus H$^+$H$^-$ half the time. (B) and (D) are false, a Slater determinant is antisymmetric and includes exchange; (A) is irrelevant (it vanishes as $R\\to\\infty$); (C) is not the issue.",
-"t": "Restricted Hartree–Fock for H$_2$ and configuration interaction · Why does RHF fail?",
-"s": "The restricted HF (RHF) ground state of H$_2$ is $\\Psi_1=\\sigma_g(1)\\sigma_g(2)$. Configuration interaction (CI) adds\n$\\Psi_2=\\sigma_u(1)\\sigma_u(2)$, with $\\sigma_{g,u}=(\\phi_A\\pm\\phi_B)/\\sqrt2$ (neglect $S$).",
-"src": "mol2-rhf-ci#0"
-},
-{
-"id": "L19-007",
 "lec": "L19",
 "type": "concept",
 "level": 2,
@@ -24907,140 +8292,7 @@ window.QUESTIONS = [
 "src": "mol2-rhf-ci#1"
 },
 {
-"id": "L19-008",
-"lec": "L19",
-"type": "concept",
-"level": 2,
-"q": "Which combination of $\\sigma_g^2$ and $\\sigma_u^2$ removes the ionic terms at large $R$?",
-"choices": [
-"$\\sigma_g^2+\\sigma_u^2$",
-"$\\sigma_g\\sigma_u+\\sigma_u\\sigma_g$",
-"$\\sigma_g^2+2\\sigma_u^2$",
-"$\\sigma_g^2-\\sigma_u^2$",
-"Any combination, because the ionic terms are always cancelled"
-],
-"answer": 3,
-"why": "$\\sigma_g^2=\\frac12(AA+BB+AB+BA)$ and $\\sigma_u^2=\\frac12(AA+BB-AB-BA)$, so the difference leaves only $AB+BA$, the covalent HL state. (A) doubles the ionic part; (C) keeps it; (B) has the wrong parity; (E) is false.",
-"t": "Restricted Hartree–Fock for H$_2$ and configuration interaction · Sign of the mixing",
-"s": "The restricted HF (RHF) ground state of H$_2$ is $\\Psi_1=\\sigma_g(1)\\sigma_g(2)$. Configuration interaction (CI) adds\n$\\Psi_2=\\sigma_u(1)\\sigma_u(2)$, with $\\sigma_{g,u}=(\\phi_A\\pm\\phi_B)/\\sqrt2$ (neglect $S$).",
-"src": "mol2-rhf-ci#2"
-},
-{
-"id": "L19-009",
-"lec": "L19",
-"type": "concept",
-"level": 2,
-"q": "What are the relative weights of $\\sigma_g^2$ and $\\sigma_u^2$ in the exact state at $R\\to\\infty$?",
-"choices": [
-"1 : 1",
-"2 : 1",
-"1 : 0",
-"0 : 1",
-"1 : 2"
-],
-"answer": 0,
-"why": "Equal weights give exact cancellation of the ionic terms. (C) is RHF; (B) and (E) leave a residual ionic part; (D) is the pure $\\sigma_u^2$.",
-"t": "Restricted Hartree–Fock for H$_2$ and configuration interaction · Weights at large R",
-"s": "The restricted HF (RHF) ground state of H$_2$ is $\\Psi_1=\\sigma_g(1)\\sigma_g(2)$. Configuration interaction (CI) adds\n$\\Psi_2=\\sigma_u(1)\\sigma_u(2)$, with $\\sigma_{g,u}=(\\phi_A\\pm\\phi_B)/\\sqrt2$ (neglect $S$).",
-"src": "mol2-rhf-ci#3"
-},
-{
-"id": "L19-010",
-"lec": "L19",
-"type": "concept",
-"level": 2,
-"q": "At the equilibrium distance, how large is the $\\sigma_u^2$ admixture in the CI ground state?",
-"choices": [
-"About 50 %",
-"A few percent",
-"About 90 %",
-"Exactly zero",
-"About 25 %"
-],
-"answer": 1,
-"why": "Near $R_e$ the bond is mostly MO-like and the correction is small but improves the energy. (A), (E) and (C) are the dissociation-limit regime; (D) would mean no correlation.",
-"t": "Restricted Hartree–Fock for H$_2$ and configuration interaction · Weights near R_e",
-"s": "The restricted HF (RHF) ground state of H$_2$ is $\\Psi_1=\\sigma_g(1)\\sigma_g(2)$. Configuration interaction (CI) adds\n$\\Psi_2=\\sigma_u(1)\\sigma_u(2)$, with $\\sigma_{g,u}=(\\phi_A\\pm\\phi_B)/\\sqrt2$ (neglect $S$).",
-"src": "mol2-rhf-ci#4"
-},
-{
-"id": "L19-011",
-"lec": "L19",
-"type": "concept",
-"level": 2,
-"q": "What are the eigenstates when $E_a=E_b$?",
-"choices": [
-"Localised states $\\ket a$ and $\\ket b$, with the same energy",
-"$(\\ket a\\pm\\ket b)/\\sqrt2$, delocalised, with energies $E_a\\pm2|W|$",
-"$(\\ket a\\pm i\\ket b)/\\sqrt2$, split by $|W|$",
-"$\\ket a$ and $\\ket b$, split by $W$",
-"$(\\ket a\\pm\\ket b)/\\sqrt2$, delocalised, with energies $E_a\\pm|W|$, so a splitting $2|W|$"
-],
-"answer": 4,
-"why": "Symmetry of the two atoms gives the gerade and ungerade combinations; the splitting is $2|W|$. (A) and (D) ignore the coupling; (B) double counts; (C) has the wrong relative phase.",
-"t": "Effective two-state model of a bond · Equal energies",
-"s": "One electron in two orbitals $\\ket a,\\ket b$ with energies $E_a,E_b$ and coupling $W$, $H=\\begin{pmatrix}E_a&W\\\\W&E_b\\end{pmatrix}$, $W<0$ (attractive).",
-"src": "mol2-two-state-model#0"
-},
-{
-"id": "L19-012",
-"lec": "L19",
-"type": "concept",
-"level": 2,
-"q": "What happens to the eigenstates for $|E_a-E_b|\\gg|W|$?",
-"choices": [
-"They stay equal superpositions $(\\ket a\\pm\\ket b)/\\sqrt2$",
-"The coupling vanishes, so the molecule falls apart",
-"They localise on the individual atoms, with only a small admixture of the other orbital",
-"They both localise on the lower atom",
-"They become degenerate"
-],
-"answer": 2,
-"why": "The mixing angle is $\\approx W/(E_a-E_b)\\to0$. (A) is the equal-energy limit; (D) cannot be since they are orthogonal; (B) the coupling is still present, only its effect is small; (E) the gap grows.",
-"t": "Effective two-state model of a bond · Large energy difference",
-"s": "One electron in two orbitals $\\ket a,\\ket b$ with energies $E_a,E_b$ and coupling $W$, $H=\\begin{pmatrix}E_a&W\\\\W&E_b\\end{pmatrix}$, $W<0$ (attractive).",
-"src": "mol2-two-state-model#1"
-},
-{
-"id": "L19-013",
-"lec": "L19",
-"type": "concept",
-"level": 2,
-"q": "With $|E_a-E_b|=10$ eV and $|W|=1$ eV, how large is the shift of the lower level by the coupling?",
-"choices": [
-"About 0.01 eV",
-"About 10 eV",
-"About 1 eV",
-"About 0.1 eV",
-"About 5 eV"
-],
-"answer": 3,
-"why": "Second-order perturbation theory gives $W^2/|E_a-E_b|=1/10=0.1$ eV (exact: $\\sqrt{25+1}-5=0.099$). (C) is first order, which vanishes because $W$ is off-diagonal; (A) squares twice.",
-"t": "Effective two-state model of a bond · Energy shift",
-"s": "One electron in two orbitals $\\ket a,\\ket b$ with energies $E_a,E_b$ and coupling $W$, $H=\\begin{pmatrix}E_a&W\\\\W&E_b\\end{pmatrix}$, $W<0$ (attractive).",
-"src": "mol2-two-state-model#2"
-},
-{
-"id": "L19-014",
-"lec": "L19",
-"type": "concept",
-"level": 2,
-"q": "In the bonding orbital of a heteronuclear molecule with $E_a<E_b$ and $|E_a-E_b|\\gg|W|$, which atom carries most of the weight?",
-"choices": [
-"Atom $b$, the higher-energy one",
-"Atom $b$, with the weight on $a$ about $(W/\\Delta E)^2$",
-"Both equally",
-"Atom $a$, with the weight on $b$ about $W/\\Delta E$",
-"Atom $a$, the lower-energy one, with the weight on $b$ about $(W/\\Delta E)^2$"
-],
-"answer": 4,
-"why": "The lower orbital gets mixed with the higher one only at amplitude $W/\\Delta E$, i.e. probability $(W/\\Delta E)^2\\approx1$ %. (A) and (B) invert the roles; (C) is the homonuclear case; (D) confuses amplitude and probability.",
-"t": "Effective two-state model of a bond · Which orbital dominates the bond?",
-"s": "One electron in two orbitals $\\ket a,\\ket b$ with energies $E_a,E_b$ and coupling $W$, $H=\\begin{pmatrix}E_a&W\\\\W&E_b\\end{pmatrix}$, $W<0$ (attractive).",
-"src": "mol2-two-state-model#3"
-},
-{
-"id": "L19-015",
+"id": "L19-002",
 "lec": "L19",
 "type": "concept",
 "level": 2,
@@ -25059,45 +8311,7 @@ window.QUESTIONS = [
 "src": "mol2-two-state-model#4"
 },
 {
-"id": "L19-016",
-"lec": "L19",
-"type": "calc",
-"level": 1,
-"q": "What is the bond order of H$_2^+$ ($\\sigma_g^1$)?",
-"choices": [
-"0",
-"1",
-"1/2",
-"3/2",
-"2"
-],
-"answer": 2,
-"why": "One bonding electron gives $\\frac12$. (B) is H$_2$; (A) is He$_2$.",
-"t": "Bond order of H$_2^+$, H$_2$, He$_2$, He$_2^+$ · Bond order of H$_2^+$",
-"s": "Fill the orbitals $\\sigma_g1s<\\sigma_u1s$ with the available electrons. Bond order = (bonding electrons − antibonding electrons)/2.",
-"src": "mol2-homonuclear-bond-order#0"
-},
-{
-"id": "L19-017",
-"lec": "L19",
-"type": "calc",
-"level": 1,
-"q": "What is the bond order of H$_2$ ($\\sigma_g^2$)?",
-"choices": [
-"1",
-"2",
-"0",
-"1/2",
-"3/2"
-],
-"answer": 0,
-"why": "$(2-0)/2=1$. (D) is H$_2^+$; (B) would need four bonding electrons.",
-"t": "Bond order of H$_2^+$, H$_2$, He$_2$, He$_2^+$ · Bond order of H$_2$",
-"s": "Fill the orbitals $\\sigma_g1s<\\sigma_u1s$ with the available electrons. Bond order = (bonding electrons − antibonding electrons)/2.",
-"src": "mol2-homonuclear-bond-order#1"
-},
-{
-"id": "L19-018",
+"id": "L19-003",
 "lec": "L19",
 "type": "calc",
 "level": 1,
@@ -25116,102 +8330,7 @@ window.QUESTIONS = [
 "src": "mol2-homonuclear-bond-order#2"
 },
 {
-"id": "L19-019",
-"lec": "L19",
-"type": "calc",
-"level": 1,
-"q": "How does the bond length change when H$_2$ is ionised to H$_2^+$ (removal of a bonding electron)?",
-"choices": [
-"It shortens, because there is less repulsion",
-"It halves, because one electron is lost",
-"It is unchanged, because the nuclei are fixed",
-"It lengthens to infinity, because the molecule dissociates",
-"It lengthens from 0.74 Å to about 1.06 Å, because the bond order drops from 1 to 1/2"
-],
-"answer": 4,
-"why": "Fewer bonding electrons weaken the bond; the experimental value for H$_2^+$ is 1.06 Å. (A) and (B) have the wrong direction; (C) neglects the BO curve change; (D) H$_2^+$ is bound.",
-"t": "Bond order of H$_2^+$, H$_2$, He$_2$, He$_2^+$ · Ionising H$_2$",
-"s": "Fill the orbitals $\\sigma_g1s<\\sigma_u1s$ with the available electrons. Bond order = (bonding electrons − antibonding electrons)/2.",
-"src": "mol2-homonuclear-bond-order#3"
-},
-{
-"id": "L19-020",
-"lec": "L19",
-"type": "calc",
-"level": 1,
-"q": "What is the term of the H$_2^+$ ground state $\\sigma_g^1$?",
-"choices": [
-"${}^1\\Sigma_g^+$",
-"${}^2\\Sigma_g^+$",
-"${}^3\\Sigma_g^+$",
-"${}^2\\Sigma_u^+$",
-"${}^2\\Pi_g$"
-],
-"answer": 1,
-"why": "One electron gives a spin doublet; $\\sigma$ means $\\Lambda=0$ and $g$ the parity. (A) is a closed shell singlet; (D) has the wrong parity; (C) needs two electrons; (E) has $\\Lambda=1$.",
-"t": "Bond order of H$_2^+$, H$_2$, He$_2$, He$_2^+$ · Ground state symmetry",
-"s": "Fill the orbitals $\\sigma_g1s<\\sigma_u1s$ with the available electrons. Bond order = (bonding electrons − antibonding electrons)/2.",
-"src": "mol2-homonuclear-bond-order#4"
-},
-{
-"id": "L19-021",
-"lec": "L19",
-"type": "concept",
-"level": 2,
-"q": "What is the bond order of N$_2$?",
-"choices": [
-"1",
-"2",
-"2.5",
-"3",
-"4"
-],
-"answer": 3,
-"why": "$(8-2)/2=3$ (a triple bond). (B) is O$_2$; (C) is O$_2^+$ or N$_2^-$; (E) counts all bonding electrons without subtracting.",
-"t": "Valence MOs of N$_2$ and O$_2$ · Bond order of N$_2$",
-"s": "Valence orbitals in order of increasing energy (N$_2$): $\\sigma_g2s<\\sigma_u^*2s<\\pi_u2p<\\sigma_g2p<\\pi_g^*2p<\\sigma_u^*2p$.\nN$_2$ has 10 valence electrons, O$_2$ has 12.",
-"src": "mol2-n2-o2#0"
-},
-{
-"id": "L19-022",
-"lec": "L19",
-"type": "concept",
-"level": 2,
-"q": "What is the ground-state term of N$_2$?",
-"choices": [
-"${}^3\\Sigma_g^-$",
-"${}^1\\Pi_u$",
-"${}^3\\Sigma_u^+$",
-"${}^1\\Sigma_g^+$",
-"${}^2\\Sigma_g^+$"
-],
-"answer": 3,
-"why": "All orbitals are filled (closed shells), so the state is $^1\\Sigma_g^+$. (A) is O$_2$; (B) and (C) need an open shell; (E) has an odd electron number.",
-"t": "Valence MOs of N$_2$ and O$_2$ · Term symbol of N$_2$",
-"s": "Valence orbitals in order of increasing energy (N$_2$): $\\sigma_g2s<\\sigma_u^*2s<\\pi_u2p<\\sigma_g2p<\\pi_g^*2p<\\sigma_u^*2p$.\nN$_2$ has 10 valence electrons, O$_2$ has 12.",
-"src": "mol2-n2-o2#1"
-},
-{
-"id": "L19-023",
-"lec": "L19",
-"type": "concept",
-"level": 2,
-"q": "What is the bond order of O$_2$ (two extra electrons in $\\pi_g^*$)?",
-"choices": [
-"2",
-"3",
-"1",
-"1.5",
-"4"
-],
-"answer": 0,
-"why": "$(8-4)/2=2$. (B) is N$_2$; (C) assumes both $\\pi^*$ electrons cancel two bonding pairs; (E) is wrong.",
-"t": "Valence MOs of N$_2$ and O$_2$ · Bond order of O$_2$",
-"s": "Valence orbitals in order of increasing energy (N$_2$): $\\sigma_g2s<\\sigma_u^*2s<\\pi_u2p<\\sigma_g2p<\\pi_g^*2p<\\sigma_u^*2p$.\nN$_2$ has 10 valence electrons, O$_2$ has 12.",
-"src": "mol2-n2-o2#2"
-},
-{
-"id": "L19-024",
+"id": "L19-004",
 "lec": "L19",
 "type": "concept",
 "level": 2,
@@ -25230,45 +8349,7 @@ window.QUESTIONS = [
 "src": "mol2-n2-o2#3"
 },
 {
-"id": "L19-025",
-"lec": "L19",
-"type": "concept",
-"level": 2,
-"q": "How does the O–O bond change on ionisation O$_2\\to$O$_2^+$ (removal of a $\\pi_g^*$ electron)?",
-"choices": [
-"Longer and weaker, because a valence electron is removed",
-"Shorter and stronger, because the bond order rises from 2 to 2.5",
-"The molecule dissociates",
-"Shorter, because the bond order rises from 2 to 3",
-"Unchanged, because the removed electron is a lone electron"
-],
-"answer": 1,
-"why": "The electron is antibonding, so removing it raises the bond order to 2.5 (bond length 1.12 Å versus 1.21 Å). (A) assumes the electron is bonding; (E) ignores the orbital's character; (D) has the wrong order; (C) O$_2^+$ is stable.",
-"t": "Valence MOs of N$_2$ and O$_2$ · Ionising O$_2$",
-"s": "Valence orbitals in order of increasing energy (N$_2$): $\\sigma_g2s<\\sigma_u^*2s<\\pi_u2p<\\sigma_g2p<\\pi_g^*2p<\\sigma_u^*2p$.\nN$_2$ has 10 valence electrons, O$_2$ has 12.",
-"src": "mol2-n2-o2#4"
-},
-{
-"id": "L19-026",
-"lec": "L19",
-"type": "concept",
-"level": 1,
-"q": "Which atomic $2p$ orbitals can form $\\sigma$ molecular orbitals?",
-"choices": [
-"$2p_x$ and $2p_y$",
-"$2p_x$ only",
-"All three",
-"None, since $\\sigma$ requires $s$ orbitals",
-"Only $2p_z$, because only it has no nodal plane containing the axis"
-],
-"answer": 4,
-"why": "$\\sigma$ needs rotational symmetry about the axis, which $2p_z$ has. (A) and (B) give $\\pi$; (C) and (D) are wrong.",
-"t": "σ/π and g/u labels of 2p combinations · Which orbitals form σ?",
-"s": "Diatomic with axis $z$, built from $2p$ orbitals on A and B. The $2p_z$ orbitals point along the axis, $2p_x,2p_y$ are perpendicular.",
-"src": "mol2-sigma-pi-labels#0"
-},
-{
-"id": "L19-027",
+"id": "L19-005",
 "lec": "L19",
 "type": "concept",
 "level": 1,
@@ -25287,102 +8368,7 @@ window.QUESTIONS = [
 "src": "mol2-sigma-pi-labels#1"
 },
 {
-"id": "L19-028",
-"lec": "L19",
-"type": "concept",
-"level": 1,
-"q": "How many electrons fit into the $\\pi_u$ level (both orientations, with spin)?",
-"choices": [
-"4",
-"8",
-"1",
-"6",
-"2"
-],
-"answer": 0,
-"why": "Two degenerate orbitals ($\\pi_x,\\pi_y$) times two spin states. (E) is a single $\\sigma$ orbital; (B) is a full shell of $s,p$; (D) is the capacity of three orbitals.",
-"t": "σ/π and g/u labels of 2p combinations · Electron capacity",
-"s": "Diatomic with axis $z$, built from $2p$ orbitals on A and B. The $2p_z$ orbitals point along the axis, $2p_x,2p_y$ are perpendicular.",
-"src": "mol2-sigma-pi-labels#2"
-},
-{
-"id": "L19-029",
-"lec": "L19",
-"type": "concept",
-"level": 1,
-"q": "What is the label of the antibonding $\\pi$ orbital from $2p_x$?",
-"choices": [
-"$\\pi_u^*$",
-"$\\pi_g^*$",
-"$\\sigma_g^*$",
-"$\\sigma_u^*$",
-"$\\delta_g^*$"
-],
-"answer": 1,
-"why": "The bonding $\\pi_u$ has the opposite parity, so the antibonding partner is $\\pi_g^*$. (A) repeats the parity of the bonding one; (C) and (D) are $\\sigma$; (E) is $\\delta$.",
-"t": "σ/π and g/u labels of 2p combinations · Parity of the antibonding π",
-"s": "Diatomic with axis $z$, built from $2p$ orbitals on A and B. The $2p_z$ orbitals point along the axis, $2p_x,2p_y$ are perpendicular.",
-"src": "mol2-sigma-pi-labels#3"
-},
-{
-"id": "L19-030",
-"lec": "L19",
-"type": "concept",
-"level": 2,
-"q": "What is the angle between two $sp^2$ hybrids?",
-"choices": [
-"$90^\\circ$",
-"$109.5^\\circ$",
-"$120^\\circ$",
-"$180^\\circ$",
-"$60^\\circ$"
-],
-"answer": 2,
-"why": "$\\cos\\theta=-\\frac12$ gives $120^\\circ$ (planar triangle). (B) is $sp^3$; (D) is $sp$; (A) is pure $p$; (E) is wrong.",
-"t": "Hybridisation sp, sp$^2$, sp$^3$ · Angle for sp$^2$",
-"s": "A hybrid $sp^n$ orbital has $p$ to $s$ weight ratio $n:1$; two such orbitals are orthogonal when $\\cos\\theta=-1/n$.",
-"src": "mol2-hybridisation#0"
-},
-{
-"id": "L19-031",
-"lec": "L19",
-"type": "concept",
-"level": 2,
-"q": "Which hybridisation and geometry has the carbon atom in CH$_4$?",
-"choices": [
-"No hybridisation, $90^\\circ$",
-"$sp^2$, planar, $120^\\circ$",
-"$sp$, linear, $180^\\circ$",
-"$sp^3$, planar, $90^\\circ$",
-"$sp^3$, tetrahedral, $109.5^\\circ$"
-],
-"answer": 4,
-"why": "$\\cos\\theta=-\\frac13$ for $n=3$ and four equivalent bonds. (B) is ethylene; (C) acetylene; (D) mixes the hybridisation with the wrong angle; (A) contradicts the observed equal C–H bonds.",
-"t": "Hybridisation sp, sp$^2$, sp$^3$ · Methane",
-"s": "A hybrid $sp^n$ orbital has $p$ to $s$ weight ratio $n:1$; two such orbitals are orthogonal when $\\cos\\theta=-1/n$.",
-"src": "mol2-hybridisation#1"
-},
-{
-"id": "L19-032",
-"lec": "L19",
-"type": "concept",
-"level": 2,
-"q": "How many $\\sigma$ and $\\pi$ bonds does C$_2$H$_4$ have?",
-"choices": [
-"4 $\\sigma$, 2 $\\pi$",
-"6 $\\sigma$, 0 $\\pi$",
-"5 $\\sigma$, 2 $\\pi$",
-"5 $\\sigma$, 1 $\\pi$",
-"3 $\\sigma$, 3 $\\pi$"
-],
-"answer": 3,
-"why": "Four C–H and one C–C $\\sigma$ bonds (each carbon is $sp^2$), plus one $\\pi$ bond from the remaining $p_z$. (A) forgets the C–C $\\sigma$; (B) is ethane; (C) is the acetylene count of $\\pi$; (E) invalid.",
-"t": "Hybridisation sp, sp$^2$, sp$^3$ · Ethylene",
-"s": "A hybrid $sp^n$ orbital has $p$ to $s$ weight ratio $n:1$; two such orbitals are orthogonal when $\\cos\\theta=-1/n$.",
-"src": "mol2-hybridisation#2"
-},
-{
-"id": "L19-033",
+"id": "L19-006",
 "lec": "L19",
 "type": "concept",
 "level": 2,
@@ -25401,45 +8387,7 @@ window.QUESTIONS = [
 "src": "mol2-hybridisation#3"
 },
 {
-"id": "L19-034",
-"lec": "L19",
-"type": "concept",
-"level": 2,
-"q": "How many $\\pi$ electrons does benzene have, and what is the hybridisation of its carbons?",
-"choices": [
-"6, $sp^3$",
-"6, $sp^2$, delocalised",
-"12, $sp^2$",
-"3, $sp^2$",
-"6, $sp$"
-],
-"answer": 1,
-"why": "Each of the 6 carbons is $sp^2$ in the planar ring and contributes one $p_z$ electron to the delocalised $\\pi$ system. (A) and (E) have the wrong hybridisation; (C) counts all valence electrons; (D) counts bonds as electrons.",
-"t": "Hybridisation sp, sp$^2$, sp$^3$ · Benzene",
-"s": "A hybrid $sp^n$ orbital has $p$ to $s$ weight ratio $n:1$; two such orbitals are orthogonal when $\\cos\\theta=-1/n$.",
-"src": "mol2-hybridisation#4"
-},
-{
-"id": "L19-035",
-"lec": "L19",
-"type": "concept",
-"level": 2,
-"q": "What fraction of an $sp^3$ hybrid orbital is $s$ character?",
-"choices": [
-"1/2",
-"1/4",
-"1/3",
-"3/4",
-"1/6"
-],
-"answer": 1,
-"why": "The $s$ weight is $1/(1+n)=1/4$ for $n=3$. (A) is $sp$; (C) is $sp^2$; (D) is the $p$ fraction.",
-"t": "Hybridisation sp, sp$^2$, sp$^3$ · Composition of sp$^3$",
-"s": "A hybrid $sp^n$ orbital has $p$ to $s$ weight ratio $n:1$; two such orbitals are orthogonal when $\\cos\\theta=-1/n$.",
-"src": "mol2-hybridisation#5"
-},
-{
-"id": "L19-036",
+"id": "L19-007",
 "lec": "L19",
 "type": "exam",
 "level": 3,
@@ -25458,26 +8406,7 @@ window.QUESTIONS = [
 "src": "mol2-h2-excited-states#0"
 },
 {
-"id": "L19-037",
-"lec": "L19",
-"type": "exam",
-"level": 3,
-"q": "Between $^1\\Sigma_u^+$ and $^3\\Sigma_u^+$ from $\\sigma_g\\sigma_u$, which lies lower and why?",
-"choices": [
-"The singlet, because the spin-antisymmetric function is more stable",
-"They are degenerate in the Born–Oppenheimer approximation",
-"The triplet, because the antisymmetric spatial function keeps the electrons apart (exchange integral $K>0$)",
-"The singlet, because the direct integral $J$ is smaller",
-"The triplet, because of the larger magnetic interaction"
-],
-"answer": 2,
-"why": "The energies are $E_0+J\\pm K$ with a lower triplet for $K>0$. (A) and (D) get the wrong ordering; (B) is false; (E) the splitting is electrostatic, not magnetic.",
-"t": "H$_2$ configurations from σg and σu · Which is lower, singlet or triplet?",
-"s": "Consider the two lowest orbitals $\\sigma_g$ (bonding) and $\\sigma_u$ (antibonding) of H$_2$ and the configurations\n$\\sigma_g^2$, $\\sigma_g\\sigma_u$ and $\\sigma_u^2$ (all with $\\Lambda=0$).",
-"src": "mol2-h2-excited-states#1"
-},
-{
-"id": "L19-038",
+"id": "L19-008",
 "lec": "L19",
 "type": "exam",
 "level": 3,
@@ -25496,45 +8425,7 @@ window.QUESTIONS = [
 "src": "mol2-h2-excited-states#2"
 },
 {
-"id": "L19-039",
-"lec": "L19",
-"type": "exam",
-"level": 3,
-"q": "Does the triplet $\\sigma_g\\sigma_u$ ${}^3\\Sigma_u^+$ have a bound minimum?",
-"choices": [
-"No, it is repulsive and dissociates into H(1s)+H(1s)",
-"Yes, because the triplet is lower than the singlet",
-"Yes, with bond order 1",
-"No, it dissociates into H$^+$+H$^-$",
-"Yes, as deep as the ground state"
-],
-"answer": 0,
-"why": "One bonding and one antibonding electron give bond order 0 (plus exchange keeps the electrons apart), hence a repulsive curve to two ground-state atoms. (E), (C) and (B) assume binding; (D) is the ionic limit and too high.",
-"t": "H$_2$ configurations from σg and σu · Dissociation",
-"s": "Consider the two lowest orbitals $\\sigma_g$ (bonding) and $\\sigma_u$ (antibonding) of H$_2$ and the configurations\n$\\sigma_g^2$, $\\sigma_g\\sigma_u$ and $\\sigma_u^2$ (all with $\\Lambda=0$).",
-"src": "mol2-h2-excited-states#3"
-},
-{
-"id": "L19-040",
-"lec": "L19",
-"type": "exam",
-"level": 3,
-"q": "Which quantity determines the energy ordering of the four states built from $\\sigma_g\\sigma_u$ singlet, triplet and $\\sigma_g^2$, $\\sigma_u^2$?",
-"choices": [
-"Only the orbital energies $\\varepsilon_g<\\varepsilon_u$",
-"Only the overlap $S$",
-"Only the nuclear repulsion",
-"Only the spin-orbit coupling",
-"The orbital energies and the Coulomb ($J$) and exchange ($K$) integrals"
-],
-"answer": 4,
-"why": "The configuration energy is the orbital energy sum plus $J$ and $\\pm K$ terms. (A) neglects the electron–electron terms; (C) is common to all states; (D) is small; (B) enters only through the orbitals.",
-"t": "H$_2$ configurations from σg and σu · Which MO feature drives the splitting?",
-"s": "Consider the two lowest orbitals $\\sigma_g$ (bonding) and $\\sigma_u$ (antibonding) of H$_2$ and the configurations\n$\\sigma_g^2$, $\\sigma_g\\sigma_u$ and $\\sigma_u^2$ (all with $\\Lambda=0$).",
-"src": "mol2-h2-excited-states#4"
-},
-{
-"id": "L19-041",
+"id": "L19-009",
 "lec": "L19",
 "type": "quiz",
 "level": 1,
@@ -25553,26 +8444,7 @@ window.QUESTIONS = [
 "src": "qz3-q16-rhf-dissociation#0"
 },
 {
-"id": "L19-042",
-"lec": "L19",
-"type": "quiz",
-"level": 1,
-"q": "What is the weight of the ionic terms ($\\mathrm{H}^+\\mathrm{H}^-$) in the restricted wavefunction at $R\\to\\infty$?",
-"choices": [
-"$0\\%$",
-"$25\\%$",
-"$75\\%$",
-"$100\\%$",
-"$50\\%$"
-],
-"answer": 4,
-"why": "Expanding $(\\phi_A+\\phi_B)(1)(\\phi_A+\\phi_B)(2)$ gives four terms of equal weight, two ionic ($AA$, $BB$) and two covalent ($AB$, $BA$): $2/4=50\\%$. The correct dissociation limit has $0\\%$.",
-"t": "Christmas quiz · Q16 — restricted Hartree–Fock for $\\mathrm{H}_2$ · Ionic weight",
-"s": "Restricted HF for $\\mathrm{H}_2$: both electrons in $\\sigma_g\\propto\\phi_A+\\phi_B$ (spin singlet), no spin-dependent interactions.",
-"src": "qz3-q16-rhf-dissociation#1"
-},
-{
-"id": "L19-043",
+"id": "L19-010",
 "lec": "L19",
 "type": "quiz",
 "level": 1,
@@ -25591,7 +8463,7 @@ window.QUESTIONS = [
 "src": "qz3-q16-rhf-dissociation#2"
 },
 {
-"id": "L19-044",
+"id": "L19-011",
 "lec": "L19",
 "type": "quiz",
 "level": 1,
@@ -25617,26 +8489,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L19-045",
-"lec": "L19",
-"type": "concept",
-"level": 2,
-"q": "What is the maximal probability to find the electron on $b$ for $\\Delta E=10$ eV and $|W|=1$ eV, $P_{\\max}=4W^2/(\\Delta E^2+4W^2)$?",
-"choices": [
-"100 %",
-"50 %",
-"20 %",
-"About 0.4 %",
-"About 4 %"
-],
-"answer": 4,
-"why": "$4/(100+4)\\approx4\\%$. (A) is the resonant case; (B) and (C) are too large; (D) is a power of ten too small.",
-"t": "Heteronuclear two-level coupling — how localised? · Transfer probability",
-"s": "An electron starts on atom $a$ of a heteronuclear molecule: orbital energies differ by $\\Delta E=E_a-E_b$, coupling $W$.",
-"src": "q3-heteronuclear-transfer#0"
-},
-{
-"id": "L19-046",
+"id": "L19-012",
 "lec": "L19",
 "type": "concept",
 "level": 2,
@@ -25655,26 +8508,7 @@ window.QUESTIONS = [
 "src": "q3-heteronuclear-transfer#1"
 },
 {
-"id": "L19-047",
-"lec": "L19",
-"type": "concept",
-"level": 2,
-"q": "What does localisation for large $\\Delta E$ mean for the bond type?",
-"choices": [
-"Strongly polar or ionic, with the shared electron mostly on the lower-energy atom",
-"No bond",
-"Purely covalent",
-"A metallic bond",
-"A bond with a node in the middle"
-],
-"answer": 0,
-"why": "Large energy difference means electrons spend most of the time on the more electronegative atom. (C) is the homonuclear case; (B) the bond still exists; (D), (E) are unrelated.",
-"t": "Heteronuclear two-level coupling — how localised? · Chemical bond",
-"s": "An electron starts on atom $a$ of a heteronuclear molecule: orbital energies differ by $\\Delta E=E_a-E_b$, coupling $W$.",
-"src": "q3-heteronuclear-transfer#2"
-},
-{
-"id": "L19-048",
+"id": "L19-013",
 "lec": "L19",
 "type": "concept",
 "level": 2,
@@ -25693,102 +8527,7 @@ window.QUESTIONS = [
 "src": "q3-heteronuclear-transfer#3"
 },
 {
-"id": "L19-049",
-"lec": "L19",
-"type": "exam",
-"level": 3,
-"q": "Which terms does $\\sigma_g(1)\\sigma_g(2)$ contain?",
-"choices": [
-"Only $\\phi_A(1)\\phi_B(2)$ terms",
-"Covalent $AB+BA$ and ionic $AA+BB$ terms, with equal weights",
-"Only ionic terms",
-"Covalent terms with weight 3/4",
-"No electron–electron correlation terms"
-],
-"answer": 1,
-"why": "Multiplying out gives four terms of equal weight. (A) is HL; (C) is a pure ionic state; (D) invents a weight; (E) describes something else.",
-"t": "Dissociation of H$_2$ in restricted Hartree–Fock · Expanding the product",
-"s": "The restricted HF wave function of H$_2$ is $\\sigma_g(1)\\sigma_g(2)$ times a singlet spin function, $\\sigma_g=(\\phi_A+\\phi_B)/\\sqrt2$ (neglect $S$).\nThe ionisation energy of H is 13.6 eV and its electron affinity 0.75 eV.",
-"src": "q3-exam-rhf-dissociation#0"
-},
-{
-"id": "L19-050",
-"lec": "L19",
-"type": "exam",
-"level": 3,
-"q": "At $R\\to\\infty$ what is the RHF energy relative to two separate H atoms?",
-"choices": [
-"0",
-"About 13 eV above",
-"About 6 eV above (half the ionic energy)",
-"About 6 eV below",
-"About 0.6 eV above"
-],
-"answer": 2,
-"why": "Half of the wave function is ionic, which costs $\\approx13$ eV, giving $\\approx6.5$ eV. (A) is the exact limit; (B) would be pure ionic; (D) wrong sign; (E) a decimal slip.",
-"t": "Dissociation of H$_2$ in restricted Hartree–Fock · Energy at large R",
-"s": "The restricted HF wave function of H$_2$ is $\\sigma_g(1)\\sigma_g(2)$ times a singlet spin function, $\\sigma_g=(\\phi_A+\\phi_B)/\\sqrt2$ (neglect $S$).\nThe ionisation energy of H is 13.6 eV and its electron affinity 0.75 eV.",
-"src": "q3-exam-rhf-dissociation#1"
-},
-{
-"id": "L19-051",
-"lec": "L19",
-"type": "exam",
-"level": 3,
-"q": "Why is the failure not repaired by a better choice of the orbital $\\sigma_g$?",
-"choices": [
-"Because the orbital is exact",
-"Because a single closed-shell determinant forces both electrons into the same spatial orbital, which always has 50 % ionic content",
-"Because the nuclear repulsion is missing",
-"Because HF has no kinetic energy",
-"Because $S\\to1$"
-],
-"answer": 1,
-"why": "The structure of the ansatz, not the orbital shape, is at fault. (A) is false; (C) and (D) are not so; (E) is wrong ($S\\to0$).",
-"t": "Dissociation of H$_2$ in restricted Hartree–Fock · Where does it fail?",
-"s": "The restricted HF wave function of H$_2$ is $\\sigma_g(1)\\sigma_g(2)$ times a singlet spin function, $\\sigma_g=(\\phi_A+\\phi_B)/\\sqrt2$ (neglect $S$).\nThe ionisation energy of H is 13.6 eV and its electron affinity 0.75 eV.",
-"src": "q3-exam-rhf-dissociation#2"
-},
-{
-"id": "L19-052",
-"lec": "L19",
-"type": "exam",
-"level": 3,
-"q": "How does configuration interaction repair it?",
-"choices": [
-"By adding $\\sigma_u^2$ with a plus sign",
-"By adding $\\sigma_g\\sigma_u$ with a plus sign",
-"By removing the antisymmetrisation",
-"By doubling the nuclear charge",
-"By adding $\\sigma_u^2$ with a minus sign, cancelling the ionic terms at large $R$"
-],
-"answer": 4,
-"why": "$\\sigma_g^2-\\sigma_u^2\\propto AB+BA$. (B) has the wrong parity; (C) violates the Pauli principle; (A) doubles the ionic part; (D) is nonsense.",
-"t": "Dissociation of H$_2$ in restricted Hartree–Fock · Repair",
-"s": "The restricted HF wave function of H$_2$ is $\\sigma_g(1)\\sigma_g(2)$ times a singlet spin function, $\\sigma_g=(\\phi_A+\\phi_B)/\\sqrt2$ (neglect $S$).\nThe ionisation energy of H is 13.6 eV and its electron affinity 0.75 eV.",
-"src": "q3-exam-rhf-dissociation#3"
-},
-{
-"id": "L19-053",
-"lec": "L19",
-"type": "exam",
-"level": 3,
-"q": "For a heteronuclear molecule with $|E_a-E_b|\\gg|W|$ (e.g. LiH), why is the MO picture closer to correct?",
-"choices": [
-"There is no bond",
-"The two atoms are always neutral",
-"The electrons are not correlated",
-"The two electrons are in the same orbital, which is mostly localised on one atom, so the ionic character is real",
-"The overlap is exactly 1"
-],
-"answer": 3,
-"why": "The bonding orbital sits mainly on the lower-energy atom, so the doubly occupied MO has genuine ionic character. (B) is false; (C) not so; (A) false; (E) false.",
-"t": "Dissociation of H$_2$ in restricted Hartree–Fock · Contrast with a heteronuclear case",
-"s": "The restricted HF wave function of H$_2$ is $\\sigma_g(1)\\sigma_g(2)$ times a singlet spin function, $\\sigma_g=(\\phi_A+\\phi_B)/\\sqrt2$ (neglect $S$).\nThe ionisation energy of H is 13.6 eV and its electron affinity 0.75 eV.",
-"src": "q3-exam-rhf-dissociation#4"
-},
-{
-"id": "L19-054",
+"id": "L19-014",
 "lec": "L19",
 "type": "concept",
 "level": 1,
@@ -25814,7 +8553,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L19-055",
+"id": "L19-015",
 "lec": "L19",
 "type": "concept",
 "level": 1,
@@ -25840,7 +8579,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L19-056",
+"id": "L19-016",
 "lec": "L19",
 "type": "concept",
 "level": 1,
@@ -25866,7 +8605,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L19-057",
+"id": "L19-017",
 "lec": "L19",
 "type": "concept",
 "level": 2,
@@ -25892,7 +8631,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L19-058",
+"id": "L19-018",
 "lec": "L19",
 "type": "concept",
 "level": 2,
@@ -25918,7 +8657,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L19-059",
+"id": "L19-019",
 "lec": "L19",
 "type": "concept",
 "level": 2,
@@ -25944,7 +8683,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L19-060",
+"id": "L19-020",
 "lec": "L19",
 "type": "concept",
 "level": 2,
@@ -25970,7 +8709,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L19-061",
+"id": "L19-021",
 "lec": "L19",
 "type": "concept",
 "level": 1,
@@ -25996,7 +8735,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L19-062",
+"id": "L19-022",
 "lec": "L19",
 "type": "concept",
 "level": 1,
@@ -26022,7 +8761,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L19-063",
+"id": "L19-023",
 "lec": "L19",
 "type": "concept",
 "level": 1,
@@ -26052,82 +8791,6 @@ window.QUESTIONS = [
 "lec": "L20",
 "type": "concept",
 "level": 2,
-"q": "How do the Born–Oppenheimer potential energy curves of D$_2^+$ and H$_2^+$ compare?",
-"choices": [
-"They are identical, because the nuclear masses do not enter the electronic problem at fixed $R$",
-"The D$_2^+$ curve is deeper, because the heavier nuclei bind the electron more strongly",
-"The D$_2^+$ minimum lies at a smaller $R$, because the heavier nuclei sit closer together",
-"They differ by a factor $\\sqrt2$ in energy, because the electron follows the heavier nuclei",
-"They are identical only for $v=0$, the curves differ for excited vibrational states"
-],
-"answer": 0,
-"why": "At fixed $R$ the electronic Hamiltonian contains only charges and the electron mass. (B) and (C) wrongly let the mass change the curve; (D) confuses the curve with the vibrational frequency; (E) mixes up the curve with its levels.",
-"t": "Molecule YES/NO block (exam style) · BO curves of H$_2^+$ and D$_2^+$",
-"s": "Typical final-exam concept questions on diatomic molecules (isotopes, selection rules, binding energies). One minute each.",
-"src": "mol-yesno-block#0"
-},
-{
-"id": "L20-002",
-"lec": "L20",
-"type": "concept",
-"level": 2,
-"q": "How do the vibrational level spacings of D$_2^+$ compare with those of H$_2^+$ in the same potential?",
-"choices": [
-"They are smaller by a factor $\\sqrt2$, because $\\omega\\propto\\mu^{-1/2}$",
-"They are larger by a factor $\\sqrt2$, because the heavier nuclei have more kinetic energy",
-"They are identical because the potential is identical",
-"They are smaller by a factor 2, because $\\omega\\propto\\mu^{-1}$",
-"They are larger by a factor 2, because the force constant doubles"
-],
-"answer": 0,
-"why": "The nuclear equation contains the reduced mass, so $\\omega=\\sqrt{k/\\mu}\\propto\\mu^{-1/2}$ with $\\mu_{D_2}=2\\mu_{H_2}$. (C) forgets the mass in the nuclear equation; (B) has the inverted power; (D) uses the rotational scaling $B\\propto\\mu^{-1}$; (E) assumes the force constant changes, but it is fixed by the BO curve.",
-"t": "Molecule YES/NO block (exam style) · Vibrational energies of D$_2^+$ versus H$_2^+$",
-"s": "Typical final-exam concept questions on diatomic molecules (isotopes, selection rules, binding energies). One minute each.",
-"src": "mol-yesno-block#1"
-},
-{
-"id": "L20-003",
-"lec": "L20",
-"type": "concept",
-"level": 2,
-"q": "How does the equilibrium distance $R_e$ of HD compare with that of H$_2$?",
-"choices": [
-"Larger, because D is heavier and pushes the nuclei apart",
-"Smaller, because the zero-point motion of D is smaller",
-"Smaller by $\\sqrt{3/4}$, the ratio of the reduced masses",
-"The same, because $R_e$ is the minimum of the mass-independent BO potential",
-"Larger by 2, because the moment of inertia doubles"
-],
-"answer": 3,
-"why": "The minimum of $U(R)$ does not depend on the nuclear masses. (A) and (E) confuse $R_e$ with the moment of inertia $\\mu R^2$ (which grows with $\\mu$ at fixed $R$); (B) and (C) attribute the mass dependence of $B$ and $\\omega$ to the geometry.",
-"t": "Molecule YES/NO block (exam style) · Equilibrium distance of HD",
-"s": "Typical final-exam concept questions on diatomic molecules (isotopes, selection rules, binding energies). One minute each.",
-"src": "mol-yesno-block#2"
-},
-{
-"id": "L20-004",
-"lec": "L20",
-"type": "concept",
-"level": 2,
-"q": "Why can CO absorb a single microwave photon and change $J\\to J+1$?",
-"choices": [
-"It has a permanent electric dipole moment to which the photon couples",
-"It has an unpaired electron whose spin couples to the magnetic field",
-"Its vibration changes the dipole, which drives the rotation",
-"It is heteronuclear, so the nuclear-spin statistics allow all $J$",
-"Its reduced mass is large, so the rotational levels are closely spaced"
-],
-"answer": 0,
-"why": "A pure rotational transition needs a permanent dipole, here from the different atoms. (B) is magnetic and much weaker (CO is also $^1\\Sigma$); (C) describes IR vibrational absorption; (D) concerns populations, not the transition; (E) does not give a coupling.",
-"t": "Molecule YES/NO block (exam style) · Rotational spectrum of CO",
-"s": "Typical final-exam concept questions on diatomic molecules (isotopes, selection rules, binding energies). One minute each.",
-"src": "mol-yesno-block#3"
-},
-{
-"id": "L20-005",
-"lec": "L20",
-"type": "concept",
-"level": 2,
 "q": "Why does O$_2$ show no one-photon pure rotational absorption?",
 "choices": [
 "Its rotational levels are too closely spaced to be resolved",
@@ -26143,7 +8806,7 @@ window.QUESTIONS = [
 "src": "mol-yesno-block#4"
 },
 {
-"id": "L20-006",
+"id": "L20-002",
 "lec": "L20",
 "type": "concept",
 "level": 2,
@@ -26162,7 +8825,7 @@ window.QUESTIONS = [
 "src": "mol-yesno-block#5"
 },
 {
-"id": "L20-007",
+"id": "L20-003",
 "lec": "L20",
 "type": "concept",
 "level": 2,
@@ -26181,7 +8844,7 @@ window.QUESTIONS = [
 "src": "mol-yesno-block#6"
 },
 {
-"id": "L20-008",
+"id": "L20-004",
 "lec": "L20",
 "type": "calc",
 "level": 1,
@@ -26207,111 +8870,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L20-009",
-"lec": "L20",
-"type": "calc",
-"level": 1,
-"q": "What is $\\tilde B$, using the line spacing read from the spectrum?",
-"choices": [
-"About $1\\ \\mathrm{cm^{-1}}$",
-"About $10\\ \\mathrm{cm^{-1}}$",
-"About $21\\ \\mathrm{cm^{-1}}$",
-"About $42\\ \\mathrm{cm^{-1}}$",
-"About $100\\ \\mathrm{cm^{-1}}$"
-],
-"answer": 1,
-"why": "$\\tilde B=\\Delta\\tilde\\nu/2\\approx10.5\\ \\mathrm{cm^{-1}}$. (C) takes the spacing as $B$; (D) doubles instead of halving.",
-"t": "Bond length from a rotational line spacing · Rotational constant",
-"s": "Part of the pure rotational absorption spectrum of H$^{35}$Cl.\nUse $\\tilde B\\approx 17\\ \\mathrm{cm^{-1}}/(\\mu[\\mathrm u]\\,R^2[\\text{Å}^2])$ with the reduced mass $\\mu$.",
-"src": "mol-bondlength-hcl#1",
-"fig": [
-{
-"f": "quiz_c_rot_hcl.svg",
-"w": 343,
-"h": 219
-}
-]
-},
-{
-"id": "L20-010",
-"lec": "L20",
-"type": "calc",
-"level": 1,
-"q": "What is the reduced mass of H$^{35}$Cl in atomic mass units?",
-"choices": [
-"About 1 u",
-"About 0.5 u",
-"About 0.03 u",
-"About 18 u",
-"About 36 u"
-],
-"answer": 0,
-"why": "$\\mu=m_{\\rm H}m_{\\rm Cl}/(m_{\\rm H}+m_{\\rm Cl})=35/36\\approx0.97$ u. (B) is the H$_2$ value; (D) is half the Cl mass; (E) is the total mass.",
-"t": "Bond length from a rotational line spacing · Reduced mass",
-"s": "Part of the pure rotational absorption spectrum of H$^{35}$Cl.\nUse $\\tilde B\\approx 17\\ \\mathrm{cm^{-1}}/(\\mu[\\mathrm u]\\,R^2[\\text{Å}^2])$ with the reduced mass $\\mu$.",
-"src": "mol-bondlength-hcl#2",
-"fig": [
-{
-"f": "quiz_c_rot_hcl.svg",
-"w": 343,
-"h": 219
-}
-]
-},
-{
-"id": "L20-011",
-"lec": "L20",
-"type": "calc",
-"level": 1,
-"q": "What is the bond length $R=\\sqrt{17/(\\mu\\tilde B)}$ in ångström?",
-"choices": [
-"About 0.13 Å",
-"About 0.4 Å",
-"About 0.9 Å",
-"About 1.3 Å",
-"About 4 Å"
-],
-"answer": 3,
-"why": "$R^2\\approx17/(1\\times10.5)\\approx1.6\\ \\text{Å}^2$, so $R\\approx1.3$ Å (measured 1.27 Å). (C) is what one gets if the spacing is used as $B$ ($\\sqrt{17/21}$); (B) and (A) are order-of-magnitude slips.",
-"t": "Bond length from a rotational line spacing · Bond length",
-"s": "Part of the pure rotational absorption spectrum of H$^{35}$Cl.\nUse $\\tilde B\\approx 17\\ \\mathrm{cm^{-1}}/(\\mu[\\mathrm u]\\,R^2[\\text{Å}^2])$ with the reduced mass $\\mu$.",
-"src": "mol-bondlength-hcl#3",
-"fig": [
-{
-"f": "quiz_c_rot_hcl.svg",
-"w": 343,
-"h": 219
-}
-]
-},
-{
-"id": "L20-012",
-"lec": "L20",
-"type": "calc",
-"level": 1,
-"q": "A student takes the line spacing of this spectrum directly as $\\tilde B$. How does the bond length come out?",
-"choices": [
-"About $\\sqrt2$ too large",
-"About $\\sqrt2$ too small",
-"About 2 times too small",
-"Unchanged, since $B$ and the spacing differ only in the units",
-"About 2 times too large"
-],
-"answer": 1,
-"why": "$R\\propto B^{-1/2}$ and $B$ comes out twice too large, so $R$ is $\\sqrt2$ too small (0.9 Å instead of 1.3 Å). (A) has the wrong direction; (C) and (E) forget the square root.",
-"t": "Bond length from a rotational line spacing · Typical error",
-"s": "Part of the pure rotational absorption spectrum of H$^{35}$Cl.\nUse $\\tilde B\\approx 17\\ \\mathrm{cm^{-1}}/(\\mu[\\mathrm u]\\,R^2[\\text{Å}^2])$ with the reduced mass $\\mu$.",
-"src": "mol-bondlength-hcl#4",
-"fig": [
-{
-"f": "quiz_c_rot_hcl.svg",
-"w": 343,
-"h": 219
-}
-]
-},
-{
-"id": "L20-013",
+"id": "L20-005",
 "lec": "L20",
 "type": "calc",
 "level": 2,
@@ -26330,140 +8889,7 @@ window.QUESTIONS = [
 "src": "mol-isotope-dcl#0"
 },
 {
-"id": "L20-014",
-"lec": "L20",
-"type": "calc",
-"level": 2,
-"q": "What is $\\tilde B$ of D$^{35}$Cl?",
-"choices": [
-"About $2.5\\ \\mathrm{cm^{-1}}$",
-"About $5\\ \\mathrm{cm^{-1}}$",
-"About $7.5\\ \\mathrm{cm^{-1}}$",
-"About $10.6\\ \\mathrm{cm^{-1}}$",
-"About $21\\ \\mathrm{cm^{-1}}$"
-],
-"answer": 1,
-"why": "$B\\propto1/\\mu$, so it is halved, $\\approx5.3\\ \\mathrm{cm^{-1}}$ (exactly 5.45 with $\\mu_{\\rm DCl}=1.94\\mu_{\\rm HCl}$). (C) uses $\\mu^{-1/2}$; (E) goes in the wrong direction.",
-"t": "Isotope scaling HCl → DCl · B of DCl",
-"s": "H$^{35}$Cl has $\\tilde B\\approx10.6\\ \\mathrm{cm^{-1}}$ and $\\tilde\\omega_e\\approx3000\\ \\mathrm{cm^{-1}}$. Replace H by D (same electronic potential);\nthe reduced mass doubles, $\\mu_{\\rm DCl}\\approx2\\mu_{\\rm HCl}$. Use $1\\ \\mathrm{meV}\\approx8\\ \\mathrm{cm^{-1}}$.",
-"src": "mol-isotope-dcl#1"
-},
-{
-"id": "L20-015",
-"lec": "L20",
-"type": "calc",
-"level": 2,
-"q": "What is $\\tilde\\omega$ of D$^{35}$Cl?",
-"choices": [
-"About $1500\\ \\mathrm{cm^{-1}}$",
-"About $2100\\ \\mathrm{cm^{-1}}$",
-"About $4200\\ \\mathrm{cm^{-1}}$",
-"About $3000\\ \\mathrm{cm^{-1}}$",
-"About $6000\\ \\mathrm{cm^{-1}}$"
-],
-"answer": 1,
-"why": "$\\omega\\propto\\mu^{-1/2}$, so $3000/\\sqrt2\\approx2100\\ \\mathrm{cm^{-1}}$. (A) uses $\\mu^{-1}$; (C) and (E) go in the wrong direction.",
-"t": "Isotope scaling HCl → DCl · Frequency of DCl",
-"s": "H$^{35}$Cl has $\\tilde B\\approx10.6\\ \\mathrm{cm^{-1}}$ and $\\tilde\\omega_e\\approx3000\\ \\mathrm{cm^{-1}}$. Replace H by D (same electronic potential);\nthe reduced mass doubles, $\\mu_{\\rm DCl}\\approx2\\mu_{\\rm HCl}$. Use $1\\ \\mathrm{meV}\\approx8\\ \\mathrm{cm^{-1}}$.",
-"src": "mol-isotope-dcl#2"
-},
-{
-"id": "L20-016",
-"lec": "L20",
-"type": "calc",
-"level": 2,
-"q": "How much larger is $D_0=D_e-\\hbar\\omega/2$ of DCl than of HCl?",
-"choices": [
-"About 5 meV",
-"About 15 meV",
-"About 500 meV",
-"About 150 meV",
-"About 50 meV"
-],
-"answer": 4,
-"why": "$\\frac12(3000-2100)\\ \\mathrm{cm^{-1}}=450\\ \\mathrm{cm^{-1}}\\approx55$ meV. (D) would be the zero-point energy of DCl itself ($\\approx1050\\ \\mathrm{cm^{-1}}\\approx130$ meV) rather than the difference; (C) is a factor 10 too large, a slip in the conversion from cm$^{-1}$ to meV.",
-"t": "Isotope scaling HCl → DCl · Gain in $D_0$",
-"s": "H$^{35}$Cl has $\\tilde B\\approx10.6\\ \\mathrm{cm^{-1}}$ and $\\tilde\\omega_e\\approx3000\\ \\mathrm{cm^{-1}}$. Replace H by D (same electronic potential);\nthe reduced mass doubles, $\\mu_{\\rm DCl}\\approx2\\mu_{\\rm HCl}$. Use $1\\ \\mathrm{meV}\\approx8\\ \\mathrm{cm^{-1}}$.",
-"src": "mol-isotope-dcl#3"
-},
-{
-"id": "L20-017",
-"lec": "L20",
-"type": "calc",
-"level": 2,
-"q": "Why is the dissociation from the lowest level, $D_0$, larger for DCl although $D_e$ is the same?",
-"choices": [
-"The heavier DCl has a smaller zero-point energy and thus lies closer to the bottom of the well",
-"The DCl rotational energy is smaller",
-"The DCl bond is shorter",
-"The DCl curve is deeper because of its larger reduced mass",
-"The heavier DCl has more bound vibrational levels, which adds to $D_0$"
-],
-"answer": 0,
-"why": "$D_0=D_e-\\frac12\\hbar\\omega$ and $\\omega_{\\rm DCl}<\\omega_{\\rm HCl}$. (C) and (D) change the BO curve; (B) is a negligible effect; (E) is true but does not enter $D_0$.",
-"t": "Isotope scaling HCl → DCl · Which molecule is more tightly bound?",
-"s": "H$^{35}$Cl has $\\tilde B\\approx10.6\\ \\mathrm{cm^{-1}}$ and $\\tilde\\omega_e\\approx3000\\ \\mathrm{cm^{-1}}$. Replace H by D (same electronic potential);\nthe reduced mass doubles, $\\mu_{\\rm DCl}\\approx2\\mu_{\\rm HCl}$. Use $1\\ \\mathrm{meV}\\approx8\\ \\mathrm{cm^{-1}}$.",
-"src": "mol-isotope-dcl#4"
-},
-{
-"id": "L20-018",
-"lec": "L20",
-"type": "estimate",
-"level": 2,
-"q": "How many levels would there be up to $D_e$ if they were equidistant, $D_e/\\hbar\\omega$?",
-"choices": [
-"About 1",
-"About 8",
-"About 4",
-"About 16",
-"About 32"
-],
-"answer": 1,
-"why": "$4.5/0.55\\approx8$. (D) is the Morse count; (C) divides by $2\\hbar\\omega$ instead.",
-"t": "How many vibrational levels? · Harmonic count",
-"s": "A diatomic molecule has dissociation energy $D_e\\approx4.5$ eV and vibrational wavenumber $\\tilde\\omega\\approx4400\\ \\mathrm{cm^{-1}}$\n($\\approx0.55$ eV) near the minimum (H$_2$-like).",
-"src": "mol-nlevels-estimate#0"
-},
-{
-"id": "L20-019",
-"lec": "L20",
-"type": "estimate",
-"level": 2,
-"q": "How many levels does a Morse potential have, $\\approx2D_e/\\hbar\\omega$?",
-"choices": [
-"About 4",
-"About 8",
-"About 12",
-"About 32",
-"About 16"
-],
-"answer": 4,
-"why": "$E_v=\\hbar\\omega(v+\\frac12)-[\\hbar\\omega(v+\\frac12)]^2/4D_e$ is maximal at $\\hbar\\omega(v+\\frac12)=2D_e$, so $v_{\\max}\\approx2D_e/\\hbar\\omega\\approx16$. (B) is the harmonic count; (D) and (A) are off by factors 2 and 4 from the Morse maximum.",
-"t": "How many vibrational levels? · Morse count",
-"s": "A diatomic molecule has dissociation energy $D_e\\approx4.5$ eV and vibrational wavenumber $\\tilde\\omega\\approx4400\\ \\mathrm{cm^{-1}}$\n($\\approx0.55$ eV) near the minimum (H$_2$-like).",
-"src": "mol-nlevels-estimate#1"
-},
-{
-"id": "L20-020",
-"lec": "L20",
-"type": "estimate",
-"level": 2,
-"q": "Which count do real molecules like H$_2$ come close to (H$_2$ has 15 bound levels, $v=0\\ldots14$)?",
-"choices": [
-"The harmonic count, because the potential is parabolic near the minimum",
-"The harmonic count, because anharmonicity only affects the top levels",
-"Neither, because the count depends on the rotational constant",
-"Half the harmonic count, because of the symmetry of H$_2$",
-"The Morse count, because the spacing shrinks towards dissociation"
-],
-"answer": 4,
-"why": "The levels crowd towards the dissociation limit, so more fit below $D_e$ than in a harmonic well. (A) and (B) ignore that the whole well is anharmonic; (C) and (D) are irrelevant.",
-"t": "How many vibrational levels? · Which is closer to reality?",
-"s": "A diatomic molecule has dissociation energy $D_e\\approx4.5$ eV and vibrational wavenumber $\\tilde\\omega\\approx4400\\ \\mathrm{cm^{-1}}$\n($\\approx0.55$ eV) near the minimum (H$_2$-like).",
-"src": "mol-nlevels-estimate#2"
-},
-{
-"id": "L20-021",
+"id": "L20-006",
 "lec": "L20",
 "type": "estimate",
 "level": 2,
@@ -26482,121 +8908,7 @@ window.QUESTIONS = [
 "src": "mol-nlevels-estimate#3"
 },
 {
-"id": "L20-022",
-"lec": "L20",
-"type": "calc",
-"level": 1,
-"q": "What is the total kinetic energy release if the probe hits at $R=1.5$ Å?",
-"choices": [
-"About 10 eV",
-"About 3 eV",
-"About 1 eV",
-"About 30 eV",
-"About 100 eV"
-],
-"answer": 0,
-"why": "$14.4/1.5\\approx9.6$ eV. (B) is the potential at $R=5$ Å; (D) comes from a unit slip (R in a$_0$ and 27 eV).",
-"t": "Coulomb explosion as a ruler · Total energy at R",
-"s": "A pump pulse creates a D$_2^+$ wave packet; a probe pulse after a delay $\\tau$ removes the electron instantaneously and the two D$^+$ repel each other.\nNeglect the nuclear kinetic energy before the probe. Use $e^2/4\\pi\\epsilon_0\\approx14.4\\ \\mathrm{eV\\,Å}$.",
-"src": "mol-coulomb-explosion#0"
-},
-{
-"id": "L20-023",
-"lec": "L20",
-"type": "calc",
-"level": 1,
-"q": "How much kinetic energy does each D$^+$ carry (equal masses)?",
-"choices": [
-"About 0.5 eV",
-"About 2 eV",
-"About 10 eV",
-"About 20 eV",
-"About 5 eV"
-],
-"answer": 4,
-"why": "Momentum conservation with equal masses gives equal shares, $\\approx4.8$ eV each. (C) quotes the total; (D) doubles it.",
-"t": "Coulomb explosion as a ruler · Energy per fragment",
-"s": "A pump pulse creates a D$_2^+$ wave packet; a probe pulse after a delay $\\tau$ removes the electron instantaneously and the two D$^+$ repel each other.\nNeglect the nuclear kinetic energy before the probe. Use $e^2/4\\pi\\epsilon_0\\approx14.4\\ \\mathrm{eV\\,Å}$.",
-"src": "mol-coulomb-explosion#1"
-},
-{
-"id": "L20-024",
-"lec": "L20",
-"type": "calc",
-"level": 1,
-"q": "A total KER of 7 eV is measured. At which $R$ was the probe pulse?",
-"choices": [
-"About 0.2 Å",
-"About 2 Å",
-"About 1 Å",
-"About 4 Å",
-"About 0.5 Å"
-],
-"answer": 1,
-"why": "$R=14.4\\ \\mathrm{eV\\,Å}/E_{\\rm tot}\\approx2$ Å (a stretched molecule). (C) would be a KER of 14 eV; (D) comes from using the energy per fragment (3.5 eV) with the total-energy formula.",
-"t": "Coulomb explosion as a ruler · Inverse - R from KER",
-"s": "A pump pulse creates a D$_2^+$ wave packet; a probe pulse after a delay $\\tau$ removes the electron instantaneously and the two D$^+$ repel each other.\nNeglect the nuclear kinetic energy before the probe. Use $e^2/4\\pi\\epsilon_0\\approx14.4\\ \\mathrm{eV\\,Å}$.",
-"src": "mol-coulomb-explosion#2"
-},
-{
-"id": "L20-025",
-"lec": "L20",
-"type": "debug",
-"level": 2,
-"q": "Which numbered line of the solution contains the error?",
-"choices": [
-"Line 1, the population law",
-"Line 2, the scaling of $B$ with the reduced mass",
-"Line 3, the energy of the $J=1$ level",
-"Line 4, the equal-population condition",
-"Line 5, the final division"
-],
-"answer": 2,
-"why": "$E_1=BJ(J+1)=2B$, not $B$. (B) is fine, $B\\propto1/\\mu$ gives the factor $\\frac34$; (A) is right since HD has no ortho/para restriction; (D) the degeneracy $3$ of $J=1$ is correct.",
-"t": "Spot the error — HD populations · Find the wrong line",
-"s": "Find the temperature at which the levels $J=0$ and $J=1$ of HD are equally populated ($\\tilde B_{\\rm H_2}=60.9\\ \\mathrm{cm^{-1}}$, $k_B\\approx0.7\\ \\mathrm{cm^{-1}/K}$, $\\ln3\\approx1.1$).\nOne line of the solution below is wrong.\n1. HD is heteronuclear, so there is no ortho/para restriction, $N_J\\propto(2J+1)\\,\\ee^{-BJ(J+1)/k_BT}$.\n2. $\\mu_{\\rm HD}=\\frac23m_p$ and $\\mu_{\\rm H_2}=\\frac12m_p$, so $\\tilde B_{\\rm HD}=60.9\\cdot\\frac34=45.7\\ \\mathrm{cm^{-1}}$.\n3. The level energies are $E_0=0$ and $E_1=B$, hence $\\Delta E=\\tilde B=45.7\\ \\mathrm{cm^{-1}}$.\n4. Equal populations need $3\\,\\ee^{-\\Delta E/k_BT}=1$, so $T=\\Delta E/(k_B\\ln3)$.\n5. $T=45.7/(0.7\\cdot1.1)\\approx60$ K.",
-"src": "mol-spot-hd-temperature#0"
-},
-{
-"id": "L20-026",
-"lec": "L20",
-"type": "debug",
-"level": 2,
-"q": "What is the correct gap $E_1-E_0$ of HD?",
-"choices": [
-"About $23\\ \\mathrm{cm^{-1}}$",
-"About $45\\ \\mathrm{cm^{-1}}$",
-"About $60\\ \\mathrm{cm^{-1}}$",
-"About $180\\ \\mathrm{cm^{-1}}$",
-"About $90\\ \\mathrm{cm^{-1}}$"
-],
-"answer": 4,
-"why": "$2\\tilde B_{\\rm HD}=91.4\\ \\mathrm{cm^{-1}}$. (B) is the wrong line 3; (C) is $B$ of H$_2$; (D) doubles once too often.",
-"t": "Spot the error — HD populations · Correct energy gap",
-"s": "Find the temperature at which the levels $J=0$ and $J=1$ of HD are equally populated ($\\tilde B_{\\rm H_2}=60.9\\ \\mathrm{cm^{-1}}$, $k_B\\approx0.7\\ \\mathrm{cm^{-1}/K}$, $\\ln3\\approx1.1$).\nOne line of the solution below is wrong.\n1. HD is heteronuclear, so there is no ortho/para restriction, $N_J\\propto(2J+1)\\,\\ee^{-BJ(J+1)/k_BT}$.\n2. $\\mu_{\\rm HD}=\\frac23m_p$ and $\\mu_{\\rm H_2}=\\frac12m_p$, so $\\tilde B_{\\rm HD}=60.9\\cdot\\frac34=45.7\\ \\mathrm{cm^{-1}}$.\n3. The level energies are $E_0=0$ and $E_1=B$, hence $\\Delta E=\\tilde B=45.7\\ \\mathrm{cm^{-1}}$.\n4. Equal populations need $3\\,\\ee^{-\\Delta E/k_BT}=1$, so $T=\\Delta E/(k_B\\ln3)$.\n5. $T=45.7/(0.7\\cdot1.1)\\approx60$ K.",
-"src": "mol-spot-hd-temperature#1"
-},
-{
-"id": "L20-027",
-"lec": "L20",
-"type": "debug",
-"level": 2,
-"q": "What is the temperature at which $N_1=N_0$?",
-"choices": [
-"About 12 K",
-"About 30 K",
-"About 60 K",
-"About 120 K",
-"About 300 K"
-],
-"answer": 3,
-"why": "$T=91.4/(0.7\\times1.1)\\approx120$ K. (C) is the value from the wrong gap $B$; (B) and (A) are slips of $\\ln3$ or powers of 10.",
-"t": "Spot the error — HD populations · Temperature",
-"s": "Find the temperature at which the levels $J=0$ and $J=1$ of HD are equally populated ($\\tilde B_{\\rm H_2}=60.9\\ \\mathrm{cm^{-1}}$, $k_B\\approx0.7\\ \\mathrm{cm^{-1}/K}$, $\\ln3\\approx1.1$).\nOne line of the solution below is wrong.\n1. HD is heteronuclear, so there is no ortho/para restriction, $N_J\\propto(2J+1)\\,\\ee^{-BJ(J+1)/k_BT}$.\n2. $\\mu_{\\rm HD}=\\frac23m_p$ and $\\mu_{\\rm H_2}=\\frac12m_p$, so $\\tilde B_{\\rm HD}=60.9\\cdot\\frac34=45.7\\ \\mathrm{cm^{-1}}$.\n3. The level energies are $E_0=0$ and $E_1=B$, hence $\\Delta E=\\tilde B=45.7\\ \\mathrm{cm^{-1}}$.\n4. Equal populations need $3\\,\\ee^{-\\Delta E/k_BT}=1$, so $T=\\Delta E/(k_B\\ln3)$.\n5. $T=45.7/(0.7\\cdot1.1)\\approx60$ K.",
-"src": "mol-spot-hd-temperature#2"
-},
-{
-"id": "L20-028",
+"id": "L20-007",
 "lec": "L20",
 "type": "debug",
 "level": 2,
@@ -26615,7 +8927,7 @@ window.QUESTIONS = [
 "src": "mol-spot-hd-temperature#3"
 },
 {
-"id": "L20-029",
+"id": "L20-008",
 "lec": "L20",
 "type": "exam",
 "level": 3,
@@ -26641,33 +8953,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L20-030",
-"lec": "L20",
-"type": "exam",
-"level": 3,
-"q": "What is $\\tilde B$ from $\\tilde B=(R_0-P_1)/4$?",
-"choices": [
-"About $2.5\\ \\mathrm{cm^{-1}}$",
-"About $5\\ \\mathrm{cm^{-1}}$",
-"About $20\\ \\mathrm{cm^{-1}}$",
-"About $10\\ \\mathrm{cm^{-1}}$",
-"About $40\\ \\mathrm{cm^{-1}}$"
-],
-"answer": 3,
-"why": "$R_0-P_1=40\\ \\mathrm{cm^{-1}}=4\\tilde B$. (C) uses the line spacing as $B$; (E) takes the gap as $B$; (B) and (A) divide too much.",
-"t": "Ro-vibrational spectrum of HCl · Rotational constant from the gap",
-"s": "Central part of the $v=0\\to1$ absorption band of H$^{35}$Cl (gas, 300 K); the dashed line marks the band centre $\\tilde\\nu_0\\approx2890\\ \\mathrm{cm^{-1}}$.\nModel: $E(v,J)=\\hbar\\omega(v+\\frac12)+BJ(J+1)$, same $B$ in both levels. $\\mu\\approx1$ u $\\approx1.7\\times10^{-27}$ kg,\n$c=3\\times10^{10}\\ \\mathrm{cm/s}$, $\\tilde B\\approx17\\ \\mathrm{cm^{-1}}/(\\mu[\\mathrm u]R^2[\\text{Å}^2])$, $k_BT(300\\,\\mathrm K)\\approx210\\ \\mathrm{cm^{-1}}$.",
-"src": "mol-exam-hcl-spectrum#1",
-"fig": [
-{
-"f": "quiz_c_hcl_band.svg",
-"w": 343,
-"h": 219
-}
-]
-},
-{
-"id": "L20-031",
+"id": "L20-009",
 "lec": "L20",
 "type": "exam",
 "level": 3,
@@ -26693,253 +8979,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L20-032",
-"lec": "L20",
-"type": "exam",
-"level": 3,
-"q": "Does the band contain a line $P_0$?",
-"choices": [
-"Yes, below $P_1$ at $\\tilde\\nu_0-2\\tilde B$",
-"Yes, but it is too weak to see",
-"No, it would need $J=0\\to J=-1$",
-"No, because the $\\Delta v=1$ rule excludes it",
-"Yes, it coincides with $R_0$"
-],
-"answer": 2,
-"why": "$P_J$ means $J\\to J-1$, impossible for $J=0$. (A) is $P_1$; (B) and (E) assume it exists; (D) the rule on $\\Delta v$ is satisfied by the whole band.",
-"t": "Ro-vibrational spectrum of HCl · A line P0?",
-"s": "Central part of the $v=0\\to1$ absorption band of H$^{35}$Cl (gas, 300 K); the dashed line marks the band centre $\\tilde\\nu_0\\approx2890\\ \\mathrm{cm^{-1}}$.\nModel: $E(v,J)=\\hbar\\omega(v+\\frac12)+BJ(J+1)$, same $B$ in both levels. $\\mu\\approx1$ u $\\approx1.7\\times10^{-27}$ kg,\n$c=3\\times10^{10}\\ \\mathrm{cm/s}$, $\\tilde B\\approx17\\ \\mathrm{cm^{-1}}/(\\mu[\\mathrm u]R^2[\\text{Å}^2])$, $k_BT(300\\,\\mathrm K)\\approx210\\ \\mathrm{cm^{-1}}$.",
-"src": "mol-exam-hcl-spectrum#3",
-"fig": [
-{
-"f": "quiz_c_hcl_band.svg",
-"w": 343,
-"h": 219
-}
-]
-},
-{
-"id": "L20-033",
-"lec": "L20",
-"type": "exam",
-"level": 3,
-"q": "What is $R_e$ from $\\tilde B\\approx10\\ \\mathrm{cm^{-1}}$ with $R=\\sqrt{17/(\\mu\\tilde B)}$ Å?",
-"choices": [
-"About 0.13 Å",
-"About 1.3 Å",
-"About 4 Å",
-"About 13 Å",
-"About 0.4 Å"
-],
-"answer": 1,
-"why": "$\\sqrt{17/10}\\approx1.3$ Å. (E), (A) and (C) differ by powers of ten or wrong roots; (D) comes from dropping the square root and shifting a decimal.",
-"t": "Ro-vibrational spectrum of HCl · Bond length",
-"s": "Central part of the $v=0\\to1$ absorption band of H$^{35}$Cl (gas, 300 K); the dashed line marks the band centre $\\tilde\\nu_0\\approx2890\\ \\mathrm{cm^{-1}}$.\nModel: $E(v,J)=\\hbar\\omega(v+\\frac12)+BJ(J+1)$, same $B$ in both levels. $\\mu\\approx1$ u $\\approx1.7\\times10^{-27}$ kg,\n$c=3\\times10^{10}\\ \\mathrm{cm/s}$, $\\tilde B\\approx17\\ \\mathrm{cm^{-1}}/(\\mu[\\mathrm u]R^2[\\text{Å}^2])$, $k_BT(300\\,\\mathrm K)\\approx210\\ \\mathrm{cm^{-1}}$.",
-"src": "mol-exam-hcl-spectrum#4",
-"fig": [
-{
-"f": "quiz_c_hcl_band.svg",
-"w": 343,
-"h": 219
-}
-]
-},
-{
-"id": "L20-034",
-"lec": "L20",
-"type": "exam",
-"level": 3,
-"q": "What is the force constant $k=\\mu\\omega^2$ with $\\omega=2\\pi c\\tilde\\nu_0$ (order of magnitude)?",
-"choices": [
-"About 5 N/m",
-"About 50 N/m",
-"About 50000 N/m",
-"About 5000 N/m",
-"About 500 N/m"
-],
-"answer": 4,
-"why": "$\\omega\\approx2\\pi\\times3\\times10^{10}\\times2.9\\times10^3\\approx5.5\\times10^{14}\\ \\mathrm{s^{-1}}$ and $k\\approx1.7\\times10^{-27}\\times3\\times10^{29}\\approx500$ N/m. (E) is the correct ballpark of a single chemical bond; the others lose or gain a power of ten, e.g. by forgetting $2\\pi$ or squaring.",
-"t": "Ro-vibrational spectrum of HCl · Force constant",
-"s": "Central part of the $v=0\\to1$ absorption band of H$^{35}$Cl (gas, 300 K); the dashed line marks the band centre $\\tilde\\nu_0\\approx2890\\ \\mathrm{cm^{-1}}$.\nModel: $E(v,J)=\\hbar\\omega(v+\\frac12)+BJ(J+1)$, same $B$ in both levels. $\\mu\\approx1$ u $\\approx1.7\\times10^{-27}$ kg,\n$c=3\\times10^{10}\\ \\mathrm{cm/s}$, $\\tilde B\\approx17\\ \\mathrm{cm^{-1}}/(\\mu[\\mathrm u]R^2[\\text{Å}^2])$, $k_BT(300\\,\\mathrm K)\\approx210\\ \\mathrm{cm^{-1}}$.",
-"src": "mol-exam-hcl-spectrum#5",
-"fig": [
-{
-"f": "quiz_c_hcl_band.svg",
-"w": 343,
-"h": 219
-}
-]
-},
-{
-"id": "L20-035",
-"lec": "L20",
-"type": "exam",
-"level": 3,
-"q": "Which $J$ is most populated at 300 K, $J_{\\max}=\\sqrt{k_BT/2\\tilde B}-\\frac12$?",
-"choices": [
-"$J=0$",
-"$J=1$",
-"$J=3$",
-"$J=10$",
-"$J=30$"
-],
-"answer": 2,
-"why": "$\\sqrt{210/20}-0.5\\approx2.7\\approx3$, the maximum of $(2J+1)\\ee^{-BJ(J+1)/k_BT}$. (A) and (B) ignore the degeneracy $2J+1$; (D) and (E) come from $k_BT/B$ without the square root.",
-"t": "Ro-vibrational spectrum of HCl · Strongest line",
-"s": "Central part of the $v=0\\to1$ absorption band of H$^{35}$Cl (gas, 300 K); the dashed line marks the band centre $\\tilde\\nu_0\\approx2890\\ \\mathrm{cm^{-1}}$.\nModel: $E(v,J)=\\hbar\\omega(v+\\frac12)+BJ(J+1)$, same $B$ in both levels. $\\mu\\approx1$ u $\\approx1.7\\times10^{-27}$ kg,\n$c=3\\times10^{10}\\ \\mathrm{cm/s}$, $\\tilde B\\approx17\\ \\mathrm{cm^{-1}}/(\\mu[\\mathrm u]R^2[\\text{Å}^2])$, $k_BT(300\\,\\mathrm K)\\approx210\\ \\mathrm{cm^{-1}}$.",
-"src": "mol-exam-hcl-spectrum#6",
-"fig": [
-{
-"f": "quiz_c_hcl_band.svg",
-"w": 343,
-"h": 219
-}
-]
-},
-{
-"id": "L20-036",
-"lec": "L20",
-"type": "estimate",
-"level": 2,
-"q": "What is the reduced mass of H$_2^+$ (two protons)?",
-"choices": [
-"$m_p/2$",
-"$m_p/1836$",
-"$m_p$",
-"$2m_p$",
-"$m_e$"
-],
-"answer": 0,
-"why": "$\\mu=m_pm_p/(2m_p)=m_p/2$. (D) is the total mass; (C) the single mass; (B) and (E) involve the electron, which does not contribute here.",
-"t": "Bond length and rotational constant from the curve · Reduced mass",
-"s": "The curve is the LCAO $\\sigma_g$ potential of H$_2^+$; $\\tilde B=h/(8\\pi^2c\\mu R^2)$ with the reduced mass $\\mu$.\nFor reference, a molecule with $\\mu=0.5$ u and $R=0.74$ Å (H$_2$) has $\\tilde B=60.9\\ \\mathrm{cm^{-1}}$.",
-"src": "s10-rotational-constant#0",
-"fig": [
-{
-"f": "quiz_c_h2plus_angstrom.svg",
-"w": 343,
-"h": 247
-}
-]
-},
-{
-"id": "L20-037",
-"lec": "L20",
-"type": "estimate",
-"level": 2,
-"q": "Read the bond length from the curve. By what factor does $\\tilde B$ then differ from the H$_2$ reference (same $\\mu$)?",
-"choices": [
-"Larger by about 1.8",
-"Smaller by about 10",
-"Smaller by about 1.8 ($B\\propto R^{-1}$)",
-"Smaller by about 3 ($B\\propto R^{-2}$)",
-"Larger by about 3"
-],
-"answer": 3,
-"why": "$(0.74/1.3)^2\\approx0.32$, a factor $\\approx3$ smaller. (A) and (E) have the wrong direction; (C) uses $R^{-1}$; (B) is too large a change.",
-"t": "Bond length and rotational constant from the curve · Scaling to R = 2.5 a0",
-"s": "The curve is the LCAO $\\sigma_g$ potential of H$_2^+$; $\\tilde B=h/(8\\pi^2c\\mu R^2)$ with the reduced mass $\\mu$.\nFor reference, a molecule with $\\mu=0.5$ u and $R=0.74$ Å (H$_2$) has $\\tilde B=60.9\\ \\mathrm{cm^{-1}}$.",
-"src": "s10-rotational-constant#1",
-"fig": [
-{
-"f": "quiz_c_h2plus_angstrom.svg",
-"w": 343,
-"h": 247
-}
-]
-},
-{
-"id": "L20-038",
-"lec": "L20",
-"type": "estimate",
-"level": 2,
-"q": "What is $\\tilde B$ at the bond length of this curve?",
-"choices": [
-"About $190\\ \\mathrm{cm^{-1}}$",
-"About $6\\ \\mathrm{cm^{-1}}$",
-"About $2\\ \\mathrm{cm^{-1}}$",
-"About $60\\ \\mathrm{cm^{-1}}$",
-"About $19\\ \\mathrm{cm^{-1}}$"
-],
-"answer": 4,
-"why": "$60.9\\times0.32\\approx19\\ \\mathrm{cm^{-1}}$. (D) is the H$_2$ value; (B) comes from a factor 10 instead of 3; (C) and (A) are slips of powers of 10.",
-"t": "Bond length and rotational constant from the curve · Rotational constant of H$_2^+$",
-"s": "The curve is the LCAO $\\sigma_g$ potential of H$_2^+$; $\\tilde B=h/(8\\pi^2c\\mu R^2)$ with the reduced mass $\\mu$.\nFor reference, a molecule with $\\mu=0.5$ u and $R=0.74$ Å (H$_2$) has $\\tilde B=60.9\\ \\mathrm{cm^{-1}}$.",
-"src": "s10-rotational-constant#2",
-"fig": [
-{
-"f": "quiz_c_h2plus_angstrom.svg",
-"w": 343,
-"h": 247
-}
-]
-},
-{
-"id": "L20-039",
-"lec": "L20",
-"type": "estimate",
-"level": 2,
-"q": "The measured value is $30\\ \\mathrm{cm^{-1}}$. What does the discrepancy say about the LCAO result?",
-"choices": [
-"The LCAO bond length is too long, the true $R_e\\approx2a_0$, so the LCAO curve is too shallow and wide",
-"The LCAO bond length is too short",
-"The reduced mass was wrong by a factor 2",
-"The measured value includes vibrational excitation",
-"The LCAO curve is exact and the experiment is wrong"
-],
-"answer": 0,
-"why": "$R\\propto B^{-1/2}$ gives $2.5\\times\\sqrt{19/30}\\approx2.0a_0$. (B) is the wrong direction; (C) is not the issue (a factor 2 would change $B$ by 2); (D) not relevant for a ground-state $B$; (E) is absurd.",
-"t": "Bond length and rotational constant from the curve · Compare with experiment",
-"s": "The curve is the LCAO $\\sigma_g$ potential of H$_2^+$; $\\tilde B=h/(8\\pi^2c\\mu R^2)$ with the reduced mass $\\mu$.\nFor reference, a molecule with $\\mu=0.5$ u and $R=0.74$ Å (H$_2$) has $\\tilde B=60.9\\ \\mathrm{cm^{-1}}$.",
-"src": "s10-rotational-constant#3",
-"fig": [
-{
-"f": "quiz_c_h2plus_angstrom.svg",
-"w": 343,
-"h": 247
-}
-]
-},
-{
-"id": "L20-040",
-"lec": "L20",
-"type": "estimate",
-"level": 2,
-"q": "How does the typical interatomic distance in the tweezer compare with the bond length?",
-"choices": [
-"About the same",
-"About 10 times larger",
-"About 100 times larger",
-"About 2500 times larger ($10^4$ Å versus 4 Å)",
-"About 10 times smaller"
-],
-"answer": 3,
-"why": "$1\\ \\mu\\mathrm m=10^4$ Å, so the ratio is $\\approx2500$. (A) and (E) would make spontaneous formation easy; (B), (C) are too small.",
-"t": "Merging Na and Cs in a tweezer · Distance scale",
-"s": "One Na atom and one Cs atom are held together in an optical tweezer of waist $w\\approx1\\ \\mu$m. The NaCs bond length is $\\approx4$ Å and its binding energy\n$\\sim5000\\ \\mathrm{cm^{-1}}$; the trap depth is $\\sim1$ mK, i.e. $\\sim1\\ \\mathrm{cm^{-1}}$ ($1$ K $\\approx0.7\\ \\mathrm{cm^{-1}}$ per $10^{-3}$).",
-"src": "s10-tweezer-molecule#0"
-},
-{
-"id": "L20-041",
-"lec": "L20",
-"type": "estimate",
-"level": 2,
-"q": "How does the thermal/trap energy compare with the binding energy?",
-"choices": [
-"About equal",
-"About 10 times smaller",
-"About 5000 times smaller, so the trap cannot supply the energy to a molecule, nor take it away",
-"About 5000 times larger",
-"About 100 times larger"
-],
-"answer": 2,
-"why": "$5000\\ \\mathrm{cm^{-1}}$ against $\\sim1\\ \\mathrm{cm^{-1}}$. (A) and (B) understate; (D) and (E) have the wrong direction.",
-"t": "Merging Na and Cs in a tweezer · Energy scale",
-"s": "One Na atom and one Cs atom are held together in an optical tweezer of waist $w\\approx1\\ \\mu$m. The NaCs bond length is $\\approx4$ Å and its binding energy\n$\\sim5000\\ \\mathrm{cm^{-1}}$; the trap depth is $\\sim1$ mK, i.e. $\\sim1\\ \\mathrm{cm^{-1}}$ ($1$ K $\\approx0.7\\ \\mathrm{cm^{-1}}$ per $10^{-3}$).",
-"src": "s10-tweezer-molecule#1"
-},
-{
-"id": "L20-042",
+"id": "L20-010",
 "lec": "L20",
 "type": "estimate",
 "level": 2,
@@ -26958,26 +8998,7 @@ window.QUESTIONS = [
 "src": "s10-tweezer-molecule#2"
 },
 {
-"id": "L20-043",
-"lec": "L20",
-"type": "estimate",
-"level": 2,
-"q": "Which method transfers the pair into a bound molecule?",
-"choices": [
-"Raising the temperature",
-"Making the tweezer waist smaller than the bond length",
-"Waiting longer",
-"Cooling the tweezer further to 1 nK",
-"Photoassociation or a magnetic Feshbach sweep followed by an optical (STIRAP) transfer to the ground state"
-],
-"answer": 4,
-"why": "A laser (or a Feshbach resonance) couples the pair to a bound state and carries away energy. (D) and (C) do not remove energy; (B) is impossible optically; (A) works against binding.",
-"t": "Merging Na and Cs in a tweezer · How to make the molecule",
-"s": "One Na atom and one Cs atom are held together in an optical tweezer of waist $w\\approx1\\ \\mu$m. The NaCs bond length is $\\approx4$ Å and its binding energy\n$\\sim5000\\ \\mathrm{cm^{-1}}$; the trap depth is $\\sim1$ mK, i.e. $\\sim1\\ \\mathrm{cm^{-1}}$ ($1$ K $\\approx0.7\\ \\mathrm{cm^{-1}}$ per $10^{-3}$).",
-"src": "s10-tweezer-molecule#3"
-},
-{
-"id": "L20-044",
+"id": "L20-011",
 "lec": "L20",
 "type": "concept",
 "level": 1,
@@ -27003,33 +9024,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L20-045",
-"lec": "L20",
-"type": "concept",
-"level": 1,
-"q": "Roughly at which wavenumber does the $v=0\\to1$ absorption lie?",
-"choices": [
-"$300$ cm$^{-1}$",
-"$1500$ cm$^{-1}$",
-"$2900$ cm$^{-1}$",
-"$4500$ cm$^{-1}$",
-"$16000$ cm$^{-1}$"
-],
-"answer": 2,
-"why": "The levels $v=0$ and $1$ are at about 0.2 and 0.56 eV: 0.36 eV $\\approx2900$ cm$^{-1}$. 1500 uses $E_0$ alone and 4500 uses $E_1$.",
-"t": "Reading a potential curve with levels · Infrared line",
-"s": "Potential curve and vibrational levels of a diatomic molecule ($1$ eV $\\approx8066$ cm$^{-1}$).",
-"src": "fig-morse-levels#1",
-"fig": [
-{
-"f": "quiz_c_morse.svg",
-"w": 343,
-"h": 305
-}
-]
-},
-{
-"id": "L20-046",
+"id": "L20-012",
 "lec": "L20",
 "type": "concept",
 "level": 1,
@@ -27055,7 +9050,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L20-047",
+"id": "L20-013",
 "lec": "L20",
 "type": "concept",
 "level": 1,
@@ -27081,7 +9076,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L20-048",
+"id": "L20-014",
 "lec": "L20",
 "type": "estimate",
 "level": 2,
@@ -27107,7 +9102,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L20-049",
+"id": "L20-015",
 "lec": "L20",
 "type": "estimate",
 "level": 2,
@@ -27133,33 +9128,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L20-050",
-"lec": "L20",
-"type": "estimate",
-"level": 2,
-"q": "The strongest $J$ is about twice as large in one spectrum as in the other. What is the temperature ratio?",
-"choices": [
-"$\\sqrt2$",
-"2",
-"4",
-"8",
-"16"
-],
-"answer": 2,
-"why": "$J_{\\max}\\propto\\sqrt T$, so doubling $J_{\\max}$ needs a factor 4 (here 1200 K and 300 K). 2 forgets the square root.",
-"t": "Two ro-vibrational bands of one molecule · Temperature ratio",
-"s": "The same $v=0\\to1$ absorption band of a diatomic molecule at two temperatures (each panel scaled to its strongest line). Model: equal $B$ in both vibrational levels.",
-"src": "fig-rovib-temperature#2",
-"fig": [
-{
-"f": "quiz_c_two_bands.svg",
-"w": 343,
-"h": 324
-}
-]
-},
-{
-"id": "L20-051",
+"id": "L20-016",
 "lec": "L20",
 "type": "concept",
 "level": 1,
@@ -27185,7 +9154,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L20-052",
+"id": "L20-017",
 "lec": "L20",
 "type": "concept",
 "level": 1,
@@ -27211,7 +9180,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L20-053",
+"id": "L20-018",
 "lec": "L20",
 "type": "concept",
 "level": 1,
@@ -27237,33 +9206,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L20-054",
-"lec": "L20",
-"type": "concept",
-"level": 2,
-"q": "What is the vibrational wavenumber of the excited state (harmonic)?",
-"choices": [
-"70 cm$^{-1}$",
-"350 cm$^{-1}$",
-"700 cm$^{-1}$",
-"1400 cm$^{-1}$",
-"20000 cm$^{-1}$"
-],
-"answer": 2,
-"why": "Neighbouring peaks are 700 cm$^{-1}$ apart, the excited-state quantum. 20000 cm$^{-1}$ is the electronic energy; the ground-state frequency does not appear since only $v^{\\prime\\prime}=0$ is occupied.",
-"t": "A vibrational progression · Vibrational quantum",
-"s": "Electronic absorption band of a cold diatomic gas (all molecules initially in $v^{\\prime\\prime}=0$); rotation not resolved. The first peak is the $0\\to0$ line.",
-"src": "fig-fc-progression#0",
-"fig": [
-{
-"f": "quiz_c_fc_progression.svg",
-"w": 343,
-"h": 228
-}
-]
-},
-{
-"id": "L20-055",
+"id": "L20-019",
 "lec": "L20",
 "type": "concept",
 "level": 2,
@@ -27289,7 +9232,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L20-056",
+"id": "L20-020",
 "lec": "L20",
 "type": "concept",
 "level": 2,
@@ -27315,7 +9258,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L20-057",
+"id": "L20-021",
 "lec": "L20",
 "type": "concept",
 "level": 2,
@@ -27341,33 +9284,7 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "L20-058",
-"lec": "L20",
-"type": "concept",
-"level": 2,
-"q": "Which assignment of the remaining panels is correct?",
-"choices": [
-"i is HD, iii is D$_2$",
-"ii is D$_2$, iii is HD",
-"i and iii are both HD at two temperatures",
-"iii is D$_2$, ii is HD",
-"i is D$_2$, iii is HD"
-],
-"answer": 4,
-"why": "D$_2$ (bosons) favours even $J$ with weight 6 : 3. HD has distinguishable nuclei, so there is no symmetry requirement and no alternation.",
-"t": "Ortho and para intensity alternation · The other two",
-"s": "Rotational Raman line intensities of H$_2$, D$_2$ and HD (nuclear spin: H $1/2$, D $1$) at room temperature, in unknown order.",
-"src": "fig-nuclear-spin-raman#1",
-"fig": [
-{
-"f": "quiz_c_alternation.svg",
-"w": 343,
-"h": 372
-}
-]
-},
-{
-"id": "L20-059",
+"id": "L20-022",
 "lec": "L20",
 "type": "concept",
 "level": 2,

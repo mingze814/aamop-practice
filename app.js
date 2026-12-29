@@ -1,8 +1,9 @@
 (function () {
 "use strict";
 var QS = window.QUESTIONS || [], LECS = window.LECTURES || [];
-var KEY = "aamop-practice-v2-bank", DAYS = [0, 1, 3, 7, 21], DAY = 86400000;
+var KEY = "aamop-practice-v3-selected", DAYS = [0, 1, 3, 7, 21], DAY = 86400000;
 var TYPES = [["quiz", "In-class quiz", "课堂小测"], ["concept", "Concept why", "概念辨析"], ["calc", "Calculation", "计算"], ["estimate", "Estimate", "估算"], ["debug", "Find the error", "找错"], ["lab", "Experiment", "实验"], ["exam", "Exam chain", "考试大题链"]];
+TYPES = TYPES.filter(function (t) { return QS.some(function (q) { return q.type === t[0]; }); });
 var MACROS = { "\\ket": "|#1\\rangle", "\\bra": "\\langle #1|", "\\braket": "\\langle #1|#2\\rangle", "\\mel": "\\langle #1|#2|#3\\rangle", "\\ev": "\\langle #1\\rangle", "\\abs": "\\lvert #1\\rvert", "\\norm": "\\lVert #1\\rVert", "\\comm": "[#1,#2]", "\\dd": "\\mathrm{d}", "\\ii": "\\mathrm{i}", "\\ee": "\\mathrm{e}", "\\vb": "\\mathbf{#1}", "\\op": "\\hat{#1}", "\\Ry": "\\mathrm{Ry}", "\\order": "\\mathcal{O}(#1)", "\\tr": "\\operatorname{tr}", "\\sgn": "\\operatorname{sgn}" };  // identical to tools/check_katex.js
 var MODES = [["smart", "Smart (spaced repetition)", "智能复习"], ["new", "New only", "只做新题"], ["fig", "Figure questions", "只做读图题"], ["chain", "Exam-chain order", "按题链连续做"], ["mistakes", "Mistakes only", "只做错题"], ["random", "Random", "随机"]];
 var BYID = {}; QS.forEach(function (q) { BYID[q.id] = q; });

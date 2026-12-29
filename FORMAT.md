@@ -2,7 +2,7 @@
 
 **Generated** from the notes project's self-test bank (`../selftest/bank/*.yaml`) by `python3 tools/import_bank.py`.
 Do not edit `questions/L01.md … L20.md` by hand; fix the bank (or the importer) and regenerate, then run `python3 build.py`.
-File `LNN.md` holds chapter `chNN`. One block per **stage** (single-choice question) of a bank item; the stages of one
+File `LNN.md` holds chapter `chNN`. One block per **selected stage** (`KEEP` in `tools/selection.tsv`) of a bank item; the stages of one
 item stay consecutive and share the same `S:` context.
 
 ```

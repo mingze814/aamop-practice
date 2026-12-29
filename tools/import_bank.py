@@ -6,7 +6,10 @@ One block per STAGE of every bank item (see FORMAT.md). Do not edit questions/*.
 Figures named in `figure:` are copied from <bank_dir>/../../figures/generated to figures/ (stale ones are deleted).
 
 Phones store progress by question id, so the run aborts (nothing written) if an existing id would get another
-SRC; pass --allow-renumber to do it anyway.
+SRC; pass --allow-renumber to do it anyway (then also bump KEY in app.js).
+
+Only stages marked KEEP in tools/selection.tsv (<item id>#<stage> TAB KEEP|DROP TAB reason) enter the app: the bank also
+holds converted calculation steps that are not worth phone time. Stages missing from the file are reported and left out.
 """
 import glob, os, re, shutil, sys
 import yaml
@@ -17,6 +20,7 @@ ARGS = [a for a in sys.argv[1:] if a != "--allow-renumber"]
 BANK = ARGS[0] if ARGS else os.path.join(ROOT, "..", "selftest", "bank")
 FIGSRC = os.path.join(BANK, "..", "..", "figures", "generated")
 KEYWORD = re.compile(r"^\s*(###|[TSQ]:|FIG:|ANS:|WHY:|SRC:|ZH:|[A-E]\))")
+SELECTION = os.path.join(ROOT, "tools", "selection.tsv")
 KIND = {"concept": "concept", "drill": "calc", "derive": "calc", "estimate": "estimate",
         "debug": "debug", "lab": "lab", "exam": "exam"}
 LETTERS = "ABCDE"
@@ -61,7 +65,19 @@ def id_map(text):
             out[qid] = line[4:].strip()
     return out
 
+def load_selection():
+    sel = {}
+    for n, line in enumerate(open(SELECTION, encoding="utf-8"), 1):
+        if not line.strip() or line.startswith("#"):
+            continue
+        f = line.rstrip("\n").split("\t")
+        if len(f) < 2 or f[1] not in ("KEEP", "DROP") or f[0] in sel:
+            sys.exit("abort: %s line %d: bad or duplicate entry" % (SELECTION, n))
+        sel[f[0]] = f[1]
+    return sel
+
 def main():
+    sel, unreviewed, seen = load_selection(), [], set()
     items = []                           # (chapter, file, item)
     for f in sorted(glob.glob(os.path.join(BANK, "*.yaml"))):
         d = yaml.safe_load(open(f, encoding="utf-8"))
@@ -77,7 +93,14 @@ def main():
         stem = clean(it.get("stem") or "", True)
         for si, st in enumerate(it["stages"]):
             assert len(st["options"]) == 5, it["id"]
+            src = "%s#%d" % (it["id"], si)
+            seen.add(src)
+            if src not in sel: unreviewed.append(src)
+            if sel.get(src) != "KEEP": continue
             per.setdefault("L" + m.group(1), []).append((typ, it, stem, si, st))
+    stale = sorted(set(sel) - seen)
+    if stale:
+        sys.exit("abort: selection.tsv names stages that are not in the bank: " + ", ".join(stale[:10]))
     outputs, used, summary = {}, [], []
     for lec, rows in sorted(per.items()):
         buf = []
@@ -136,6 +159,8 @@ def main():
     for line in summary:
         print(line)
     print("figures copied:", len(used))
+    if unreviewed:
+        print("NOT IMPORTED, not yet judged in tools/selection.tsv (%d): %s" % (len(unreviewed), ", ".join(unreviewed)))
     print("total", sum(len(r) for r in per.values()), "transforms:", transforms)
 
 if __name__ == "__main__":

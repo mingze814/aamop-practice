@@ -1,9 +1,11 @@
 # AAMOP Drill
 
-Offline phone quiz (static PWA) for an advanced AMO physics course: 1341 single-choice questions (267 with a figure to read) in the style of the in-class quizzes (5 options A–E, <1 min each), exam 09.02.2027.
+Offline phone quiz (static PWA) for an advanced AMO physics course: 426 selected single-choice questions (168 with a figure to read) in the style of the in-class quizzes (5 options A–E, <1 min each), exam 09.02.2027.
 Questions may carry figures (tap to enlarge; mode "Figure questions / 只做读图题"). No frameworks, no network calls; KaTeX is vendored in `vendor/katex/`. Progress lives in `localStorage` (Leitner boxes).
 
 ## Refresh the question bank
+Only bank stages marked `KEEP` in `tools/selection.tsv` enter the app (high-value quiz-style questions; converted calculation steps and
+duplicates are `DROP`). Add a line there for every new stage; the importer lists stages that have not been judged.
 Questions are **generated** from the notes project's self-test bank (`../selftest/bank/*.yaml`); do not edit `questions/*.md` by hand.
 
     python3 tools/import_bank.py [bank_dir]   # bank -> questions/L01.md … L20.md + figures/ (needs PyYAML)
